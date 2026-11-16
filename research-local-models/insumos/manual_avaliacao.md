@@ -11,12 +11,12 @@ Não se altera o experimento histórico nem se reutilizam seus julgamentos.
 
 O cadastro `topicos.yaml` contém **12 tópicos**, distribuídos em quatro tópicos
 por disciplina: Algoritmos e Programação, Banco de Dados e Engenharia de Software.
-Os **24 prompts** em `experiments/c1_c2_graduacao_v1/prompts/` foram conferidos:
+Os **24 prompts** em `insumos/c1_c2_graduacao_v1/prompts/` foram conferidos:
 **12 pares válidos e nenhum inválido**, com preservação literal das sete frases.
 Remover os rótulos de C2 e normalizar as quebras de linha produz C1.
 
 A conferência utiliza `scripts/preparar_prompts_c1_c2.py --verificar` e o relatório
-`experiments/c1_c2_graduacao_v1/validacao.json`. O hash do catálogo está registrado
+`insumos/c1_c2_graduacao_v1/validacao.json`. O hash do catálogo está registrado
 na rubrica para identificar o insumo; o catálogo e os prompts não foram alterados.
 Os prompts de geração não são instruções de julgamento.
 

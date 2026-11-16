@@ -1,0 +1,6 @@
+# Banco e trava locais: fonte de verdade da execução, publicados só após a coleta
+data/**/*.sqlite
+data/**/*.sqlite-journal
+data/**/execucao.lock
+# Ensaios simulados não são resultados científicos
+data/*/simulado/

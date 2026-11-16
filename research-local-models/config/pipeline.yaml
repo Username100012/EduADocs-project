@@ -1,10 +1,10 @@
 versao: pipeline-c1-c2-v1
 diretorio_dados: data/experimento_c1_c2_v1
 insumos:
-  topicos: topicos.yaml
-  prompts: experiments/c1_c2_graduacao_v1
-  manual: manual_avaliacao.md
-  rubrica: rubrica.yaml
+  topicos: insumos/topicos.yaml
+  prompts: insumos/c1_c2_graduacao_v1
+  manual: insumos/manual_avaliacao.md
+  rubrica: insumos/rubrica.yaml
 geracao:
   modelos:
     - llama3.2:1b

@@ -24,7 +24,7 @@ from c1c2.provedores import FalhaChamada, HttpTransporte, Resposta, SimuladoTran
 class PipelineTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.config = carregar_config(ROOT / "experiments/c1_c2_pipeline.yaml")
+        cls.config = carregar_config(ROOT / "config/pipeline.yaml")
         cls.fontes = insumos(cls.config)
 
     def setUp(self):
@@ -259,7 +259,7 @@ class ObjetivaTests(unittest.TestCase):
 class ProvedoresTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.config = carregar_config(ROOT / "experiments/c1_c2_pipeline.yaml")
+        cls.config = carregar_config(ROOT / "config/pipeline.yaml")
 
     def http_resposta(self, dados):
         resposta = Mock(ok=True, text=json.dumps(dados))

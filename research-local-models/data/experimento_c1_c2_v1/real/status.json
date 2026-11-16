@@ -1,0 +1,16 @@
+{
+  "modo": "real",
+  "planejados": 720,
+  "planos_entregues": 0,
+  "geracoes_pendentes": 720,
+  "verificacoes_objetivas": 0,
+  "julgamentos_validos": {
+    "J1": 0,
+    "J2": 0
+  },
+  "alvos_julgamento": {
+    "J1": 720,
+    "J2": 120
+  },
+  "tentativas_por_status": {}
+}

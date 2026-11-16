@@ -1,11 +1,11 @@
 versao: rubrica-c1-c2-graduacao-v1
 estado: especificacao_sem_geracao_ou_julgamento
 insumos:
-  catalogo: topicos.yaml
+  catalogo: insumos/topicos.yaml
   catalogo_versao: c1-c2-graduacao-v1
   catalogo_sha256: ccc32a4f7268f608fa9ad15c7d128a2d0fd8e65cd83859338f33ad7ad6607481
-  prompts: experiments/c1_c2_graduacao_v1/prompts
-  relatorio_validacao: experiments/c1_c2_graduacao_v1/validacao.json
+  prompts: insumos/c1_c2_graduacao_v1/prompts
+  relatorio_validacao: insumos/c1_c2_graduacao_v1/validacao.json
   topicos_conferidos: 12
   prompts_conferidos: 24
   pares_validos: 12

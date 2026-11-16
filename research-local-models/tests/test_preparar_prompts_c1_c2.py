@@ -17,7 +17,7 @@ SPEC.loader.exec_module(preparacao)
 
 class PreparacaoPromptsTests(unittest.TestCase):
     def setUp(self):
-        self.catalogo = preparacao.carregar_catalogo(ROOT / "topicos.yaml")
+        self.catalogo = preparacao.carregar_catalogo(ROOT / "insumos" / "topicos.yaml")
         self.topico = self.catalogo["topicos"][5]
 
     def test_doze_pares_equivalentes_com_sete_requisitos(self):
@@ -111,19 +111,19 @@ class PreparacaoPromptsTests(unittest.TestCase):
     def test_exportacao_deterministica_e_verificacao_sem_regravar(self):
         with tempfile.TemporaryDirectory() as diretorio:
             saida = Path(diretorio)
-            relatorio = preparacao.preparar(ROOT / "topicos.yaml", saida)
+            relatorio = preparacao.preparar(ROOT / "insumos" / "topicos.yaml", saida)
             arquivos = list((saida / "prompts").glob("*.txt"))
             self.assertEqual(len(arquivos), 24)
             self.assertEqual(relatorio["pares_validos"], 12)
             self.assertEqual(relatorio["chamadas_llm"], 0)
             original = {caminho: caminho.read_bytes() for caminho in arquivos}
-            self.assertEqual(preparacao.preparar(ROOT / "topicos.yaml", saida, verificar=True), relatorio)
-            self.assertEqual(preparacao.preparar(ROOT / "topicos.yaml", saida), relatorio)
+            self.assertEqual(preparacao.preparar(ROOT / "insumos" / "topicos.yaml", saida, verificar=True), relatorio)
+            self.assertEqual(preparacao.preparar(ROOT / "insumos" / "topicos.yaml", saida), relatorio)
             self.assertEqual(original, {caminho: caminho.read_bytes() for caminho in arquivos})
             alterado = saida / "prompts" / "bd-02_C2.txt"
             alterado.write_bytes(alterado.read_bytes() + b" Instrucao adicional.")
             with self.assertRaisesRegex(ValueError, "divergentes"):
-                preparacao.preparar(ROOT / "topicos.yaml", saida, verificar=True)
+                preparacao.preparar(ROOT / "insumos" / "topicos.yaml", saida, verificar=True)
             self.assertTrue(alterado.read_bytes().endswith(b" Instrucao adicional."))
 
 

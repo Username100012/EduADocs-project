@@ -228,9 +228,9 @@ def preparar(caminho_catalogo, diretorio_saida, verificar=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--topicos", type=Path, default=ROOT / "topicos.yaml")
+    parser.add_argument("--topicos", type=Path, default=ROOT / "insumos" / "topicos.yaml")
     parser.add_argument(
-        "--saida", type=Path, default=ROOT / "experiments" / "c1_c2_graduacao_v1"
+        "--saida", type=Path, default=ROOT / "insumos" / "c1_c2_graduacao_v1"
     )
     parser.add_argument("--verificar", action="store_true", help="Confere os TXT sem regravá-los.")
     argumentos = parser.parse_args()

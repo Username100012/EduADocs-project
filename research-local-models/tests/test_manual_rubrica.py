@@ -24,11 +24,11 @@ class ManualRubricaTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.rubrica = yaml.load(
-            (ROOT / "rubrica.yaml").read_text(encoding="utf-8"),
+            (ROOT / "insumos" / "rubrica.yaml").read_text(encoding="utf-8"),
             Loader=preparacao.CatalogoLoader,
         )
-        cls.manual = (ROOT / "manual_avaliacao.md").read_text(encoding="utf-8")
-        cls.catalogo = preparacao.carregar_catalogo(ROOT / "topicos.yaml")
+        cls.manual = (ROOT / "insumos" / "manual_avaliacao.md").read_text(encoding="utf-8")
+        cls.catalogo = preparacao.carregar_catalogo(ROOT / "insumos" / "topicos.yaml")
         cls.schema = cls.rubrica["saida_julgadoras"]["json_schema"]
 
     def test_insumos_revalidados_e_historico_preservado(self):

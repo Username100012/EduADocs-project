@@ -13,7 +13,7 @@ from c1c2.provedores import HttpTransporte, SimuladoTransporte
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("comando", choices=("preparar", "gerar", "verificar", "julgar", "status"))
-    parser.add_argument("--config", type=Path, default=ROOT / "experiments/c1_c2_pipeline.yaml")
+    parser.add_argument("--config", type=Path, default=ROOT / "config/pipeline.yaml")
     parser.add_argument("--modo", choices=("simulado", "real"), default="simulado")
     parser.add_argument("--autorizar-chamadas-reais", action="store_true")
     parser.add_argument("--julgadora", choices=("J1", "J2"))

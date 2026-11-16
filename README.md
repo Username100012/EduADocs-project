@@ -125,3 +125,7 @@ This application update includes source code and focused offline tests. Research
 O pacote [research/](research/README.md) preserva a configuração e a versão experimental separadas da aplicação de produção. Inclui tarefas, prompts, scripts, respostas, falhas, julgamentos, rubricas e tabelas. Pilotos e simulações são identificados separadamente.
 
 É possível recalcular os resultados salvos sem chaves ou novas chamadas pagas. Consulte o ambiente e o comando em [research/README.md](research/README.md). Uma nova coleta com LLMs é uma operação distinta e pode produzir respostas diferentes.
+
+### Estudo 2 — modelos locais (em preparação)
+
+O pacote [research-local-models/](research-local-models/README.md) contém o pipeline autocontido do segundo estudo: dez modelos abertos via Ollama, contraste C1/C2 e duas julgadoras de famílias distintas. Não compartilha código, rubrica nem dados com o estudo 1, que permanece congelado em `research/` e na tag `estudo1-congelado`.

@@ -4,7 +4,7 @@
 
 Implementação nova, separada dos scripts e resultados históricos. Reutiliza
 `topicos.yaml`, os 24 TXT validados, `manual_avaliacao.md` e `rubrica.yaml`, sem
-alterá-los. Configuração única: `experiments/c1_c2_pipeline.yaml`.
+alterá-los. Configuração única: `config/pipeline.yaml`.
 
 São **720 vagas**: dez tags exatas × 12 tópicos × C1/C2 × três repetições.
 Cada repetição tem uma semente distinta; C1/C2 do mesmo modelo/tópico/repetição
@@ -43,10 +43,10 @@ Omitir `--limite` processa todas as pendências elegíveis uma vez naquele coman
 ### Simular falha e retomada
 
 ```console
-python scripts/experimento_c1_c2.py gerar --modelo llama3.2:1b --topico bd-02 --cenarios experiments/c1_c2_cenarios_simulados.json
-python scripts/experimento_c1_c2.py gerar --modelo llama3.2:1b --topico bd-02 --cenarios experiments/c1_c2_cenarios_simulados.json
-python scripts/experimento_c1_c2.py julgar --julgadora J1 --modelo llama3.2:1b --topico bd-02 --cenarios experiments/c1_c2_cenarios_simulados.json
-python scripts/experimento_c1_c2.py julgar --julgadora J1 --modelo llama3.2:1b --topico bd-02 --cenarios experiments/c1_c2_cenarios_simulados.json
+python scripts/experimento_c1_c2.py gerar --modelo llama3.2:1b --topico bd-02 --cenarios config/cenarios_simulados.json
+python scripts/experimento_c1_c2.py gerar --modelo llama3.2:1b --topico bd-02 --cenarios config/cenarios_simulados.json
+python scripts/experimento_c1_c2.py julgar --julgadora J1 --modelo llama3.2:1b --topico bd-02 --cenarios config/cenarios_simulados.json
+python scripts/experimento_c1_c2.py julgar --julgadora J1 --modelo llama3.2:1b --topico bd-02 --cenarios config/cenarios_simulados.json
 ```
 
 Em uma pasta de simulação ainda sem essas tarefas, o primeiro comando deixa uma
