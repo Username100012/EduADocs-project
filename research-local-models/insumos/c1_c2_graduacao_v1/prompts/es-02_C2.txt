@@ -1,0 +1,8 @@
+Elabore um plano de aula em português para a graduação em Computação.
+Tópico: O tópico da aula é especificação textual de casos de uso para reserva de salas.
+Nível de ensino: O nível de ensino é a graduação em Computação.
+Objetivo de aprendizagem: Ao final da aula, o estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+Duração: A duração da aula é de 50 minutos.
+Metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+Materiais: Utilize descrição de um sistema de reserva de salas, modelo textual de caso de uso, papel, lápis e quadro.
+Avaliação: Na avaliação, o estudante deverá entregar a especificação textual e demonstrar como o fluxo alternativo trata uma tentativa de reserva de sala indisponível.

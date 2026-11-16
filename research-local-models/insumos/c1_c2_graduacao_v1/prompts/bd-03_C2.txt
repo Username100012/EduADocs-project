@@ -1,0 +1,8 @@
+Elabore um plano de aula em português para a graduação em Computação.
+Tópico: O tópico da aula é GROUP BY com COUNT em SQL.
+Nível de ensino: O nível de ensino é a graduação em Computação.
+Objetivo de aprendizagem: Ao final da aula, o estudante deverá escrever uma consulta que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+Duração: A duração da aula é de 50 minutos.
+Metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+Materiais: Utilize computador com SQLite, tabela de pedidos com dados de exemplo e quadro.
+Avaliação: Na avaliação, o estudante deverá entregar a consulta SQL e a tabela de contagens por cliente, demonstrando como os registros formam cada grupo.

@@ -1,0 +1,8 @@
+Elabore um plano de aula em português para a graduação em Computação.
+Tópico: O tópico da aula é SELECT e WHERE em SQL.
+Nível de ensino: O nível de ensino é a graduação em Computação.
+Objetivo de aprendizagem: Ao final da aula, o estudante deverá escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100.
+Duração: A duração da aula é de 50 minutos.
+Metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+Materiais: Utilize computador com SQLite, tabela de produtos com dados de exemplo e quadro.
+Avaliação: Na avaliação, o estudante deverá entregar a consulta SQL e a tabela resultante, explicando quais registros foram excluídos pelo filtro.

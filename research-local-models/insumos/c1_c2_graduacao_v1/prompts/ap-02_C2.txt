@@ -1,0 +1,8 @@
+Elabore um plano de aula em português para a graduação em Computação.
+Tópico: O tópico da aula é estruturas de repetição em Python.
+Nível de ensino: O nível de ensino é a graduação em Computação.
+Objetivo de aprendizagem: Ao final da aula, o estudante deverá implementar um laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+Duração: A duração da aula é de 50 minutos.
+Metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+Materiais: Utilize computador com Python 3, editor de código, enunciado do problema e quadro.
+Avaliação: Na avaliação, o estudante deverá entregar o código e uma tabela de rastreamento da soma acumulada para os limites 1 e 5.

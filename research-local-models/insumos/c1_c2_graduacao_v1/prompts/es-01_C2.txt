@@ -1,0 +1,8 @@
+Elabore um plano de aula em português para a graduação em Computação.
+Tópico: O tópico da aula é requisitos funcionais e não funcionais de um sistema de biblioteca.
+Nível de ensino: O nível de ensino é a graduação em Computação.
+Objetivo de aprendizagem: Ao final da aula, o estudante deverá redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+Duração: A duração da aula é de 50 minutos.
+Metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+Materiais: Utilize descrição de um sistema de biblioteca, modelo de tabela de requisitos, papel, lápis e quadro.
+Avaliação: Na avaliação, o estudante deverá entregar uma tabela com os quatro requisitos, sua classificação e um critério verificável de atendimento para cada requisito.

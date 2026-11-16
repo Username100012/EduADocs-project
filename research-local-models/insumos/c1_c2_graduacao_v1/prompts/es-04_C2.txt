@@ -1,0 +1,8 @@
+Elabore um plano de aula em português para a graduação em Computação.
+Tópico: O tópico da aula é refatoração por extração de função em código Python com duplicação.
+Nível de ensino: O nível de ensino é a graduação em Computação.
+Objetivo de aprendizagem: Ao final da aula, o estudante deverá extrair uma função de um trecho de código duplicado, preservando os resultados observados nos testes fornecidos.
+Duração: A duração da aula é de 50 minutos.
+Metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+Materiais: Utilize computador com Python 3, código com duplicação, testes de regressão fornecidos e quadro.
+Avaliação: Na avaliação, o estudante deverá entregar o código antes e depois da refatoração, executar os testes fornecidos e explicar qual duplicação foi removida.

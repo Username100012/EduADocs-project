@@ -1,0 +1,267 @@
+versao: c1-c2-graduacao-v1
+nota_metodologica: >-
+  As referências fundamentam a seleção dos conteúdos, não constituem planos de
+  referência nem ground truth. Os recortes, objetivos, duração de 50 minutos,
+  metodologias, materiais e avaliações foram definidos para este experimento.
+  SELECT, WHERE, LEFT JOIN e GROUP BY são recortes autorais do conteúdo SQL da
+  ementa consultada, que não enumera individualmente esses comandos.
+referencias:
+  sbc2017:
+    tipo: referencial_sbc
+    instituicao: Sociedade Brasileira de Computação
+    titulo: Referenciais de Formação para os Cursos de Graduação em Computação
+    ano: 2017
+    url: https://repositorio.pucrs.br/dspace/bitstream/10923/22180/2/Referenciais_de_Formao_para_os_Cursos_de_Graduao_em_Computao.pdf
+    consultado_em: '2026-11-10'
+  ufc_fundamentos:
+    tipo: ementa_graduacao
+    instituicao: Universidade Federal do Ceará, campus Itapajé
+    titulo: PPC do Curso Superior de Tecnologia em Segurança da Informação
+    ano: 2022
+    url: https://itapaje.ufc.br/wp-content/uploads/2023/09/ppc-tec-seg-inf-vatcoord-av.pdf
+    consultado_em: '2026-11-10'
+  usp_bd:
+    tipo: ementa_graduacao
+    instituicao: Universidade de São Paulo, ICMC
+    titulo: SCC0240 — Bases de Dados
+    versao: '3, histórica, com vigência de 2012 a 2022'
+    url: https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SCC0240&verdis=3
+    consultado_em: '2026-11-10'
+  ufsc_es1:
+    tipo: ementa_graduacao
+    instituicao: Universidade Federal de Santa Catarina
+    titulo: INE5417-04208A — Engenharia de Software I
+    oferta: '2024/1, graduação em Ciências da Computação'
+    url: https://presencial.moodle.ufsc.br/course/info.php?id=1817
+    consultado_em: '2026-11-10'
+  pucrio_es:
+    tipo: ementa_graduacao
+    instituicao: Pontifícia Universidade Católica do Rio de Janeiro
+    titulo: INF1041 — Engenharia de Software
+    atualizacao_informada: '2023-06-07'
+    url: https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1041
+    consultado_em: '2026-11-10'
+  ufscar_ec:
+    tipo: ementa_graduacao
+    instituicao: Universidade Federal de São Carlos
+    titulo: PPC do Bacharelado em Engenharia de Computação — Engenharia de Software 2
+    ano_na_capa: 2024
+    url: https://www.prograd.ufscar.br/pt-br/assets/arquivos/cursos/cursos-oferecidos/engenharia-de-computacao/engenharia-de-computacao-projeto-pedagogico-2025.pdf
+    consultado_em: '2026-11-10'
+topicos:
+  - id: ap-01
+    nome: Estruturas condicionais
+    disciplina: Algoritmos e Programação
+    referencias_curriculares:
+      - referencia: sbc2017
+        localizador: Capítulo II, competência C.1.3, p. 18
+        relacao: Resolução de problemas por programação, com conteúdos de algoritmos e técnicas de programação.
+      - referencia: ufc_fundamentos
+        localizador: Fundamentos de Programação, ementa, p. 113
+        relacao: Estruturas condicionais explicitadas na ementa.
+    requisitos:
+      topico: O tópico da aula é estruturas condicionais em Python.
+      nivel_ensino: O nível de ensino é a graduação em Computação.
+      objetivo_aprendizagem: Ao final da aula, o estudante deverá implementar uma estrutura if/elif/else que classifique um número inteiro como positivo, negativo ou zero.
+      duracao: A duração da aula é de 50 minutos.
+      metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+      materiais: Utilize computador com Python 3, editor de código, enunciado do problema e quadro.
+      avaliacao: Na avaliação, o estudante deverá entregar o código e demonstrar sua execução com um número positivo, um negativo e zero.
+  - id: ap-02
+    nome: Estruturas de repetição
+    disciplina: Algoritmos e Programação
+    referencias_curriculares:
+      - referencia: sbc2017
+        localizador: Capítulo II, competência C.1.3, p. 18
+        relacao: Resolução de problemas por programação, com conteúdos de algoritmos e técnicas de programação.
+      - referencia: ufc_fundamentos
+        localizador: Fundamentos de Programação, ementa, p. 113
+        relacao: Estruturas de repetição explicitadas na ementa.
+    requisitos:
+      topico: O tópico da aula é estruturas de repetição em Python.
+      nivel_ensino: O nível de ensino é a graduação em Computação.
+      objetivo_aprendizagem: Ao final da aula, o estudante deverá implementar um laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+      duracao: A duração da aula é de 50 minutos.
+      metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+      materiais: Utilize computador com Python 3, editor de código, enunciado do problema e quadro.
+      avaliacao: Na avaliação, o estudante deverá entregar o código e uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+  - id: ap-03
+    nome: Listas
+    disciplina: Algoritmos e Programação
+    referencias_curriculares:
+      - referencia: sbc2017
+        localizador: Capítulo II, competência C.1.3, p. 18
+        relacao: Resolução de problemas por programação, com estruturas de dados entre os conteúdos associados.
+      - referencia: ufc_fundamentos
+        localizador: Fundamentos de Programação, ementa, p. 113
+        relacao: Representações de listas, vetores e matrizes explicitadas na ementa.
+    requisitos:
+      topico: O tópico da aula é listas em Python.
+      nivel_ensino: O nível de ensino é a graduação em Computação.
+      objetivo_aprendizagem: Ao final da aula, o estudante deverá construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+      duracao: A duração da aula é de 50 minutos.
+      metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+      materiais: Utilize computador com Python 3, editor de código, listas de exemplo e quadro.
+      avaliacao: Na avaliação, o estudante deverá entregar o código e demonstrar os resultados para uma lista vazia, uma lista sem números pares e uma lista com valores repetidos.
+  - id: ap-04
+    nome: Funções
+    disciplina: Algoritmos e Programação
+    referencias_curriculares:
+      - referencia: sbc2017
+        localizador: Capítulo II, competência C.1.3, p. 18
+        relacao: Resolução de problemas por programação, com conteúdos de algoritmos e técnicas de programação.
+      - referencia: ufc_fundamentos
+        localizador: Fundamentos de Programação, ementa, p. 113
+        relacao: Funções e passagem de parâmetros explicitadas na ementa.
+    requisitos:
+      topico: O tópico da aula é funções com parâmetros e retorno em Python.
+      nivel_ensino: O nível de ensino é a graduação em Computação.
+      objetivo_aprendizagem: Ao final da aula, o estudante deverá implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+      duracao: A duração da aula é de 50 minutos.
+      metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+      materiais: Utilize computador com Python 3, editor de código, conjuntos de notas de exemplo e quadro.
+      avaliacao: Na avaliação, o estudante deverá entregar a função e demonstrar três chamadas com seus argumentos e respectivos valores de retorno.
+  - id: bd-01
+    nome: SELECT e WHERE
+    disciplina: Banco de Dados
+    referencias_curriculares:
+      - referencia: sbc2017
+        localizador: Capítulo II, competência C.2.10, p. 22
+        relacao: Gerenciamento, organização e recuperação da informação, com Banco de Dados entre os conteúdos associados.
+      - referencia: usp_bd
+        localizador: SCC0240, versão 3, programa completo
+        relacao: SQL e manipulação de dados; SELECT e WHERE são o recorte adotado neste experimento.
+    requisitos:
+      topico: O tópico da aula é SELECT e WHERE em SQL.
+      nivel_ensino: O nível de ensino é a graduação em Computação.
+      objetivo_aprendizagem: Ao final da aula, o estudante deverá escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100.
+      duracao: A duração da aula é de 50 minutos.
+      metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+      materiais: Utilize computador com SQLite, tabela de produtos com dados de exemplo e quadro.
+      avaliacao: Na avaliação, o estudante deverá entregar a consulta SQL e a tabela resultante, explicando quais registros foram excluídos pelo filtro.
+  - id: bd-02
+    nome: LEFT JOIN
+    disciplina: Banco de Dados
+    referencias_curriculares:
+      - referencia: sbc2017
+        localizador: Capítulo II, competência C.2.10, p. 22
+        relacao: Gerenciamento, organização e recuperação da informação, com Banco de Dados entre os conteúdos associados.
+      - referencia: usp_bd
+        localizador: SCC0240, versão 3, programa completo
+        relacao: SQL e modelo relacional; LEFT JOIN é o recorte adotado neste experimento.
+    requisitos:
+      topico: O tópico da aula é LEFT JOIN entre clientes e pedidos.
+      nivel_ensino: O nível de ensino é a graduação em Computação.
+      objetivo_aprendizagem: Ao final da aula, o estudante deverá escrever uma consulta LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.
+      duracao: A duração da aula é de 50 minutos.
+      metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+      materiais: Utilize computador com SQLite, tabelas de clientes e pedidos com dados de exemplo e quadro.
+      avaliacao: Na avaliação, o estudante deverá entregar a consulta SQL e a tabela resultante, identificando os valores NULL dos clientes sem pedidos.
+  - id: bd-03
+    nome: GROUP BY
+    disciplina: Banco de Dados
+    referencias_curriculares:
+      - referencia: sbc2017
+        localizador: Capítulo II, competência C.2.10, p. 22
+        relacao: Gerenciamento, organização e recuperação da informação, com Banco de Dados entre os conteúdos associados.
+      - referencia: usp_bd
+        localizador: SCC0240, versão 3, programa completo
+        relacao: SQL e manipulação de dados; GROUP BY com COUNT é o recorte adotado neste experimento.
+    requisitos:
+      topico: O tópico da aula é GROUP BY com COUNT em SQL.
+      nivel_ensino: O nível de ensino é a graduação em Computação.
+      objetivo_aprendizagem: Ao final da aula, o estudante deverá escrever uma consulta que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+      duracao: A duração da aula é de 50 minutos.
+      metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+      materiais: Utilize computador com SQLite, tabela de pedidos com dados de exemplo e quadro.
+      avaliacao: Na avaliação, o estudante deverá entregar a consulta SQL e a tabela de contagens por cliente, demonstrando como os registros formam cada grupo.
+  - id: bd-04
+    nome: Modelagem entidade-relacionamento
+    disciplina: Banco de Dados
+    referencias_curriculares:
+      - referencia: sbc2017
+        localizador: Capítulo II, competência C.2.10, p. 22
+        relacao: Gerenciamento, organização e recuperação da informação, com Banco de Dados entre os conteúdos associados.
+      - referencia: usp_bd
+        localizador: SCC0240, versão 3, programa completo
+        relacao: Modelo entidade-relacionamento explicitado no programa.
+    requisitos:
+      topico: O tópico da aula é modelagem entidade-relacionamento de um sistema de empréstimos de biblioteca.
+      nivel_ensino: O nível de ensino é a graduação em Computação.
+      objetivo_aprendizagem: Ao final da aula, o estudante deverá construir um diagrama entidade-relacionamento que represente entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.
+      duracao: A duração da aula é de 50 minutos.
+      metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+      materiais: Utilize descrição de um sistema de empréstimos de biblioteca, papel, lápis e quadro.
+      avaliacao: Na avaliação, o estudante deverá entregar o diagrama e justificar duas cardinalidades com base nas regras do sistema apresentado.
+  - id: es-01
+    nome: Requisitos funcionais e não funcionais
+    disciplina: Engenharia de Software
+    referencias_curriculares:
+      - referencia: sbc2017
+        localizador: Capítulo II, competência C.2.7, p. 22
+        relacao: Identificação e análise de requisitos e especificações para soluções computacionais.
+      - referencia: ufsc_es1
+        localizador: Ementa da turma INE5417-04208A, 2024/1
+        relacao: Requisitos funcionais e não funcionais explicitados na ementa.
+    requisitos:
+      topico: O tópico da aula é requisitos funcionais e não funcionais de um sistema de biblioteca.
+      nivel_ensino: O nível de ensino é a graduação em Computação.
+      objetivo_aprendizagem: Ao final da aula, o estudante deverá redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+      duracao: A duração da aula é de 50 minutos.
+      metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+      materiais: Utilize descrição de um sistema de biblioteca, modelo de tabela de requisitos, papel, lápis e quadro.
+      avaliacao: Na avaliação, o estudante deverá entregar uma tabela com os quatro requisitos, sua classificação e um critério verificável de atendimento para cada requisito.
+  - id: es-02
+    nome: Casos de uso
+    disciplina: Engenharia de Software
+    referencias_curriculares:
+      - referencia: sbc2017
+        localizador: Capítulo II, competência C.2.7, p. 22
+        relacao: Identificação e análise de requisitos e especificações para soluções computacionais.
+      - referencia: ufsc_es1
+        localizador: Ementa da turma INE5417-04208A, 2024/1
+        relacao: Representação de requisitos por casos de uso explicitada na ementa.
+    requisitos:
+      topico: O tópico da aula é especificação textual de casos de uso para reserva de salas.
+      nivel_ensino: O nível de ensino é a graduação em Computação.
+      objetivo_aprendizagem: Ao final da aula, o estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+      duracao: A duração da aula é de 50 minutos.
+      metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+      materiais: Utilize descrição de um sistema de reserva de salas, modelo textual de caso de uso, papel, lápis e quadro.
+      avaliacao: Na avaliação, o estudante deverá entregar a especificação textual e demonstrar como o fluxo alternativo trata uma tentativa de reserva de sala indisponível.
+  - id: es-03
+    nome: Testes unitários
+    disciplina: Engenharia de Software
+    referencias_curriculares:
+      - referencia: sbc2017
+        localizador: Capítulo II, competência C.2.8, p. 22
+        relacao: Métodos e técnicas de qualidade no desenvolvimento de sistemas.
+      - referencia: pucrio_es
+        localizador: Ementa de INF1041, atualização informada de 7 de junho de 2023
+        relacao: Testes unitários explicitados na ementa.
+    requisitos:
+      topico: O tópico da aula é testes unitários de uma função de cálculo de desconto em Python.
+      nivel_ensino: O nível de ensino é a graduação em Computação.
+      objetivo_aprendizagem: Ao final da aula, o estudante deverá implementar testes unitários que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto conforme seu contrato.
+      duracao: A duração da aula é de 50 minutos.
+      metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+      materiais: Utilize computador com Python 3 e unittest, função de cálculo de desconto com contrato e quadro.
+      avaliacao: Na avaliação, o estudante deverá entregar e executar os testes, explicando os valores esperados e os resultados obtidos em um caso regular e em um caso de fronteira.
+  - id: es-04
+    nome: Refatoração
+    disciplina: Engenharia de Software
+    referencias_curriculares:
+      - referencia: sbc2017
+        localizador: Capítulo II, competência C.2.8, p. 22
+        relacao: Métodos e técnicas de qualidade no desenvolvimento de sistemas.
+      - referencia: ufscar_ec
+        localizador: Ementário, Engenharia de Software 2, p. 129
+        relacao: Manutenção, qualidade, smells e refatorações explicitados na ementa.
+    requisitos:
+      topico: O tópico da aula é refatoração por extração de função em código Python com duplicação.
+      nivel_ensino: O nível de ensino é a graduação em Computação.
+      objetivo_aprendizagem: Ao final da aula, o estudante deverá extrair uma função de um trecho de código duplicado, preservando os resultados observados nos testes fornecidos.
+      duracao: A duração da aula é de 50 minutos.
+      metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+      materiais: Utilize computador com Python 3, código com duplicação, testes de regressão fornecidos e quadro.
+      avaliacao: Na avaliação, o estudante deverá entregar o código antes e depois da refatoração, executar os testes fornecidos e explicar qual duplicação foi removida.

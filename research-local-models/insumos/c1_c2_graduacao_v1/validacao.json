@@ -1,0 +1,275 @@
+{
+  "versao": "c1-c2-graduacao-v1",
+  "catalogo_sha256": "ccc32a4f7268f608fa9ad15c7d128a2d0fd8e65cd83859338f33ad7ad6607481",
+  "total_topicos": 12,
+  "total_prompts": 24,
+  "pares_validos": 12,
+  "pares_invalidos": 0,
+  "chamadas_llm": 0,
+  "pares": [
+    {
+      "id": "ap-01",
+      "valido": true,
+      "verificacoes": {
+        "c1_identico_a_ficha": true,
+        "c2_identico_a_ficha": true,
+        "c1_paragrafo_unico": true,
+        "introducao_comum": true,
+        "terminam_na_avaliacao": true,
+        "equivalencia_literal_sem_rotulos": true
+      },
+      "arquivos": {
+        "C1": {
+          "caminho": "prompts/ap-01_C1.txt",
+          "sha256": "c3ccef676f5133ad98a8df8f9e173679e62c53f613dba998040f43e07f280990"
+        },
+        "C2": {
+          "caminho": "prompts/ap-01_C2.txt",
+          "sha256": "e71a922683388c80ed18f2f2699120390de5ab4d561c378bd2a9c1d6c6d57afd"
+        }
+      }
+    },
+    {
+      "id": "ap-02",
+      "valido": true,
+      "verificacoes": {
+        "c1_identico_a_ficha": true,
+        "c2_identico_a_ficha": true,
+        "c1_paragrafo_unico": true,
+        "introducao_comum": true,
+        "terminam_na_avaliacao": true,
+        "equivalencia_literal_sem_rotulos": true
+      },
+      "arquivos": {
+        "C1": {
+          "caminho": "prompts/ap-02_C1.txt",
+          "sha256": "52b5c51256df5c303783e0eb62ec9c3af79f5d1e52472c241ef4aa4201d58106"
+        },
+        "C2": {
+          "caminho": "prompts/ap-02_C2.txt",
+          "sha256": "69151f26286ce405a5103d28ace4dbea7ba9b9e9c94925e52fdc2fd7d20b3e89"
+        }
+      }
+    },
+    {
+      "id": "ap-03",
+      "valido": true,
+      "verificacoes": {
+        "c1_identico_a_ficha": true,
+        "c2_identico_a_ficha": true,
+        "c1_paragrafo_unico": true,
+        "introducao_comum": true,
+        "terminam_na_avaliacao": true,
+        "equivalencia_literal_sem_rotulos": true
+      },
+      "arquivos": {
+        "C1": {
+          "caminho": "prompts/ap-03_C1.txt",
+          "sha256": "e32f32311b1e3d87b684c84c08f082199c7edec9d795ba0d121378d0664b786b"
+        },
+        "C2": {
+          "caminho": "prompts/ap-03_C2.txt",
+          "sha256": "280db34c8aba4b3cd267caeb15bf4242e5cf599241d04cac6f07737536b8561e"
+        }
+      }
+    },
+    {
+      "id": "ap-04",
+      "valido": true,
+      "verificacoes": {
+        "c1_identico_a_ficha": true,
+        "c2_identico_a_ficha": true,
+        "c1_paragrafo_unico": true,
+        "introducao_comum": true,
+        "terminam_na_avaliacao": true,
+        "equivalencia_literal_sem_rotulos": true
+      },
+      "arquivos": {
+        "C1": {
+          "caminho": "prompts/ap-04_C1.txt",
+          "sha256": "52d1ae8b0bd137a12ee6c3f10515ae8a336d2facda96975e2ba8d2be2e1386ba"
+        },
+        "C2": {
+          "caminho": "prompts/ap-04_C2.txt",
+          "sha256": "13c4571102c18b14777621eb55d09e4b3b6a56329bb448af89aaf4e47b61609a"
+        }
+      }
+    },
+    {
+      "id": "bd-01",
+      "valido": true,
+      "verificacoes": {
+        "c1_identico_a_ficha": true,
+        "c2_identico_a_ficha": true,
+        "c1_paragrafo_unico": true,
+        "introducao_comum": true,
+        "terminam_na_avaliacao": true,
+        "equivalencia_literal_sem_rotulos": true
+      },
+      "arquivos": {
+        "C1": {
+          "caminho": "prompts/bd-01_C1.txt",
+          "sha256": "8ebb408c6df74eb83fb1bb0049f82e218b6880c961800fa366f7aa355ca8aaaa"
+        },
+        "C2": {
+          "caminho": "prompts/bd-01_C2.txt",
+          "sha256": "8c7aaf82303bc73e669a040f40998bfb30039780affc4b58409aa963dad13b0a"
+        }
+      }
+    },
+    {
+      "id": "bd-02",
+      "valido": true,
+      "verificacoes": {
+        "c1_identico_a_ficha": true,
+        "c2_identico_a_ficha": true,
+        "c1_paragrafo_unico": true,
+        "introducao_comum": true,
+        "terminam_na_avaliacao": true,
+        "equivalencia_literal_sem_rotulos": true
+      },
+      "arquivos": {
+        "C1": {
+          "caminho": "prompts/bd-02_C1.txt",
+          "sha256": "13bd5c829d6b4e531278040e00488a9ced8a83495b4e679d0c15ac569523c322"
+        },
+        "C2": {
+          "caminho": "prompts/bd-02_C2.txt",
+          "sha256": "2250edadcc6cd762f09dbef0304ce694f13c79a942c5016de92f4ac0315adba1"
+        }
+      }
+    },
+    {
+      "id": "bd-03",
+      "valido": true,
+      "verificacoes": {
+        "c1_identico_a_ficha": true,
+        "c2_identico_a_ficha": true,
+        "c1_paragrafo_unico": true,
+        "introducao_comum": true,
+        "terminam_na_avaliacao": true,
+        "equivalencia_literal_sem_rotulos": true
+      },
+      "arquivos": {
+        "C1": {
+          "caminho": "prompts/bd-03_C1.txt",
+          "sha256": "ea62c71827f537efd52eca1904a5c9e98e748935fcfca954b3e59dd7e15797a5"
+        },
+        "C2": {
+          "caminho": "prompts/bd-03_C2.txt",
+          "sha256": "7872d55645a81905032c8da09566c680b4199c0059e3bcfc560fae2f9ef27ad2"
+        }
+      }
+    },
+    {
+      "id": "bd-04",
+      "valido": true,
+      "verificacoes": {
+        "c1_identico_a_ficha": true,
+        "c2_identico_a_ficha": true,
+        "c1_paragrafo_unico": true,
+        "introducao_comum": true,
+        "terminam_na_avaliacao": true,
+        "equivalencia_literal_sem_rotulos": true
+      },
+      "arquivos": {
+        "C1": {
+          "caminho": "prompts/bd-04_C1.txt",
+          "sha256": "d83ea5e063e692ef860af8f5607a7f4f9f669ce0c2afc29e10242b15150701a9"
+        },
+        "C2": {
+          "caminho": "prompts/bd-04_C2.txt",
+          "sha256": "29f46c46f48bc464a33de649814df7b587c7b539d7c1fcce390dd0bdda458a20"
+        }
+      }
+    },
+    {
+      "id": "es-01",
+      "valido": true,
+      "verificacoes": {
+        "c1_identico_a_ficha": true,
+        "c2_identico_a_ficha": true,
+        "c1_paragrafo_unico": true,
+        "introducao_comum": true,
+        "terminam_na_avaliacao": true,
+        "equivalencia_literal_sem_rotulos": true
+      },
+      "arquivos": {
+        "C1": {
+          "caminho": "prompts/es-01_C1.txt",
+          "sha256": "2fde302ef67c96d3c0e0dbbfad562637ecfa4c130236aa883f0b91d1848338d2"
+        },
+        "C2": {
+          "caminho": "prompts/es-01_C2.txt",
+          "sha256": "ff1cf2be7eb15a814a132fb0daeb33b25a39ea0b81f5fbc4495fce4108aa251a"
+        }
+      }
+    },
+    {
+      "id": "es-02",
+      "valido": true,
+      "verificacoes": {
+        "c1_identico_a_ficha": true,
+        "c2_identico_a_ficha": true,
+        "c1_paragrafo_unico": true,
+        "introducao_comum": true,
+        "terminam_na_avaliacao": true,
+        "equivalencia_literal_sem_rotulos": true
+      },
+      "arquivos": {
+        "C1": {
+          "caminho": "prompts/es-02_C1.txt",
+          "sha256": "6f74401f97411be527ce87f58961e7f24df95fb363006a1181156eb98fac139a"
+        },
+        "C2": {
+          "caminho": "prompts/es-02_C2.txt",
+          "sha256": "e1371214e5a815795b5c699428c1b951e842581bc3c205020db92c69c8ce541c"
+        }
+      }
+    },
+    {
+      "id": "es-03",
+      "valido": true,
+      "verificacoes": {
+        "c1_identico_a_ficha": true,
+        "c2_identico_a_ficha": true,
+        "c1_paragrafo_unico": true,
+        "introducao_comum": true,
+        "terminam_na_avaliacao": true,
+        "equivalencia_literal_sem_rotulos": true
+      },
+      "arquivos": {
+        "C1": {
+          "caminho": "prompts/es-03_C1.txt",
+          "sha256": "39892672df228d7f05ced1c9fe197ed94dd3da2af811624bfa521fb4d840659c"
+        },
+        "C2": {
+          "caminho": "prompts/es-03_C2.txt",
+          "sha256": "3702de6164c771d733786cb1fe8ce59b271baedb41b5c7f40d3cff1157c1542c"
+        }
+      }
+    },
+    {
+      "id": "es-04",
+      "valido": true,
+      "verificacoes": {
+        "c1_identico_a_ficha": true,
+        "c2_identico_a_ficha": true,
+        "c1_paragrafo_unico": true,
+        "introducao_comum": true,
+        "terminam_na_avaliacao": true,
+        "equivalencia_literal_sem_rotulos": true
+      },
+      "arquivos": {
+        "C1": {
+          "caminho": "prompts/es-04_C1.txt",
+          "sha256": "1297007d9d7d66a1dc8abf8815fb90135ae9181551660acaabab3414fa7442f5"
+        },
+        "C2": {
+          "caminho": "prompts/es-04_C2.txt",
+          "sha256": "7397780b3bafd9ab2a21de9dde146860f330f6611bce8fb63140b423b8965a3e"
+        }
+      }
+    }
+  ]
+}

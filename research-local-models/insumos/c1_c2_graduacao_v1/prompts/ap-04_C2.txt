@@ -1,0 +1,8 @@
+Elabore um plano de aula em português para a graduação em Computação.
+Tópico: O tópico da aula é funções com parâmetros e retorno em Python.
+Nível de ensino: O nível de ensino é a graduação em Computação.
+Objetivo de aprendizagem: Ao final da aula, o estudante deverá implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+Duração: A duração da aula é de 50 minutos.
+Metodologia: Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+Materiais: Utilize computador com Python 3, editor de código, conjuntos de notas de exemplo e quadro.
+Avaliação: Na avaliação, o estudante deverá entregar a função e demonstrar três chamadas com seus argumentos e respectivos valores de retorno.

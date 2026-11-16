@@ -1,0 +1,4 @@
+{
+  "geracao:llama3.2:1b:bd-02:C1:1": ["timeout", "ok"],
+  "julgamento:llama3.2:1b:bd-02:C1:1:J1": ["evidencia_invalida", "ok"]
+}
