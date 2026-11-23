@@ -268,8 +268,6 @@ def main():
         if last:
             if last["success"]:
                 st.success(i18n("generation.success_message"))
-                if "probability_coin_die_example_corrected_v1" in last["warnings"]:
-                    st.info(i18n("generation.probability_correction"))
                 st.header(i18n("generation.document_preview_header"))
                 with st.expander(i18n("generation.view_generated_content"), expanded=True):
                     st.markdown(last["content"])

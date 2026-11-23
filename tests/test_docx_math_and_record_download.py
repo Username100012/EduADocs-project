@@ -11,7 +11,6 @@ from docx import Document
 from exporters.markdown_docx import add_markdown_content
 from application.record_download import execution_record_json
 from processing import process_response
-from processing.probability_example import BAD, GOOD, correct_known_probability_example
 
 class ExportRegressionTests(unittest.TestCase):
     def test_native_math_with_fractions_and_multiline_display(self):
@@ -43,17 +42,5 @@ class ExportRegressionTests(unittest.TestCase):
         self.assertNotIn(secret,output.decode());self.assertNotIn('another-secret',output.decode());self.assertNotIn('AIza',output.decode())
         self.assertEqual(data['provider_response']['raw_metadata']['input_tokens'],12)
         self.assertEqual(data['execution_id'],'id')
-
-    def test_probability_correction_preserves_original_and_marks_change(self):
-        raw='Como tarefa, lançar '+BAD+'.'
-        result=correct_known_probability_example(process_response(raw))
-        self.assertEqual(result.raw_content,raw)
-        self.assertIn(GOOD,result.content)
-        self.assertEqual(result.warnings,['probability_coin_die_example_corrected_v1'])
-
-    def test_unrelated_probability_content_is_unchanged(self):
-        raw='Uma face específica de um dado equilibrado tem probabilidade 1/6.'
-        result=correct_known_probability_example(process_response(raw))
-        self.assertEqual(result.content,raw);self.assertFalse(result.warnings)
 
 if __name__=='__main__':unittest.main()
