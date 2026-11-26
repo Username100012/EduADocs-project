@@ -57,18 +57,56 @@ def referencias():
     }
 
 
+def estado_piloto():
+    banco = RAIZ / "data/piloto_v1/real/experimento.sqlite"
+    if not banco.exists():
+        return {"caminho": "data/piloto_v1", "existe": False}
+    conexao = sqlite3.connect(f"file:{banco.as_posix()}?mode=ro", uri=True)
+    try:
+        return {"caminho": "data/piloto_v1", "existe": True,
+                "contagens": {t: conexao.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0] for t in ("tentativas", "planos", "julgamentos")}}
+    finally:
+        conexao.close()
+
+
+def registrar_adendo(caminho, versao):
+    """Acrescenta um adendo posterior sem alterar nenhum hash já registrado."""
+    gravado = json.loads(SAIDA.read_text(encoding="utf-8"))
+    relativo = Path(caminho).resolve().relative_to(RAIZ).as_posix()
+    if any(a["versao"] == versao or a["arquivo"] == relativo for a in gravado.get("adendos_posteriores", [])):
+        raise SystemExit(f"{versao} já registrado; não sobrescrever.")
+    atual = referencias()["banco_oficial"]["contagens_no_registro"]
+    from datetime import datetime, timezone
+    gravado.setdefault("adendos_posteriores", []).append({
+        "versao": versao, "arquivo": relativo, "sha256": sha256((RAIZ / relativo).read_bytes()),
+        "registrado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "banco_oficial_contagens_no_registro": atual, "piloto_no_registro": estado_piloto(),
+    })
+    SAIDA.write_text(json.dumps(gravado, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return gravado["adendos_posteriores"][-1]
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--conferir", action="store_true")
+    parser.add_argument("--registrar-adendo", nargs=2, metavar=("ARQUIVO", "VERSAO"))
     argumentos = parser.parse_args()
+    if argumentos.registrar_adendo:
+        print(json.dumps(registrar_adendo(*argumentos.registrar_adendo), ensure_ascii=False, indent=2))
+        return
     atual = referencias()
     if argumentos.conferir:
         gravado = json.loads(SAIDA.read_text(encoding="utf-8"))
         divergentes = sorted(nome for nome, valor in gravado["arquivos_sha256"].items() if atual["arquivos_sha256"].get(nome) != valor)
+        divergentes += sorted(a["arquivo"] for a in gravado.get("adendos_posteriores", [])
+                              if sha256((RAIZ / a["arquivo"]).read_bytes()) != a["sha256"])
         assinatura_ok = gravado["banco_oficial"]["assinatura_sha256"] == atual["banco_oficial"]["assinatura_sha256"]
         print(json.dumps({"arquivos_divergentes": divergentes, "assinatura_inalterada": assinatura_ok,
+                          "adendos_posteriores_conferidos": [a["versao"] for a in gravado.get("adendos_posteriores", [])],
                           "contagens_atuais": atual["banco_oficial"]["contagens_no_registro"]}, ensure_ascii=False, indent=2))
         sys.exit(0 if not divergentes and assinatura_ok else 1)
+    if SAIDA.exists() and json.loads(SAIDA.read_text(encoding="utf-8")).get("adendos_posteriores"):
+        raise SystemExit("FREEZE_REFERENCES.json já tem adendos posteriores; regenerar apagaria o registro. Use --conferir.")
     SAIDA.write_text(json.dumps(atual, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"adendo sha256: {atual['arquivos_sha256']['protocol/analysis_plan_addendum.md']}")
     print(f"assinatura do protocolo sha256: {atual['banco_oficial']['assinatura_sha256']}")

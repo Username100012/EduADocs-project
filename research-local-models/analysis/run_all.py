@@ -61,7 +61,12 @@ def tabela_rotulos(julg):
 
 # 2. Modelo misto ----------------------------------------------------------------------
 
-def dados_modelo(dados, julgadora, criterios, slots=None, consenso=False, excluir_truncados=False):
+def dados_modelo(dados, julgadora, criterios, slots=None, consenso=False, excluir_truncados=False, excluir_modelos_separados=False):
+    """Prepara os dados de M1/M2. Devolve (df, criterios_excluidos, modelos_excluidos).
+
+    Regra por critério: v1, seção 5. Regra por modelo (`excluir_modelos_separados`):
+    v2, A2 — só para M1 sobre R01–R07; calculada antes e independentemente da regra
+    por critério."""
     julg = dados["julgamentos"]
     base = julg[julg["criterio"].isin(criterios)]
     if consenso:
@@ -82,23 +87,31 @@ def dados_modelo(dados, julgadora, criterios, slots=None, consenso=False, exclui
         "criterio": base["criterio"], "topico": base["topico"], "par": base["par_id"], "plano": base["slot_id"],
         "lp": base["modelo"].map(lp - lp.mean()) if lp.notna().all() else np.nan,
     })
+    modelos_excluidos = []
+    if excluir_modelos_separados:
+        for m, g in df.groupby("modelo"):
+            medias = g.groupby("condicao")["y"].mean()
+            if len(medias) == 2 and medias.isin([0.0, 1.0]).all():
+                modelos_excluidos.append(m)
     excluidos = []
     for k, g in df.groupby("criterio"):
         medias = g.groupby("condicao")["y"].mean()
         if len(medias) < 2 or medias.isin([0.0, 1.0]).any():
             excluidos.append(k)
-    return df[~df["criterio"].isin(excluidos)].reset_index(drop=True), sorted(excluidos)
+    df = df[~df["criterio"].isin(excluidos) & ~df["modelo"].isin(modelos_excluidos)].reset_index(drop=True)
+    return df, sorted(excluidos), sorted(modelos_excluidos)
 
 
 def especificacoes(dados):
     amostra = set(dados["julgamentos"].query("julgadora == 'J2'")["slot_id"])
+    m1 = dict(criterios=REQUISITOS, excluir_modelos_separados=True)  # v2, A2
     return [
-        ("principal_M1", "M1", dict(julgadora="J1", criterios=REQUISITOS)),
+        ("principal_M1", "M1", dict(julgadora="J1", **m1)),
         ("principal_M2", "M2", dict(julgadora="J1", criterios=REQUISITOS)),
-        ("sens_A_J2", "M1", dict(julgadora="J2", criterios=REQUISITOS)),
-        ("sens_B_J1_amostra", "M1", dict(julgadora="J1", criterios=REQUISITOS, slots=amostra)),
-        ("sens_C_consenso", "M1", dict(julgadora="J1", criterios=REQUISITOS, consenso=True)),
-        ("sens_D_sem_truncados", "M1", dict(julgadora="J1", criterios=REQUISITOS, excluir_truncados=True)),
+        ("sens_A_J2", "M1", dict(julgadora="J2", **m1)),
+        ("sens_B_J1_amostra", "M1", dict(julgadora="J1", slots=amostra, **m1)),
+        ("sens_C_consenso", "M1", dict(julgadora="J1", consenso=True, **m1)),
+        ("sens_D_sem_truncados", "M1", dict(julgadora="J1", excluir_truncados=True, **m1)),
         ("exploratoria_coerencia", "M1", dict(julgadora="J1", criterios=COERENCIA)),
     ]
 
@@ -114,10 +127,14 @@ def gee(df, modelo):
     df = df.copy()
     for coluna in ("condicao", "modelo", "criterio", "topico", "par", "plano"):
         df[coluna] = df[coluna].astype(object)  # patsy não reconhece o dtype de texto do pandas 3
-    ajuste = GEE.from_formula("y ~ " + fixos, groups="plano", data=df, family=Binomial(),
+    # M1: agrupamento por plano (v1). M2: agrupamento por modelo (v2, A1).
+    grupos = "plano" if modelo == "M1" else "modelo"
+    ajuste = GEE.from_formula("y ~ " + fixos, groups=grupos, data=df, family=Binomial(),
                               cov_struct=Exchangeable()).fit()
     ic = ajuste.conf_int()
-    return {"nivel": "S3", "convergiu": True, "coeficientes": [
+    nota = None if modelo == "M1" else f"GEE agrupada por modelo ({df['modelo'].nunique()} agrupamentos): erros robustos imprecisos."
+    return {"nivel": "S3", "convergiu": True, "agrupamento_gee": grupos, "nota": nota,
+            "efeitos_marginais": {"status": "nao_calculado: nível S3 (GEE)"}, "coeficientes": [
         {"termo": t, "estimativa": float(ajuste.params[t]), "erro_padrao": float(ajuste.bse[t]), "z": float(ajuste.tvalues[t]),
          "p": float(ajuste.pvalues[t]), "odds_ratio": float(np.exp(ajuste.params[t])),
          "ic95_inferior": float(np.exp(ic.loc[t, 0])), "ic95_superior": float(np.exp(ic.loc[t, 1]))} for t in ajuste.params.index]}
@@ -130,26 +147,35 @@ def _caminho_para_r(rscript, caminho):
     return str(caminho)
 
 
-def modelos_mistos(dados, saida, rscript):
+def modelos_mistos(dados, saida, rscript, ids=None, maxfun_por_nivel=None):
+    """`ids` e `maxfun_por_nivel` existem só para testes (subconjunto de especificações e
+    limite do otimizador para provocar não convergência); a análise usa os padrões."""
     pasta = saida / "glmm"
     pasta.mkdir(parents=True, exist_ok=True)
     specs, preparados = [], {}
     for ident, modelo, kwargs in especificacoes(dados):
-        df, excluidos = dados_modelo(dados, **kwargs)
-        preparados[ident] = (modelo, df, excluidos)
+        if ids is not None and ident not in ids:
+            continue
+        df, excluidos, modelos_excluidos = dados_modelo(dados, **kwargs)
+        preparados[ident] = (modelo, df, excluidos, modelos_excluidos)
         if df.empty or df["condicao"].nunique() < 2 or (modelo == "M2" and df["lp"].isna().any()):
             continue
         caminho = pasta / f"{ident}.csv"
         df.to_csv(caminho, index=False, encoding="utf-8")
-        specs.append({"id": ident, "modelo": modelo, "dados": _caminho_para_r(rscript, caminho)})
+        spec = {"id": ident, "modelo": modelo, "dados": _caminho_para_r(rscript, caminho)}
+        if maxfun_por_nivel and ident in maxfun_por_nivel:
+            spec["maxfun_por_nivel"] = maxfun_por_nivel[ident]
+        specs.append(spec)
     resumo = {"rscript": rscript, "especificacoes": {}}
-    for ident, (modelo, df, excluidos) in preparados.items():
+    for ident, (modelo, df, excluidos, modelos_excluidos) in preparados.items():
         motivo = None
         if df.empty or df["condicao"].nunique() < 2:
             motivo = "sem dados suficientes nas duas condições"
         elif modelo == "M2" and df["lp"].isna().any():
             motivo = "número de parâmetros indisponível para algum modelo"
         resumo["especificacoes"][ident] = {"modelo": modelo, "n_observacoes": len(df), "criterios_excluidos_por_separacao": excluidos,
+                                           "modelos_excluidos_por_separacao": modelos_excluidos,
+                                           "modelos_incluidos": sorted(df["modelo"].unique().tolist()) if len(df) else [],
                                            "status": motivo or "pendente"}
     if not rscript:
         for r in resumo["especificacoes"].values():
@@ -166,17 +192,18 @@ def modelos_mistos(dados, saida, rscript):
                 r["status"] = "erro na execução do R"
         return resumo
     saida_r = json.loads((pasta / "resultado_r.json").read_text(encoding="utf-8"))
-    resumo.update({"r_versao": saida_r["r_versao"], "lme4_versao": saida_r["lme4_versao"]})
+    resumo.update({"r_versao": saida_r["r_versao"], "lme4_versao": saida_r["lme4_versao"],
+                   "marginaleffects_versao": saida_r.get("marginaleffects_versao")})
     for r in saida_r["resultados"]:
         alvo = resumo["especificacoes"][r["id"]]
         alvo["tentativas_glmer"] = r["tentativas"]
         if r["convergiu"]:
-            alvo.update({"status": "ok", "nivel": r["nivel"], **r["resultado"]})
+            alvo.update({"status": "ok", "nivel": r["nivel"], **r["resultado"], "efeitos_marginais": r.get("efeitos_marginais")})
         else:
             try:
                 alvo.update({"status": "ok", **gee(preparados[r["id"]][1], r["modelo"])})
             except Exception as erro:  # registrado, nunca silenciado
-                alvo["status"] = f"S0–S2 não convergiram; GEE falhou: {type(erro).__name__}: {erro}"
+                alvo["status"] = f"nenhum nível glmer convergiu; GEE falhou: {type(erro).__name__}: {erro}"
     return resumo
 
 
@@ -189,21 +216,37 @@ def proporcoes_por_topico(dados, julgadora="J1"):
     return por_plano.groupby(["modelo", "topico", "condicao"])["atendido"].mean().unstack("condicao")
 
 
+def topicos_desbalanceados(dados, julgadora="J1"):
+    """v2, A8: por modelo, tópicos em que C1 e C2 têm números diferentes de repetições
+    disponíveis (planos com julgamento da julgadora)."""
+    julg = dados["julgamentos"]
+    j = julg[(julg["julgadora"] == julgadora) & julg["criterio"].isin(REQUISITOS)]
+    contagem = j.groupby(["modelo", "topico", "condicao"])["slot_id"].nunique().unstack("condicao")
+    for c in ("C1", "C2"):
+        if c not in contagem:
+            contagem[c] = 0
+    contagem = contagem.fillna(0)
+    diferentes = contagem[contagem["C1"] != contagem["C2"]]
+    return {m: int((diferentes.index.get_level_values(0) == m).sum()) for m in dados["modelos"]["modelo"]}
+
+
 def wilcoxon_por_modelo(dados, ordem_modelos):
     tabela = proporcoes_por_topico(dados)
+    desbalanceados = topicos_desbalanceados(dados)
     linhas = []
     for modelo in ordem_modelos:
         if modelo not in tabela.index.get_level_values(0):
-            linhas.append({"modelo": modelo, "n_topicos": 0, "testavel": False})
+            linhas.append({"modelo": modelo, "n_topicos": 0, "testavel": False, "topicos_desbalanceados": desbalanceados.get(modelo, 0)})
             continue
         t = tabela.loc[modelo].dropna()
         if "C1" not in t or "C2" not in t:
-            linhas.append({"modelo": modelo, "n_topicos": 0, "testavel": False})
+            linhas.append({"modelo": modelo, "n_topicos": 0, "testavel": False, "topicos_desbalanceados": desbalanceados.get(modelo, 0)})
             continue
         d = (t["C2"] - t["C1"]).to_numpy()
         w = est.wilcoxon_pareado(d)
         linhas.append({
-            "modelo": modelo, "n_topicos": len(d), "n_nao_nulas": w["n_nao_nulas"], "testavel": w["testavel"],
+            "modelo": modelo, "n_topicos": len(d), "topicos_desbalanceados": desbalanceados.get(modelo, 0),
+            "n_nao_nulas": w["n_nao_nulas"], "testavel": w["testavel"],
             "estatistica_W": w["estatistica"], "p": w["p"],
             "diferenca_media_pp": 100 * float(np.mean(d)),
             "ic95_diferenca_pp": [100 * x for x in est.bootstrap_ic(d, np.mean, semente=20261126)],
@@ -218,11 +261,31 @@ def wilcoxon_por_modelo(dados, ordem_modelos):
 
 # 5. Concordância -----------------------------------------------------------------------
 
+def eh_gemma(modelo):
+    """v2, A3: família Gemma (linhagem comum com J2)."""
+    return str(modelo).startswith("gemma")
+
+
 def concordancia(dados):
+    """Concordância sobre todos os planos (v1) e, separadamente, Gemma e demais (v2, A3).
+    As contingências 3 × 3 de `todos` mantêm o formato do v1; as dos grupos ficam à parte."""
     julg = dados["julgamentos"]
-    j1 = julg[julg["julgadora"] == "J1"][["slot_id", "criterio", "rotulo"]]
+    j1 = julg[julg["julgadora"] == "J1"][["slot_id", "criterio", "rotulo", "modelo"]]
     j2 = julg[julg["julgadora"] == "J2"][["slot_id", "criterio", "rotulo"]]
-    pares = j1.merge(j2, on=["slot_id", "criterio"], suffixes=("_j1", "_j2"))
+    todos = j1.merge(j2, on=["slot_id", "criterio"], suffixes=("_j1", "_j2"))
+    grupos = {"todos": todos, "gemma": todos[todos["modelo"].map(eh_gemma)], "outros": todos[~todos["modelo"].map(eh_gemma)]}
+    linhas, contingencias, contingencias_grupos = [], {}, {}
+    for grupo, pares in grupos.items():
+        l, c = _concordancia_grupo(pares, grupo)
+        linhas += l
+        if grupo == "todos":
+            contingencias = c
+        else:
+            contingencias_grupos[grupo] = c
+    return linhas, contingencias, contingencias_grupos
+
+
+def _concordancia_grupo(pares, grupo):
     linhas, contingencias = [], {}
     for k in REQUISITOS + COERENCIA:
         g = pares[pares["criterio"] == k]
@@ -233,7 +296,7 @@ def concordancia(dados):
         par2, par3 = np.column_stack([a2, b2]), np.column_stack([a3, b3])
         for nome, (a, b, cats, matriz) in {"binaria": (a2, b2, [True, False], par2), "tres_rotulos": (a3, b3, list(ROTULOS), par3)}.items():
             linhas.append({
-                "criterio": k, "codificacao": nome, "n_planos": len(g),
+                "grupo": grupo, "criterio": k, "codificacao": nome, "n_planos": len(g),
                 "acordo": est.acordo_percentual(a, b),
                 "ic95_acordo": list(est.bootstrap_ic(matriz, lambda m: est.acordo_percentual(m[:, 0], m[:, 1]), n=2000, semente=20261127)),
                 "kappa": est.kappa_cohen(a, b, cats),
@@ -244,6 +307,37 @@ def concordancia(dados):
         contingencias[k] = pd.crosstab(pd.Categorical(a3, categories=ROTULOS), pd.Categorical(b3, categories=ROTULOS),
                                        rownames=["J1"], colnames=["J2"], dropna=False).to_dict()
     return linhas, contingencias
+
+
+def sens_a_gemma(dados):
+    """v2, A3: Sensibilidade A descrita separadamente para Gemma e demais.
+    `atendido` em R01–R07 por J2 e por J1 nos mesmos planos (julgados por ambas)."""
+    julg = dados["julgamentos"]
+    j = julg[julg["criterio"].isin(REQUISITOS)]
+    j2 = j[j["julgadora"] == "J2"][["slot_id", "criterio", "atendido", "modelo", "condicao"]]
+    j1 = j[j["julgadora"] == "J1"][["slot_id", "criterio", "atendido"]].rename(columns={"atendido": "atendido_j1"})
+    pares = j2.merge(j1, on=["slot_id", "criterio"], how="inner")
+    pares["grupo"] = np.where(pares["modelo"].map(eh_gemma), "gemma", "outros")
+    linhas = []
+    for (grupo, condicao), g in pares.groupby(["grupo", "condicao"], sort=True):
+        linhas.append({"grupo": grupo, "condicao": condicao, "planos": int(g["slot_id"].nunique()), "observacoes": len(g),
+                       "pct_atendido_J2": 100 * float(g["atendido"].mean()), "pct_atendido_J1_mesmos_planos": 100 * float(g["atendido_j1"].mean())})
+    return linhas
+
+
+# Truncamento (v2, A5) ------------------------------------------------------------------
+
+def truncamento(dados):
+    p = dados["planos"][dados["planos"]["entregue"]]
+    linhas = []
+    for (m, c), g in p.groupby(["modelo", "condicao"], sort=True):
+        truncados = int((g["done_reason"] == "length").sum())
+        linhas.append({"modelo": m, "condicao": c, "planos_entregues": len(g), "truncados": truncados,
+                       "pct_truncados": 100 * truncados / len(g)})
+    pivo = p.assign(t=(p["done_reason"] == "length")).pivot_table(index="par_id", columns="condicao", values="t", aggfunc="first").dropna()
+    b = int((pivo["C1"].astype(bool) & ~pivo["C2"].astype(bool)).sum()) if len(pivo) else 0
+    c = int((pivo["C2"].astype(bool) & ~pivo["C1"].astype(bool)).sum()) if len(pivo) else 0
+    return linhas, {"pares_com_dois_planos": len(pivo), "so_C1_truncado": b, "so_C2_truncado": c, "p_mcnemar_exato": est.mcnemar_exato(b, c)}
 
 
 # 6. Coerência temporal -----------------------------------------------------------------
@@ -297,12 +391,31 @@ def _fmt(v, casas=2):
     return f"{v:.{casas}f}" if isinstance(v, float) else str(v)
 
 
+def grafico_marginal_m2(mm, dados, ordem, saida, rotulo):
+    """v2, A6: efeito marginal de C2 por modelo (M2 avaliado em cada lp), ordenado por lp."""
+    e = mm["especificacoes"].get("principal_M2", {})
+    me = e.get("efeitos_marginais") or {}
+    if me.get("status") != "ok":
+        return {"status": "nao_gerado: " + (me.get("status") or e.get("status", "M2 indisponível"))}
+    params = dados["modelos"].set_index("modelo")["parametros"].astype(float)
+    lp = np.log2(params) - np.log2(params).mean()
+    por_lp = me["por_lp"]
+    linhas = []
+    for modelo in ordem:
+        alvo = next((x for x in por_lp if math.isclose(x["lp"], lp[modelo], abs_tol=1e-9)), None)
+        linhas.append({"modelo": modelo, "diferenca_media_pp": alvo["estimativa_pp"] if alvo else None,
+                       "ic95_diferenca_pp": [alvo["ic95_inferior_pp"], alvo["ic95_superior_pp"]] if alvo else [None, None]})
+    grafico_efeitos(linhas, dados["modelos"], saida / "4b_efeito_marginal_C2_M2_por_lp.svg", rotulo,
+                    subtitulo="Efeito marginal de C2 − C1 pelo M2 em cada lp (pontos percentuais), IC 95% delta")
+    return {"status": "ok", "arquivo": "4b_efeito_marginal_C2_M2_por_lp.svg", "valores": linhas}
+
+
 def executar(banco, saida, rotulo, rscript=None):
     saida.mkdir(parents=True, exist_ok=True)
     dados = carregar(banco)
     ordem = dados["modelos"].sort_values("parametros", na_position="last")["modelo"].tolist()
     resultados = {"rotulo": rotulo, "gerado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                  "banco": Path(banco).resolve().as_posix(), "plano_de_analise": "adendo-analise-v1",
+                  "banco": Path(banco).resolve().as_posix(), "plano_de_analise": "adendo-analise-v1 com adendo-analise-v2 (A1–A9)",
                   "versoes": {"python": sys.version.split()[0], "pandas": pd.__version__, "numpy": np.__version__}}
 
     t1 = tabela_rotulos(dados["julgamentos"])
@@ -310,14 +423,19 @@ def executar(banco, saida, rotulo, rscript=None):
     resultados["modelos_mistos"] = modelos_mistos(dados, saida, rscript)
     resultados["wilcoxon"] = wilcoxon_por_modelo(dados, ordem)
     grafico_efeitos(resultados["wilcoxon"], dados["modelos"], saida / "4_efeito_C2_por_modelo.svg", rotulo)
-    resultados["concordancia"], contingencias = concordancia(dados)
+    resultados["grafico_efeito_marginal_M2"] = grafico_marginal_m2(resultados["modelos_mistos"], dados, ordem, saida, rotulo)
+    resultados["concordancia"], contingencias, contingencias_grupos = concordancia(dados)
     resultados["contingencias_3x3"] = contingencias
+    resultados["contingencias_3x3_por_grupo"] = contingencias_grupos
+    resultados["sens_A_por_grupo"] = sens_a_gemma(dados)
     resultados["temporal"], resultados["temporal_mcnemar"] = temporal(dados)
     resultados["operacionais"] = operacionais(dados)
+    resultados["truncamento"], resultados["truncamento_mcnemar"] = truncamento(dados)
     f = falhas(dados)
     _grava_csv(f, saida / "falhas.csv", rotulo)
     for nome, chave in (("3_wilcoxon_por_modelo.csv", "wilcoxon"), ("5_concordancia.csv", "concordancia"),
-                        ("6_temporal.csv", "temporal"), ("7_operacionais.csv", "operacionais")):
+                        ("5b_sens_A_gemma_e_demais.csv", "sens_A_por_grupo"), ("6_temporal.csv", "temporal"),
+                        ("7_operacionais.csv", "operacionais"), ("8_truncamento.csv", "truncamento")):
         _grava_csv(pd.DataFrame(resultados[chave]), saida / nome, rotulo)
     resultados["cobertura"] = {
         "vagas": len(dados["planos"]), "planos_entregues": int(dados["planos"]["entregue"].sum()),
@@ -337,27 +455,42 @@ def relatorio_md(r):
     L += ["", "## 2. Modelos mistos (M1: H1; M2: H2)", ""]
     mm = r["modelos_mistos"]
     if mm.get("r_versao"):
-        L.append(f"{mm['r_versao']}; lme4 {mm['lme4_versao']}.")
-    L += ["", "| Especificação | Modelo | Observações | Excluídos (separação) | Status | Nível | Termo-chave | OR [IC 95%] | p |", "|---|---|---:|---|---|---|---|---|---:|"]
+        L.append(f"{mm['r_versao']}; lme4 {mm['lme4_versao']}; marginaleffects {mm.get('marginaleffects_versao') or 'ausente'}.")
+    L += ["", "| Especificação | Modelo | Observações | Critérios excluídos | Modelos excluídos | Status | Nível | Termo-chave | OR [IC 95%] | p | C2−C1 marginal (pp) [IC 95%] |",
+          "|---|---|---:|---|---|---|---|---|---|---:|---|"]
     for ident, e in mm["especificacoes"].items():
         termo = None
         if e.get("coeficientes"):
             alvo = "condicaoC2:lp" if e["modelo"] == "M2" else "condicaoC2"
-            termo = next((c for c in e["coeficientes"] if c["termo"] == alvo or c["termo"].replace("C(condicao, Treatment('C1'))[T.C2]", "condicaoC2") == alvo), None)
-        L.append(f"| {ident} | {e['modelo']} | {e['n_observacoes']} | {', '.join(e['criterios_excluidos_por_separacao']) or '—'} | {e['status']} | "
+            termo = next((c for c in e["coeficientes"] if c["termo"].replace("C(condicao, Treatment('C1'))[T.C2]", "condicaoC2") == alvo), None)
+        me = e.get("efeitos_marginais") or {}
+        global_ = (me.get("global") or [None])[0] if me.get("status") == "ok" else None
+        L.append(f"| {ident} | {e['modelo']} | {e['n_observacoes']} | {', '.join(e['criterios_excluidos_por_separacao']) or '—'} | "
+                 f"{', '.join(e.get('modelos_excluidos_por_separacao') or []) or '—'} | {e['status']} | "
                  f"{e.get('nivel', '—')} | {termo['termo'] if termo else '—'} | "
-                 f"{_fmt(termo['odds_ratio']) + ' ' + _fmt([termo['ic95_inferior'], termo['ic95_superior']]) if termo else '—'} | {_fmt(termo['p'], 4) if termo else '—'} |")
+                 f"{_fmt(termo['odds_ratio']) + ' ' + _fmt([termo['ic95_inferior'], termo['ic95_superior']]) if termo else '—'} | {_fmt(termo['p'], 4) if termo else '—'} | "
+                 f"{_fmt(global_['estimativa_pp'], 1) + ' ' + _fmt([global_['ic95_inferior_pp'], global_['ic95_superior_pp']], 1) if global_ else (me.get('status') or '—')} |")
+        if e.get("nota"):
+            L.append(f"| ↳ {ident} | | | | | {e['nota']} | | | | | |")
+    g = r.get("grafico_efeito_marginal_M2", {})
+    L += ["", f"Efeito marginal por modelo (M2 em cada lp, v2 A4/A6): "
+          f"{'`' + g['arquivo'] + '`' if g.get('status') == 'ok' else g.get('status', '—')}. Por modelo em M1: `resultados.json`."]
     L += ["", "## 3. Wilcoxon pareado por modelo (J1, R01–R07; Holm sobre 10)", "",
-          "| Modelo | Tópicos | Não nulas | W | p | p Holm | C2−C1 (pp) [IC 95%] | r rank-biserial [IC 95%] |", "|---|---:|---:|---:|---:|---:|---|---|"]
+          "| Modelo | Tópicos | Desbalanceados (v2 A8) | Não nulas | W | p | p Holm | C2−C1 (pp) [IC 95%] | r rank-biserial [IC 95%] |", "|---|---:|---:|---:|---:|---:|---:|---|---|"]
     for w in r["wilcoxon"]:
-        L.append(f"| {w['modelo']} | {w.get('n_topicos', 0)} | {w.get('n_nao_nulas', '—')} | {_fmt(w.get('estatistica_W'), 1)} | {_fmt(w.get('p'), 4)} | "
+        L.append(f"| {w['modelo']} | {w.get('n_topicos', 0)} | {w.get('topicos_desbalanceados', '—')} | {w.get('n_nao_nulas', '—')} | {_fmt(w.get('estatistica_W'), 1)} | {_fmt(w.get('p'), 4)} | "
                  f"{_fmt(w.get('p_holm'), 4)} | {_fmt(w.get('diferenca_media_pp'), 1)} {_fmt(w.get('ic95_diferenca_pp'), 1)} | "
                  f"{_fmt(w.get('rank_biserial'))} {_fmt(w.get('ic95_rank_biserial'))} |")
     L += ["", "Gráfico: `4_efeito_C2_por_modelo.svg`.", "", "## 5. Concordância J1 × J2", "",
-          "| Critério | Codificação | Planos | Acordo | κ | AC1 |", "|---|---|---:|---|---|---|"]
+          "Grupos: `todos` (v1); `gemma` e `outros` (v2, A3: linhagem comum de Gemma com J2).", "",
+          "| Grupo | Critério | Codificação | Planos | Acordo | κ | AC1 |", "|---|---|---|---:|---|---|---|"]
     for c in r["concordancia"]:
-        L.append(f"| {c['criterio']} | {c['codificacao']} | {c['n_planos']} | {_fmt(c['acordo'])} {_fmt(c['ic95_acordo'])} | "
+        L.append(f"| {c['grupo']} | {c['criterio']} | {c['codificacao']} | {c['n_planos']} | {_fmt(c['acordo'])} {_fmt(c['ic95_acordo'])} | "
                  f"{_fmt(c['kappa'])} {_fmt(c['ic95_kappa'])} | {_fmt(c['ac1'])} {_fmt(c['ic95_ac1'])} |")
+    L += ["", "### Sensibilidade A por grupo (v2, A3; descritivo, R01–R07)", "",
+          "| Grupo | Condição | Planos | Observações | % atendido J2 | % atendido J1 (mesmos planos) |", "|---|---|---:|---:|---:|---:|"]
+    L += [f"| {s['grupo']} | {s['condicao']} | {s['planos']} | {s['observacoes']} | {_fmt(s['pct_atendido_J2'], 1)} | {_fmt(s['pct_atendido_J1_mesmos_planos'], 1)} |"
+          for s in r["sens_A_por_grupo"]]
     m = r["temporal_mcnemar"]
     L += ["", "## 6. Coerência temporal (T01; H3 exploratória)", "",
           f"McNemar exato: {m['pares_verificaveis']} pares verificáveis; só C1 divergente = {m['so_C1_divergente']}; "
@@ -370,8 +503,14 @@ def relatorio_md(r):
     L += [f"| {o['modelo']} | {o['condicao']} | {o['planos']} | {_fmt(o['latencia_s_mediana'], 1)} {_fmt(o['latencia_s_iiq'], 1)} | "
           f"{_fmt(o['prompt_eval_count_mediana'], 0)} {_fmt(o['prompt_eval_count_iiq'], 0)} | {_fmt(o['eval_count_mediana'], 0)} {_fmt(o['eval_count_iiq'], 0)} |"
           for o in r["operacionais"]]
+    t = r["truncamento_mcnemar"]
+    L += ["", "## 8. Truncamento por condição (v2, A5; exploratório)", "",
+          f"McNemar exato: {t['pares_com_dois_planos']} pares com os dois planos; só C1 truncado = {t['so_C1_truncado']}; "
+          f"só C2 truncado = {t['so_C2_truncado']}; p = {_fmt(t['p_mcnemar_exato'], 4)}.", "",
+          "| Modelo | Condição | Entregues | Truncados | % truncados |", "|---|---|---:|---:|---:|"]
+    L += [f"| {x['modelo']} | {x['condicao']} | {x['planos_entregues']} | {x['truncados']} | {_fmt(x['pct_truncados'], 1)} |" for x in r["truncamento"]]
     L += ["", "Tabelas completas: `1_rotulos_por_modelo_condicao_criterio.csv`, `3_wilcoxon_por_modelo.csv`, `5_concordancia.csv`, "
-          "`6_temporal.csv`, `7_operacionais.csv`, `falhas.csv`; tudo em `resultados.json`.", ""]
+          "`5b_sens_A_gemma_e_demais.csv`, `6_temporal.csv`, `7_operacionais.csv`, `8_truncamento.csv`, `falhas.csv`; tudo em `resultados.json`.", ""]
     return "\n".join(L)
 
 

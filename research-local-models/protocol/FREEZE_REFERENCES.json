@@ -53,5 +53,25 @@
     "insumos/c1_c2_graduacao_v1/prompts/es-03_C2.txt": "3702de6164c771d733786cb1fe8ce59b271baedb41b5c7f40d3cff1157c1542c",
     "insumos/c1_c2_graduacao_v1/prompts/es-04_C1.txt": "1297007d9d7d66a1dc8abf8815fb90135ae9181551660acaabab3414fa7442f5",
     "insumos/c1_c2_graduacao_v1/prompts/es-04_C2.txt": "7397780b3bafd9ab2a21de9dde146860f330f6611bce8fb63140b423b8965a3e"
-  }
+  },
+  "adendos_posteriores": [
+    {
+      "versao": "adendo-analise-v2",
+      "arquivo": "protocol/analysis_plan_addendum_v2.md",
+      "sha256": "ecc76600d7a7a64f26e3cd9890ac1c07d6895b090efe019092bdb2dca130a674",
+      "registrado_em": "2026-11-26T17:33:21+00:00",
+      "banco_oficial_contagens_no_registro": {
+        "fila": 720,
+        "tentativas": 0,
+        "planos": 0,
+        "julgamentos": 0,
+        "objetivas": 0,
+        "modelos": 0
+      },
+      "piloto_no_registro": {
+        "caminho": "data/piloto_v1",
+        "existe": false
+      }
+    }
+  ]
 }

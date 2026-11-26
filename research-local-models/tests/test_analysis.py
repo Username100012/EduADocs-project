@@ -124,12 +124,12 @@ class PontaAPontaTests(unittest.TestCase):
 
     def test_dados_do_modelo(self):
         dados = carregar(self.banco)
-        df, _ = run_all.dados_modelo(dados, "J1", ("R01", "R02", "R03", "R04", "R05", "R06", "R07"))
+        df, _, _ = run_all.dados_modelo(dados, "J1", ("R01", "R02", "R03", "R04", "R05", "R06", "R07"))
         self.assertEqual(set(df["condicao"]), {"C1", "C2"})
         self.assertAlmostEqual(df.drop_duplicates("modelo")["lp"].mean(), 0.0, places=9)
-        consenso, _ = run_all.dados_modelo(dados, "J1", ("R01",), consenso=True)
+        consenso, _, _ = run_all.dados_modelo(dados, "J1", ("R01",), consenso=True)
         self.assertLessEqual(consenso["plano"].nunique(), 120)
-        sem_truncados, _ = run_all.dados_modelo(dados, "J1", ("R01",), excluir_truncados=True)
+        sem_truncados, _, _ = run_all.dados_modelo(dados, "J1", ("R01",), excluir_truncados=True)
         truncados = set(dados["planos"].query("done_reason == 'length'")["slot_id"])
         self.assertFalse(set(sem_truncados["plano"]) & truncados)
 
@@ -137,7 +137,7 @@ class PontaAPontaTests(unittest.TestCase):
         dados = carregar(self.banco)
         julg = dados["julgamentos"].copy()
         julg.loc[julg["criterio"] == "R01", ["rotulo", "atendido"]] = ["atendido", 1]
-        _, excluidos = run_all.dados_modelo({**dados, "julgamentos": julg}, "J1", ("R01", "R02"))
+        _, excluidos, _ = run_all.dados_modelo({**dados, "julgamentos": julg}, "J1", ("R01", "R02"))
         self.assertEqual(excluidos, ["R01"])
 
     def test_wilcoxon_e_grafico(self):
@@ -182,6 +182,7 @@ class PontaAPontaTests(unittest.TestCase):
         m1 = resumo["especificacoes"]["principal_M1"]
         self.assertEqual(m1["status"], "ok")
         self.assertIn(m1["nivel"], ("S0", "S1", "S2"))
+        self.assertEqual(m1["efeitos_marginais"]["status"], "ok")
         c2 = next(c for c in m1["coeficientes"] if c["termo"] == "condicaoC2")
         self.assertGreater(c2["odds_ratio"], 1.0, "o efeito sintético de C2 é positivo")
         m2 = resumo["especificacoes"]["principal_M2"]
@@ -193,7 +194,7 @@ class PontaAPontaTests(unittest.TestCase):
         except ImportError:
             self.skipTest("statsmodels ausente")
         dados = carregar(self.banco)
-        df, _ = run_all.dados_modelo(dados, "J1", ("R03", "R04", "R05"))
+        df, _, _ = run_all.dados_modelo(dados, "J1", ("R03", "R04", "R05"))
         r = run_all.gee(df, "M1")
         termos = {c["termo"]: c for c in r["coeficientes"]}
         c2 = termos["C(condicao, Treatment('C1'))[T.C2]"]
