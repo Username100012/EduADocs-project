@@ -38,6 +38,13 @@ estão em [`docs/PIPELINE.md`](docs/PIPELINE.md). O SQLite é a fonte de verdade
 grava os hashes dos scripts e da configuração; **não mova nem edite esses arquivos
 depois de iniciar a coleta**, pois o pipeline recusará a retomada.
 
+## Análise pré-registrada
+
+O plano de análise está em [`protocol/analysis_plan_addendum.md`](protocol/analysis_plan_addendum.md),
+registrado antes da coleta, com hashes em `protocol/FREEZE_REFERENCES.json`. Os scripts de
+integridade e de análise, somente leitura, estão em `integrity/` e `analysis/`
+(ver [`analysis/README.md`](analysis/README.md)).
+
 ## Proveniência
 
 Migrado em 16/11/2026 da pasta de trabalho local, sem alterar o conteúdo do

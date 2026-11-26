@@ -4,3 +4,9 @@ data/**/*.sqlite-journal
 data/**/execucao.lock
 # Ensaios simulados não são resultados científicos
 data/*/simulado/
+
+# Dependências locais da análise (instaladas com pip --target)
+analysis/.pydeps/
+# Saídas de teste e de execução da análise
+analysis/saidas/
+integrity/relatorios/
