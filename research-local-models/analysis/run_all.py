@@ -123,6 +123,13 @@ def gee(df, modelo):
          "ic95_inferior": float(np.exp(ic.loc[t, 0])), "ic95_superior": float(np.exp(ic.loc[t, 1]))} for t in ajuste.params.index]}
 
 
+def _caminho_para_r(rscript, caminho):
+    """Converte caminhos do WSL para o Windows quando o Rscript é um .exe do Windows."""
+    if rscript and rscript.lower().endswith(".exe") and sys.platform.startswith("linux"):
+        return subprocess.run(["wslpath", "-w", str(Path(caminho).resolve())], capture_output=True, text=True, check=True).stdout.strip()
+    return str(caminho)
+
+
 def modelos_mistos(dados, saida, rscript):
     pasta = saida / "glmm"
     pasta.mkdir(parents=True, exist_ok=True)
@@ -134,7 +141,7 @@ def modelos_mistos(dados, saida, rscript):
             continue
         caminho = pasta / f"{ident}.csv"
         df.to_csv(caminho, index=False, encoding="utf-8")
-        specs.append({"id": ident, "modelo": modelo, "dados": caminho.as_posix()})
+        specs.append({"id": ident, "modelo": modelo, "dados": _caminho_para_r(rscript, caminho)})
     resumo = {"rscript": rscript, "especificacoes": {}}
     for ident, (modelo, df, excluidos) in preparados.items():
         motivo = None
@@ -150,8 +157,8 @@ def modelos_mistos(dados, saida, rscript):
                 r["status"] = "nao_executado: Rscript não encontrado (instale R + lme4 e use --rscript)"
         return resumo
     (pasta / "especificacoes.json").write_text(json.dumps(specs, ensure_ascii=False, indent=2), encoding="utf-8")
-    processo = subprocess.run([rscript, str(AQUI / "glmm.R"), str(pasta / "especificacoes.json"), str(pasta / "resultado_r.json")],
-                              capture_output=True, text=True)
+    processo = subprocess.run([rscript, *(_caminho_para_r(rscript, p) for p in (AQUI / "glmm.R", pasta / "especificacoes.json", pasta / "resultado_r.json"))],
+                              capture_output=True, text=True, encoding="utf-8", errors="replace")
     if processo.returncode != 0:
         resumo["erro_r"] = processo.stderr[-2000:]
         for r in resumo["especificacoes"].values():

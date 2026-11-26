@@ -166,6 +166,27 @@ class PontaAPontaTests(unittest.TestCase):
         self.assertEqual(len(o), 20)
         self.assertTrue(all(l["eval_count_mediana"] is not None for l in o))
 
+    def test_glmer_em_r_quando_disponivel(self):
+        import os
+        import shutil
+        rscript = os.environ.get("EDUADOCS_RSCRIPT") or shutil.which("Rscript")
+        padrao_windows = Path("/mnt/c/Users/Jeffe/AppData/Local/Programs/R/R-4.6.2/bin/Rscript.exe")
+        if not rscript and padrao_windows.exists():
+            rscript = str(padrao_windows)
+        if not rscript:
+            self.skipTest("Rscript não encontrado")
+        dados = carregar(self.banco)
+        with tempfile.TemporaryDirectory(dir=ROOT / "analysis") as pasta:
+            resumo = run_all.modelos_mistos(dados, Path(pasta), rscript)
+        self.assertIn("lme4_versao", resumo, resumo.get("erro_r"))
+        m1 = resumo["especificacoes"]["principal_M1"]
+        self.assertEqual(m1["status"], "ok")
+        self.assertIn(m1["nivel"], ("S0", "S1", "S2"))
+        c2 = next(c for c in m1["coeficientes"] if c["termo"] == "condicaoC2")
+        self.assertGreater(c2["odds_ratio"], 1.0, "o efeito sintético de C2 é positivo")
+        m2 = resumo["especificacoes"]["principal_M2"]
+        self.assertIn("condicaoC2:lp", {c["termo"] for c in m2["coeficientes"]})
+
     def test_gee_nivel_s3(self):
         try:
             import statsmodels  # noqa: F401

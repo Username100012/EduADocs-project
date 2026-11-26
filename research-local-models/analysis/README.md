@@ -14,6 +14,11 @@ fila, os registros ou os arquivos congelados. Execute a partir de `research-loca
   `--rscript "C:\Program Files\R\R-4.x.x\bin\Rscript.exe"` ou com a variável
   `EDUADOCS_RSCRIPT`. Sem R, a etapa é registrada como `nao_executado` e **não** é
   substituída automaticamente pela GEE.
+- Instalação de referência (26/11/2026): R 4.6.2 via `winget`, só para o usuário, em
+  `C:\Users\Jeffe\AppData\Local\Programs\R\R-4.6.2`, com lme4 2.1.0 e jsonlite 2.0.0 na
+  biblioteca do usuário. No WSL, use
+  `--rscript /mnt/c/Users/Jeffe/AppData/Local/Programs/R/R-4.6.2/bin/Rscript.exe`; os
+  caminhos são convertidos para o Windows automaticamente.
 
 ## Comandos
 
@@ -50,5 +55,5 @@ dos CSVs e título do gráfico).
 ## Testes
 
 `tests/test_analysis.py` usa dados **sintéticos** (`tests/sintetico.py`) que passam pelo
-mesmo `Banco`, validação de contrato e verificador temporal do pipeline. O script em R
-não é coberto por esses testes enquanto o R não estiver instalado.
+mesmo `Banco`, validação de contrato e verificador temporal do pipeline. O teste do
+`glmm.R` roda quando há um Rscript disponível e é pulado caso contrário.
