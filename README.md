@@ -111,9 +111,3 @@ Copy-Item .env.example .env
 ```
 
 If the environment already exists, reuse it. The application exports DOCX; the assessment module is reserved for future integration.
-
-## Application regression tests
-
-```powershell
-.\.venv\Scripts\python.exe -m unittest discover -s tests
-```
