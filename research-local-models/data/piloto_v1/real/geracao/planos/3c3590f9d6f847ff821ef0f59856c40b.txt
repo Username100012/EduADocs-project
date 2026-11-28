@@ -1,0 +1,96 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Listas em Python – Filtragem de números pares preservando a ordem  
+**Duração:** 50 min  
+**Público‑alvo:** Alunos de 3.º semestre (graduação em Computação)  
+
+---
+
+## 1. Objetivos da Aula  
+
+| Tipo | Objetivo |
+|------|----------|
+| **Conhecimento** | - Revisar a estrutura e as operações básicas de *listas* em Python.<br>- Entender a compreensão de listas (*list comprehension*) e a utilização de condições dentro dela.<br>- Conhecer a criação de listas vazias e a verificação de vazio. |
+| **Habilidade** | - Desenvolver, em pares, código que receba uma lista de inteiros e devolva **apenas os valores pares**, mantendo a ordem original.<br>- Testar o código com três cenários (lista vazia, sem números pares, com valores repetidos). |
+| **Competência** | - Apresentar de forma oral o resultado obtido e explicar brevemente a lógica utilizada. |
+| **Avaliação** | - Submissão do arquivo de código (`.py`).<br>- Demonstração no computador (console) dos três casos exigidos. |
+
+---
+
+## 2. Materiais  
+
+| Material | Quantidade |
+|----------|------------|
+| Computador (Windows / Linux / macOS) com Python 3 instalado | 1 por grupo |
+| Editor de código (VS Code, PyCharm, IDLE) | 1 por grupo |
+| Quadro branco ou projetor | 1 |
+| Exemplo de lista: `ex = [1, 2, 3, 4, 5, 6, 7, 8, 9]` | 1 |
+| Quadro com “casos de teste” (vazio, sem pares, com repetições) | 1 |
+
+---
+
+## 3. Sequência da Aula  
+
+| Tempo | Atividade | Estratégia Pedagógica | Responsável |
+|-------|-----------|-----------------------|-------------|
+| 0‑5 min | **Abertura** – Pergunta‑chave: “Como filtrar elementos de uma lista?” | Exposição dialogada (discussão guiada). | Instrutor |
+| 5‑15 min | **Revisão de listas** – Operações: `append`, `pop`, `len`, slicing. | Exposição dialogada + quadro. | Instrutor |
+| 15‑25 min | **Compreensão de listas** – Explicar a sintaxe: `[x for x in lst if cond]` | Exposição dialogada + exemplo no console. | Instrutor |
+| 25‑35 min | **Parceria – Desenvolvimento do código** | Trabalho em duplas: criar função `pares(lista)` que devolve a lista filtrada. | Alunos |
+| 35‑45 min | **Testes em dupla** – Executar a função nos três casos. | Exposição dialogada (os grupos compartilham a saída). | Alunos |
+| 45‑50 min | **Encerramento** – Apresentação rápida dos resultados e entrega do código. | Exposição dialogada + feedback do instrutor. | Instrutor |
+
+---
+
+## 4. Detalhamento da Atividade de Duplas  
+
+1. **Objetivo da função**  
+   ```python
+   def pares(lista):
+       # lista = lista de inteiros
+       # devolve nova lista contendo apenas os valores pares,
+       # preservando a ordem original
+       return [x for x in lista if x % 2 == 0]
+   ```
+
+2. **Passos sugeridos**  
+   - Definir a função com nome `pares`.  
+   - Usar *list comprehension* para filtrar `x % 2 == 0`.  
+   - Testar a função com a lista `ex = [1,2,3,4,5,6,7,8,9]`.  
+
+3. **Pontos de atenção**  
+   - Não modificar a lista original (devolve nova).  
+   - Garantir que a ordem seja mantida.  
+
+---
+
+## 5. Cenários de Teste (para entrega)  
+
+| Cenário | Entrada (`lista`) | Saída esperada |
+|---------|-------------------|----------------|
+| **1. Lista vazia** | `[]` | `[]` |
+| **2. Sem números pares** | `[1,3,5,7,9]` | `[]` |
+| **3. Com valores repetidos** | `[2,4,2,6,8,2]` | `[2,4,2,6,8,2]` |
+
+Os alunos devem **mostrar** (no console) o resultado de cada caso e **enviar** o arquivo `.py` contendo a função e os testes.
+
+---
+
+## 6. Avaliação  
+
+| Critério | Peso | Indicadores de sucesso |
+|----------|------|--------------------------|
+| **Código entregue** | 60 % | - Função `pares` implementada corretamente.<br>- Utiliza list comprehension.<br>- Não altera a lista original. |
+| **Demonstração nos três casos** | 40 % | - Saídas corretas para as três listas acima.<br>- Explicação oral breve (≤ 2 min). |
+| **Qualidade da colaboração em duplas** | 0 % (observação) | - Troca de ideias, divisão de tarefas, apoio mutuo. |
+
+---
+
+## 7. Bibliografia / Referências  
+
+- *Python Programming Language* – 3ª edição, by Brian K. Kernighan & Dennis M. Ritchie (versão adaptada para Python).  
+- Documentação oficial: <https://docs.python.org/3/tutorial/lists.html>  
+
+---  
+
+**Pronto!**  
+Com este plano os alunos irão reforçar o uso de listas e compreensão de listas, desenvolvendo, por meio da interação dialogada e da resolução em duplas, a habilidade de filtrar elementos de forma eficiente em Python. Boa aula!

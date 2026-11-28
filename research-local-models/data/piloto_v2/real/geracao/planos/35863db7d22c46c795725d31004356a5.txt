@@ -1,0 +1,151 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Funções com parâmetros e retorno em Python  
+**Duração:** 50 minutos  
+**Objetivo:** Que o aluno compreenda o conceito de funções com parâmetros e retorno, e implemente uma função que calcule a média aritmética de três notas.  
+**Recursos:** Computadores com Python 3 instalado, editor de código (ex: VS Code, PyCharm, ou IDLE), quadro branco, conjuntos de exemplos de notas, folha de exercícios.
+
+---
+
+### **1. Introdução (10 minutos)**
+
+**Objetivo:** Relembrar o conceito de funções e introduzir parâmetros e retorno.
+
+**Atividade:** Exposição dialogada com perguntas e respostas para envolver os alunos.
+
+**Conteúdo:**
+
+- **Funções:** Bloco de código que realiza uma tarefa específica.
+- **Parâmetros:** Valores que são passados para uma função para que ela possa operar.
+- **Retorno:** Valor que uma função devolve após sua execução.
+- **Exemplo simples:**
+  ```python
+  def saudacao(nome):
+      print(f"Olá, {nome}!")
+  saudacao("João")
+  ```
+
+**Pergunta para reflexão:**
+- "Por que é importante passar parâmetros para uma função?"
+- "O que acontece se uma função não retornar um valor?"
+
+**Resposta esperada:**
+- Parâmetros permitem que a função seja reutilizável com diferentes dados.
+- Se uma função não retornar um valor, ela pode ainda ser útil para tarefas que não exigem resultado, mas, em muitos casos, o retorno é essencial.
+
+---
+
+### **2. Aprendizagem (20 minutos)**
+
+**Objetivo:** Compreender a estrutura de uma função com parâmetros e retorno.
+
+**Atividade:** Explicação teórica com exemplos no quadro e no editor de código.
+
+**Conteúdo:**
+
+- **Sintaxe de uma função com parâmetros e retorno:**
+  ```python
+  def nome_da_funcao(parametro1, parametro2, ...):
+      # corpo da função
+      return valor
+  ```
+
+- **Exemplo:**
+  ```python
+  def somar(a, b):
+      return a + b
+  ```
+
+- **Chamada da função:**
+  ```python
+  resultado = somar(3, 5)
+  print(resultado)
+  ```
+
+- **Exemplo com retorno de múltiplos valores:**
+  ```python
+  def calcular_media(n1, n2, n3):
+      media = (n1 + n2 + n3) / 3
+      return media
+  ```
+
+- **Demonstração de chamada:**
+  ```python
+  print(calcular_media(8, 7, 9))  # Saída: 8.0
+  ```
+
+**Pergunta para os alunos:**
+- "Como você faria para calcular a média de três notas em uma função?"
+- "Quais parâmetros você usaria?"
+
+**Resposta esperada:**
+- Usaria três parâmetros, que seriam as notas, e retornaria a média.
+
+---
+
+### **3. Prática em Duplas (15 minutos)**
+
+**Objetivo:** Implementar uma função que calcule a média aritmética de três notas.
+
+**Atividade:** Os alunos trabalham em duplas. Cada dupla recebe um conjunto de exemplos de notas e deve implementar a função e testá-la.
+
+**Instruções:**
+- Cada dupla deve criar uma função chamada `calcular_media` que recebe três parâmetros (notas) e retorna a média aritmética.
+- Testar a função com os seguintes conjuntos de notas:
+  1. 7.5, 8.0, 9.0
+  2. 6.0, 5.0, 7.0
+  3. 9.5, 8.5, 7.5
+
+**Exemplo de saída esperada:**
+```python
+print(calcular_media(7.5, 8.0, 9.0))  # Saída: 8.166666666666666
+print(calcular_media(6.0, 5.0, 7.0))  # Saída: 6.0
+print(calcular_media(9.5, 8.5, 7.5))  # Saída: 8.5
+```
+
+**Acompanhamento do professor:**
+- Circula entre as duplas para orientar e corrigir possíveis erros.
+- Oferece suporte caso haja dificuldade na implementação.
+
+---
+
+### **4. Avaliação (5 minutos)**
+
+**Objetivo:** Verificar se os alunos conseguiram implementar a função e demonstrar três chamadas com argumentos e resultados.
+
+**Atividade:** Cada aluno (ou dupla) apresenta a função e as chamadas, explicando os parâmetros e os valores de retorno.
+
+**Critérios de avaliação:**
+- A função está corretamente implementada com parâmetros e retorno.
+- As chamadas estão com argumentos e valores de retorno corretos.
+- O aluno demonstra compreensão do conceito de parâmetros e retorno.
+
+**Exemplo de resposta esperada:**
+> "A função `calcular_media` recebe três notas como parâmetros e retorna a média aritmética. Por exemplo, se eu chamar `calcular_media(7.5, 8.0, 9.0)`, o resultado será 8.17."
+
+---
+
+### **5. Conclusão (5 minutos)**
+
+**Objetivo:** Resumir o conteúdo e reforçar a importância das funções com parâmetros e retorno.
+
+**Perguntas finais:**
+- "Por que usar parâmetros em uma função?"
+- "Qual a importância do retorno de uma função?"
+
+**Respostas esperadas:**
+- Parâmetros permitem que a função seja reutilizável com diferentes dados.
+- O retorno é essencial para que a função possa ser usada em outras partes do programa, como em cálculos, impressões, etc.
+
+**Encerramento:**
+- Os alunos devem entregar a função implementada, com três chamadas e seus resultados.
+- A atividade é considerada concluída com sucesso se todos os alunos demonstrarem compreensão e implementação correta.
+
+---
+
+### **Materiais para Entrega:**
+- Código da função `calcular_media` com três chamadas e seus valores de retorno.
+- Exemplos de notas e saídas esperadas.
+
+---
+
+**Fim da aula.**

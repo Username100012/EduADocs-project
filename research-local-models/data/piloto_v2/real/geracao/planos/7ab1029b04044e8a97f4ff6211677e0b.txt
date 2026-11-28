@@ -1,0 +1,98 @@
+# Plano de Aula: Refatoração por Extração de Função em Python
+
+**Disciplina:** Engenharia de Software / Qualidade de Código  
+**Público-alvo:** Graduação em Computação (Nível Inicial/Médio)  
+**Tempo Total:** 50 minutos  
+**Tópico:** Refatoração por Extração de Função para Eliminação de Duplicação
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Identificar trechos de código Python que apresentam duplicação indesejada (violando o princípio KISS - *Keep It Simple, Stupid*).
+*   Aplicar a técnica de **Extração de Função** para consolidar esse código duplicado em uma única função reutilizável.
+*   Preservar o comportamento original do software, garantindo que todos os testes de regressão continuem passando após a refatoração.
+*   Comunicar as mudanças realizadas no código (antes e depois) e justificar a melhoria alcançada.
+
+---
+
+## 2. Recursos Necessários
+*   Computadores com ambiente Python 3 instalado (recomenda-se usar Jupyter Notebook ou IDE como VS Code/PyCharm).
+*   Código fonte com duplicação proposital.
+*   Suite de testes unitários (`test_refatoracao.py`).
+*   Quadro branco/pincel ou compartilhamento de tela para demonstração.
+
+---
+
+## 3. Roteiro da Aula (Cronograma)
+
+### Fase 1: Introdução e Contextualização (10 minutos)
+*   **Exposição Dialogada:**
+    *   O professor inicia apresentando o conceito de **Duplicação de Código** e por que ela é perigosa (manutenção difícil, risco de inconsistência ao alterar uma cópia).
+    *   Introdução do padrão de refatoração: **Extração de Função**.
+    *   Discussão rápida sobre como isso impacta a legibilidade e a manutenibilidade.
+    *   Apresentação dos materiais: código sujo (com duplicação) e os testes que garantem a correção funcional.
+
+### Fase 2: Demonstração Guiada (10 minutos)
+*   **Análise do Problema:**
+    *   O professor projeta o código Python no quadro/tela contendo duas funções idênticas ou blocos repetitivos com pequenas variações nos parâmetros.
+    *   Pergunta à turma: *"Onde vocês veem a duplicação?"* e *"O que está sendo calculado aqui?"*.
+    *   Identificação coletiva da lógica comum que pode ser movida para uma nova função.
+*   **Execução dos Testes (Before):**
+    *   Executa-se `pytest` ou `unittest` mostrando que todos os testes passam no código original (duplicado).
+
+### Fase 3: Atividade Prática em Duplas (20 minutos)
+*   **Distribuição de Tarefas:**
+    *   Os alunos se reúnem em duplas.
+    *   Cada dupla recebe o arquivo com a duplicação e os testes no seu computador.
+*   **Desafio:**
+    1.  Analisar o código e identificar exatamente qual trecho deve ser extraído.
+    2.  Criar a nova função (definindo parâmetros claros que abranjam as variações encontradas).
+    3.  Refatorar o código original, substituindo os trechos duplicados pelas chamadas à nova função.
+    4.  **Crucial:** Executar os testes de regressão após cada alteração para garantir que a lógica não foi quebrada.
+*   **Papel do Professor:** Circula pela sala, auxiliando apenas quando necessário (focando em conceitos, não fazendo o exercício pelo aluno).
+
+### Fase 4: Encerramento e Avaliação (10 minutos)
+*   **Validação Rápida:**
+    *   Duas duplas voluntárias compartilham a tela.
+    *   Mostram o código "Antes" e "Depois".
+    *   Explicam verbalmente: Qual duplicação foi removida? Como os parâmetros foram unificados?
+*   **Avaliação Formal:**
+    *   Os estudantes devem salvar um arquivo de texto ou enviar por mensagem contendo:
+        1.  Trecho do código original (antes).
+        2.  Código refatorado (depois) com a nova função implementada.
+        3.  Saída dos testes executados (print de "All tests passed").
+        4.  Breve explicação escrita sobre qual duplicação foi eliminada e como isso facilita o futuro desenvolvimento.
+*   **Conclusão:**
+    *   O professor reforça a importância da refatoração contínua no ciclo de vida do software e encerra a aula.
+
+---
+
+## 4. Material de Apoio Sugerido para os Alunos (Exemplo de Código)
+
+Para ser usado durante a atividade, o código distribuído pode seguir esta estrutura:
+
+**Código Original (com duplicação):**
+```python
+def calcular_total(preco1, preco2):
+    return preco1 + preco2
+
+# Uso no bloco A
+total_a = calcular_total(10, 20)
+
+# Uso no bloco B (duplicado com nomes variáveis diferentes mas mesma lógica)
+x = 5
+y = 15
+result_b = x + y 
+```
+*(Nota: O exemplo acima é simplificado para fins didáticos; o código real terá funções inteiras duplicadas)*
+
+**Objetivo dos Testes:** Garantir que `total_a`, `result_b` e novas variáveis retornem a soma correta dos parâmetros passados, independente de como eles foram nomeados.
+
+---
+
+## 5. Critérios de Avaliação
+A entrega da tarefa (realizada durante os últimos 10 min) será avaliada com base em:
+1.  **Correção Funcional:** Os testes de regressão devem passar sem erros.
+2.  **Identificação da Duplicação:** A explicação deve apontar corretamente onde a duplicação existia e como ela foi resolvida.
+3.  **Qualidade da Refatoração:** A nova função extraída deve ter parâmetros genéricos suficientes para cobrir todas as ocorrências anteriores sem introduzir complexidade desnecessária.

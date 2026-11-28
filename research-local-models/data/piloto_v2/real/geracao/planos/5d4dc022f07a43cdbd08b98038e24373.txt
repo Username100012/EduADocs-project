@@ -1,0 +1,94 @@
+## Plano de Aula: Estruturas Condicionais em Python
+
+**Curso:** Graduação em Computação
+**Disciplina:** Programação / Estruturas de Controle
+**Tópico:** Estruturas Condicionais em Python (`if`, `elif`, `else`)
+**Duração:** 50 minutos
+**Data:** [Inserir Data]
+**Professor(a):** [Seu Nome]
+
+---
+
+### 1. Informações Gerais
+
+**Nível de Ensino:** Graduação (Introdução a Programação)
+**Pré-requisitos:** Conhecimento básico de sintaxe Python (variáveis, tipos de dados, entrada/saída básica).
+
+**Objetivo de Aprendizagem:**
+Ao final da aula, o estudante deverá ser capaz de implementar uma estrutura de controle condicional (`if`/`elif`/`else`) para classificar um número inteiro como positivo, negativo ou zero.
+
+**Habilidades a Serem Desenvolvidas:**
+* Compreender o fluxo de controle de programas.
+* Utilizar operadores de comparação e lógica booleana.
+* Aplicar a sintaxe correta de `if`, `elif` e `else` em Python.
+* Desenvolver a capacidade de depurar (debugar) pequenos problemas lógicos.
+
+**Materiais Necessários:**
+1. Computador com Python 3 instalado.
+2. Editor de código (VS Code, PyCharm, ou IDLE).
+3. Quadro branco/Projetor (para exposição dialogada).
+4. Enunciado do problema impresso ou projetado.
+
+---
+
+### 2. Metodologia
+
+A aula será estruturada em três fases principais: **Exposição Dialogada**, **Prática Guiada** e **Resolução de Exercícios em Duplas**.
+
+#### Fase 1: Exposição Dialogada (15 minutos)
+
+1. **Introdução (5 min):**
+    * Iniciar perguntando aos alunos o que eles entendem por "tomada de decisão" em programação.
+    * Apresentar o conceito de **Estruturas Condicionais** como a espinha dorsal da lógica de um programa (fazer o código tomar decisões).
+    * Introduzir os blocos fundamentais: `if`, `elif` (else if) e `else`.
+
+2. **Explicação Conceitual e Sintaxe (10 min):**
+    * **`if`:** Explicar como funciona a condição booleana. Mostrar a sintaxe básica.
+    * **`elif`:** Explicar a necessidade de verificar múltiplas condições mutuamente exclusivas.
+    * **`else`:** Explicar a função de *fallback* (o que acontece se nenhuma das condições anteriores for verdadeira).
+    * **Exemplo Prático (Quadro/Projetor):** Desenvolver o exemplo do problema (classificar um número) passo a passo, explicando a lógica de cada bloco.
+
+#### Fase 2: Prática Guiada (10 minutos)
+
+1. **Codificação Conjunta:**
+    * O professor conduz a escrita do código no editor, pedindo a participação dos alunos para digitar as linhas de código.
+    * Focar na tradução da lógica discutida no quadro para o código Python.
+    * **Foco:** Como definir as condições (`numero > 0`, `numero < 0`, `numero == 0`).
+
+#### Fase 3: Resolução de Exercícios em Duplas (20 minutos)
+
+1. **Distribuição do Desafio:**
+    * Distribuir o enunciado do problema (ou projetá-lo) para que os alunos trabalhem em duplas.
+
+    **Enunciado do Problema:**
+    * "Escreva um programa em Python que solicite ao usuário um número inteiro. O programa deve analisar esse número e imprimir a classificação correspondente: 'O número é positivo', 'O número é negativo' ou 'O número é zero'."
+
+2. **Execução e Suporte:**
+    * Os alunos trabalham em duplas para escreverem o código completo.
+    * O professor circula pela sala, atuando como facilitador, observando os erros comuns (erro de sintaxe, erro de lógica, uso incorreto de operadores) e oferecendo *hints* (dicas) em vez de respostas prontas.
+
+---
+
+### 3. Avaliação
+
+**Instrumento de Avaliação:** Entrega do Código e Demonstração da Execução.
+
+**Critérios de Avaliação:**
+
+| Critério | Pontuação Máxima | Descrição Esperada |
+| :--- | :--- | :--- |
+| **Implementação Lógica** | 50% | O código utiliza corretamente `if`, `elif` e `else` para cobrir os três casos (positivo, negativo, zero). |
+| **Sintaxe Python** | 30% | O código segue as convenções de sintaxe do Python (indentação correta, uso de `:` e `True`/`False`). |
+| **Execução e Teste** | 20% | O código é executado corretamente com os seguintes testes: 1. Um número positivo (ex: 10). 2. Um número negativo (ex: -5). 3. O número zero (0). |
+
+**Formato da Entrega:**
+1. **Arquivo de Código:** O script Python funcional.
+2. **Demonstração:** O aluno deve executar o código e mostrar o *output* gerado para os três casos de teste definidos.
+
+---
+
+### 4. Reflexão e Próximos Passos (5 minutos finais)
+
+* **Revisão Rápida:** Retomar brevemente os pontos chave (a importância da indentação e a lógica da sequência de verificação).
+* **Dúvidas Finais:** Abrir espaço para quaisquer dúvidas remanescentes.
+* **Próxima Aula:** Introduzir conceitos de *loops* (laços de repetição) ou o uso de *listas* para armazenar dados, preparando o terreno para a próxima etapa da programação.

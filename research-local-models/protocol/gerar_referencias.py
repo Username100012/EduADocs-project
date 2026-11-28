@@ -3,6 +3,7 @@
 Uso, a partir de research-local-models/:
     python protocol/gerar_referencias.py            # grava protocol/FREEZE_REFERENCES.json
     python protocol/gerar_referencias.py --conferir # compara com o arquivo gravado
+    python protocol/gerar_referencias.py --registrar-congelamento-v2  # adendo v3: acrescenta o congelamento v2
 """
 
 import argparse
@@ -28,6 +29,25 @@ ARQUIVOS = [
     "scripts/preparar_prompts_c1_c2.py",
     *sorted(p.relative_to(RAIZ).as_posix() for p in (RAIZ / "scripts/c1c2").glob("*.py")),
     *sorted(p.relative_to(RAIZ).as_posix() for p in (RAIZ / "insumos/c1_c2_graduacao_v1/prompts").glob("*.txt")),
+]
+
+
+BANCO_V2 = RAIZ / "data/experimento_c1_c2_v2/real/experimento.sqlite"
+ARQUIVOS_V2 = [
+    "protocol/analysis_plan_addendum_v3.md",
+    "config/pipeline_v2.yaml",
+    "insumos/topicos.yaml",
+    "insumos/rubrica.yaml",
+    "insumos/manual_avaliacao.md",
+    "insumos/c1_c2_graduacao_v1/validacao.json",
+    "data/experimento_c1_c2_v2/real/fila.jsonl",
+    "data/experimento_c1_c2_v2/real/pares_j2.json",
+    "scripts/experimento_c1_c2_v2.py",
+    "scripts/preparar_prompts_c1_c2.py",
+    *sorted(p.relative_to(RAIZ).as_posix() for p in (RAIZ / "scripts/c1c2_v2").glob("*.py")),
+    *sorted(p.relative_to(RAIZ).as_posix() for p in (RAIZ / "insumos/c1_c2_graduacao_v1/prompts").glob("*.txt")),
+    *sorted(p.relative_to(RAIZ).as_posix() for p in (RAIZ / "analysis").glob("*.py")),
+    "analysis/glmm.R",
 ]
 
 
@@ -86,11 +106,57 @@ def registrar_adendo(caminho, versao):
     return gravado["adendos_posteriores"][-1]
 
 
+def _estado_banco(banco):
+    conexao = sqlite3.connect(f"file:{banco.as_posix()}?mode=ro", uri=True)
+    try:
+        assinatura = conexao.execute("SELECT valor FROM meta WHERE chave='assinatura'").fetchone()[0]
+        criado_em = conexao.execute("SELECT valor FROM meta WHERE chave='criado_em'").fetchone()[0]
+        contagens = {t: conexao.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0]
+                     for t in ("fila", "tentativas", "planos", "julgamentos", "objetivas", "modelos")}
+    finally:
+        conexao.close()
+    return {"caminho": banco.relative_to(RAIZ).as_posix(), "assinatura_sha256": sha256(assinatura.encode("utf-8")),
+            "criado_em": criado_em, "contagens_no_registro": contagens}
+
+
+def registrar_congelamento_v2():
+    """Acrescenta o congelamento v2 (adendo v3) sem alterar nenhum registro anterior."""
+    gravado = json.loads(SAIDA.read_text(encoding="utf-8"))
+    if any(c["versao"] == "congelamento-v2" for c in gravado.get("congelamentos_posteriores", [])):
+        raise SystemExit("congelamento-v2 já registrado; não sobrescrever.")
+    banco = _estado_banco(BANCO_V2)
+    if banco["contagens_no_registro"]["tentativas"] != 0:
+        raise SystemExit("O banco oficial v2 já tem tentativas; o congelamento deve preceder a coleta.")
+    pilotos = {}
+    for nome in ("piloto_v1", "piloto_v2", "piloto_v3"):
+        caminho = RAIZ / f"data/{nome}/real/experimento.sqlite"
+        pilotos[nome] = _estado_banco(caminho)["contagens_no_registro"] if caminho.exists() else None
+    from datetime import datetime, timezone
+    entrada = {
+        "versao": "congelamento-v2", "adendo": "protocol/analysis_plan_addendum_v3.md",
+        "registrado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "banco_oficial": banco, "banco_oficial_v1_contagens": _estado_banco(BANCO)["contagens_no_registro"],
+        "pilotos_no_registro": pilotos,
+        "arquivos_sha256": {nome: sha256((RAIZ / nome).read_bytes()) for nome in ARQUIVOS_V2},
+    }
+    gravado.setdefault("congelamentos_posteriores", []).append(entrada)
+    SAIDA.write_text(json.dumps(gravado, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return entrada
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--conferir", action="store_true")
     parser.add_argument("--registrar-adendo", nargs=2, metavar=("ARQUIVO", "VERSAO"))
+    parser.add_argument("--registrar-congelamento-v2", action="store_true")
     argumentos = parser.parse_args()
+    if argumentos.registrar_congelamento_v2:
+        entrada = registrar_congelamento_v2()
+        print(json.dumps({k: entrada[k] for k in ("versao", "registrado_em", "banco_oficial", "pilotos_no_registro")}
+                         | {"arquivos": len(entrada["arquivos_sha256"]),
+                            "adendo_v3_sha256": entrada["arquivos_sha256"]["protocol/analysis_plan_addendum_v3.md"]},
+                         ensure_ascii=False, indent=2))
+        return
     if argumentos.registrar_adendo:
         print(json.dumps(registrar_adendo(*argumentos.registrar_adendo), ensure_ascii=False, indent=2))
         return
@@ -100,9 +166,15 @@ def main():
         divergentes = sorted(nome for nome, valor in gravado["arquivos_sha256"].items() if atual["arquivos_sha256"].get(nome) != valor)
         divergentes += sorted(a["arquivo"] for a in gravado.get("adendos_posteriores", [])
                               if sha256((RAIZ / a["arquivo"]).read_bytes()) != a["sha256"])
+        for congelamento in gravado.get("congelamentos_posteriores", []):
+            divergentes += sorted(nome for nome, valor in congelamento["arquivos_sha256"].items()
+                                  if not (RAIZ / nome).exists() or sha256((RAIZ / nome).read_bytes()) != valor)
+            if _estado_banco(RAIZ / congelamento["banco_oficial"]["caminho"])["assinatura_sha256"] != congelamento["banco_oficial"]["assinatura_sha256"]:
+                divergentes.append(congelamento["banco_oficial"]["caminho"] + " (assinatura)")
         assinatura_ok = gravado["banco_oficial"]["assinatura_sha256"] == atual["banco_oficial"]["assinatura_sha256"]
         print(json.dumps({"arquivos_divergentes": divergentes, "assinatura_inalterada": assinatura_ok,
                           "adendos_posteriores_conferidos": [a["versao"] for a in gravado.get("adendos_posteriores", [])],
+                          "congelamentos_posteriores_conferidos": [c["versao"] for c in gravado.get("congelamentos_posteriores", [])],
                           "contagens_atuais": atual["banco_oficial"]["contagens_no_registro"]}, ensure_ascii=False, indent=2))
         sys.exit(0 if not divergentes and assinatura_ok else 1)
     if SAIDA.exists() and json.loads(SAIDA.read_text(encoding="utf-8")).get("adendos_posteriores"):

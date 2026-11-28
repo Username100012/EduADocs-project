@@ -1,0 +1,75 @@
+## Plano de Aula: Modelagem Entidade-Relacionamento (MER) para Sistema de Empréstimos de Biblioteca
+
+**Disciplina:** Banco de Dados / Sistemas de Informação (ou similar)
+**Público-Alvo:** Graduandos em Ciência da Computação
+**Tópico:** Modelagem Entidade-Relacionamento (MER)
+**Tema Específico:** Modelagem de um Sistema de Empréstimos de Biblioteca
+**Duração:** 50 minutos
+**Metodologia:** Exposição Dialogada seguida de Resolução de Exercícios em Duplas.
+**Recursos Necessários:** Quadro branco/projetor, Pincel/Caneta, Papel e Lápis para os alunos.
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Objetivo Geral:** Capacitar o aluno a modelar um sistema de informação real (sistema de empréstimos de biblioteca) utilizando a notação Entidade-Relacionamento (MER).
+
+**Objetivos Específicos (Ao final da aula, o estudante deverá ser capaz de):**
+1. Identificar as entidades e seus atributos em um cenário de biblioteca.
+2. Mapear os relacionamentos entre as entidades.
+3. Definir as cardinalidades (1:1, 1:N, N:M) corretas para cada relacionamento.
+4. Construir um Diagrama Entidade-Relacionamento (MER) completo e coerente.
+5. Justificar a escolha de duas cardinalidades com base nas regras de negócio do sistema.
+
+---
+
+### 2. Estrutura da Aula (Cronograma Detalhado)
+
+| Tempo (Minutos) | Fase da Aula | Atividade do Professor | Atividade do Aluno | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| 0-5 | **Introdução e Contextualização** | Apresenta o tema (MER) e a importância da modelagem conceitual. Apresenta o cenário do sistema de biblioteca. | Escuta ativa, anotações iniciais. | Quadro, Apresentação (se houver). |
+| 5-15 | **Exposição Dialogada (Conceitos)** | Explica formalmente Entidade, Atributo, Relacionamento, Chave Primária. Utiliza exemplos simples e guia os alunos para identificar os componentes do sistema de biblioteca (Ex: Livro, Usuário, Empréstimo). | Participação em perguntas e respostas, anotações conceituais. | Quadro. |
+| 15-25 | **Modelagem Guiada (Construção do MER)** | Apresenta as regras de negócio do sistema de biblioteca (Ex: "Um usuário pode pegar vários livros, mas um livro só pode estar emprestado por um usuário por vez"). Orienta a identificação de cardinalidades. Constrói um MER simplificado no quadro, solicitando a validação dos alunos. | Discute as regras de negócio, sugere cardinalidades e valida a construção passo a passo. | Quadro. |
+| 25-45 | **Resolução de Exercícios em Duplas** | Divide a turma em duplas. Propõe o desafio final: "Construir o MER completo para o sistema de empréstimos, incluindo todos os atributos e relacionamentos identificados." Circula pela sala, orientando e esclarecendo dúvidas específicas sobre a notação (Ex: uso de entidades associativas). | Trabalham em conjunto para desenhar o MER completo no papel, discutindo as escolhas de cardinalidade. | Papel, Lápis. |
+| 45-50 | **Fechamento e Avaliação** | Solicita que cada dupla finalize o diagrama e escreva a justificativa das duas cardinalidades mais complexas. Recolhe os trabalhos para avaliação. Faz um resumo final dos pontos chave do MER. | Finaliza o diagrama e redige a justificativa solicitada. Entrega o material. | Papel, Lápis. |
+
+---
+
+### 3. Desenvolvimento Detalhado do Conteúdo
+
+#### A. Cenário do Sistema de Empréstimos de Biblioteca (Contexto)
+
+"Imaginem uma biblioteca universitária. Precisamos de um sistema para gerenciar quem está usando quais livros, quando foram emprestados e quem são os membros da biblioteca. Precisamos saber o título do livro, o autor, o código do usuário e as datas de empréstimo."
+
+#### B. Conceitos Chave (Exposição Dialogada)
+
+* **Entidade:** Coisa sobre a qual queremos armazenar informações (Ex: LIVRO, USUÁRIO).
+* **Atributo:** Propriedade da entidade (Ex: Livro possui Título, ISBN).
+* **Relacionamento:** Associação entre entidades (Ex: USUÁRIO **FAZ** EMPRÉSTIMO com LIVRO).
+* **Cardinalidade:** Quantidade de instâncias de uma entidade que podem estar associadas a instâncias de outra (Ex: Um Usuário pode ter *muitos* Empréstimos).
+
+#### C. Regras de Negócio (Cruciais para Cardinalidades)
+
+O professor deve apresentar e discutir as seguintes regras:
+
+1. **Usuário e Empréstimo:** Um Usuário pode realizar **zero, um ou muitos** empréstimos. Um Empréstimo pertence a **exatamente um** Usuário. (Implica Cardinalidade $1:N$).
+2. **Livro e Empréstimo:** Um Livro pode estar em **zero, um ou muitos** registros de empréstimo ao longo do tempo. Um registro de Empréstimo refere-se a **exatamente um** Livro. (Implica Cardinalidade $1:N$).
+3. **Livro e Autor (Exemplo de N:M):** Um Livro pode ter **vários** Autores, e um Autor pode escrever **vários** Livros. (Implica Cardinalidade $N:M$, que exigirá uma entidade associativa, se for modelado completamente).
+
+---
+
+### 4. Avaliação
+
+A avaliação será **formativa e somativa** ao final da aula, baseada na entrega do material produzido pelas duplas.
+
+**Critérios de Avaliação (Entregável):**
+1. **Diagrama Entidade-Relacionamento (MER):** Deve estar completo, utilizando a notação adequada (retângulos para entidades, losangos para relacionamentos, elipses para atributos).
+2. **Justificativa de Cardinalidades:** A dupla deve selecionar **duas** cardinalidades do seu diagrama (ex: Usuário $\leftrightarrow$ Empréstimo e Livro $\leftrightarrow$ Empréstimo) e escrever um parágrafo justificando *por que* aquela cardinalidade foi escolhida, referenciando as regras de negócio apresentadas em aula.
+
+---
+
+### Notas para o Professor
+
+* **Gestão do Tempo:** Os 50 minutos são apertados. Mantenha a exposição teórica concisa (máx. 10 minutos). O foco principal deve ser a aplicação prática na resolução de problemas em dupla.
+* **Complexidade:** Se o tempo permitir, introduza a necessidade de uma **Entidade Associativa** (ou tabela de ligação) para resolver o relacionamento $N:M$ entre Livro e Autor. Caso contrário, foque apenas nas relações $1:N$ para garantir que o conceito de cardinalidade seja bem assimilado.
+* **Foco:** O objetivo não é criar um banco de dados perfeito, mas sim demonstrar a *capacidade de traduzir requisitos de negócio em um modelo conceitual*.

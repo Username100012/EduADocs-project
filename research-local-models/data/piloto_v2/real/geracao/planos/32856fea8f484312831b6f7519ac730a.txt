@@ -1,0 +1,65 @@
+## Plano de Aula: Modelagem Entidade-Relacionamento (MER) para Sistema de Empréstimos de Biblioteca
+
+**Disciplina:** Banco de Dados / Sistemas de Informação
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Modelagem Entidade-Relacionamento (MER) de um Sistema de Empréstimos de Biblioteca
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral da Aula:**
+Capacitar o estudante a aplicar os conceitos de Modelagem Entidade-Relacionamento (MER) para representar de forma lógica e estruturada um sistema de informação específico (Sistema de Empréstimos de Biblioteca).
+
+**Objetivo de Aprendizagem Específico (Ao final da aula, o estudante deverá):**
+Construir um Diagrama Entidade-Relacionamento (DER) completo que represente as entidades, atributos, relacionamentos e cardinalidades necessárias para gerenciar um sistema de empréstimos de biblioteca, justificando as escolhas de modelagem.
+
+### 2. Metodologia e Estrutura (Cronograma Detalhado)
+
+| Tempo Estimado | Etapa da Aula | Atividade do Professor | Atividade do Aluno | Recursos/Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-5 min** | **Introdução e Aquecimento** | Apresentar o tema (MER) e contextualizar a importância da modelagem como ponte entre o requisito de negócio e o design do banco de dados. Revisão rápida de conceitos (Entidade, Atributo, Relacionamento). | Participar da discussão, relembrar conceitos prévios. | Quadro, Projeção (se houver). |
+| **5-15 min** | **Exposição Dialogada (Teoria)** | Apresentar o cenário do Sistema de Empréstimos de Biblioteca. Guiar a identificação de: **Entidades** (Ex: Livro, Usuário, Empréstimo), **Atributos** (Ex: Título, ISBN, Nome, DataEmprestimo) e **Relacionamentos** (Ex: Usuário *empresta* Livro). Focar na discussão de *Cardinalidades* (1:1, 1:N, N:N). | Anotar os conceitos e participar ativamente, sugerindo atributos e relacionamentos iniciais. | Quadro, Descrição do Sistema. |
+| **15-25 min** | **Construção Guiada do DER** | Desenhar o modelo no quadro, passo a passo, construindo o DER. Reforçar a diferença entre os tipos de relacionamento e como eles afetam a cardinalidade (ex: Um Livro pode ser emprestado por *muitos* Usuários ao longo do tempo, mas em um *único* empréstimo, ele pertence a *um* Usuário). | Observar a construção, tirar dúvidas específicas sobre a notação (pés de galinha, etc.). | Quadro, Papel (para anotações). |
+| **25-45 min** | **Resolução em Duplas (Prática)** | Distribuir o material de exercício. Orientar as duplas a refinar o modelo, adicionando detalhes (ex: Estado do Livro, Multa, etc.) e a formalizar as cardinalidades. Circular pela sala, atuando como mediador, corrigindo desvios conceituais e estimulando a justificativa lógica. | Trabalhar em duplas para desenhar o DER completo do sistema, aplicando os conceitos aprendidos. | Papel, Lápis. |
+| **45-50 min** | **Conclusão e Avaliação** | Coletar os trabalhos das duplas. Reforçar o ponto chave: *A modelagem reflete a regra de negócio*. Informar a avaliação final (entrega do diagrama + justificativa de 2 cardinalidades). Responder dúvidas finais. | Organizar o material e se preparar para a entrega da atividade. | Nenhum. |
+
+### 3. Recursos e Materiais
+
+* **Para o Professor:** Quadro branco/lousa, pincel/giz.
+* **Para os Alunos:** Papel sulfite/caderno, lápis/caneta.
+* **Material de Referência (Para a Aula):** Descrição detalhada do Sistema de Empréstimos de Biblioteca (Exemplo de requisitos: "Um usuário pode ter vários empréstimos ativos. Um livro pode ser emprestado por vários usuários ao longo do tempo, mas em um dado momento, só pode estar em um empréstimo.").
+
+### 4. Avaliação
+
+**Formato:** Entrega de trabalho (individual ou em dupla, conforme a instrução final).
+**Critérios de Avaliação:**
+1. **Construção do Diagrama (MER):** Clareza na identificação de entidades, atributos e relacionamentos.
+2. **Correção da Modelagem:** Acerto na representação das cardinalidades (1:1, 1:N, N:N).
+3. **Justificativa Teórica:** Apresentação de uma justificativa clara e fundamentada para **duas** das cardinalidades escolhidas, baseada estritamente nas regras do sistema apresentadas.
+
+---
+
+### Sugestão de Cenário para a Aula (Para ser apresentado ao aluno)
+
+**Cenário:** Você deve modelar um sistema de biblioteca que gerencia empréstimos. O sistema precisa controlar:
+
+1. **Usuários:** Pessoas que pegam livros emprestados.
+2. **Livros:** Os itens disponíveis na biblioteca.
+3. **Empréstimos:** O registro de quando um livro saiu e deve ser devolvido.
+
+**Requisitos a serem observados:**
+* Um **Usuário** pode registrar diversos **Empréstimos** ao longo do tempo.
+* Um **Livro** pode fazer parte de múltiplos **Empréstimos** (em momentos diferentes).
+* Em um **Empréstimo** específico, há exatamente um **Usuário** e exatamente um **Livro**.
+* Cada **Livro** possui um ISBN único e um título.
+* Cada **Usuário** possui um ID e um nome.
+
+---
+
+### Notas para o Professor (Dicas de Execução)
+
+* **Gerenciamento de Tempo:** A fase de resolução em duplas é a mais longa; monitore rigorosamente o tempo para garantir que a conclusão da aula seja respeitada.
+* **Foco em Cardinalidade:** Reforce que a cardinalidade não é um palpite, mas sim uma tradução direta de uma regra de negócio (ex: "Um livro *deve* ser associado a um usuário para ser emprestado" $\rightarrow$ Cardinalidade mínima de 1 no lado do Usuário).
+* **Transição para SQL:** Mencione brevemente que este MER será a base para a criação do `CREATE TABLE` em SQL, preparando o aluno para o próximo tópico.

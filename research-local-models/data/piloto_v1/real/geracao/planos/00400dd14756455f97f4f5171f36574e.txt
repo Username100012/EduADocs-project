@@ -1,0 +1,112 @@
+# Plano de Aula: Modelagem de Banco de Dados (Entidade-Relacionamento)
+
+**Disciplina:** Fundamentos de Sistemas de Informação / Introdução à Bancada de Dados  
+**Público-alvo:** Graduação em Computação (Série 4º ou 5º Semestre)  
+**Tópico:** Modelagem Entidade-Relacionamento (ERD) para Sistema de Empréstimos de Biblioteca  
+**Tempo Total:** 50 minutos  
+**Materiais Necessários:** Quadro branco, giz/pincel, folhas A4, canetas coloridas (opcional), sistema descrito (folha impressa ou projetada).
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+1.  Identificar as **entidades** principais de um domínio específico.
+2.  Definir os **atributos** e **chaves primárias** para cada entidade.
+3.  Estabelecer **relacionamentos** entre entidades com base em regras de negócio.
+4.  Determinar e justificar **cardinalidades** (1:1, 1:N, M:N) com base nos requisitos do sistema.
+
+---
+
+## 2. Estrutura da Aula (Cronograma)
+
+| Etapa | Tempo | Atividade | Descrição Pedagógica |
+| :--- | :--- | :--- | :--- |
+| **Introdução** | 5 min | Apresentação e Contextualização | Quebra do gelo, apresentação do cenário real. |
+| **Exposição Dialogada** | 15 min | Conceitos e Modelagem Inicial | Definição de conceitos com interação da turma. |
+| **Prática em Duplas** | 20 min | Aplicação do Cenário | Resolução do exercício prático em grupo. |
+| **Avaliação & Fechamento** | 10 min | Apresentação e Feedback | Entrega do diagrama e justificação de cardinalidades. |
+
+---
+
+## 3. Desenvolvimento da Aula
+
+### 1. Introdução (5 minutos)
+*   **Método:** Exposição Direta com Questionamento Rápido.
+*   **Ação:** O professor projeta ou escreve no quadro um breve cenário: *"Vocês conhecem a Biblioteca Universitária. Ela precisa controlar quem tem o livro, quando pegou e quem é o dono do livro."*
+*   **Problema Discutido:** Pergunte aos alunos: *"Para controlarmos isso, quais são os elementos principais que precisamos registrar? Não vamos apenas listar nomes, precisamos de uma estrutura lógica."*
+*   **Objetivo:** Engajar os alunos para pensar em "o que é importante" antes de definir o modelo técnico.
+
+### 2. Exposição Dialogada (15 minutos)
+*   **Método:** Diálogo Interativo sobre Conceitos Básicos do ERD.
+*   **Conteúdo:** O professor apresenta no quadro as definições-chave, mas espera a turma completar ou questionar.
+    *   **Entidade:** "O que é um objeto real ou abstrato? (Ex: Usuário, Livro)."
+    *   **Atributo:** "Que informações sobre o usuário precisamos guardar? (Nome, ID, CPF). Qual deles é único?"
+    *   **Relacionamento:** "Quando duas entidades interagem. Ex: O Usuário 'empréstima' um Livro."
+    *   **Cardinalidade:** "Quantos usuários podem emprestar para quantos livros ao mesmo tempo? Isso depende da regra de negócio, não do modelo."
+
+*   **Exemplo no Quadro (Desenho Rápido):**
+    *   Escrever `USUÁRIO` e `LIVRO`.
+    *   Desenhar uma seta ou linha entre eles.
+    *   Escrever: *"Um usuário tem múltiplos livros?"* -> Discutir a resposta da turma.
+
+### 3. Prática em Duplas (20 minutos)
+*   **Método:** Resolução Guiada e Exercício Prático.
+*   **Atividade:** Os alunos formam duplas. Eles recebem um **Documento de Regras do Sistema** (ficha de papel).
+*   **Tarefa:** Desenhar o diagrama ERD no papel, identificando Entidades, Atributos e Relacionamentos.
+
+#### Documento de Regras do Sistema (Para os Alunos)
+> **Contexto:** Biblioteca Universitária Central.
+> **Entidades:** `USUÁRIO`, `LIVRO`, `EMPRÉSTIMO` (Registro de transação).
+> **Regras de Negócio:**
+> 1. Cada usuário tem um único ID de matrícula único, mas pode ter vários livros emprestados ao longo do tempo.
+> 2. Cada livro possui um ISBN único e é identificado por título.
+> 3. Um empréstimo específico conecta um usuário a um livro em uma data específica.
+> 4. (Regra para Cardinalidade): **Um Usuário pode realizar múltiplos Empréstimos**, mas **Um Livro específico só pode ser emprestado por um único usuário em cada momento**.
+
+*   **Dinâmica:** O professor circula pelo quadro e pelas mesas, ajudando os alunos a diferenciar atributos (ex: `ISBN` é de `Livro`, `Nome` é de `Usuário`) e não confundir o relacionamento com uma entidade.
+*   **Orientação:** "Lembrem-se, no desenho final, precisamos usar notas como `1:N` ou `N:1`. Não usem apenas linhas."
+
+### 4. Avaliação & Fechamento (10 minutos)
+*   **Método:** Entrega e Justificação Oral/Escrita.
+*   **Entrega:** Cada dupla deve entregar um diagrama no quadro ou uma folha de entrega física.
+*   **Critérios de Aprovação:**
+    1.  Diagrama ERD completo (Entidades, Atributos com Chave Primária).
+    2.  Relacionamento entre Usuário e Livro/Emprestimo visível.
+    3.  **Justificação Escrita:** Cada dupla deve explicar em um post-it ou no diagrama **duas cardinalidades** escolhidas.
+
+*   **Feedback do Professor:**
+    *   O professor lê os justificados e corrige no quadro: *"Vocês justificaram `1:N` entre Usuário e Emprestimo? Sim, porque um usuário pode ter 5 empréstimos (histórico). Vocês justificaram `N:1` ou `1:N` entre Livro e Emprestimo? Lembre-se que o livro pode ser emprestado para várias pessoas ao longo do tempo."*
+    *   **Pergunta Final:** "Como isso ajuda um administrador a saber se um livro está disponível?"
+
+---
+
+## 4. Roteiro de Justificação (Sugestão para os Alunos)
+
+Para a avaliação, os alunos devem justificar as cardinalidades baseadas nas regras apresentadas no passo anterior. **Exemplo Esperado:**
+
+1.  **Relacionamento: USUÁRIO e EMPRÉSTIMO**
+    *   **Cardinalidade:** `N:N` ou `1:N` (Depende se o empréstimo é único por transação).
+    *   **Justificativa:** Um usuário pode realizar múltiplos empréstimos ao longo de sua vida (ex: pegou livro A em 2020, livro B em 2023). Portanto, do lado do Usuário para o Emprestimo, é **Muitos**. Do lado do Emprestimo, cada registro é único para aquele usuário naquele momento.
+    *   *(Nota: Para simplificar a aula de 50 min, o professor pode sugerir modelar `EMPRÉSTIMO` como uma entidade associativa ou usar Crow's Foot direto entre Usuário e Livro via Relacionamento).*
+
+2.  **Relacionamento: LIVRO e EMPRÉSTIMO**
+    *   **Cardinalidade:** `M:N` (Um livro pode ter muitos registros de empréstimo ao longo do tempo).
+    *   **Justificativa:** Um único livro (ex: "O Senhor dos Anéis") pode ser emprestado para o aluno João em janeiro, para Maria em março e para Pedro em abril. Logo, um Livro possui Muitos Emprestimos.
+
+---
+
+## 5. Recursos Didáticos e Avaliação
+
+*   **Recursos Utilizados:**
+    *   Quadro branco e canetas (para esquemas rápidos).
+    *   Folha de regras do sistema (material de apoio).
+    *   Papel A4 para desenhar o diagrama final.
+*   **Avaliação Formativa:**
+    *   O professor verifica se os atributos têm chaves primárias definidas (Ex: `ID_USUARIO`, `ISBN`).
+    *   Verifica a clareza da justificação das cardinalidades no momento da entrega.
+
+---
+
+## 6. Referências Bibliográficas Sugeridas
+*   Silberschatz, A., Galvin, P. B., & Gagne, G. (2018). *Sistemas de Banco de Dados*.
+*   Elmasri, R., & Navathe, S. (2015). *Banco de Dados em Lógica e Modelagem*.

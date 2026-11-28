@@ -1,0 +1,93 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Listas em Python  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Nível de Ensino:** Pós-graduação em Computação  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.  
+
+---
+
+### **1. Contextualização e Ativação do Conhecimento (10 min)**  
+**Atividade:**  
+- O professor introduz o tema "Listas em Python" com uma breve explicação sobre estruturas de dados sequenciais.  
+- Pergunta inicial: *"Como vocês poderiam extrair apenas os números pares de uma lista de inteiros em Python?"*  
+- Discussão guiada: o professor destaca a importância de **preservar a ordem original** e a **filtragem condicional**.  
+
+**Objetivo:**  
+- Ativar o conhecimento prévio sobre listas e filtragem.  
+- Relacionar o tema com a aplicação prática.  
+
+---
+
+### **2. Exposição Guiada (20 min)**  
+**Atividade:**  
+- Exemplo prático no quadro:  
+  ```python
+  lista_inteira = [1, 2, 3, 4, 5, 6, 7, 8]
+  lista_pares = [x for x in lista_inteira if x % 2 == 0]
+  print(lista_pares)  # Saída: [2, 4, 6, 8]
+  ```  
+- Explicação:  
+  - Uso de **compreensão de listas** (`[x for x in ... if ...]`) para filtrar valores pares.  
+  - Por que a ordem é preservada? (Explicar que a iteração é sequencial).  
+- Teste interativo:  
+  - O professor propõe uma lista: `[10, 3, 5, 8, 1]`  
+  - Os alunos preveem o resultado: `[10, 8]`  
+  - Verificação: rodar o código no computador.  
+
+**Objetivo:**  
+- Explicar o conceito de **filtragem condicional** e **preservação de ordem**.  
+- Consolidar a compreensão com exemplos claros.  
+
+---
+
+### **3. Resolução de Exercícios em Duplas (15 min)**  
+**Atividade:**  
+- Dividir a turma em duplas.  
+- Distribuir as seguintes listas para análise:  
+  1. Lista vazia: `[]`  
+  2. Lista sem números pares: `[1, 3, 5, 7]`  
+  3. Lista com valores repetidos: `[2, 4, 2, 6, 4]`  
+- Tarefa:  
+  - Escrever o código para gerar a lista de pares.  
+  - Demonstrar os resultados para cada lista.  
+- O professor circula para auxiliar, mas não interfere diretamente.  
+
+**Exemplo de código (para orientação):**  
+```python
+lista_inteira = [1, 3, 5, 7]  # Lista sem pares
+lista_pares = [x for x in lista_inteira if x % 2 == 0]
+print(lista_pares)  # Saída: []
+```
+
+**Objetivo:**  
+- Aplicar o conceito em diferentes casos (vazia, sem pares, com repetições).  
+- Trabalhar em equipe para resolver problemas.  
+
+---
+
+### **4. Encerramento e Autoavaliação (5 min)**  
+**Atividade:**  
+- O professor reúne os resultados das duplas no quadro.  
+- Pergunta final: *"Como a listagem de pares preserva a ordem da lista original?"*  
+- Reforço do objetivo: *"O código foi capaz de gerar listas corretas para todos os casos?"*  
+- Recolher o código e o resultado finalizado.  
+
+**Objetivo:**  
+- Consolidar o aprendizado.  
+- Avaliar a compreensão do conceito.  
+
+---
+
+### **Avaliação**  
+- **Entrega do código**: Correção na lista vazia, sem pares e com valores repetidos.  
+- **Demonstração**: Mostrar o resultado para cada caso (ex.: `[]`, `[]`, `[2, 4, 2, 6, 4]`).  
+- **Critérios**:  
+  - Código funcional (ex.: `if x % 2 == 0`).  
+  - Preservação da ordem.  
+  - Entendimento de casos extremos (lista vazia, sem pares).  
+
+---
+
+**Resumo da aula:**  
+A aula aborda a construção de listas filtradas em Python, com foco na preservação de ordem e na aplicação prática. A metodologia dialogada e a resolução em duplas garantem engajamento e profundidade no entendimento.

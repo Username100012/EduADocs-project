@@ -1,0 +1,55 @@
+versao: pipeline-c1-c2-v2
+diretorio_dados: data/piloto_v3
+insumos:
+  topicos: insumos/topicos.yaml
+  prompts: insumos/c1_c2_graduacao_v1
+  manual: insumos/manual_avaliacao.md
+  rubrica: insumos/rubrica.yaml
+geracao:
+  modelos:
+    - llama3.2:1b
+    - llama3.2:3b
+    - llama3.1:8b
+    - gemma4:e2b
+    - gemma4:e4b
+    - qwen3:4b-q4_K_M
+    - qwen3:8b
+    - qwen3.5:4b
+    - qwen3.5:9b
+    - nemotron-3-nano:4b
+  sementes: [202611901, 202611902, 202611903]
+  ordem_semente: 20261110
+  timeout_segundos: 600
+  ollama_url: http://localhost:11434
+  think: false
+  options:
+    temperature: 0.7
+    top_p: 0.9
+    num_ctx: 8192
+    num_predict: 4096
+  keep_alive: 5m
+amostra_j2:
+  semente: 20261111
+  pares_por_modelo_disciplina: 2
+  metodo: dois_topicos_distintos_por_estrato_com_repeticao_balanceada
+julgadoras:
+  J1:
+    provedor: openai
+    modelo: gpt-5.4-mini-2026-03-17
+    env_chave: OPENAI_API_KEY
+    timeout_segundos: 300
+    parametros:
+      max_output_tokens: 6000
+      reasoning: {effort: low}
+  J2:
+    provedor: google
+    modelo: gemini-3.8-flash
+    env_chave: GEMINI_API_KEY
+    timeout_segundos: 300
+    parametros:
+      maxOutputTokens: 6000
+politica:
+  tentativas_por_vaga_por_comando: 1
+  substituir_plano_entregue: false
+  chamadas_reais_por_padrao: false
+  max_falhas_conteudo_julgamento: 3

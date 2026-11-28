@@ -1,0 +1,138 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** Funções com parâmetros e retorno em Python  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+**Objetivo de Aprendizagem:** Implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas.  
+**Materiais:** Computador com Python 3, editor de código (ex: VS Code, PyCharm), conjuntos de notas de exemplo, quadro branco.  
+**Avaliação:** Entrega da função e demonstração de três chamadas com argumentos e valores de retorno.
+
+---
+
+### **Plano de Aula Detalhado**
+
+---
+
+#### **1. Introdução (5 minutos)**
+
+**Objetivo:** Relembrar o conceito de funções em Python e introduzir a ideia de parâmetros e retorno.
+
+**Atividade:**
+- Perguntar aos estudantes: *"O que é uma função em Python?"*
+- Explicar brevemente que uma função é um bloco de código que realiza uma tarefa específica e pode receber valores (parâmetros) e retornar resultados.
+- Introduzir o conceito de **parâmetros** (valores que a função recebe) e **retorno** (valor que a função devolve após a execução).
+
+**Exemplo:**
+```python
+def saudacao(nome):
+    print(f"Olá, {nome}!")
+```
+
+---
+
+#### **2. Aprendizagem do Conteúdo (15 minutos)**
+
+**Objetivo:** Ensinar os estudantes a criar funções com parâmetros e retorno.
+
+**Conteúdo:**
+- Explicar que uma função com retorno é definida com a palavra-chave `return`.
+- Mostrar a sintaxe básica de uma função com parâmetros e retorno:
+  ```python
+  def nome_da_funcao(parametro1, parametro2, ...):
+      # corpo da função
+      return valor
+  ```
+- Exemplo prático:
+  ```python
+  def calcular_media(nota1, nota2, nota3):
+      media = (nota1 + nota2 + nota3) / 3
+      return media
+  ```
+
+**Discussão:**
+- O que acontece se não usarmos o `return`?
+- Como podemos usar a função após sua definição?
+
+---
+
+#### **3. Prática em Duplas (20 minutos)**
+
+**Objetivo:** Implementar a função `calcular_media` e testar com diferentes conjuntos de notas.
+
+**Atividade:**
+- Dividir a turma em duplas.
+- Cada dupla recebe um conjunto de exemplos de notas (ex: (7.5, 8.0, 9.5), (5.0, 6.0, 7.0), (3.0, 4.0, 5.0)).
+- As duplas devem:
+  - Implementar a função `calcular_media`.
+  - Realizar três chamadas da função com os valores fornecidos.
+  - Anotar os valores de retorno.
+
+**Exemplo de saída esperada:**
+```python
+print(calcular_media(7.5, 8.0, 9.5))  # Saída: 8.333...
+print(calcular_media(5.0, 6.0, 7.0))  # Saída: 6.0
+print(calcular_media(3.0, 4.0, 5.0))  # Saída: 4.0
+```
+
+**Apoio:** O professor circula entre as duplas, orientando e ajudando os alunos que tiverem dúvidas.
+
+---
+
+#### **4. Apresentação e Avaliação (10 minutos)**
+
+**Objetivo:** Verificar o entendimento e a aplicação do conteúdo.
+
+**Atividade:**
+- Cada dupla apresenta a função e os resultados das chamadas.
+- O professor verifica a entrega da função e a correta demonstração das chamadas.
+- Os alunos devem entregar o código com as três chamadas e os valores de retorno.
+
+**Critérios de Avaliação:**
+- Implementação correta da função com parâmetros e retorno.
+- Demonstrações das três chamadas com valores de retorno corretos.
+- Comentários explicativos sobre o funcionamento da função.
+
+---
+
+### **5. Encerramento (5 minutos)**
+
+**Objetivo:** Resumir o conteúdo e fixar o aprendizado.
+
+**Atividade:**
+- Perguntar aos alunos: *"Qual a vantagem de usar funções com parâmetros e retorno?"*
+- Destacar a reutilização de código e a organização.
+- Encorajar a prática de criar funções em outros contextos.
+
+**Aviso:**
+- A função deve ser entregue com comentários claros e o código formatado.
+- A entrega será feita em um arquivo `.py` ou via plataforma de submissão da disciplina.
+
+---
+
+### **Materiais Adicionais**
+
+- Exemplos de conjuntos de notas para uso nas duplas.
+- Quadro branco para esboçar o código e explicações.
+- Editor de código para desenvolvimento da função.
+
+---
+
+### **Referências (Opcional)**
+
+- Documentação oficial do Python: https://docs.python.org/pt-br/3/
+- Livros: *Python para Programadores* – Kenneth A. Lambert  
+- Videos tutoriais: Canais como *Código fonte*, *Python Brasil* e *Lucas Lopes*
+
+---
+
+### **Anotações de Aula (Para o Professor)**
+
+- Aula deve ser interativa.
+- Priorizar a resolução de problemas em duplas para promover a colaboração.
+- Verificar que todos os alunos compreenderam a lógica da função e o uso de parâmetros.
+- Fornecer feedback imediato e orientação quando necessário.
+
+---
+
+**Fim da aula.**  
+O conteúdo abordado prepara os estudantes para aplicar funções com parâmetros e retorno em problemas mais complexos, como cálculos de médias ponderadas, validações de entradas e processamento de dados.

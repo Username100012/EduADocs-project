@@ -1,0 +1,90 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Especificação textual de casos de uso para reserva de salas  
+**Duração:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Objetivo de aprendizagem:** Ao final da aula, o estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+- **Objetivo da aula:** Introduzir o conceito de casos de uso e sua importância na modelagem de sistemas, com foco em uma aplicação prática de reserva de salas.
+- **Contexto:** Apresentar um sistema de reserva de salas como exemplo de sistema que requer modelagem de fluxos de negócios.
+- **Definições rápidas:**
+  - **Caso de uso:** Descrição de uma ação que um ator realiza com o sistema.
+  - **Ator:** Pessoa ou entidade que interage com o sistema.
+  - **Fluxo principal:** Sequência de ações que ocorrem normalmente.
+  - **Fluxo alternativo:** Sequência de ações que ocorrem em situações excepcionais (como a sala estar indisponível).
+- **Avaliação:** Durante a aula, os estudantes serão avaliados com base na especificação textual e na demonstração do fluxo alternativo.
+
+---
+
+### **2. Aula teórica – Caso de uso: Reserva de sala (15 minutos)**
+
+- **Ator:** Usuário do sistema (professor, aluno, etc.)
+- **Objetivo do caso de uso:** Permitir que um usuário reserve uma sala para uma data e horário específico.
+- **Pré-condição:** O usuário está autenticado e tem permissão para realizar a reserva.
+- **Fluxo principal:**
+  1. O usuário seleciona a data e o horário desejados.
+  2. O sistema verifica a disponibilidade da sala.
+  3. Se a sala estiver disponível, o sistema permite a reserva.
+  4. O usuário confirma a reserva.
+  5. O sistema notifica o usuário que a reserva foi efetuada.
+- **Fluxo alternativo (sala indisponível):**
+  1. O usuário seleciona a data e o horário.
+  2. O sistema verifica a disponibilidade da sala.
+  3. Se a sala estiver indisponível, o sistema notifica o usuário e sugere alternativas.
+  4. O usuário pode escolher outra sala ou cancelar a reserva.
+
+- **Explicação do fluxo alternativo:** Destaca a importância de tratar situações de erro ou exceção, garantindo que o sistema forneça feedback adequado ao usuário.
+
+---
+
+### **3. Atividade prática – Resolução de exercícios em duplas (25 minutos)**
+
+- **Instruções:**
+  - Os estudantes devem, em duplas, especificar o caso de uso de reserva de sala com os elementos solicitados: ator, pré-condição, fluxo principal e fluxo alternativo para a indisponibilidade da sala.
+  - Utilizar o modelo textual de caso de uso apresentado anteriormente como base.
+  - Cada dupla deve apresentar sua especificação no quadro, de forma clara e concisa.
+  - O professor orientará as duplas durante a atividade.
+
+- **Exemplo de modelo textual de caso de uso:**
+  ```
+  Caso de uso: Reserva de sala
+  Ator: Usuário
+  Pré-condição: O usuário está autenticado e tem permissão para realizar a reserva.
+  Fluxo principal:
+  1. O usuário seleciona a data e o horário desejados.
+  2. O sistema verifica a disponibilidade da sala.
+  3. Se a sala estiver disponível, o sistema permite a reserva.
+  4. O usuário confirma a reserva.
+  5. O sistema notifica o usuário que a reserva foi efetuada.
+  Fluxo alternativo (sala indisponível):
+  1. O usuário seleciona a data e o horário desejados.
+  2. O sistema verifica a disponibilidade da sala.
+  3. Se a sala estiver indisponível, o sistema notifica o usuário e sugere alternativas.
+  4. O usuário pode escolher outra sala ou cancelar a reserva.
+  ```
+
+---
+
+### **4. Conclusão e avaliação (5 minutos)**
+
+- **Resumo da aula:** Relembrar os elementos principais de um caso de uso, com ênfase no fluxo alternativo.
+- **Avaliação:** Os estudantes entregam a especificação textual do caso de uso e demonstram como o fluxo alternativo trata a situação de indisponibilidade da sala.
+- **Feedback:** O professor fornece feedback individual sobre a especificação e a compreensão do fluxo alternativo.
+- **Perguntas finais:**
+  - Como você trata a situação de uma sala indisponível em um caso de uso?
+  - Por que é importante incluir fluxos alternativos em um caso de uso?
+
+---
+
+### **Materiais utilizados:**
+- Descrição de um sistema de reserva de salas.
+- Modelo textual de caso de uso.
+- Papel, lápis.
+- Quadro para apresentação oral.
+
+---
+
+**Nota:** Este plano de aula pode ser adaptado conforme o nível de conhecimento dos estudantes e o contexto do curso.

@@ -1,0 +1,82 @@
+## Plano de Aula: Estruturas Condicionais em Python (if/elif/else)
+
+| **Informações Gerais** | |
+| :--- | :--- |
+| **Disciplina:** | Programação / Estruturas de Controle |
+| **Tópico:** | Estruturas Condicionais em Python: `if`, `elif`, `else` |
+| **Nível de Ensino:** | Graduação em Computação |
+| **Duração:** | 50 minutos |
+| **Professor(a):** | [Seu Nome] |
+| **Data:** | [Data da Aula] |
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Objetivo Geral:**
+Capacitar o estudante a utilizar estruturas condicionais (`if`, `elif`, `else`) em Python para tomar decisões lógicas baseadas em condições.
+
+**Objetivo Específico (Alcançável ao final da aula):**
+Ao final da aula, o estudante deverá ser capaz de implementar uma estrutura `if/elif/else` que recebe um número inteiro como entrada e o classifica corretamente como positivo, negativo ou zero.
+
+### 2. Conteúdo Programático
+
+1. **Introdução às Condições:** Conceito de tomada de decisão em programação.
+2. **Operadores de Comparação:** Revisão dos operadores (`>`, `<`, `==`, `!=`).
+3. **Estrutura `if`:** Implementação de uma condição simples.
+4. **Estrutura `if/elif/else`:** Uso de múltiplos caminhos lógicos para cobrir todas as possibilidades.
+5. **Aplicação Prática:** Classificação de números inteiros.
+
+### 3. Metodologia
+
+**Abordagem:** Exposição Dialogada seguida de Resolução de Exercícios em Duplas (Aprendizagem Ativa).
+
+**Etapas:**
+
+1. **Exposição Dialogada (20 min):** Apresentação teórica dos conceitos e sintaxe.
+2. **Modelagem e Discussão (10 min):** Construção conjunta da lógica do problema no quadro.
+3. **Resolução de Exercícios em Duplas (15 min):** Aplicação prática do conhecimento.
+4. **Fechamento e Avaliação (5 min):** Revisão e definição dos critérios de avaliação.
+
+### 4. Recursos e Materiais
+
+* **Tecnológicos:** Computador com Python 3 instalado.
+* **Software:** Editor de código (VS Code, PyCharm, ou similar).
+* **Materiais Didáticos:**
+    * Quadro branco ou projetor.
+    * Enunciado do problema (escrito no quadro ou handout).
+    * Código de exemplo para referência.
+
+---
+
+### 5. Desenvolvimento da Aula (Cronograma Detalhado)
+
+| Tempo (Minutos) | Etapa | Atividade do Professor | Atividade do Aluno | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-5 min** | **Introdução e Aquecimento** | Apresentar o tema e perguntar: "O que é uma decisão em um programa?" (Conexão com a vida real). | Participação na discussão inicial. | Quadro/Projetor |
+| **5-15 min** | **Exposição Teórica (Conceitos)** | Apresentar os operadores de comparação e a sintaxe básica do `if`. Introduzir a necessidade de `elif` e `else` para cobrir todos os casos. | Anotações e perguntas sobre a sintaxe (`if`, `elif`, `else`). | Slides/Quadro |
+| **15-25 min** | **Modelagem do Problema (Guia)** | Apresentar o objetivo: Classificar um número como positivo, negativo ou zero. Desenhar a lógica no quadro (Ex: Se > 0, então... Se < 0, então... Senão, é zero). | Observação da lógica e formulação de dúvidas sobre a ordem das verificações. | Quadro |
+| **25-40 min** | **Resolução em Duplas (Prática)** | Distribuir o enunciado do problema. Circular pela sala, auxiliando as duplas que estiverem com dificuldades na sintaxe ou na lógica de fluxo. | Trabalho em dupla: Implementar o código Python para a classificação de números. | Computadores/Editores de Código |
+| **40-45 min** | **Compartilhamento e Revisão** | Solicitar que algumas duplas apresentem seus códigos. Fazer a leitura de exemplos corretos e incorretos. | Apresentação dos códigos e discussão das soluções encontradas. | Computador |
+| **45-50 min** | **Fechamento e Avaliação** | Revisar os pontos-chave (`if`, `elif`, `else`, operadores). Definir os critérios de avaliação e solicitar a entrega final. | Organização do código final e compreensão dos requisitos de avaliação. | Quadro/Handout |
+
+### 6. Avaliação
+
+**Instrumento de Avaliação:** Entrega do Código e Demonstração de Execução.
+
+**Critérios de Avaliação:**
+
+1. **Correção Lógica (60%):** A estrutura `if/elif/else` deve estar logicamente correta, garantindo que todos os três casos (positivo, negativo, zero) sejam classificados corretamente.
+2. **Sintaxe Python (20%):** Uso correto das palavras-chave, indentação e operadores de comparação.
+3. **Demonstração (20%):** O estudante deve demonstrar a execução do código com três casos de teste distintos:
+    * Um número **positivo** (Ex: 10).
+    * Um número **negativo** (Ex: -5).
+    * O número **zero** (Ex: 0).
+
+---
+
+### 7. Sugestões para o Professor
+
+* **Flexibilidade de Tempo:** Se a discussão sobre operadores for muito rica, o professor pode reduzir o tempo da prática em duplas.
+* **Diferenciação:** Para alunos que terminarem rápido, sugira um desafio extra (ex: adicionar uma verificação para números não inteiros, se o tempo permitir).
+* **Reforço:** Reforce constantemente a importância da **indentação** correta em Python, pois é um ponto comum de erro para iniciantes.

@@ -1,0 +1,116 @@
+# Plano de Aula: Modelagem Entidade-Relacionamento
+## Sistema de Empréstimos de Biblioteca
+
+| Informações Gerais | Detalhes |
+| :--- | :--- |
+| **Disciplina:** | Projeto de Banco de Dados / Análise e Projeto de Sistemas |
+| **Tópico:** | Modelagem Entidade-Relacionamento (MER) |
+| **Nível de Ensino:** | Graduação em Computação |
+| **Duração:** | 50 minutos |
+| **Objetivo Geral:** | Capacitar o estudante a modelar um sistema de informação complexo utilizando o modelo Entidade-Relacionamento. |
+| **Objetivo Específico (Aprendizagem):** | Ao final da aula, o estudante deverá construir um diagrama Entidade-Relacionamento (MER) que represente entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca. |
+| **Metodologia:** | Exposição Dialogada $\rightarrow$ Resolução de Exercícios em Duplas. |
+| **Materiais:** | Descrição detalhada do Sistema de Biblioteca (pré-preparada), Papel, Lápis, Quadro Branco/Flipchart. |
+| **Avaliação:** | Entrega do diagrama MER e justificativa de duas cardinalidades com base nas regras do sistema apresentado. |
+
+---
+
+## Estrutura e Cronograma (50 Minutos)
+
+### ⏱️ Fase 1: Introdução e Contextualização (5 minutos)
+**Objetivo:** Engajar os alunos e definir o problema de modelagem.
+
+1.  **Boas-vindas e Revisão (2 min):** Inicie a aula perguntando aos alunos: "O que é um sistema de informação? Por que precisamos modelá-lo antes de programar?" (Esperar respostas que levem à necessidade de *abstração* e *organização* dos dados).
+2.  **Apresentação do Cenário (3 min):** Apresente o tema: "Hoje, vamos modelar o coração de um sistema de biblioteca: o gerenciamento de empréstimos. Para que um sistema funcione, precisamos saber *quem*, *o quê* e *como* as coisas se relacionam."
+3.  **Recapitulação Rápida:** Brevemente, defina o MER como uma linguagem visual para representar a estrutura de dados.
+
+---
+
+### ⏱️ Fase 2: Exposição Dialogada Teórica (20 minutos)
+**Objetivo:** Apresentar e consolidar os conceitos de Entidade, Atributo, Relacionamento e, principalmente, Cardinalidade.
+
+1.  **Conceitos Fundamentais (5 min):**
+    *   **Entidade:** O "ser" principal do sistema (Ex: Membro, Livro). (Desenhar no quadro).
+    *   **Atributo:** As características da entidade (Ex: Nome, ISBN, CPF). (Discutir a chave primária).
+    *   **Relacionamento:** A interação entre entidades (Ex: Membro *empresta* Livro).
+2.  **Foco na Cardinalidade (10 min):**
+    *   **Explicação:** Apresente os tipos de cardinalidade (1:1, 1:N, N:M) e explique o que cada um significa no contexto do sistema.
+    *   **Exemplos Guiados:**
+        *   *Membro e Endereço:* Um membro pode ter apenas um endereço principal (1:1).
+        *   *Membro e Empréstimo:* Um membro pode realizar muitos empréstimos (1:N).
+        *   *Livro e Membro:* Um livro pode ser emprestado por muitos membros ao longo do tempo, mas um empréstimo específico envolve apenas um livro (N:M - ou dependendo da granularidade, pode ser resolvido com uma entidade associativa *Empréstimo*).
+3.  **Estrutura do Sistema de Biblioteca (5 min):** Apresente as entidades que serão usadas no exercício:
+    *   **Membro:** (CPF, Nome, Telefone)
+    *   **Livro:** (ISBN, Título, Autor, Ano)
+    *   **Empréstimo:** (Data_Empréstimo, Data_Devolução, Multa)
+    *   **Relacionamentos Chave:**
+        *   Membro $\leftrightarrow$ Empréstimo
+        *   Livro $\leftrightarrow$ Empréstimo
+
+---
+
+### ⏱️ Fase 3: Resolução de Exercícios em Duplas (15 minutos)
+**Objetivo:** Aplicar o conhecimento teórico na construção do diagrama.
+
+1.  **Divisão e Distribuição (2 min):** Divida a turma em duplas. Distribua o "Documento de Requisitos do Sistema de Biblioteca" (este documento deve ser detalhado e incluir regras de negócio específicas, por exemplo: "Um Livro só pode ter um ISBN único", "Um Membro deve ter no mínimo um registro de empréstimo para ser considerado ativo").
+2.  **Trabalho em Duplas (12 min):** As duplas devem, em papel, desenhar o MER completo, identificando:
+    *   Todas as Entidades.
+    *   Todos os Atributos (com a chave primária identificada).
+    *   Todos os Relacionamentos.
+    *   Todas as Cardinalidades (utilizando a notação escolhida, ex: Crow's Foot ou Chen).
+3.  **Monitoramento e Feedback (1 min):** O professor circula pela sala, observando os trabalhos, fazendo perguntas orientadoras (Ex: "Se um livro for excluído, o que acontece com seus registros de empréstimo?"), e corrigindo erros conceituais em tempo real.
+
+---
+
+### ⏱️ Fase 4: Conclusão e Avaliação (8 minutos)
+**Objetivo:** Consolidar o aprendizado e apresentar os critérios de avaliação.
+
+1.  **Correção Comentada (5 min):** Peça a uma ou duas duplas para apresentarem seus diagramas no quadro. Corrija os erros mais comuns (principalmente em cardinalidades) de forma didática. Reforce a importância das regras de negócio para definir a cardinalidade.
+2.  **Fechamento e Próximos Passos (3 min):**
+    *   Reafirme o objetivo: "O MER é a planta baixa do banco de dados. Ele garante que o sistema seja robusto antes de qualquer código ser escrito."
+    *   **Instrução de Avaliação:** Explique que o trabalho final (que será entregue posteriormente) deverá conter:
+        *   O Diagrama MER completo e claro.
+        *   Uma seção de justificativa onde o estudante deve escolher **duas cardinalidades** do diagrama e justificar, em texto, por que aquela cardinalidade (ex: 1:N) é a correta, baseando-se nas regras de negócio do sistema de biblioteca.
+
+---
+
+## Material de Apoio (Descrição do Sistema)
+
+**(Este material deve ser entregue às duplas para o Exercício em Duplas)**
+
+### Documento de Requisitos: Sistema de Empréstimos da Biblioteca Central
+
+**Requisitos Funcionais:**
+
+1.  **Gerenciamento de Membros:** O sistema deve registrar Membros da biblioteca, identificados por CPF. Cada Membro possui um Nome e Telefone.
+2.  **Gerenciamento de Livros:** O sistema deve catalogar Livros, cada um identificado por um ISBN único. Cada Livro possui Título, Ano de Publicação e nome do Autor.
+3.  **Registro de Empréstimos:** O sistema deve registrar o histórico de empréstimos.
+    *   Quando um Livro é emprestado, deve ser registrado a Data do Empréstimo e a Data Prevista de Devolução.
+    *   O sistema deve calcular multas se a Devolução for posterior à prevista.
+
+**Regras de Negócio (Cruciais para a Cardinalidade):**
+
+*   **Regra A:** Um Livro específico (identificado pelo ISBN) pode ser emprestado várias vezes ao longo do tempo, mas em um dado momento, ele só pode estar em um único empréstimo ativo.
+*   **Regra B:** Um Membro pode realizar múltiplos empréstimos ao longo do tempo.
+*   **Regra C:** Um Empréstimo só pode ser feito por um Membro e envolve apenas um Livro.
+
+---
+
+## Gabarito Conceitual (Para o Professor)
+
+| Entidade | Atributos (Chave Primária em negrito) |
+| :--- | :--- |
+| **Membro** | **CPF**, Nome, Telefone |
+| **Livro** | **ISBN**, Título, Ano, Autor |
+| **Empréstimo** | **ID_Empréstimo** (ou chave composta), Data\_Empréstimo, Data\_Devolução, Multa |
+
+**Relacionamentos e Cardinalidades:**
+
+*   **Membro $\leftrightarrow$ Empréstimo:** 1:N (Um Membro realiza N Empréstimos).
+*   **Livro $\leftrightarrow$ Empréstimo:** 1:N (Um Livro pode participar de N Empréstimos ao longo do tempo).
+*   **Nota:** O relacionamento entre Membro e Livro é N:M, mas é resolvido pela entidade associativa *Empréstimo*.
+
+**Exemplos de Justificativa de Cardinalidade:**
+
+1.  **Membro $\rightarrow$ Empréstimo (1:N):** *Justificativa:* De acordo com a Regra B, um Membro pode realizar múltiplos empréstimos. No entanto, cada registro de empréstimo (o ato de emprestar) está vinculado a exatamente um Membro.
+2.  **Livro $\rightarrow$ Empréstimo (1:N):** *Justificativa:* De acordo com a Regra A, um Livro pode ser emprestado várias vezes ao longo do tempo (N). No entanto, cada registro de empréstimo específico (o registro da transação) se refere a apenas um Livro (1).

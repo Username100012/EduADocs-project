@@ -1,0 +1,63 @@
+**Plano de Aula:**
+
+### Título: "Construir Listas Pares em Python"
+
+### Nível de Ensino: Graduação em Computação
+
+### Duração: 50 minutos
+
+**Objetivos:**
+
+1. Conhecer a função `list()` para criar listas.
+2. Entender a função `append()` para adicionar elementos à lista.
+3. Conhecer a função `filter()` para retirar elementos da lista.
+4. Construir uma lista contendo apenas os números pares de uma lista de inteiros.
+
+**Planejamento da Aula:**
+
+**Minuto 1: Introdução e Exposição Dialogada**
+
+* Introdução ao tópico e explicação do objetivo da aula.
+* Exposição dialogada sobre a importância das listas em Python e como elas são utilizadas para processar dados.
+* Exemplos de como utilizar listas em projetos de computação.
+
+**Minuto 2: Entendimento da Função list() e append()**
+
+* Explicação detalhada sobre a função `list()`, incluindo exemplos de como criar listas.
+* Explicação detalhada sobre a função `append()`, incluindo exemplos de como adicionar elementos à lista.
+* Exemplos de como utilizar `list()` e `append()` em projetos de computação.
+
+**Minuto 3: Exposição Dialogada sobre Filter()**
+
+* Explicação detalhada sobre a função `filter()`, incluindo exemplos de como utilizar para retirar elementos da lista.
+* Exemplos de como utilizar `filter()` em projetos de computação.
+
+**Minuto 4: Exposição Dialogada sobre Construção de Listas com Pares**
+
+* Explicação detalhada sobre como construir uma lista contendo apenas os números pares de uma lista de inteiros.
+* Exemplos de como utilizar listas com pares em projetos de computação.
+
+**Minuto 5: Exposição Dialogada sobre Exercícios em Duplas**
+
+* Encaminhamento para os exercícios em duplas, onde o estudante trabalhará em equipe para construir a lista de pares.
+* Exemplos de como o estudante deve resolver os exercícios em duplas.
+
+**Minuto 10: Avaliação**
+
+* Avaliação do conhecimento do estudante sobre listas em Python e como elas são utilizadas em projetos de computação.
+* Exemplo de como o estudante deve demonstrar os resultados para uma lista vazia, uma lista sem números pares e uma lista com valores repetidos.
+
+**Atividade de Conclusão:**
+
+* O estudante deve escrever um programa que construa uma lista de números pares de uma lista de inteiros e mostre a lista para o professor.
+
+**Recursos Necessários:**
+
+* Editor de código para editar o programa.
+* Quadro para demonstrar os resultados.
+
+**Dicas para Professor:**
+
+* Certifique-se de que o estudante entenda o objetivo da aula e que esteja preparado para trabalhar em duplas.
+* Certifique-se de que o estudante entenda a funcionalidade `list()` e `append()` e que esteja preparado para resolver os exercícios em duplas.
+* Certifique-se de que o estudante entenda a funcionalidade `filter()` e que esteja preparado para demonstrar os resultados para uma lista vazia, uma lista sem números pares e uma lista com valores repetidos.

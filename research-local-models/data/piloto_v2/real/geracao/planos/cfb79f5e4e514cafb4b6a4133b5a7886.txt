@@ -1,0 +1,58 @@
+**Plano de Aula: O Tópico da Aula: Listas em Python**
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+**Duração:**
+
+A duração da aula é de 50 minutos.
+
+**Metodologia:**
+
+1. **Exposição Dialogada:**
+   - Introdução ao conceito de listas em Python.
+   - Exemplos de como utilizar listas em Python.
+   - Explicação sobre os métodos e funções para manipular listas (ex: `append`, `insert`, `remove`, etc.).
+2. **Exercícios em Duplas:**
+   - Exercícios com listas de inteiros para verificar a ordem dos elementos.
+   - Exercícios com listas de inteiros para verificar a preservação da ordem dos elementos.
+   - Exercícios com listas de inteiros para verificar a preservação da ordem dos elementos com números pares.
+
+**Materiais:**
+
+- Computador com Python 3.
+- Editor de código.
+- Listas de exemplo com inteiros.
+- Quadro para visualizar os resultados.
+
+**Avaliação:**
+
+- O estudante deverá entregar o código e demonstrar os resultados para uma lista vazia, uma lista sem números pares e uma lista com valores repetidos.
+
+**Estrutura do Plano de Aula:**
+
+I. Introdução (5 minutos)
+
+- Introdução ao tópico e ao nível de ensino.
+- Explicação sobre o objetivo de aprendizagem.
+
+II. Exposição Dialogada (15 minutos)
+
+- Exposição sobre listas em Python.
+- Explicação sobre os métodos e funções para manipular listas.
+- Exemplos de como utilizar listas em Python.
+
+III. Exercícios em Duplas (20 minutos)
+
+- Exercícios com listas de inteiros para verificar a ordem dos elementos.
+- Exercícios com listas de inteiros para verificar a preservação da ordem dos elementos.
+- Exercícios com listas de inteiros para verificar a preservação da ordem dos elementos com números pares.
+
+IV. Avaliação (10 minutos)
+
+- Avaliação do estudo e demonstração dos resultados.
+
+V. Conclusão (10 minutos)
+
+- Conclusão sobre o objetivo de aprendizagem e a importância da lista em Python.

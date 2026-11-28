@@ -1,0 +1,85 @@
+# Plano de Aula: Modelagem Entidade-Relacionamento (ER) para Sistemas de Biblioteca
+
+**Disciplina:** Fundamentos de Bancos de Dados / Engenharia de Software  
+**Nível:** Graduação em Computação  
+**Tópico:** Modelagem ERD para um Sistema de Empréstimos de Biblioteca  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada e resolução colaborativa (duplas)
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Identificar entidades relevantes em um domínio específico (biblioteca).
+*   Definir atributos para cada entidade identificando dados primários e secundários.
+*   Estabelecer relacionamentos entre entidades com base nas regras de negócio do sistema.
+*   Determinar cardinalidades (1:1, 1:N, M:N) justificando-as logicamente.
+
+## 2. Estrutura da Aula (50 minutos)
+
+### Fase 1: Contextualização e Exposição Dialogada (15 minutos)
+**Atividade:** O professor apresenta um cenário fictício de uma "Biblioteca Universitária" e discute as regras do negócio com os alunos.
+
+*   **Passo 1 - Descrição do Cenário:**
+    *   O professor descreve o sistema: "A biblioteca possui livros, usuários (alunos/professores) e registros de empréstimo. Cada livro tem um código único e autor. Cada usuário pode emprestar vários livros, mas cada livro emprestado pertence a apenas um usuário por vez."
+*   **Passo 2 - Identificação de Entidades (Diálogo Guiado):**
+    *   O professor pergunta: *"Quem são os atores principais?"* -> Alunos respondem: Usuários e Livros.
+    *   Adiciona-se a entidade intermediária: *"E as cópias do livro? Ou o próprio registro de empréstimo?"* -> Discuta-se que é necessário distinguir entre "Livro" (categoria) e "Cópia/Exemplar".
+    *   **Entidades Definidas:** `Usuário`, `Livro`, `Empréstimo`.
+*   **Passo 3 - Atributos Essenciais:**
+    *   Quais dados precisamos guardar para identificar cada entidade?
+    *   Exemplos discutidos: Código do usuário, Nome/Nome do livro, Título/Edição, Data de empréstimo.
+    *   Regra de Chave Primária: O professor enfatiza que o código deve ser único (ex: `ID_USUARIO`, `CODIGO_LIVRO`, `NUMERO_EMPRESTIMO`).
+
+### Fase 2 - Exercício Prático em Duplas (20 minutos)
+**Atividade:** Os alunos formam duplas e recebem um "Briefing de Caso". Eles devem desenhar o diagrama ERD no papel.
+
+*   **Materiais:** Caderno, lápis, caneta.
+*   **Desafio para as Duplas:**
+    1.  Desenhar os retângulos das entidades (`Usuário`, `Livro`, `Empréstimo`).
+    2.  Listar ao menos três atributos principais para cada entidade dentro dos elipses.
+    3.  Desenhar os losangos dos relacionamentos (ex: `EMPRESTA`, `TEM_COPIA_DE`).
+    4.  Definir as cardinalidades numéricas (1, N, M) nos lados dos relacionamentos.
+*   **Orientação do Professor:** Circula pela sala corrigindo erros de conceito e fazendo perguntas como: *"Se eu registrar um empréstimo hoje, quantos usuários posso criar?"*, *"Um livro pode ser emprestado para quantas pessoas ao mesmo tempo?"*.
+
+### Fase 3 - Socialização e Justificativa (10 minutos)
+**Atividade:** Apresentação rápida das soluções e fundamentação lógica.
+
+*   As duplas selecionadas compartilham seus diagramas projetados no quadro ou expostos em cartazes rápidos.
+*   **Ponto Crítico de Avaliação:** O professor pergunta especificamente: *"Por que vocês escolheram essa cardinalidade no relacionamento entre Usuário e Empréstimo?"*
+    *   Esperado da resposta: "Um usuário pode fazer muitos empréstimos, mas um único empréstimo pertence a apenas um usuário." (1:N).
+*   Curto debate sobre erros comuns (ex: esquecer de modelar o conceito de 'Cópia' ou confundir Livro com Cópia).
+
+### Fase 4 - Entrega e Encerramento (5 minutos)
+**Atividade:** Coleta formal dos diagramas.
+
+*   Os alunos entregam o desenho final em folha A4 preenchida.
+*   **Critérios de Aceitação para a Entrega:**
+    1.  Existência das 3 entidades principais definidas em sala.
+    2.  Relacionamento lógico correto (ex: Usuário não faz empréstimo direto com Livro, mas sim através da entidade `Empréstimo`).
+    3.  **Obrigatório:** Justificativa escrita ao lado do diagrama para duas cardinalidades escolhidas.
+
+---
+
+## 3. Material Didático e Recursos
+
+*   **Para o Professor:** Quadro branco/marcação, marcadores coloridos (para diferenciar entidades de relacionamentos), slide com o cenário da biblioteca (opcional).
+*   **Para os Alunos:** Folha de papel A4 por dupla, lápis de cor, caneta azul/preta.
+
+## 4. Critérios de Avaliação
+
+A nota será atribuída com base em dois pilares principais:
+
+1.  **Correção do Modelo (60%):**
+    *   Identificação correta das entidades.
+    *   Atributos relevantes e chaves primárias identificadas.
+    *   Relacionamentos lógicos corretos (evitar relacionamentos inválidos como "Usuário tem Livro" sem a entidade de transação).
+
+2.  **Fundamentação Lógica (40%):**
+    *   Capacidade do aluno de justificar as cardinalidades citando regras do sistema.
+    *   Exemplo aceito: *"O relacionamento entre `Empréstimo` e `Usuário` é 1 para N, pois a regra do sistema permite que um único registro de empréstimo seja realizado por apenas uma pessoa, mas um usuário pode realizar múltiplos registros de empréstimos ao longo do tempo."*
+
+## 5. Dicas para o Professor (Notas Mentais)
+
+*   **Diferença Livros vs. Cópia:** É comum os alunos iniciantes modelarem "Livro" como a única entidade. Lembre-os que em sistemas reais, uma obra pode ter várias cópias físicas; se cada cópia tem seu próprio código de empréstimo, talvez seja necessário uma entidade `Copia` ou incluir o campo `Quantidade_Emprestada` na tabela de livros (dependendo da complexidade desejada para a aula). *Sugestão para este nível: Simplificar mantendo apenas `Livro` e `Empréstimo`, assumindo que o código do livro já distingue as cópias ou que se empresta um exemplar específico.*
+*   **Cardinalidade 1:N vs M:N:** Neste caso específico (Usuário x Empréstimo), é sempre 1:N. Use isso para ensinar que nem todo relacionamento é de muitos para muitos. Se quisessem modelar "Livro e Autor", aí entraria um M:N com uma entidade associativa `Obra`. Foco a aula no empréstimo para simplificar o exercício inicial.

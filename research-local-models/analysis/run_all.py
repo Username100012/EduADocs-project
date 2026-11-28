@@ -29,6 +29,8 @@ import numpy as np
 import pandas as pd
 
 from dados import COERENCIA, REQUISITOS, ROTULOS, carregar
+import corretude_executavel as corretude
+from estabilidade import estabilidade
 import estatistica as est
 from grafico import grafico_efeitos
 
@@ -273,7 +275,8 @@ def concordancia(dados):
     j1 = julg[julg["julgadora"] == "J1"][["slot_id", "criterio", "rotulo", "modelo"]]
     j2 = julg[julg["julgadora"] == "J2"][["slot_id", "criterio", "rotulo"]]
     todos = j1.merge(j2, on=["slot_id", "criterio"], suffixes=("_j1", "_j2"))
-    grupos = {"todos": todos, "gemma": todos[todos["modelo"].map(eh_gemma)], "outros": todos[~todos["modelo"].map(eh_gemma)]}
+    gemma = todos["modelo"].map(eh_gemma).astype(bool)  # booleano explícito: série vazia de object seria lida como seleção de colunas
+    grupos = {"todos": todos, "gemma": todos[gemma], "outros": todos[~gemma]}
     linhas, contingencias, contingencias_grupos = [], {}, {}
     for grupo, pares in grupos.items():
         l, c = _concordancia_grupo(pares, grupo)
@@ -376,6 +379,15 @@ def operacionais(dados):
     return linhas
 
 
+def ausencias_por_criterio(dados):
+    """Adendo v3: critérios sem rótulo por citação inválida (falha por critério), por julgadora × modelo × condição × critério."""
+    a = dados.get("ausencias_citacao")
+    if a is None or a.empty:
+        return []
+    return (a.groupby(["julgadora", "modelo", "condicao", "criterio"]).size().rename("ausentes").reset_index()
+             .to_dict(orient="records"))
+
+
 def falhas(dados):
     f = dados["falhas"]
     return f.groupby(["fase", "julgadora", "modelo", "condicao", "status"]).size().reset_index(name="tentativas_falhas") if len(f) else f
@@ -415,7 +427,7 @@ def executar(banco, saida, rotulo, rscript=None):
     dados = carregar(banco)
     ordem = dados["modelos"].sort_values("parametros", na_position="last")["modelo"].tolist()
     resultados = {"rotulo": rotulo, "gerado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                  "banco": Path(banco).resolve().as_posix(), "plano_de_analise": "adendo-analise-v1 com adendo-analise-v2 (A1–A9)",
+                  "banco": Path(banco).resolve().as_posix(), "plano_de_analise": "adendo-analise-v1 com adendo-analise-v2 (A1–A9) e adendo-v3 (corretude executável e estabilidade)",
                   "versoes": {"python": sys.version.split()[0], "pandas": pd.__version__, "numpy": np.__version__}}
 
     t1 = tabela_rotulos(dados["julgamentos"])
@@ -431,17 +443,27 @@ def executar(banco, saida, rotulo, rscript=None):
     resultados["temporal"], resultados["temporal_mcnemar"] = temporal(dados)
     resultados["operacionais"] = operacionais(dados)
     resultados["truncamento"], resultados["truncamento_mcnemar"] = truncamento(dados)
+    por_plano = corretude.avaliar_banco(banco)
+    resultados["corretude"], resultados["corretude_mcnemar"] = corretude.resumir(por_plano, est.mcnemar_exato)
+    resultados["corretude_versao"] = corretude.VERSAO
+    _grava_csv(pd.DataFrame([{k: (json.dumps(v, ensure_ascii=False) if isinstance(v, (list, dict)) else v) for k, v in r.items()}
+                             for r in por_plano]), saida / "9b_corretude_por_plano.csv", rotulo)
+    resultados["estabilidade"] = estabilidade(dados)
+    resultados["ausencias_por_citacao"] = ausencias_por_criterio(dados)
     f = falhas(dados)
     _grava_csv(f, saida / "falhas.csv", rotulo)
     for nome, chave in (("3_wilcoxon_por_modelo.csv", "wilcoxon"), ("5_concordancia.csv", "concordancia"),
                         ("5b_sens_A_gemma_e_demais.csv", "sens_A_por_grupo"), ("6_temporal.csv", "temporal"),
-                        ("7_operacionais.csv", "operacionais"), ("8_truncamento.csv", "truncamento")):
+                        ("7_operacionais.csv", "operacionais"), ("8_truncamento.csv", "truncamento"),
+                        ("9_corretude_executavel.csv", "corretude"), ("10_estabilidade.csv", "estabilidade"),
+                        ("11_ausencias_por_citacao.csv", "ausencias_por_citacao")):
         _grava_csv(pd.DataFrame(resultados[chave]), saida / nome, rotulo)
     resultados["cobertura"] = {
         "vagas": len(dados["planos"]), "planos_entregues": int(dados["planos"]["entregue"].sum()),
         "planos_julgados_J1": int(dados["julgamentos"].query("julgadora == 'J1'")["slot_id"].nunique()),
         "planos_julgados_J2": int(dados["julgamentos"].query("julgadora == 'J2'")["slot_id"].nunique()),
         "verificacoes_temporais": len(dados["objetiva"]), "tentativas_com_falha": len(dados["falhas"]),
+        "criterios_ausentes_por_citacao": len(dados["ausencias_citacao"]),
     }
     (saida / "resultados.json").write_text(json.dumps(resultados, ensure_ascii=False, indent=2, default=str) + "\n", encoding="utf-8")
     (saida / "RELATORIO.md").write_text(relatorio_md(resultados), encoding="utf-8")
@@ -509,8 +531,31 @@ def relatorio_md(r):
           f"só C2 truncado = {t['so_C2_truncado']}; p = {_fmt(t['p_mcnemar_exato'], 4)}.", "",
           "| Modelo | Condição | Entregues | Truncados | % truncados |", "|---|---|---:|---:|---:|"]
     L += [f"| {x['modelo']} | {x['condicao']} | {x['planos_entregues']} | {x['truncados']} | {_fmt(x['pct_truncados'], 1)} |" for x in r["truncamento"]]
+    L += ["", "## 9. Corretude executável do código (adendo v3; exploratória)", "",
+          "Python: ap-01..04, es-03, es-04 (sintaxe por `ast`, execução isolada). SQL: bd-01..03 (SQLite em memória). "
+          "Percentuais sobre os planos com o indicador verificável (n).", ""]
+    for nome, t in r["corretude_mcnemar"].items():
+        L.append(f"- McNemar exato, {nome}: {t['pares']} pares; só C1 válido = {t['so_C1_valido']}; só C2 válido = {t['so_C2_valido']}; "
+                 f"p = {_fmt(t['p_mcnemar_exato'], 4)}.")
+    L += ["", "| Modelo | Condição | Py com código | % sintaxe válida (n) | % executa (n) | SQL com código | % SQL executa (n) |",
+          "|---|---|---:|---|---|---:|---|"]
+    L += [f"| {c['modelo']} | {c['condicao']} | {c['planos_com_codigo_python']}/{c['planos_alvo_python']} | "
+          f"{_fmt(c['pct_py_sintaxe_valida'], 1)} ({c['n_py_sintaxe']}) | {_fmt(c['pct_py_executa'], 1)} ({c['n_py_executa_verificavel']}) | "
+          f"{c['planos_com_sql']}/{c['planos_alvo_sql']} | {_fmt(c['pct_sql_executa'], 1)} ({c['n_sql_verificavel']}) |" for c in r["corretude"]]
+    L += ["", "## 10. Estabilidade entre repetições (J1, R01–R07; adendo v3; descritiva)", "",
+          "| Modelo | Condição | Células completas | % unânime (bin.) | Acordo par a par (bin.) | κ Fleiss (bin.) | % unânime (3 rót.) | κ Fleiss (3 rót.) | % unânime T01 (n) |",
+          "|---|---|---:|---:|---:|---:|---:|---:|---|"]
+    L += [f"| {e['modelo']} | {e['condicao']} | {e['celulas_criterio_completas']} | {_fmt(e['pct_unanime_binario'], 1)} | "
+          f"{_fmt(e['acordo_par_a_par_binario'])} | {_fmt(e['kappa_fleiss_binario'])} | {_fmt(e['pct_unanime_3_rotulos'], 1)} | "
+          f"{_fmt(e['kappa_fleiss_3_rotulos'])} | {_fmt(e['pct_unanime_T01'], 1)} ({e['topicos_T01_completos']}) |" for e in r["estabilidade"]]
+    L += ["", "## 11. Critérios ausentes por citação inválida (adendo v3; falha por critério)", ""]
+    if r["ausencias_por_citacao"]:
+        L += ["| Julgadora | Modelo | Condição | Critério | Ausentes |", "|---|---|---|---|---:|"]
+        L += [f"| {x['julgadora']} | {x['modelo']} | {x['condicao']} | {x['criterio']} | {x['ausentes']} |" for x in r["ausencias_por_citacao"]]
+    else:
+        L.append("Nenhum critério ausente por citação inválida.")
     L += ["", "Tabelas completas: `1_rotulos_por_modelo_condicao_criterio.csv`, `3_wilcoxon_por_modelo.csv`, `5_concordancia.csv`, "
-          "`5b_sens_A_gemma_e_demais.csv`, `6_temporal.csv`, `7_operacionais.csv`, `8_truncamento.csv`, `falhas.csv`; tudo em `resultados.json`.", ""]
+          "`5b_sens_A_gemma_e_demais.csv`, `6_temporal.csv`, `7_operacionais.csv`, `8_truncamento.csv`, `9_corretude_executavel.csv`, `9b_corretude_por_plano.csv`, `10_estabilidade.csv`, `11_ausencias_por_citacao.csv`, `falhas.csv`; tudo em `resultados.json`.", ""]
     return "\n".join(L)
 
 

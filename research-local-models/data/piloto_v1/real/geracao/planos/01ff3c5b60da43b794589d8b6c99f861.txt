@@ -1,0 +1,107 @@
+## Plano de Aula: Modelagem Entidade-Relacionamento (MER)
+
+**Disciplina:** Banco de Dados / Engenharia de Software
+**Nível:** Graduação em Computação
+**Tópico:** Modelagem Entidade-Relacionamento (MER) de um Sistema de Empréstimos de Biblioteca
+**Duração:** 50 minutos
+
+---
+
+### 🎯 Objetivos de Aprendizagem
+
+**Geral:** Capacitar o estudante a aplicar os conceitos de MER para traduzir requisitos de um sistema de informação complexo em um modelo conceitual.
+
+**Específico (Meta da Aula):** Ao final da aula, o estudante deverá ser capaz de construir um Diagrama Entidade-Relacionamento (MER) completo para um sistema de empréstimos de biblioteca, identificando entidades, atributos, relacionamentos e suas respectivas cardinalidades.
+
+### 📚 Materiais Necessários
+
+*   Quadro Branco / Lousa
+*   Pincel/Giz
+*   Cópia do Enunciado do Sistema (para distribuição ou exibição)
+*   Papel e Lápis para os estudantes
+
+### ⏱️ Cronograma Detalhado (50 Minutos)
+
+| Tempo | Fase da Aula | Atividade do Professor | Atividade do Estudante | Método |
+| :---: | :--- | :--- | :--- | :--- |
+| **0–7 min** | **Introdução e Revisão** | Apresenta o tema (MER) e justifica sua importância na fase de requisitos. Faz uma rápida revisão conceitual (O que é Entidade? O que é Atributo? O que é Relacionamento?). | Participa da discussão, responde a perguntas conceituais. | Exposição Dialogada |
+| **7–27 min** | **Exposição e Construção Guiada do Sistema** | Apresenta o cenário da biblioteca. Guia a turma passo a passo na identificação dos componentes do MER (Entidades, Atributos, Relacionamentos e Cardinalidades). Desenha o modelo inicial no quadro. | Anota os conceitos e o modelo no caderno, participa da discussão de requisitos. | Exposição Dialogada e Análise de Caso |
+| **27–45 min** | **Atividade Prática (Duplas)** | Distribui a tarefa. Circula pela sala, atuando como mentor, auxiliando as duplas que encontram dificuldades na tradução dos requisitos em cardinalidades. | Trabalha em duplas para desenhar o MER completo do sistema, aplicando os conceitos aprendidos. | Resolução de Exercícios em Duplas |
+| **45–50 min** | **Conclusão e Avaliação** | Solicita que algumas duplas compartilhem seus resultados. Reforça o conceito de justificativa de cardinalidade. Apresenta o critério de avaliação (Entrega do Diagrama + Justificativa). | Apresenta o modelo construído e anota os critérios de entrega. | Síntese e Feedback |
+
+---
+
+## 💡 Roteiro Pedagógico Detalhado
+
+### 1. Introdução (7 minutos)
+
+**Abertura (Pergunta-chave):** "Antes de escrevermos uma única linha de código, precisamos saber *o que* o sistema deve fazer. Como traduzimos as regras de negócio de um mundo real (como uma biblioteca) para a linguagem que um banco de dados entende?"
+
+**Revisão Conceitual (Dialogada):**
+*   **Entidade:** O "ser" principal do sistema (Ex: Livro, Membro).
+*   **Atributo:** As características da entidade (Ex: Título, Nome, CPF).
+*   **Relacionamento:** A ação entre entidades (Ex: Membro *Empresta* Livro).
+*   **Cardinalidade:** A regra de negócio que define quantos objetos de uma entidade podem estar ligados a quantos objetos de outra (Ex: 1:N, N:M).
+
+### 2. Exposição e Construção Guiada do Sistema (20 minutos)
+
+**Apresentação do Cenário (Sistema de Biblioteca):**
+
+"Imagine um sistema de biblioteca. Precisamos gerenciar quem usa, quais livros estão disponíveis e quando o empréstimo ocorre."
+
+**Passo 1: Identificação de Entidades (O que precisamos rastrear?)**
+*   **Professor:** "Quais são os objetos principais que precisam de registro?"
+*   *(Guiar a resposta para: **Livro**, **Membro**, **Empréstimo**)*
+*   *(Observação: O Empréstimo é uma entidade associativa, pois ele conecta Livro e Membro e possui atributos próprios, como data de empréstimo e data de devolução.)*
+
+**Passo 2: Identificação de Atributos (O que sabemos sobre eles?)**
+*   **Livro:** ISBN (PK), Título, Autor, Edição.
+*   **Membro:** CPF (PK), Nome, Endereço, Telefone.
+*   **Empréstimo:** ID_Empréstimo (PK), Data_Empréstimo, Data_Devolução_Prevista.
+
+**Passo 3: Identificação de Relacionamentos e Cardinalidades (Como eles se conectam?)**
+
+*   **R1: Membro ↔ Empréstimo:**
+    *   *Pergunta:* Um Membro pode ter vários empréstimos? (Sim). Um Empréstimo pertence a apenas um Membro? (Sim).
+    *   *Cardinalidade:* **1:N** (Um Membro para Muitos Empréstimos).
+*   **R2: Livro ↔ Empréstimo:**
+    *   *Pergunta:* Um Livro pode estar em vários empréstimos ao longo do tempo? (Sim). Um Empréstimo se refere a apenas um Livro? (Sim).
+    *   *Cardinalidade:* **1:N** (Um Livro para Muitos Empréstimos).
+
+*(**Nota ao Professor:** Embora tecnicamente Livro e Membro estejam ligados por um relacionamento M:N (Membro-Livro), na modelagem prática de um sistema de empréstimo, a entidade **Empréstimo** atua como a entidade associativa que resolve este M:N, facilitando a visualização 1:N entre as entidades primárias. Este é um ponto avançado a ser discutido.)*
+
+### 3. Atividade Prática em Duplas (18 minutos)
+
+**Instrução:** "Agora, vocês, em duplas, devem traduzir todos os requisitos que apresentamos em um diagrama MER completo. Devem representar as entidades, seus atributos (identificando as chaves primárias) e os relacionamentos com as cardinalidades corretas (1:1, 1:N, N:M)."
+
+**(Professor circula, intervindo apenas para desafiar o raciocínio, e não para dar a resposta. Ex: "Se o Livro pode ser emprestado várias vezes, como você garante que o sistema saiba qual Livro está sendo emprestado em um dado momento?")**
+
+### 4. Conclusão e Avaliação (5 minutos)
+
+**Síntese:** Revisão rápida do modelo construído no quadro. Enfatizar que o MER é um mapa conceitual e não um código.
+
+**Instrução de Entrega e Avaliação:**
+
+"O trabalho de vocês será avaliado com base em dois critérios:
+1.  **Entrega do Diagrama MER:** Deve ser claro, completo e representar todas as regras do sistema.
+2.  **Justificativa de Cardinalidades:** Devem escolher **duas** cardinalidades (Ex: Membro $\to$ Empréstimo e Livro $\to$ Empréstimo) e escrever um parágrafo justificando por que a cardinalidade é 1:N ou N:M, baseando-se nas regras de negócio da biblioteca."
+
+---
+
+## 📝 Anexo: Guia de Avaliação (Para o Professor)
+
+**Critérios de Pontuação:**
+
+| Critério | Peso | Descrição |
+| :--- | :--- | :--- |
+| **Estrutura do MER** | 50% | Representação correta de todas as entidades e atributos. Identificação correta das Chaves Primárias (PK). |
+| **Relacionamentos** | 30% | Identificação correta de todos os relacionamentos entre as entidades. |
+| **Cardinalidades** | 20% | Aplicação correta dos símbolos de cardinalidade (1:N, N:M, 1:1). |
+| **Justificativa** | Bônus | Clareza e precisão na justificativa das duas cardinalidades escolhidas, vinculando-as às regras do sistema. |
+
+**Modelo Esperado (Esquema Conceitual):**
+
+*   **Entidades:** Membro, Livro, Empréstimo
+*   **Relacionamentos:**
+    *   Membro (1) $\xrightarrow{\text{realiza}}$ (N) Empréstimo
+    *   Livro (1) $\xrightarrow{\text{é objeto de}}$ (N) Empréstimo

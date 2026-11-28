@@ -1,0 +1,112 @@
+# Plano de Aula: Modelagem Entidade-Relacionamento (ERD) para Sistemas de Banco de Dados
+
+**Curso:** Graduação em Computação  
+**Disciplina:** Introdução a Bases de Dados / Engenharia de Software  
+**Tópico:** Modelagem Entidade-Relacionamento (Sistema de Empréstimo de Biblioteca)  
+**Nível:** Graduação (Início do 2º Semestre ou Módulo de Bases de Dados)  
+**Duração Total:** 50 minutos  
+**Metodologia:** Exposição Dialogada / Resolução Prática em Duplas  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1.  Identificar as entidades principais (Entidades), atributos e chaves primárias de um domínio específico.
+2.  Definir os relacionamentos entre as entidades e suas cardinalidades baseadas em regras de negócio.
+3.  Construir um diagrama Entidade-Relacionamento (ERD) que represente fielmente um sistema de empréstimo de biblioteca utilizando notação padrão.
+
+## 2. Pré-requisitos
+O estudante deve ter conhecimentos básicos sobre:
+*   O que são dados, atributos e domínios.
+*   Conceito básico de banco de dados relacional.
+*   Noções de cardinalidade (1 para 1, 1 para N, M para N).
+
+## 3. Estrutura da Aula (50 Minutos)
+
+### I. Exposição Dialogada e Contextualização (15 minutos)
+**Objetivo:** Introduzir o conceito de ERD através de um cenário real.
+
+*   **Atividade do Professor:** O professor apresenta o cenário "Biblioteca Central 'Sapientia'". Em vez de exibir slides longos, utiliza-se perguntas e respostas para guiar a turma na identificação dos elementos do problema.
+    *   *Pergunta:* "Quem pode acessar a biblioteca?" -> **Resposta:** Usuário / Membro.
+    *   *Pergunta:* "O que é emprestado?" -> **Resposta:** Livro.
+    *   *Pergunta:* "Como sabemos que alguém pegou um livro?" -> **Resposta:** Existe um registro de 'Empréstimo'.
+*   **Definição dos Conceitos Chave (no quadro):**
+    *   **Entidade:** Objeto real ou conceitual (ex: Membro, Livro).
+    *   **Atributo:** Característica da entidade (ex: Nome, ISBN, Data de Devolução).
+    *   **Relacionamento:** Ação ou interação entre entidades (ex: 'Empréstima').
+    *   **Cardinalidade:** Quantidade mínima e máxima de participação (notação 1:N ou M:N).
+
+### II. Atividade Prática em Duplas (20 minutos)
+**Objetivo:** Aplicação do conhecimento teórico.
+
+*   **Distribuição dos Materiais:** Papel milimetrado, canetas coloridas (para diferenciar entidades e relacionamentos), quadro branco para rascunho.
+*   **Instrução da Tarefa:**
+    1.  As duplas devem desenhar o ERD do sistema de empréstimo baseadas na descrição fornecida no quadro.
+    2.  **Descrição do Sistema (para referência):**
+        *   Uma pessoa pode ser cadastrada na biblioteca.
+        *   O usuário pode emprestar vários livros ao mesmo tempo.
+        *   Um livro específico não pode ser emprestado a mais de um usuário simultaneamente.
+        *   Existe um registro que liga o Usuário e o Livro no momento do empréstimo.
+*   **Rolamento:** O professor circula pela sala, corrigindo erros conceituais em tempo real (ex: confundir entidade com atributo) e ajudando na notação.
+
+### III. Socialização e Avaliação Formativa (15 minutos)
+**Objetivo:** Verificar a compreensão das cardinalidades.
+
+*   **Apresentação Rápida:** Cada dupla escolhe um representante para projetar ou mostrar o desenho no quadro (ou passar por cima do papel).
+*   **Ponto de Foco (Obrigatório):** Os estudantes devem selecionar e justificar oralmente duas cardinalidades escolhidas em seus diagramas.
+
+---
+
+## 4. Critérios de Avaliação e Entrega de Tarefa
+
+**Entrega:** O estudante deve entregar o desenho físico do ERD na saída da aula ou no sistema de LMS (dentro de um prazo de 1 dia útil).
+
+**Critérios de Validação:**
+1.  **Identificação das Entidades:** Deve conter `Membro`, `Livro` e `Empréstimo` (ou a relação direta).
+2.  **Atributos:** Presença de atributos essenciais (ex: Nome, ISBN, ID, Data).
+3.  **Cardinalidade Correta:** As linhas de relacionamento devem indicar corretamente quantos registros podem participar.
+
+**Perguntas de Avaliação (Para o estudante responderem no diagrama):**
+1.  Desenhe o diagrama ERD.
+2.  Justifique por escrito duas cardinalidades:
+    *   **Cardinalidade 1:** "Relacionamento entre Membro e Empréstimo". (Ex: Um Membro pode fazer muitos empréstimos).
+    *   **Cardinalidade 2:** "Relacionamento entre Livro e Empréstimo". (Ex: Um Livro está envolvido em um empréstimo a cada momento, mas pode ter vários registros históricos de empréstimo).
+
+---
+
+## 5. Sugestão de Conteúdo para o Quadro
+
+| Entidade | Atributos Sugeridos |
+| :--- | :--- |
+| **MEMBRO** | ID (PK), Nome, CPF, DataCadastro |
+| **LIVRO** | ISBN, Título, Autor, AnoPublicação |
+| **EMPRESTO** | ID (PK), DataEmitido, DataDevolucao |
+
+*Relacionamentos:*
+*   **MEMBRO — [EMPRESTA] — LIVRO:** (Um Membro pode emprestar múltiplos livros; Um Livro é emprestado por um único Membro em um momento específico).
+
+---
+
+## 6. Recursos e Materiais Necessários
+*   Quadro branco e marcadores coloridos.
+*   Papel milimetrado ou folhas de caderno (um par por dupla).
+*   Canetas pretas e coloridas.
+*   Lista de regras do sistema impressa ou projetada em slide curto.
+
+---
+
+## 7. Referências Bibliográficas Sugeridas para Revisão
+1.  *Lindgren, E., et al.* (2022). **Fundamentos de Bases de Dados**. Editora: Pearson.
+2.  *Silva, R.* (2018). **Modelagem de Banco de Dados**. Cap. 4 sobre ERD.
+
+---
+
+## 7. Observações do Professor para o Monitoramento
+*   **Atenção:** Verificar se os estudantes estão confundindo atributos com relacionamentos.
+*   **Notação:** Estabeleça no início da aula qual notação será usada (Chen ou Crow's Foot). Recomenda-se *Crow's Foot* por ser mais comum em cursos de graduação atuais.
+*   **Tempo:** Se os estudantes tiverem dificuldade na justificação, retome o conceito de "Regra de Negócio" antes que terminem os 50 minutos.
+
+---
+
+**Assinatura do Professor Responsável:** ____________________  
+**Data da Aplicação:** ___/___/____

@@ -1,0 +1,159 @@
+# Plano de Aula: Refatoração por Extração de Função em Python
+
+**Disciplina:** Engenharia de Software / Programação Orientada a Objetos  
+**Público-alvo:** Graduação em Computação (Semestre 3 ou 4)  
+**Duração:** 50 minutos  
+**Tópico:** Refatoração – Extração de Função para Eliminação de Duplicação (DRY)  
+**Ferramentas:** Computadores com Python 3 instalado, Jupyter Notebook ou IDE (VS Code/PyCharm), Quadro branco.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Identificar trechos de código duplicado que violam o princípio DRY (*Don't Repeat Yourself*).
+*   Aplicar a técnica de refatoração "Extração de Função" em Python.
+*   Preservar o comportamento original do código e garantir que os testes de regressão continuem passando.
+*   Comunicar as mudanças realizadas entre o código "antes" e o "depois".
+
+---
+
+## 2. Recursos Necessários
+*   Projetor/Smartboard.
+*   Computadores dos alunos com Python 3 instalado (recomenda-se Jupyter Notebook para visualização de células).
+*   Arquivo `exercicio_refatoracao.py` contendo:
+    *   Código-fonte com duplicação intencional.
+    *   Suite de testes (`pytest` ou `unittest`).
+    *   Instruções no quadro.
+
+---
+
+## 3. Estrutura da Aula (Cronograma)
+
+### A. Introdução e Contextualização (10 minutos)
+*   **Exposição Dialogada:**
+    *   O professor apresenta um trecho de código na tela onde duas funções (`calcular_desconto_vip` e `calcular_desconto_padrao`) realizam exatamente a mesma lógica matemática, apenas variando nomes de variáveis locais ou condições triviais.
+    *   **Discussão:** Perguntar aos alunos: *"Se eu mudar a lógica da conta aqui, quantas vezes preciso atualizar o código?"*. Introduzir o conceito de fragilidade do código duplicado.
+    *   Apresentar os três passos básicos da refatoração por extração de função:
+        1.  Selecionar o bloco duplicado.
+        2.  Criar uma nova função (geralmente no topo do arquivo ou módulo).
+        3.  Substituir as ocorrências pelo nome da nova função, passando os argumentos necessários.
+
+### B. Demonstração ao Vivo (10 minutos)
+*   **Uso do Quadro e Computador:**
+    *   O professor executa os testes atuais no código "antes" da refatoração (todos passam).
+    *   Mostra como identificar o bloco comum (focando em Python: indentação, lógica dentro de `if/else`, loops).
+    *   Demonstra a criação da nova função. Explica cuidadosamente sobre **escopo de variáveis** e **passagem de argumentos** (o que é necessário extrair do contexto das funções originais?).
+    *   Realiza a substituição no código.
+    *   Executa os testes novamente para provar que o comportamento não mudou (Testes de Regressão).
+
+### C. Atividade Prática em Duplas (20 minutos)
+*   **Instruções:**
+    *   Os alunos formam duplas.
+    *   Cada dupla recebe acesso a um arquivo `exercicio_refatoracao.py` com o código duplicado e os testes bloqueados (ou esperando execução).
+    *   **Desafio:** O código contém três blocos de lógica duplicada para cálculo de impostos em diferentes estados. Eles devem escolher um deles para refatorar (sugestão: o mais complexo, que envolve mais variáveis globais).
+    *   **Passos obrigatórios no notebook/IDE:**
+        1.  Rodar os testes originais e garantir que todos passem (Status: VERDE).
+        2.  Identificar a duplicação.
+        3.  Refatorar o código criando a função extraída.
+        4.  Rodar os testes novamente. Se falharem, ajustar a nova função até que todos passem.
+    *   O professor circula pela sala oferecendo suporte pontual (dicas sobre `args`, `kwargs` ou escopo).
+
+### D. Encerramento e Avaliação (10 minutos)
+*   **Coleta da Tarefa:**
+    *   Os alunos devem salvar dois arquivos no diretório de trabalho:
+        1.  `código_antes.py`: Snapshot do código original com duplicação (copiar antes de editar).
+        2.  `codigo_depois.py`: Código refatorado e teste executado com sucesso.
+    *   Um arquivo de texto simples (`refatorio_resumo.txt`) contendo:
+        *   Descrição textual da duplicação removida.
+        *   Qual função foi criada.
+        *   Lista dos argumentos passados para a nova função.
+*   **Fechamento:** Breve retorno à turma sobre o que aprenderam e importância de revisar código legado.
+
+---
+
+## 4. Conteúdo do Arquivo de Exercício (`exercicio_refatoracao.py`)
+
+Para fins de implementação, abaixo está um exemplo do código que será fornecido aos alunos:
+
+```python
+# ==========================================
+# CÓDIGO ANTES DA REFACTORAÇÃO (COM DUPLICAÇÃO)
+# ==========================================
+
+def calcular_imposto_estadual_v1(regiao, valor_base):
+    """Cálculo para região Sul."""
+    # Lógica duplicada começa aqui
+    if regiao == 'SUL':
+        taxa = 0.15
+    else:
+        taxa = 0.0
+    
+    imposto_total = valor_base * taxa + 100.0
+    return imposto_total
+
+def calcular_imposto_estadual_v2(regiao, valor_base):
+    """Cálculo para região Norte (DUPLICAÇÃO COM VARIÁVEIS DIFERENTES)."""
+    # Lógica duplicada começa aqui
+    if regiao == 'NORTE':
+        taxa = 0.18
+    else:
+        taxa = 0.0
+    
+    imposto_total = valor_base * taxa + 120.0
+    return imposto_total
+
+def processar_venda(regiao, valor_base):
+    """Função orquestradora que chama as funções duplicadas."""
+    # Escolhe qual função chamar com base na região para simular o uso
+    if regiao == 'SUL':
+        return calcular_imposto_estadual_v1(regiao, valor_base)
+    elif regiao == 'NORTE':
+        return calcular_imposto_estadual_v2(regiao, valor_base)
+    else:
+        return 0.0
+
+# ==========================================
+# TESTES DE REGRESSÃO (DEVE PASSAR APÓS A REFACTORAÇÃO)
+# ==========================================
+def test_calc_sul():
+    assert processar_venda('SUL', 1000) == 250.0
+    print("Teste SUL: OK")
+
+def test_calc_norte():
+    assert processar_venda('NORTE', 1000) == 300.0
+    print("Teste NORTE: OK")
+
+# Executa testes para verificação inicial
+try:
+    test_calc_sul()
+    test_calc_norte()
+except AssertionError as e:
+    print(f"Erro nos testes: {e}")
+```
+
+---
+
+## 5. Critérios de Avaliação
+
+A nota da atividade será baseada em:
+1.  **Funcionalidade (40%):** A suíte de testes passa sem erros após a refatoração.
+2.  **Correção da Refatoração (30%):** O código "depois" contém uma função única que substitui as duplicações identificadas, mantendo a mesma assinatura funcional (input/output).
+3.  **Entrega de Artifacts (30%):**
+    *   Arquivos `código_antes.py` e `codigo_depois.py` entregues.
+    *   Documento de texto explicando qual duplicação foi removida e como os argumentos foram mapeados.
+
+---
+
+## 6. Dicas para o Professor (Gabarito Mental)
+
+*   **Ponto Crítico:** O aluno pode tentar mover variáveis globais (`regiao`, `valor_base`) dentro da nova função, mas esquecer de passá-las nos chamadores antigos.
+*   **Solução Esperada:** A nova função deve ser algo como:
+    ```python
+    def calcular_imposto_estadual(regiao, valor_base):
+        if regiao == 'SUL': taxa = 0.15
+        elif regiao == 'NORTE': taxa = 0.18
+        else: taxa = 0.0
+        return valor_base * taxa + (100.0 if regiao == 'SUL' else (120.0 if regiao == 'NORTE' else 0.0))
+    ```
+    *(Nota: O exemplo acima é simplificado; na prática, a refatoração ideal separaria a lógica de cálculo da regra de negócio específica se houver diferenças sutis).*
+*   **Atenção:** Se o código original tiver comportamentos diferentes escondidos nas duplicações, o aluno deve identificar isso. A meta é extrair o que é *idêntico*. Se as funções eram quase idênticas exceto por uma constante, a extração ainda é válida, mas a nova função precisará de um parâmetro para essa diferença.

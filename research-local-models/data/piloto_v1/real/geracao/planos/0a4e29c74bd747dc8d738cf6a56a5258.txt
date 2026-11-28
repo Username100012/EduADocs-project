@@ -1,0 +1,42 @@
+**Plano de Aula: Requisitos Funcionais e Não Funcionais em um Sistema de Biblioteca**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+* Identificar e classificar requisitos funcionais e não funcionais mensuráveis em um sistema de biblioteca.
+* Aplicar conceitos de requisitos de software em um contexto real.
+
+**Materiais:**
+
+* Descrição de um sistema de biblioteca (exemplo: sistema online de empréstimo de livros)
+* Modelo de tabela de requisitos (exemplo: Requisitos Funcionais vs. Requisitos Não Funcionais)
+* Papel e lápis
+* Quadro
+
+**Exposição Dialogada (15 minutos):**
+
+1. Introdução: Revisar conceitos de requisitos de software e a importância de classificação correta.
+2. Descrição do sistema de biblioteca: Explicar como o sistema funciona, quais são suas funcionalidades e requisitos.
+3. Exemplo de requisitos funcionais e não funcionais: Utilizar o sistema de biblioteca como exemplo e destacar requisitos funcionais (ex: "o sistema deve permitir a pesquisa de livros por título, autor e assunto") e não funcionais (ex: "o sistema deve ter uma taxa de erro de menos de 5% em suas operações de empréstimo").
+
+**Resolução de Exercícios em Duplas (25 minutos):**
+
+1. Distribuir papel e lápis para os alunos.
+2. Instruir os alunos a trabalhar em duplas para identificar e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para o sistema de biblioteca.
+3. Utilizar o quadro para exemplificar como a tabela de requisitos deve ser preenchida, destacando:
+ * Requisito: Descrição clara do requisito (funcional ou não funcional).
+ * Classificação: Indicação de se o requisito é funcional ou não funcional.
+ * Critério Verificável de Atendimento: Definição de um critério que permita verificar se o requisito está sendo atendido.
+4. Permanecer disponível para orientação e responder a questões.
+
+**Avaliação (10 minutos):**
+
+1. Peça aos alunos que entreguem uma tabela com os quatro requisitos, sua classificação e um critério verificável de atendimento para cada requisito.
+2. Avaliar a tabela entregue por cada aluno com base na clareza da descrição dos requisitos, na precisão da classificação e na adequação do critério verificável de atendimento.
+
+**Observações:**
+
+* Assegure-se de que os alunos entendam a diferença entre requisitos funcionais e não funcionais e como classificá-los corretamente.
+* Atenha-se a um sistema de biblioteca como exemplo, mas permita que os alunos escolham outros sistemas ou contextos que lhes sejam interessantes.
+* Utilize a exposição dialogada para manter os alunos engajados e para garantir que os conceitos sejam transmitidos de forma clara.

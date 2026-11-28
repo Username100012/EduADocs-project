@@ -1,0 +1,74 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Objetivo:** Entender a utilização do comando SELECT e WHERE em SQL para filtrar registros em uma tabela.
+
+**Duración:** 50 minutos
+
+**Avaliação:** O estudante deve escrever uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100, e entregar a tabela resultante, explicando quais registros foram excluídos pelo filtro.
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabela de produtos com dados de exemplo
+* Quadro para anotações
+
+**Aula:**
+
+**Parte 1: Introdução ao SELECT (5 minutos)**
+
+* Apresente o comando SELECT e sua função principal: selecionar registros de uma tabela.
+* Exemplos de consultas SELECT simples:
+ + SELECT * FROM tabela
+ + SELECT campo FROM tabela
+
+**Parte 2: Introdução ao WHERE (5 minutos)**
+
+* Apresente o comando WHERE e sua função principal: filtrar registros com condições específicas.
+* Exemplos de consultas WHERE simples:
+ + SELECT * FROM tabela WHERE condição
+ + SELECT campo FROM tabela WHERE condição
+
+**Parte 3: Combinando SELECT e WHERE (10 minutos)**
+
+* Demonstre como combinar o comando SELECT com o comando WHERE para filtrar registros.
+* Exemplos de consultas complexas:
+ + SELECT campo1, campo2 FROM tabela WHERE condição1 AND condição2
+ + SELECT campo1, campo2 FROM tabela WHERE condição1 OR condição2
+
+**Parte 4: Exercício em Duplas (20 minutos)**
+
+* Divida os alunos em duplas e forneça-lhes uma tabela de produtos com dados de exemplo.
+* Peça que cada dupla escreva uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100.
+* Os alunos devem explicar quais registros foram excluídos pelo filtro e entregar a tabela resultante.
+
+**Parte 5: Resolução de Exercícios (10 minutos)**
+
+* Peça que cada dupla apresente sua consulta SQL e a tabela resultante.
+* Discuta os resultados e explique quais registros foram excluídos pelo filtro.
+
+**Conclusão:**
+
+* Resuma a importância do comando SELECT e WHERE em SQL para filtrar registros em uma tabela.
+* Peça que os alunos refletam sobre o que aprenderam durante a aula.
+
+**Quadro de Aula:**
+
+| Tema | Duración | Ação |
+| --- | --- | --- |
+| Introdução ao SELECT | 5 minutos | Apresentação do comando SELECT |
+| Introdução ao WHERE | 5 minutos | Apresentação do comando WHERE |
+| Combinando SELECT e WHERE | 10 minutos | Demonstra como combinar o comando SELECT com o comando WHERE |
+| Exercício em Duplas | 20 minutos | Alunos escrevem e apresentam consultas SQL |
+| Resolução de Exercícios | 10 minutos | Discução dos resultados e explicação dos registros excluídos |
+
+**Avaliação:**
+
+* Consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100
+* Tabela resultante
+* Explicação dos registros excluídos pelo filtro
+
+**Dicas para a Aula:**
+
+* Certifique-se de que os alunos entenda a lógica por trás do comando WHERE.
+* Forneça exemplos claros e práticos para ilustrar a utilização do comando SELECT e WHERE.
+* Peça que os alunos trabalhem em duplas para promover a colaboração e a aprendizado em equipe.

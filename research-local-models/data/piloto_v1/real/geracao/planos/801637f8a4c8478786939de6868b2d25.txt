@@ -1,0 +1,104 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+
+---
+
+### **Objetivo de Aprendizagem**  
+Ao final da aula, o estudante será capaz de:  
+1. Implementar uma função em Python que receba três notas como parâmetros.  
+2. Retornar a média aritmética dessas notas.  
+3. Demonstrar três chamadas da função com argumentos e valores de retorno.  
+
+---
+
+### **Metodologia**  
+- **Exposição Dialogada:** Introdução teórica com discussão em sala.  
+- **Resolução de Exercícios em Duplas:** Atividade prática em grupo para aplicar o conhecimento.  
+- **Demonstração de Resultados:** Apresentação dos resultados por duplas.  
+
+---
+
+### **Materiais Necessários**  
+- Computadores com Python 3 instalado.  
+- Editor de código (ex.: VS Code, Thonny, ou Jupyter Notebook).  
+- Conjunto de notas de exemplo (ex.: (7.5, 8.0, 9.5), (6.0, 5.5, 7.0), (9.0, 10.0, 8.5)).  
+- Quadro branco e caneta para anotações.  
+
+---
+
+### **Plano de Aula Detalhado**  
+
+#### **1. Introdução (5 minutos)**  
+- **Contextualização:**  
+  - Pergunta inicial: "Como podemos automatizar a calculadora de média aritmética em Python?"  
+  - Relembrar conceitos de funções: parâmetros (inputs) e retorno (outputs).  
+- **Objetivo da Aula:**  
+  - Criar uma função que calcule a média de três notas.  
+
+#### **2. Explicação Teórica (10 minutos)**  
+- **Definição de Funções com Parâmetros:**  
+  - Exemplo de função:  
+    ```python  
+    def media(nota1, nota2, nota3):  
+        return (nota1 + nota2 + nota3) / 3  
+    ```  
+  - Explicar que os parâmetros são variáveis de entrada e o retorno é o valor calculado.  
+- **Exemplos de Chamada da Função:**  
+  - Demonstrar como chamar a função e obter a média:  
+    ```python  
+    print(media(7.5, 8.0, 9.5))  # Saída: 8.333...  
+    ```  
+- **Destaque para Tipos de Dados:**  
+  - As notas podem ser números flutuantes (ex.: 7.5) ou inteiros (ex.: 8).  
+
+#### **3. Atividade Prática em Duplas (15 minutos)**  
+- **Instruções:**  
+  - Cada dupla deve:  
+    1. Implementar a função `media()` conforme explicado.  
+    2. Testar a função com os conjuntos de notas fornecidos.  
+    3. Preparar três chamadas da função com argumentos e valores de retorno.  
+- **Exemplos de Testes:**  
+  - Exemplo 1: `media(6.0, 5.5, 7.0)` → Resultado: 6.166...  
+  - Exemplo 2: `media(9.0, 10.0, 8.5)` → Resultado: 9.166...  
+  - Exemplo 3: `media(7.0, 7.0, 7.0)` → Resultado: 7.0  
+
+#### **4. Apresentação e Discussão (10 minutos)**  
+- **Apresentação por Duplas:**  
+  - Cada dupla demonstra sua função e os resultados das três chamadas.  
+  - O professor verifica se as implementações estão corretas.  
+- **Discussão de Erros Comuns:**  
+  - Ex.: Esquecer de usar `/3` (divisão por 3) ou utilizar `//3` (divisão inteira).  
+  - Relembrar que o retorno deve ser um valor numérico (float ou int).  
+
+#### **5. Conclusão e Avaliação (5 minutos)**  
+- **Resumo:**  
+  - Funções permitem modularizar código e reutilizar lógica.  
+  - Parâmetros são entradas da função e o retorno é o resultado.  
+- **Avaliação:**  
+  - Entrega da função `media()` com três chamadas, incluindo:  
+    - Código da função.  
+    - Exemplos de chamadas com argumentos e valores de retorno.  
+  - Exemplo esperado:  
+    ```python  
+    print(media(7.5, 8.0, 9.5))  # 8.333...  
+    print(media(6.0, 5.5, 7.0))  # 6.166...  
+    print(media(9.0, 10.0, 8.5)) # 9.166...  
+    ```  
+
+---
+
+### **Avaliação**  
+- **Critérios:**  
+  - Correção da função (cálculo da média).  
+  - Funcionalidade das três chamadas com valores de retorno corretos.  
+  - Comentários adicionais (opcional, para aprofundamento).  
+- **Feedback:**  
+  - O professor revisa as entregas e fornece feedback individualizado.  
+
+---
+
+**Observações:**  
+- Adapte os exemplos de notas conforme o nível da turma.  
+- Encoraje a colaboração em duplas e a discussão de soluções alternativas.  
+- Para aulas subsequentes, extenda o conceito para funções com múltiplos parâmetros ou valores de retorno.

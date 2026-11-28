@@ -1,0 +1,138 @@
+# Plano de Aula: Refatoração por Extração de Função em Python
+
+**Disciplina:** Engenharia de Software / Qualidade de Código  
+**Curso:** Graduação em Computação  
+**Tópico:** Refatoração por Extração de Função (Python)  
+**Tempo Duração:** 50 minutos  
+**Nível:** Graduação  
+**Metodologia:** Aula Expositiva Dialogada + Prática Supervisionada (Pair Programming)
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1.  Identificar duplicação de código (Code Smell) em trechos de Python.
+2.  Aplicar a técnica de extração de função para eliminar essa duplicação.
+3.  Garantir que os testes de regressão continuem passando após a refatoração.
+4.  Justificar as alterações realizadas no processo de refatoração.
+
+## 2. Conteúdo Programático
+*   Conceito de Duplicação de Código (Duplicated Code).
+*   Princípio DRY (*Don't Repeat Yourself*).
+*   Técnica de Extração de Função (Function Extraction).
+*   Manutenção de Testes de Regressão durante a refatoração.
+
+## 3. Materiais Necessários
+*   Computadores com Python 3 instalado (IDE recomendado: VS Code, PyCharm ou Jupyter).
+*   Repositório/Git com código-fonte "poluído" (código com duplicação) e arquivo de testes (`test_refatoracao.py`).
+*   Quadro branco e marcadores.
+*   Projetor para exibição do código inicial.
+
+---
+
+## 4. Roteiro da Aula (Cronograma de 50 min)
+
+### 1. Introdução e Contextualização (10 minutos)
+*   **Ação:** O professor apresenta o conceito de "Duplicação de Código" no quadro ou na tela.
+*   **Diálogo:** Perguntar aos alunos: *"Já viram código onde a mesma lógica foi copiada e colada em dois lugares? O que acontece se mudarmos essa lógica em um lugar mas esquecermos do outro?"*
+*   **Exibição:** Mostrar o código inicial (Código Poluído) no projetor. Explicar brevemente por que é ruim para manutenção.
+*   **Objetivo da Aula:** Refatorar esse código removendo a duplicação sem quebrar os testes.
+
+### 2. Exposição Dialogada e Teoria Rápida (10 minutos)
+*   **Explicação:** O professor explica o passo-a-passo mental:
+    1.  Identificar o trecho repetido.
+    2.  Verificar as variáveis de entrada que precisam ser passadas para a nova função.
+    3.  Definir um nome claro para a nova função.
+    4.  Substituir o trecho duplicado pela chamada à nova função.
+*   **Exemplo no Quadro:** Escrever pseudocódigo mostrando como uma função grande pode ser cortada em duas menores, ou como lógica repetida vira uma função reutilizável.
+
+### 3. Resolução de Exercício em Duplas (20 minutos)
+*   **Distribuição:** Os alunos são divididos em duplas (se possível). Cada dupla recebe o computador e o arquivo com os testes.
+*   **Tarefa:**
+    1.  Analisar o arquivo `main.py` que contém duplicação.
+    2.  Executar os testes (`pytest main.py` ou similar) para confirmar que estão passando (status verde).
+    3.  Identificar onde a duplicação ocorre.
+    4.  Refatorar o código criando uma nova função.
+    5.  Manter todos os testes verdes após a alteração.
+*   **Papel do Professor:** Circula pela sala, tirando dúvidas e garantindo que ninguém fique preso em lógica complexa desnecessária.
+
+### 4. Encerramento e Avaliação (10 minutos)
+*   **Apresentação Rápida:** Duas duplas voluntárias mostram a solução no quadro ou projetor.
+*   **Discussão:** Perguntar: *"Qual argumento passamos para a nova função?"*, *"O nome da função reflete o que ela faz?"*.
+*   **Instruções de Entrega:** Explicar onde e como enviar a avaliação (ver item 5).
+
+---
+
+## 5. Avaliação
+
+A entrega do trabalho deve ser feita através de um arquivo único ou commit em repositório contendo:
+1.  **Código Anterior (`main_antigo.py`):** O código original com duplicação (sem refatorar).
+2.  **Código Refatorado (`main_novo.py`):** O código após a extração da função.
+3.  **Relatório:** Um texto curto explicando:
+    *   Onde estava a duplicação.
+    *   Qual nome foi escolhido para a nova função e por quê.
+    *   Confirmação de que os testes passam (`pytest` ou `unittest`).
+
+---
+
+## 6. Material de Apoio (Código do Professor)
+
+Para facilitar a execução da aula, o professor deve preparar o seguinte código no computador dos alunos.
+
+### Arquivo: `codigo_duplicado.py`
+```python
+# Função duplicada 1
+def calcular_bonus_vendedor(vendas, salario_base):
+    if vendas > 1000:
+        return salario_base + (vendas * 0.1)
+    else:
+        return salario_base
+
+# Função duplicada 2 (mesma lógica, variáveis diferentes apenas para teste de duplicação)
+def calcular_bonus_supervisor(vendas_gerais, salario_base_sup):
+    if vendas_gerais > 1000:
+        return salario_base_sup + (vendas_gerais * 0.1)
+    else:
+        return salario_base_sup
+
+# Função que usa a lógica duplicada de forma diferente
+def processar_vendas_funcionalidade_a(vendas, salario):
+    resultado = calcular_bonus_vendedor(vendas, salario)
+    print(f"Resultado A: {resultado}")
+    return resultado
+
+def processar_vendas_funcionalidade_b(vendas_gerais, salario_sup):
+    # Copia da lógica do supervisor (duplicação de estrutura)
+    if vendas_gerais > 1000:
+        return salario_sup + (vendas_gerais * 0.1)
+    else:
+        return salario_sup
+
+def main():
+    print("--- Execução A ---")
+    processar_vendas_funcionalidade_a(1200, 500)
+    
+    print("--- Execução B ---")
+    processar_vendas_funcionalidade_b(800, 600)
+
+if __name__ == "__main__":
+    main()
+```
+
+### Arquivo: `testes.py` (Simplificado para uso manual ou pytest)
+```python
+def test_bonus_vendedor():
+    assert calcular_bonus_vendedor(1200, 500) == 620.0
+    assert calcular_bonus_vendedor(800, 500) == 500.0
+
+def test_bonus_supervisor():
+    assert calcular_bonus_supervisor(1200, 600) == 720.0
+    assert calcular_bonus_supervisor(800, 600) == 600.0
+```
+
+---
+
+## 7. Dicas para o Professor
+*   **Gestão de Tempo:** Use um cronômetro visível. Se os alunos travarem na sintaxe do Python, lembre-os que a *lógica* é o foco, não a complexidade da função. A nova função pode ser simples (ex: `def calcular_bonus(quantidade_vendas, salario_base):`).
+*   **Diálogo:** Durante a exposição, evite dar a resposta pronta. Se perguntar "Onde está a duplicação?", espere um aluno apontar antes de confirmar.
+*   **Erro Comum:** Alertar que não se deve refatorar algo que já está funcionando se os testes falharem. A prioridade é manter o comportamento (Behavior Preservation).

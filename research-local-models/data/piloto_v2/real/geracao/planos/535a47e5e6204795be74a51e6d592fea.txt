@@ -1,0 +1,92 @@
+## Plano de Aula: Estruturas Condicionais em Python
+
+**Curso:** Graduação em Computação
+**Disciplina:** Programação / Estruturas de Controle
+**Tópico:** Estruturas Condicionais em Python (`if`, `elif`, `else`)
+**Duração:** 50 minutos
+**Nível:** Graduação
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Compreender e aplicar as estruturas condicionais (`if`, `elif`, `else`) em Python para controlar o fluxo de execução de um programa baseado em condições lógicas.
+
+**Objetivos Específicos:**
+* Definir o que são estruturas condicionais e sua importância na programação.
+* Entender a sintaxe correta para `if`, `elif` e `else` em Python.
+* Implementar um programa que classifique um número inteiro como positivo, negativo ou zero.
+* Desenvolver a habilidade de depurar e resolver problemas de lógica de programação em colaboração.
+
+### 2. Recursos Necessários
+
+* **Equipamento:** Computadores com acesso ao Python 3.
+* **Software:** Editor de código (VS Code, PyCharm, ou similar).
+* **Material Didático:** Quadro branco/Projetor, canetas/pincéis, slides (opcional, para estruturar a exposição).
+* **Recursos Digitais:** Ambiente de execução Python.
+
+### 3. Conteúdo Programático
+
+1. **Introdução às Condições:** Por que precisamos de tomada de decisão em programas.
+2. **Estrutura `if`:** Introdução ao conceito de teste condicional.
+3. **Estrutura `if-else`:** Lidando com duas possibilidades.
+4. **Estrutura `if-elif-else`:** Lidando com múltiplas possibilidades mutuamente exclusivas.
+5. **Exercício Prático:** Classificação de números inteiros.
+
+---
+
+### 4. Metodologia (Passo a Passo da Aula)
+
+| Tempo (Minutos) | Etapa | Atividades do Professor | Atividades dos Alunos | Recursos/Foco |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-10 min** | **Introdução e Exposição Dialogada** | Apresentar o conceito de tomada de decisão. Explicar o papel do `if`, `elif` e `else`. Usar exemplos do cotidiano para analogizar com a lógica de programação. | Participação na discussão, anotações dos conceitos chave. | Quadro/Projetor. Foco na **lógica** (Se X for verdade, faça Y). |
+| **10-25 min** | **Demonstração e Sintaxe** | Escrever no quadro a sintaxe básica de `if`, `elif` e `else`. Demonstrar a sintaxe correta em Python (indentação, operadores de comparação como `<`, `>`, `==`). | Observação atenta da sintaxe. Perguntas de esclarecimento sobre a indentação. | Código de exemplo no computador. Foco na **sintaxe Python**. |
+| **25-40 min** | **Resolução de Exercícios em Duplas (Prática Guiada)** | Apresentar o enunciado do problema: "Implementar uma estrutura `if/elif/else` que classifique um número inteiro como positivo, negativo ou zero." Orientar as duplas a planejarem a lógica antes de codificar. Circular pela sala, auxiliando na lógica e na sintaxe. | Trabalho em duplas. Planejamento da lógica (Quais são as condições? Qual será a ação para cada caso?). Codificação do código. | Computadores e Editores de Código. Foco na **implementação do requisito**. |
+| **40-50 min** | **Socialização e Avaliação** | Solicitar que algumas duplas apresentem seus códigos (ou projetem a tela) e demonstrem a execução com os casos de teste (positivo, negativo, zero). Retomar os pontos chave da aula. | Apresentação dos códigos. Execução dos testes (Verificação da avaliação). Dúvidas finais. | Verificação do código e execução. |
+
+---
+
+### 5. Enunciado do Problema (Para o Exercício Prático)
+
+**Título:** Classificador de Números
+
+**Descrição:**
+Desenvolva um programa em Python que solicite ao usuário um número inteiro. O programa deve analisar este número e imprimir a classificação correspondente:
+
+1. Se o número for **maior que zero**, classifique-o como **"Positivo"**.
+2. Se o número for **menor que zero**, classifique-o como **"Negativo"**.
+3. Se o número for **igual a zero**, classifique-o como **"Zero"**.
+
+**Requisito:** Utilize obrigatoriamente a estrutura de controle `if`, `elif` e `else` para realizar essa classificação.
+
+**Exemplo de Execução Esperada:**
+* **Entrada:** 10
+* **Saída:** O número 10 é Positivo.
+* **Entrada:** -5
+* **Saída:** O número -5 é Negativo.
+* **Entrada:** 0
+* **Saída:** O número 0 é Zero.
+
+### 6. Avaliação
+
+A avaliação será realizada de forma **formativa e somativa**, baseada nos seguintes critérios:
+
+1. **Entrega do Código:** O aluno deve entregar o código Python completo que implementa a lógica solicitada.
+2. **Demonstração da Execução:** O aluno deverá demonstrar, ao professor, a execução do código com os três casos de teste obrigatórios:
+    * Um número positivo (ex: 5).
+    * Um número negativo (ex: -3).
+    * O número zero (0).
+
+**Critérios de Sucesso:**
+* Correta aplicação da sintaxe `if/elif/else`.
+* Lógica condicional correta (todos os casos são cobertos).
+* Execução correta dos três cenários de teste.
+
+---
+
+### 7. Reflexões e Próximos Passos (Para o Professor)
+
+* **Se o tempo for insuficiente:** Reduzir a discussão teórica e focar 80% do tempo na resolução de exercícios em duplas.
+* **Se o tempo for excedente:** Introduzir conceitos avançados como operadores lógicos (`and`, `or`) ou a importância da ordem das verificações em estruturas condicionais.
+* **Próxima Aula:** Introduzir a manipulação de *strings* e a interação com o usuário (função `input()` e `print()`) de forma mais robusta, integrando o exercício de hoje em um programa mais completo.

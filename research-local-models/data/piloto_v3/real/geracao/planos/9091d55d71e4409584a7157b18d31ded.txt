@@ -1,0 +1,123 @@
+**Plano de Aula – Especificação Textual de Casos de Uso para Reserva de Salas**
+
+**Disciplina:** Engenharia de Software  
+**Carga horária:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Tema da aula:** Especificação textual de casos de uso para reserva de salas  
+**Objetivo geral:** Entender a metodologia de especificação textual de casos de uso e aplicá-la ao contexto de reserva de salas, com ênfase em fluxos principais e alternativos.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+- Apresenta o tema da aula: "Especificação textual de casos de uso para reserva de salas".
+- Explica brevemente o que é um **caso de uso** e sua importância na engenharia de software.
+- Introduz o conceito de **fluxo principal** e **fluxo alternativo**, destacando a necessidade de lidar com situações como a **indisponibilidade de uma sala**.
+
+**Aprendizagem esperada:**  
+- Entender a estrutura básica de um caso de uso.
+- Reconhecer os elementos de um caso de uso: ator, pré-condição, fluxo principal, fluxo alternativo.
+- Aplicar esses conceitos ao contexto de reserva de salas.
+
+---
+
+### **2. Exposição Dialogada (10 minutos)**
+
+**Professor:**  
+- Descreve o sistema de reserva de salas:  
+  - O sistema é utilizado por professores e alunos para reservar salas de aula.
+  - O sistema deve permitir a reserva de salas com base em datas, horários e disponibilidade.
+  - A reserva é feita por meio de um sistema web ou desktop.
+  - A sala pode estar **disponível** ou **indisponível** (ocupada, manutenção, fechada, etc.).
+
+**Professor:**  
+- Explica a estrutura do modelo textual de caso de uso:  
+  - **Nome do caso de uso:** Reservar sala  
+  - **Ator:** Professor ou Aluno  
+  - **Pré-condição:** O usuário está autenticado no sistema e selecionou a data e horário desejados.  
+  - **Fluxo principal:**  
+    1. O usuário seleciona a sala desejada.  
+    2. O sistema verifica a disponibilidade da sala no horário escolhido.  
+    3. Se a sala estiver disponível, o sistema reserva a sala e exibe uma confirmação.  
+  - **Fluxo alternativo (indisponibilidade da sala):**  
+    1. O sistema verifica a disponibilidade da sala no horário escolhido.  
+    2. Se a sala estiver indisponível, o sistema notifica o usuário e sugere outras opções.
+
+**Professor:**  
+- Permite que os alunos façam perguntas e esclarecem dúvidas.
+
+---
+
+### **3. Exercício em duplas (25 minutos)**
+
+**Professor:**  
+- Distribui uma folha de atividade com as seguintes instruções:  
+  - Especificar um caso de uso para **reservar uma sala** com os elementos:  
+    - Ator  
+    - Pré-condição  
+    - Fluxo principal  
+    - Fluxo alternativo (indisponibilidade da sala)  
+  - O aluno deve usar papel, lápis e o quadro para anotar os passos.
+
+**Professor:**  
+- Cada dupla deve:  
+  1. Definir o **nome do caso de uso**.  
+  2. Identificar o **ator**.  
+  3. Descrever a **pré-condição**.  
+  4. Especificar o **fluxo principal** (passos de reserva com sucesso).  
+  5. Especificar o **fluxo alternativo** (passos de reserva com falha devido à indisponibilidade da sala).  
+
+**Professor:**  
+- Circula entre as duplas para orientar e fornecer feedback.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Professor:**  
+- Peça que as duplas apresentem seus casos de uso.  
+- O professor e os alunos avaliam:  
+  - Se os elementos do caso de uso estão completos.  
+  - Se os fluxos principais e alternativos estão claros.  
+  - Se a **indisponibilidade da sala** foi tratada corretamente.
+
+**Professor:**  
+- Comenta sobre as apresentações e corrigi pontos que foram mal compreendidos.  
+- Destaca a importância de descrever os fluxos com clareza e precisão, especialmente os alternativos.
+
+---
+
+### **5. Conclusão e Avaliação (5 minutos)**
+
+**Professor:**  
+- Resuma o conteúdo da aula:  
+  - Caso de uso é um meio de descrever como um ator interage com o sistema.  
+  - O fluxo principal e alternativo são essenciais para representar diferentes cenários.  
+  - A indisponibilidade da sala é um cenário comum que deve ser tratado no caso de uso.
+
+**Professor:**  
+- Compartilha com os alunos a **tarefa de casa**:  
+  - Entregar a especificação textual do caso de uso (reservar sala) no formato de texto, com ator, pré-condição, fluxo principal e fluxo alternativo.  
+  - Demonstrar como o fluxo alternativo trata a tentativa de reserva de uma sala indisponível.
+
+---
+
+### **Avaliação**
+
+- **Participação nas atividades em duplas** (20% do total da aula).  
+- **Entrega da especificação textual do caso de uso** (80% do total da aula).  
+- **Clareza e precisão na descrição dos fluxos alternativos** (especialmente o fluxo de indisponibilidade da sala).
+
+---
+
+**Materiais necessários:**
+
+- Lápis  
+- Papel  
+- Quadro (para anotações)  
+- Folha de atividade com os requisitos do caso de uso  
+
+--- 
+
+**Duração total da aula:** 50 minutos.

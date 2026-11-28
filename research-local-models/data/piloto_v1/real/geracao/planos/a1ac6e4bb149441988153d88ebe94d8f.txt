@@ -1,0 +1,111 @@
+**Plano de Aula – Ensino Médio – Computação (Graduação)**  
+**Tema:** *Listas em Python*  
+**Duração:** 50 min  
+**Nível:** Grau Fundamental (3º ou 4º ano)  
+**Metodologia:** Exposição dialogada + Resolução de exercícios em duplas  
+**Materiais:** Computador com Python 3, editor de código (IDLE, VS Code, Jupyter…), quadros, listas de exemplo (vazia, sem pares, com valores repetidos).  
+
+---
+
+## 1. Contextualização (5 min)
+
+| **Objetivo** | **Atividade** | **Responsável** |
+|--------------|---------------|-----------------|
+| Relacionar a ideia de “lista” com o que já foi estudado (sequência, ordem, acesso). | Pergunta‑guia no quadro: *“Se eu tivesse uma lista de números, como poderia escolher apenas os pares?”* | Professor |
+| Ativar conhecimento prévio. | Os estudantes respondem em voz alta (todos ou em duplas). | Professor |
+
+---
+
+## 2. Exposição dialogada (15 min)
+
+| **Tempo** | **Conteúdo** | **Sugestão de interação** |
+|-----------|--------------|---------------------------|
+| 0‑2 min   | **Definição** – Uma *lista* é uma coleção ordenada de elementos, acessada por índice. Em Python: `lista = [1, 3, 2, 4]` | Pergunta: *“Qual o índice do número 2?”* (resposta: 2). |
+| 2‑5 min   | **Operações básicas** – `len()`, `append()`, `remove()`, `pop()`. | Demonstração rápida no editor. |
+| 5‑10 min  | **Filtragem** – Conceito de “compreensão de lista” (`[x for x in lista if x % 2 == 0]`). | Explique o operador `%` (módulo) e o que significa “par”. |
+| 10‑13 min | **Preservar a ordem** – Por que usar compreensão e não `filter()`. | Discussão: “Se a lista fosse `[5, 2, 8, 1]`, qual seria o resultado?” (2, 8). |
+| 13‑15 min | **Resumo visual** – Diagrama no quadro com a lista original e a lista resultante. | Pergunta de verificação: “Qual o índice do último elemento da nova lista?” (3). |
+
+**Resultado esperado da exposição:**  
+- O aluno entende que a *filtragem* pode ser feita com *compreensão de lista* e que a ordem original é mantida.  
+- Ele reconhece que, se a lista não tem números pares, a lista resultante será vazia.
+
+---
+
+## 3. Atividade em duplas (20 min)
+
+1. **Distribuição** – Cada dupla recebe um arquivo `exercicio_pares.py` contendo a lista de entrada e um espaço para o código.  
+   ```python
+   # Exemplo: lista1 = [1, 2, 3, 4, 5]  # → [2, 4]
+   lista = [...]          # <--- preencha com a sua lista
+   pares = []             # <--- seu código aqui
+   print(pares)
+   ```
+
+2. **Instruções** – O aluno deve:  
+   - Preencher `lista` com **uma** das três situações:  
+     a) lista vazia `[]`  
+     b) lista sem pares `[1, 3, 5]`  
+     c) lista com valores repetidos `[2, 4, 2, 6]`  
+   - Escrever a expressão de compreensão que filtre apenas os pares e **preserve** a ordem.  
+   - Executar o script e registrar o conteúdo de `pares` no quadro (escreva os valores que o programa imprime).
+
+3. **Tempo de resolução** – 12 min (7 min de codificação, 5 min de teste, 0 min de discussão).  
+
+4. **Entrega** – Cada dupla entrega o arquivo (ou captura de tela) contendo o código e o resultado para os três casos.
+
+---
+
+## 4. Fechamento e avaliação formativa (5 min)
+
+| **Ação** | **Objetivo** | **Como observar** |
+|----------|--------------|-------------------|
+| **Mostrar resultados** – Cada dupla lê em voz alta o que o programa imprimiu para cada caso. | Verificar se a lógica (uso de `% 2 == 0`) está correta e se a ordem é mantida. | Professor anota se o aluno entregou o código correto e se o resultado corresponde. |
+| **Feedback rápido** – Pergunta: *“O que acontece se a lista for vazia? Por que não há erro?”* | Consolidar o conceito de lista vazia e compreensão de lista. | Observa respostas e corrige dúvidas. |
+
+---
+
+## 5. Avaliação (formativa + somativa)
+
+| **Critério** | **Indicador** | **Ponto** |
+|--------------|---------------|-----------|
+| **Código** | Estrutura da compreensão (`[x for x in lista if x % 2 == 0]`); uso correto das variáveis. | 3 |
+| **Resultado** | Para `[1, 3, 5]` → `[]`; para `[2, 4, 2, 6]` → `[2, 4, 2, 6]`; para `[]` → `[]`. | 2 |
+| **Apresentação** | Explicação breve do que o código faz e como a ordem foi preservada. | 1 |
+| **Participação** | Contribuição ativa nas discussões e correção de erros entre pares. | 1 |
+
+**Peso total:** 7 pontos.  
+
+---
+
+## 6. Referências e recursos
+
+- **Livro de referência:** “Programação em Python” – Alura, 2023 – capítulos “Listas” e “List Comprehension”.  
+- **Documentação oficial:** <https://docs.python.org/3/tutorial/datastructures.html> – “List Comprehensions”.  
+- **Vídeo demonstrativo (3 min):** “How to filter even numbers in Python” – canal *Corey Schafer* (uso de `%`).  
+
+---
+
+## 7. Cronograma resumido (50 min)
+
+| Minuto | Atividade |
+|--------|-----------|
+| 0‑5    | Contextualização e perguntas‑guia |
+| 5‑15   | Exposição dialogada (definição, operações, compreensão) |
+| 15‑35  | Resolução em duplas (código + teste) |
+| 35‑40  | Apresentação dos resultados (leitura em voz alta) |
+| 40‑45  | Feedback rápido e dúvidas |
+| 45‑50  | Encerramento – reforço dos conceitos e entrega dos trabalhos |
+
+---
+
+### Dicas para o professor
+
+- **Verifique** se o editor está instalado e o Python 3 está ativo (`python --version`).  
+- **Tenha** à mão os três exemplos de listas (vazia, sem pares, com repetição) para que a dupla possa copiar e colar rapidamente.  
+- **Monitore** o tempo de execução; se o computador demorar, ajuste o tempo de teste.  
+- **Documente** as dúvidas que surgirem durante a apresentação; anote‑as para a próxima aula de revisão.
+
+--- 
+
+**Boa aula!** 🚀

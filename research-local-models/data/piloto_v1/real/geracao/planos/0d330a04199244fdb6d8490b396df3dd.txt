@@ -1,0 +1,191 @@
+# Plano de Aula: Refatoração por Extração de Função em Python
+
+**Disciplina:** Engenharia de Software / Desenvolvimento de Sistemas  
+**Nível:** Graduação em Computação  
+**Tema:** Refatoração de Código – Extração de Função (Eliminação de Duplicação)  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada, demonstração ao vivo e resolução de exercícios em duplas.  
+**Recursos Necessários:** Computadores com Python 3 instalado, editor de código (VS Code, PyCharm ou Jupyter), quadro branco/lousa digital, repositório local com o código "sujo" e testes.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1.  Identificar padrões de duplicação de código (Código Duplo) em Python.
+2.  Aplicar a técnica de **Extração de Função** para refatorar trechos duplicados.
+3.  Manter a integridade funcional do sistema, garantindo que os testes de regressão continuem passando após a alteração.
+4.  Justificar as mudanças realizadas e documentar o "antes" e o "depois".
+
+---
+
+## 2. Cronograma da Aula (50 minutos)
+
+| Tempo | Atividade | Descrição Detalhada |
+| :--- | :--- | :--- |
+| **00-05 min** | **Introdução e Contextualização** | Apresentação do tema, importância da DRY (*Don't Repeat Yourself*) e conexão com qualidade de software. |
+| **05-17 min** | **Exposição Dialogada** | Explicação conceitual, análise de "Código Sujo" no quadro e discussão sobre parâmetros e escopo. |
+| **17-24 min** | **Demonstração ao Vivo** | Instrutor mostra o processo de refatoração passo a passo em um editor (sem executar testes ainda). |
+| **24-44 min** | **Exercício Prático (Duplas)** | Os estudantes recebem o desafio, identificam a duplicação, extraem a função e executam os testes. |
+| **44-50 min** | **Feedback e Avaliação** | Apresentação rápida dos resultados, correção de dúvidas e entrega da documentação exigida. |
+
+---
+
+## 3. Conteúdo Teórico e Materiais (Exposição Dialogada)
+
+**Roteiro para o Instrutor:**
+
+1.  **Conceito Inicial:**
+    *   Pergunte à turma: *"O que é código duplicado?"* (Esperem respostas como "mesma lógica em dois lugares").
+    *   Defina: Código duplicado aumenta o risco de bugs. Se você mudar a regra no lugar A, esquece do lugar B.
+    *   Introduza a **Refatoração por Extração de Função**: Pegar um bloco de código repetitivo e transformá-lo em uma função única com nome descritivo.
+
+2.  **Análise no Quadro (Exemplo Visual):**
+    *   Escreva no quadro duas funções diferentes que fazem o mesmo cálculo:
+        ```python
+        def calcular_venda_a(data, produto):
+            if data.weekday() == 0: # Domingo
+                preco = 10.0
+            else:
+                preco = 20.0
+            
+            return preco * quantidade(produto)
+
+        def calcular_venda_b(data, produto):
+            if data.weekday() == 0: # Domingo
+                preco = 10.0
+            else:
+                preco = 20.0
+            
+            return preco * quantidade(produto)
+        ```
+    *   **Discussão:** O que é o problema? (Duplicação da lógica de preço). Como resolver? (Criar `def get_preco_dia(data):`).
+
+3.  **Cuidados na Extração:**
+    *   A função extraída deve receber apenas os dados necessários, não variáveis globais ou contexto desnecessário.
+    *   O nome da nova função deve refletir o que ela faz (ex: `is_promocao_domingo` em vez de `x`).
+
+---
+
+## 4. Material Prático para os Estudantes (Distribuição Digital)
+
+Crie um arquivo `refatoracao.py` no repositório do laboratório com a seguinte estrutura inicial:
+
+### Arquivo: `refatoracao_inicial.py`
+```python
+# Módulo de processamento de dados - Versão 1.0
+# Este código contém duplicação proposital para estudo.
+
+def processar_venda_a(data, qtd):
+    # Lógica de cálculo do desconto
+    if data.weekday() == 6: # Sábado
+        desconto = 0.10
+    elif data.weekday() == 5: # Sexta-feira
+        desconto = 0.05
+    else:
+        desconto = 0.00
+    
+    preco_final = qtd * (100 - desconto)
+    
+    print(f"Venda A: R$ {preco_final:.2f}")
+    return preco_final
+
+def processar_venda_b(data, qtd):
+    # Duplicação da lógica de cálculo do desconto acima
+    if data.weekday() == 6: # Sábado
+        desconto = 0.10
+    elif data.weekday() == 5: # Sexta-feira
+        desconto = 0.05
+    else:
+        desconto = 0.00
+    
+    preco_final = qtd * (100 - desconto)
+    
+    print(f"Venda B: R$ {preco_final:.2f}")
+    return preco_final
+
+def processar_venda_c(data, qtd):
+    # Terceira duplicação (mesma lógica ainda)
+    if data.weekday() == 6: # Sábado
+        desconto = 0.10
+    elif data.weekday() == 5: # Sexta-feira
+        desconto = 0.05
+    else:
+        desconto = 0.00
+    
+    preco_final = qtd * (100 - desconto)
+    
+    print(f"Venda C: R$ {preco_final:.2f}")
+    return preco_final
+
+# Função de teste principal para rodar os três casos
+def executar_tudo(data):
+    v_a = processar_venda_a(data, 2)
+    v_b = processar_venda_b(data, 2)
+    v_c = processar_venda_c(data, 3) # Note que a quantidade é diferente
+```
+
+### Arquivo: `testes.py`
+```python
+import datetime
+from refatoracao_inicial import executar_tudo
+
+def test_sexta():
+    hoje = datetime.date.today()
+    if hoje.weekday() == 5:
+        print("Teste de sexta-feira executado")
+        # Simulação de chamada para garantir execução
+        executar_tudo(hoje)
+    else:
+        assert False, "Não é sexta-feira"
+
+def test_sabado():
+    hoje = datetime.date.today()
+    if hoje.weekday() == 6:
+        print("Teste de sábado executado")
+        executar_tudo(hoje)
+    else:
+        assert False, "Não é sábado"
+```
+
+*(Nota para o professor: O script deve ser configurado no terminal dos alunos para rodar os testes automaticamente ou usar pytest).*
+
+---
+
+## 5. Atividade Prática (Exercício em Duplas)
+
+**Instruções:**
+1.  Formem duplas.
+2.  Analisem o código `refatoracao_inicial.py`.
+3.  Identifiquem onde ocorre a duplicação lógica.
+4.  Crie uma nova função chamada `calcular_preco(data, qtd)` que contenha apenas a lógica de cálculo do desconto e preço final.
+5.  Refatore o código para remover as três funções `processar_venda_a`, `b` e `c`.
+6.  Substitua os chamados no arquivo pelo uso da nova função.
+7.  Execute os testes (ou assertions manuais) para garantir que a saída numérica seja idêntica à do código original.
+
+**Entrega Obrigatória (Final da Aula):**
+*   Um arquivo `refatoracao_final.py` contendo o código limpo.
+*   Um texto breve no terminal ou print de tela mostrando os resultados dos testes.
+*   **Explicação Oral:** O instrutor deve perguntar: "Qual duplicação foi removida?" e "Por que a nova função é melhor?".
+
+---
+
+## 6. Avaliação e Encerramento (Últimos 6 minutos)
+
+1.  **Correção Rápida:**
+    *   Verifique se as duplas identificaram a duplicação correta (a lógica de desconto).
+    *   Verifique se os testes passam ou se o valor retornado é idêntico ao original (preservação de comportamento).
+2.  **Discussão:**
+    *   Pergunte: *"O que acontece se no futuro mudarmos a regra de 'Domingo' para ter desconto?"*
+    *   Resposta esperada: No código refatorado, alteramos apenas em um lugar (função `calcular_preco`). No original, teríamos que alterar 3 lugares.
+3.  **Encerramento:**
+    *   Entreguem o arquivo final para o professor (ou subam ao repositório).
+    *   Relembre que refatorar não é apenas "limpar", mas garantir manutenção futura e segurança de código.
+
+---
+
+## 7. Critérios de Avaliação da Aula
+Para considerar a atividade bem sucedida:
+*   **Participação:** Alunos devem interagir durante a exposição dialogada (minutos 05-17).
+*   **Código:** O arquivo `refatoracao_final.py` deve conter a função única e não duplicidade.
+*   **Testes:** Todos os testes fornecidos devem retornar sucesso (pass/fail green).
+*   **Justificativa:** O aluno deve ser capaz de explicar verbalmente por que a refatoração foi necessária (preservação do comportamento, redução de risco).

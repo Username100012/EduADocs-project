@@ -1,0 +1,54 @@
+**Plano de Aula: Testes Unitários para Função de Cálculo de Desconto em Python**  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+
+---
+
+### **1. Introdução (5 minutos)**  
+**Exposição dialogada:**  
+**Professor:** *"Vamos começar com uma pergunta: O que é um teste unitário e por que é importante escrevê-lo para uma função?"*  
+**Alunos:** Discutem rapidamente (ex.: *"Testes unitários verificam se a função retorna o resultado esperado para entradas específicas, garantindo qualidade do código"*).  
+**Professor:** *"Muito bem! Hoje, vamos criar testes unitários para uma função que calcula descontos. Isso ajuda a validar se o código funciona corretamente, mesmo após alterações."*  
+
+---
+
+### **2. Apresentação do Contrato da Função (10 minutos)**  
+**Professor:** Mostra o contrato da função `calculate_discount(price)` (especificação):  
+> *"A função calcula o desconto em uma compra com base no preço:  
+> - Se `price <= 50`, o desconto é **0**.  
+> - Se `50 < price <= 100`, o desconto é **5%** do preço.  
+> - Se `price > 100`, o desconto é **10%** do preço."*  
+
+**Perguntas guiadoras:**  
+- *"Quais são os **casos regulares** que devemos testar?"*  
+  *(Ex.: `price = 75` → desconto esperado: `3.75`)*  
+- *"Quais são os **valores de fronteira**?"*  
+  *(Ex.: `price = 50`, `price = 100`, `price = 101`)*  
+
+**Professor:** *"Vamos focar em um caso regular e um valor de fronteira para simplificar."*  
+
+---
+
+### **3. Resolução de Exercícios em Duplas (20 minutos)**  
+**Instruções:**  
+Cada dupla recebe um arquivo Python com a função `calculate_discount` (já implementada):  
+```python
+def calculate_discount(price):
+    if price <= 50:
+        return 0
+    elif price <= 100:
+        return price * 0.05
+    else:
+        return price * 0.10
+```  
+
+**Tarefa:**  
+1. Crie um teste unitário usando `unittest` para um **caso regular** (ex.: `price = 75`).  
+2. Crie um teste unitário para um **valor de fronteira** (ex.: `price = 50`).  
+
+**Exemplo de código para referência:**  
+```python
+import unittest
+
+class TestDiscountCalculator(unittest.TestCase):
+    def test

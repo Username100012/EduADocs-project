@@ -1,0 +1,342 @@
+Okay, I need to create a 50-minute lesson plan in Portuguese for a Computer Science undergraduate class about unit testing a discount calculation function in Python. Let me think through the steps.
+
+First, the topic is unit tests for a discount calculation function. The students should implement tests that check regular cases and boundary values based on the function's contract. The methodology is interactive lecture followed by pair exercises. Materials include Python 3, unittest, the discount function with a contract, and a whiteboard.
+
+The main goal is that by the end of the class, students can implement unit tests for regular and boundary cases. The assessment requires them to submit and run tests, explain expected values and results for one regular and one boundary case.
+
+Let me outline the time allocation. 50 minutes total.
+
+Start with a brief introduction (5 mins): Explain what unit tests are, why they're important, especially for functions like discount calculations. Maybe a quick example of a discount function without tests.
+
+Then, present the discount function contract. The contract should specify the function's purpose, parameters, return type, and maybe examples. For example, a function that calculates discount based on total price and discount percentage. Maybe with a boundary case like 0% or 100% discount.
+
+Next, show how to write the tests using unittest. The students need to create test cases for regular cases (e.g., 100 units, 10% discount) and boundary cases (like 0% or 100% discount). Wait, but discount percentages usually can't be negative or over 100%, so boundary cases might be 0 and .0001 or 99.999%? Hmm, maybe the problem defines specific boundary cases. The problem says "valores de fronteira", so edge cases.
+
+The function's contract: Let's say the function is called calculate_discount(price, discount_percentage). It returns the discounted price. The contract might state that discount_percentage is a float between 0 and 100 inclusive.
+
+So boundary cases would be discount_percentage = 0, 100, maybe negative or over 100, but according to the contract, they should be checked. Wait, the problem says "casos regulares e valores de fronteira". So regular cases are valid inputs within the expected range, and boundary cases are the extremes.
+
+Wait, the function's contract defines the allowed inputs. Let me think: the problem states "segundo seu contrato", so the tests must follow the contract. So the contract would specify the function's behavior.
+
+Let me define the function. Let's say the function is:
+
+def calculate_discount(price: float, discount_percentage: float) -> float:
+    """
+    Calcula o preço com desconto.
+    
+    Parâmetros:
+    price: float - Preço original
+    discount_percentage: float - Porcentagem de desconto (0.0 a 100.0)
+    
+    Retorna:
+    float - Preço após desconto
+    
+    Exemplo:
+    calculate_discount(100.0, 10.0) -> 90.0
+    """
+    if discount_percentage < 0 or discount_percentage > 100:
+        raise ValueError("Desconto deve ser entre 0.0 e 100.0")
+    return price * (1 - discount_percentage / 100)
+
+So the contract says discount_percentage must be between 0 and 100 inclusive. So boundary cases are 0, 100, and maybe negative or over 100 would be invalid, but the function raises an error. Wait, the problem says "valores de fronteira", so edge cases. So the tests should check valid cases (regular) and edge cases (like 0, 100, maybe also the minimum and maximum that the function can handle).
+
+Wait, the problem says "casos regulares e valores de fronteira". So regular cases are typical valid inputs, and boundary values are the edges of the input space as defined by the contract.
+
+So for the function, the contract specifies that discount_percentage is between 0 and 100. So boundary cases would be 0.0, 100.0, and maybe negative or over 100.0, but according to the function's contract, those would be invalid and raise an error. So the tests should include both valid and invalid cases? Wait, the problem says "valores de fronteira", which are edge cases. In unit testing, boundary cases for inputs might be the minimum and maximum values allowed.
+
+But the problem states "verifiquem casos regulares e valores de fronteira de uma função". So the function's tests should check regular cases (valid inputs) and boundary values (the edges of the input domain).
+
+So for the discount function, the regular case could be 100.0 with 10.0% discount, and boundary cases could be 0.0% and 100.0%.
+
+Wait, but if the function raises an error for invalid inputs, then the tests should check that the function raises the correct error for those cases. Hmm, the problem says "valores de fronteira", so maybe the boundary values are the edges of the valid input range. So the valid range is [0, 100], so boundary values are 0 and 100.
+
+So the tests would be:
+
+Regular case: price=100, discount=10 → 90.0
+
+Boundary cases: price=100, discount=0 → 100.0; price=100, discount=100 → 0.0
+
+Also, maybe check if the function raises an error when discount is negative or over 100. But the problem says "valores de fronteira", so maybe only the upper and lower bounds of the valid input range.
+
+Wait, the problem states: "verifiquem casos regulares e valores de fronteira". So the students need to create tests that check regular cases (like typical inputs) and boundary values (like the edges of the input domain as defined by the contract).
+
+So in the lesson plan, the teacher would present the function's contract, then show how to write tests for regular and boundary cases.
+
+Let me structure the 50 minutes.
+
+Time allocation:
+
+1. Introdução (5 min): Explicar o que são testes unitários, por que são importantes, exemplo rápido da função de desconto.
+
+2. Apresentação do contrato da função (5 min): Mostrar o contrato da função calculate_discount, com exemplos.
+
+3. Explicação do processo de criação de testes (10 min): Como escrever testes com unittest, exemplos de testes para casos regulares e fronteira.
+
+4. Resolução em duplas (20 min): Os alunos trabalham em duplas para implementar os testes.
+
+5. Discussão e avaliação (10 min): Os alunos apresentam os testes, explicam os casos regulares e fronteira.
+
+Wait, 5+5+10+20+10=50. But the problem says the assessment is that they submit and run the tests, explaining expected and results. So maybe the discussion time is part of the evaluation.
+
+Alternatively, maybe the 50 minutes are split as:
+
+- 5 min: Introdução
+
+- 10 min: Explicação do contrato e exemplos
+
+- 15 min: Exercício em duplas
+
+- 10 min: Discussão e apresentação dos resultados
+
+- 10 min: Conclusão e avaliação
+
+Wait, the problem says the duration is 50 minutes, so need to be precise.
+
+Let me structure it step by step.
+
+First, the teacher introduces the topic (5 min).
+
+Then, the function contract is presented (5 min).
+
+Then, the teacher demonstrates how to write the tests (10 min).
+
+Then, the students work in pairs (15 min).
+
+Then, 5 min for review and submission.
+
+Wait, 5+5+10+15+5=40. Hmm, need to adjust.
+
+Alternatively:
+
+1. Introdução (5 min)
+
+2. Apresentação do contrato e exemplos (5 min)
+
+3. Demonstrar como escrever testes (10 min)
+
+4. Resolução em duplas (20 min)
+
+5. Discussão e entrega (10 min)
+
+Total: 50.
+
+Yes, that works.
+
+In the demonstration part, the teacher shows a sample test case for a regular case and a boundary case. For example, using unittest.TestCase, the class CalculateDiscountTest with test_regular_case and test_boundary_case.
+
+The students need to write tests that check the expected results for regular and boundary inputs.
+
+The function is given, so the students don't have to write the function, just the tests.
+
+Wait, the problem says "implementar testes unitários que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto". So the function is already defined, the students need to write the tests.
+
+The materials include the function with contract, so the students have the function code.
+
+So the lesson plan should have the students write the tests for that function.
+
+Let me draft the plan in Portuguese.
+
+Start with:
+
+Título: Testes Unitários para Função de Cálculo de Desconto em Python
+
+Objetivo: Ao final da aula, o estudante deverá implementar testes unitários que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto conforme seu contrato.
+
+Duração: 50 minutos
+
+Metodologia: Exposição dialogada seguida de resolução de exercícios em duplas.
+
+Materiais: Computador com Python 3, unittest, função de cálculo de desconto com contrato, quadro.
+
+Estrutura da aula:
+
+1. Introdução (5 min): O que são testes unitários e por que são importantes para funções como cálculo de desconto. Exemplo rápido de uma função sem testes.
+
+2. Apresentação do contrato da função (5 min): Mostrar o contrato da função calculate_discount (exemplo em Python), incluindo parâmetros, retorno e exemplos.
+
+3. Demonstração de testes (10 min): O professor mostra como criar testes com unittest para casos regulares e fronteira. Exemplo de código para testar 10% de desconto em 100 unidades.
+
+4. Resolução em duplas (20 min): Os alunos escrevem os testes para casos regulares e fronteira. O professor circula para orientar.
+
+5. Discussão e avaliação (10 min): Os alunos apresentam os testes, explicam os casos regulares e fronteira, e o professor corrige.
+
+Wait, in the demonstration part, the teacher shows how to write the tests. For example, the test cases would be:
+
+- Caso regular: price=100.0, discount=10.0 → 90.0
+
+- Caso fronteira: price=100.0, discount=0.0 → 100.0
+
+- Caso fronteira: price=100.0, discount=100.0 → 0.0
+
+Also, maybe check for invalid inputs (but according to the problem, it's about regular cases and boundary values, so maybe the function raises an error for invalid inputs, but the problem says "valores de fronteira", so perhaps the boundary values are the valid edges.
+
+Wait, the problem states "valores de fronteira", which in this context would be the minimum and maximum values allowed by the contract. So for discount_percentage between 0 and 100, the boundary values are 0.0 and 100.0.
+
+So the tests would be:
+
+- Teste regular: 100.0, 10.0 → 90.0
+
+- Teste fronteira inferior: 100.0, 0.0 → 100.0
+
+- Teste fronteira superior: 100.0, 100.0 → 0.0
+
+The students need to implement these tests.
+
+The professor would demonstrate how to write the test class, using unittest.
+
+For example:
+
+import unittest
+
+class CalculateDiscountTest(unittest.TestCase):
+    def test_regular_case(self):
+        price = 100.0
+        discount = 10.0
+        expected = 90.0
+        result = calculate_discount(price, discount)
+        self.assertEqual(result, expected)
+
+    def test_boundary_case_low(self):
+        price = 100.0
+        discount = 0.0
+        expected = 100.0
+        result = calculate_discount(price, discount)
+        self.assertEqual(result, expected)
+
+    def test_boundary_case_high(self):
+        price = 100.0
+        discount = 100.0
+        expected = 0.0
+        result = calculate_discount(price, discount)
+        self.assertEqual(result, expected)
+
+But the function has a check for discount_percentage between 0 and 100, so if the student tests with discount=100, it's valid and returns 0.0.
+
+Wait, the problem says "valores de fronteira", so the students need to test the edges of the valid input space.
+
+So the teacher would present this example, and the students have to write similar tests.
+
+In the lesson plan, the teacher would explain that the tests should be written to check the expected behavior for valid inputs (regular cases) and the boundary values (the edges of the input domain).
+
+The assessment requires them to submit the tests and explain expected and actual results for one regular and one boundary case.
+
+So the plan should have the students write at least one regular and one boundary test.
+
+Now, in Portuguese.
+
+Let me write the plan step by step.
+
+First, title.
+
+Then, objective.
+
+Then, duration.
+
+Then, methodology.
+
+Then, materials.
+
+Then, the structure.
+
+I need to make sure the language is clear and the time allocation is realistic.
+
+In the introduction, the teacher explains unit tests, why they are important, and gives a brief example.
+
+Then, the function contract is presented with examples.
+
+Then, the teacher shows how to write tests.
+
+Then, students work in pairs.
+
+Then, discussion.
+
+Let me draft it in Portuguese.
+
+Título: Plano de Aula - Testes Unitários para Função de Cálculo de Desconto em Python
+
+**Nível de Ensino**: Graduação em Computação
+
+**Duração**: 50 minutos
+
+**Objetivo de Aprendizagem**: Ao final da aula, o estudante deverá implementar testes unitários que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto conforme seu contrato.
+
+**Metodologia**: Exposição dialogada seguida de resolução de exercícios em duplas.
+
+**Materiais**: 
+- Computador com Python 3 e biblioteca unittest
+- Função de cálculo de desconto com contrato definido
+- Quadro branco
+
+**Estrutura da Aula**:
+
+1. **Introdução (5 minutos)**:
+   - Explicar o conceito de testes unitários e sua importância para garantir a qualidade do código.
+   - Exemplo rápido: Um cenário onde um desconto mal calculado pode afetar o sistema de vendas.
+   - Contextualizar o tema: Testar uma função de cálculo de desconto para evitar erros em transações.
+
+2. **Apresentação do Contrato da Função (5 minutos)**:
+   - Mostrar o contrato da função `calculate_discount` em Python:
+     ```python
+     def calculate_discount(price: float, discount_percentage: float) -> float:
+         """
+         Calcula o preço com desconto.
+         
+         Parâmetros:
+         price: float - Preço original
+         discount_percentage: float - Porcentagem de desconto (0.0 a 100.0)
+         
+         Retorna:
+         float - Preço após desconto
+         
+         Exemplo:
+         calculate_discount(100.0, 10.0) -> 90.0
+         """
+         if discount_percentage < 0 or discount_percentage > 100:
+             raise ValueError("Desconto deve ser entre 0.0 e 100.0")
+         return price * (1 - discount_percentage / 100)
+     ```
+   - Destacar os casos regulares (ex: 100.0, 10.0) e valores de fronteira (0.0 e 100.0).
+
+3. **Demonstração de Testes Unitários (10 minutos)**:
+   - O professor ilustra como escrever testes com `unittest` para:
+     - Caso regular: `price=100.0`, `discount=10.0` → resultado esperado: `90.0`.
+     - Caso de fronteira: `price=100.0`, `discount=0.0` → `100.0`.
+     - Caso de fronteira: `price=100.0`, `discount=100.0` → `0.0`.
+   - Mostrar código de exemplo:
+     ```python
+     import unittest
+
+     class CalculateDiscountTest(unittest.TestCase):
+         def test_regular_case(self):
+             price = 100.0
+             discount = 10.0
+             expected = 90.0
+             result = calculate_discount(price, discount)
+             self.assertEqual(result, expected)
+
+         def test_boundary_case_low(self):
+             price = 100.0
+             discount = 0.0
+             expected = 100.0
+             result = calculate_discount(price, discount)
+             self.assertEqual(result, expected)
+
+         def test_boundary_case_high(self):
+             price = 100.0
+             discount = 100.0
+             expected = 0.0
+             result = calculate_discount(price, discount)
+             self.assertEqual(result, expected)
+     ```
+   - Explicar que os testes devem verificar a lógica da função para os casos definidos.
+
+4. **Resolução em Duplas (20 minutos)**:
+   - Os alunos trabalham em duplas para implementar testes para:
+     - Um caso regular (ex: 200.0, 5.0 → 190.0).
+     - Um valor de fronteira (ex: 50.0, 100.0 → 0.0).
+   - O professor circula para orientar, ajudando a identificar erros comuns (ex: esquecer de importar unittest).
+
+5. **Discussão e Avaliação (10 minutos)**:
+   - Os alunos apresentam seus testes, explicando:
+     - O caso regular escolhido e o resultado esperado.
+     - O valor de fronteira escolh

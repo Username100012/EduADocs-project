@@ -1,0 +1,667 @@
+{
+  "selecionados_antes_da_coleta": true,
+  "total_pares": 60,
+  "total_planos": 120,
+  "pares": [
+    {
+      "par_id": "c46d0c37d1286d8eb835c309fc45a523289daa70ad542729b32a3dedcb603524",
+      "modelo": "llama3.2:1b",
+      "topico": "ap-03",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C1": "e08722baa4bf4e66982f4a7a8dd8667b",
+        "C2": "d6d4820dd72b4bbb915865b69c2be7d4"
+      }
+    },
+    {
+      "par_id": "efa24f5e38c3ec71931f6415f1d648f734f9022332e84d00f8d785f2d7ced22c",
+      "modelo": "llama3.2:1b",
+      "topico": "es-01",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C1": "868f04b5b51046b1a678fa6bac7c9085",
+        "C2": "7ed4daca78f64ef3a907e1b8a1d13586"
+      }
+    },
+    {
+      "par_id": "b9d73a9a24b3ba0732677319fa4cf4acdd71b6a74276f1c635205d3929c87d49",
+      "modelo": "llama3.2:1b",
+      "topico": "bd-02",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C1": "07c233e7ed1c4409b38fac5356e51a98",
+        "C2": "7eee127ff2614968b2f32b947c64dbb5"
+      }
+    },
+    {
+      "par_id": "a29c9063220b5c2274539acf5f859cd11a3e38430d870ed573b4f387fd5c23eb",
+      "modelo": "llama3.2:1b",
+      "topico": "es-04",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C1": "f86c1289a8a24c3b82f3a52c87c46086",
+        "C2": "3356fb68b8b143b2b1742450b5e7a155"
+      }
+    },
+    {
+      "par_id": "ded7947672bc65c3fde48d918f6260622f7400f925edea7c985a1fcee0a9aa99",
+      "modelo": "llama3.2:1b",
+      "topico": "bd-03",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C2": "b64270c1f12f4be399df62be89c1b059",
+        "C1": "7f88420ba20241bfa2ebe6075655587f"
+      }
+    },
+    {
+      "par_id": "f952d86b2968938f7fb1fb36dffad58e26c2391b3b75f4278c691f3d1f195234",
+      "modelo": "llama3.2:1b",
+      "topico": "ap-01",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C1": "11bcbf01b3964eb4b2d788fe45cd0696",
+        "C2": "5fcaeb397f3b496493e282d3bdda9b1f"
+      }
+    },
+    {
+      "par_id": "a4801e0304cd42702baea0096a964e627948839729fda0252ffd03d745847597",
+      "modelo": "llama3.2:3b",
+      "topico": "bd-01",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C1": "33d79705e36d4c8aa3b48bb6c7394815",
+        "C2": "90838efd8e3c43b39b2d98e906164028"
+      }
+    },
+    {
+      "par_id": "13a4c04d7980d28937fb7751d8cde2d27ecb59a448b6d0ef2c90aa7fd378c69d",
+      "modelo": "llama3.2:3b",
+      "topico": "ap-01",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C2": "53611319b54147dabf919e33f56fe212",
+        "C1": "149378314a934a1f8b8dfb83012ff3ce"
+      }
+    },
+    {
+      "par_id": "d3597d40d08b8d3f3daf95a92097fdb48d21f9c1f8296b3a867c5e36358ddfbc",
+      "modelo": "llama3.2:3b",
+      "topico": "ap-02",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C2": "4e1dcfab8fb1433cb4975fa7fc793f8f",
+        "C1": "5f98ce3d6d7d460a9332d4e0e7996973"
+      }
+    },
+    {
+      "par_id": "8164ae3d96b7b89e37e0c6c398774022781aed4c7b58a10f6b9693c206aa8b18",
+      "modelo": "llama3.2:3b",
+      "topico": "es-02",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C2": "4029d2cbd8e045ca8f9fe26b1cf97504",
+        "C1": "bc0d2633821d47afaf31f22baadf0480"
+      }
+    },
+    {
+      "par_id": "efb603e9320cda1a5b3c4dc794c041ff927511ee86ec709ea046a0a06ad9131b",
+      "modelo": "llama3.2:3b",
+      "topico": "es-01",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C1": "f6eabe51b2e04b8cadabc982de1898a0",
+        "C2": "d40c048d2f5340b4a82e8e60dc826dad"
+      }
+    },
+    {
+      "par_id": "da579dee5a960792691f7ba5f4b3271e44796aeb8ce6d122827cf90d4e44b14b",
+      "modelo": "llama3.2:3b",
+      "topico": "bd-03",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C2": "6469f915cdc5431aa0f6fa806a0d53ab",
+        "C1": "7a5c0f02238a487093237e78bd6775db"
+      }
+    },
+    {
+      "par_id": "02de686728e4a88feebe3e0aa533ee670531fb965ec46e8ca719ee78da64c7de",
+      "modelo": "llama3.1:8b",
+      "topico": "bd-01",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C2": "0031f2ab436d4d1f940e89341e405507",
+        "C1": "080372c45f1e4142b3687facd0801b02"
+      }
+    },
+    {
+      "par_id": "4ae65d05ad577872e5fec39628219326cf97b7f3dadc041f040de781d243c9b4",
+      "modelo": "llama3.1:8b",
+      "topico": "ap-01",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C2": "c631a031f3954f53b13d81f4df3c89b4",
+        "C1": "1a4c7d62c2e74e03b61309c6a695a729"
+      }
+    },
+    {
+      "par_id": "8e1ca0a01a57a9ca5118f060d1eaaf4ce3696e900e5f496b10c1ed059d9a0ac1",
+      "modelo": "llama3.1:8b",
+      "topico": "es-01",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C1": "f6e10b89f5da48959de4eeff524e26fa",
+        "C2": "e479114d376440ba91e58f7099ea5a1f"
+      }
+    },
+    {
+      "par_id": "11f277a23ed53c5b048f50bcaca34880ddf92feec10cad465342725629a1af78",
+      "modelo": "llama3.1:8b",
+      "topico": "es-02",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C1": "820e9a9fc3674599ad29234f1f95de15",
+        "C2": "75df2ed771ec4b13b077ca6245009a94"
+      }
+    },
+    {
+      "par_id": "b6001732a741159e512fceb904d9d9e696024669d800c42731f06ab3b7d37481",
+      "modelo": "llama3.1:8b",
+      "topico": "bd-02",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C1": "3d700ad8e8574ff7826b5118be824e97",
+        "C2": "b4b61406b7a642529448b4949626a135"
+      }
+    },
+    {
+      "par_id": "7d098c6014cca3f318072306087fcc64d85e461f214ade3eeb784c43f6c98c93",
+      "modelo": "llama3.1:8b",
+      "topico": "ap-02",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C2": "95b8b3cde46d486fbdcc8c59f29312dd",
+        "C1": "27f598acb74e4b5ba193809d3c0b7109"
+      }
+    },
+    {
+      "par_id": "f59fba20ec0eba9c4870be386869bbdbda43c6effd249c380c79c23f3954564f",
+      "modelo": "gemma4:e2b",
+      "topico": "ap-01",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C1": "79c92984d2aa4336a71cd865b557032f",
+        "C2": "46900fdec8164de0b90c4ac33bc0b5c7"
+      }
+    },
+    {
+      "par_id": "3c23a0907b0e113bc8f2be4de8a172ffd8b0834359019387f83019cc13b84ca5",
+      "modelo": "gemma4:e2b",
+      "topico": "ap-02",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C1": "c07144fafc234883a3b3e9679f40a42b",
+        "C2": "fd792b50696042b1bb6a8f9170b52049"
+      }
+    },
+    {
+      "par_id": "266f5e75ae89247077e424d9d55a4dfb3fa6ff56b2a1e1a57e357988dc1dd331",
+      "modelo": "gemma4:e2b",
+      "topico": "es-04",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C2": "abf2b50892d747faa3c9848ce22b4ae2",
+        "C1": "8cd8e971760f4b1cbf1c1faf71adc036"
+      }
+    },
+    {
+      "par_id": "c8ea50d0e1b05f0e20ffb84f4b8ce9671c0fab44fa6feef84c6ce3fe58ce484b",
+      "modelo": "gemma4:e2b",
+      "topico": "bd-02",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C1": "8a9413eb971a455f870f4fc7744c0181",
+        "C2": "b89b804718d84788a5596f43a876c0eb"
+      }
+    },
+    {
+      "par_id": "795cbd0d99272a0c4aad3c275eff27c9605693955ca610e6aa3df75d14aa0538",
+      "modelo": "gemma4:e2b",
+      "topico": "es-03",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C1": "e026b5238e794221a38e5e75651f5f19",
+        "C2": "ff3d1bb210234d9ba14f75f38a009388"
+      }
+    },
+    {
+      "par_id": "f1722dfc8614797c646ce3825f3139cb115e54168bfbd89c9542b43cd3507188",
+      "modelo": "gemma4:e2b",
+      "topico": "bd-04",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C1": "dac87a6239734e479f30c50fdfb65481",
+        "C2": "fc077566dda944eb8f68d9d74ed1666f"
+      }
+    },
+    {
+      "par_id": "c86fe11acf0018b62676c46bd85ffc58751a77c41d79490dca1af8414f50a0e1",
+      "modelo": "gemma4:e4b",
+      "topico": "ap-04",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C1": "0ae93b00c1fa471ea21b06dc696613ae",
+        "C2": "8d019d5e31064d7fb02c819be1e50d17"
+      }
+    },
+    {
+      "par_id": "932c7d1f89906a7811bc52cd855b5e862f96be3140a034450e4f36c43a9321ce",
+      "modelo": "gemma4:e4b",
+      "topico": "es-03",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C2": "aea3158cdc27496b897a2499b3d8e2ff",
+        "C1": "8c7cd046a42a4b6f85067f456a7ac8b8"
+      }
+    },
+    {
+      "par_id": "86428571bfa54e4d1e5534e8189b57aa14c9bc6103de10e3e727c6355ee2812d",
+      "modelo": "gemma4:e4b",
+      "topico": "ap-01",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C1": "0167d5d8ef2542ebaf25dbe1cdd6329d",
+        "C2": "6e86472a1ee0467e886d9724541473c1"
+      }
+    },
+    {
+      "par_id": "74d94d161fd8d5038f79eb1e285781d37bbe160bd72234563b43daca2a3a9ba1",
+      "modelo": "gemma4:e4b",
+      "topico": "es-04",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C2": "82cf2c4728914f83aa713ef941599f85",
+        "C1": "7cb86c35caf846349baed102689fcafb"
+      }
+    },
+    {
+      "par_id": "7c9053a0a97d1323bdc6710fdf425d354545a4de5eae62171b12886d543e3e3d",
+      "modelo": "gemma4:e4b",
+      "topico": "bd-04",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C1": "74d956f750a44f0aa4c807c07468603f",
+        "C2": "215dc2c8be7041bd8bad17e53789b71f"
+      }
+    },
+    {
+      "par_id": "995bfc2124e0cd279e346284d9bc99abdb082cf738738e659963efd750931b76",
+      "modelo": "gemma4:e4b",
+      "topico": "bd-03",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C2": "750fe75a53ca460ba904399d7bbeeb1c",
+        "C1": "fe775ec4c81b4a318e32cc21ac5b6d89"
+      }
+    },
+    {
+      "par_id": "fdedb3a61e8d53c33594dc4012d3851642aea61c521abc401af8637f7bcdc112",
+      "modelo": "qwen3:4b-q4_K_M",
+      "topico": "bd-01",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C1": "3afd1ae1c414433a8b0e568f557c660d",
+        "C2": "06a36dba77f24b3b934eec951ece71ab"
+      }
+    },
+    {
+      "par_id": "48bfdbb05c275b3c51f39dd147a679756b3adb0228206c2230a318d454e11595",
+      "modelo": "qwen3:4b-q4_K_M",
+      "topico": "ap-02",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C1": "e1c505088ed947d9a9c765645e0265ac",
+        "C2": "47be6462abd045d6b01b6938c67a7b9b"
+      }
+    },
+    {
+      "par_id": "c5f1be742add2de8dea2711caacde1246960d36f5010e6db4c0c4ff180c20040",
+      "modelo": "qwen3:4b-q4_K_M",
+      "topico": "es-02",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C1": "f1a9d5b8e1494220bdbb96111039b9f0",
+        "C2": "efe60ba3b2ee47059cf6fb03fde3b4b0"
+      }
+    },
+    {
+      "par_id": "f080d3855af406d093cddda1065524de4cca96dc13f152c4cdda7af2ca705e2d",
+      "modelo": "qwen3:4b-q4_K_M",
+      "topico": "bd-03",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C2": "001df546ed7f4bb5aeafc4791af3ae2d",
+        "C1": "cd67f2184656498d89bbe56d561d2e7f"
+      }
+    },
+    {
+      "par_id": "d4bf6f9ceea42f9fa6d49070ddbeb00824f990abe251b06fdcbe93bedf85f414",
+      "modelo": "qwen3:4b-q4_K_M",
+      "topico": "es-01",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C1": "256def2f0e2a4375b050c7a6ed05b3af",
+        "C2": "14467a5a5e7f436db063ba4771ebcfbb"
+      }
+    },
+    {
+      "par_id": "7624adc411c3f1ebf55f41a8c767b95bd95a26d907e5b469cd1f6e0ffc29d8e3",
+      "modelo": "qwen3:4b-q4_K_M",
+      "topico": "ap-04",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C1": "5a49a97daa274868b3df8048877c8bdb",
+        "C2": "7f9431bbead54b339b4a3e3618f055b5"
+      }
+    },
+    {
+      "par_id": "692a30f577effa7c7d2fb81f51b72756ccb3f39e770b72ba3d1b20a8a1787d68",
+      "modelo": "qwen3:8b",
+      "topico": "es-01",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C2": "e02c747e19364dab8908c0b9f06666ac",
+        "C1": "71221432e7e64668b55f0bd0b74fbb4d"
+      }
+    },
+    {
+      "par_id": "984907b0b17561704650b63b43867598b5d473a2f0ff74b71fb507f6cb307c06",
+      "modelo": "qwen3:8b",
+      "topico": "ap-04",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C2": "9c1c1252f5b74677afb2a86c4fed7e5c",
+        "C1": "201fea5f6080489bb8fe9a9405c93a7e"
+      }
+    },
+    {
+      "par_id": "34aeac7be8c3f002280212b264ff67712b22e4997347e0838abd20724b84f376",
+      "modelo": "qwen3:8b",
+      "topico": "bd-03",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C2": "e359d470cb8749a08dc379f3ff3fccde",
+        "C1": "0f95b01a42734743828e75aedf3a6e0c"
+      }
+    },
+    {
+      "par_id": "d4a714f227063494ef37b6512c2fc86041ec62784c19372f402cc00f6b89a344",
+      "modelo": "qwen3:8b",
+      "topico": "ap-03",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C1": "87035524f6994c5abeecc266aa48cdcd",
+        "C2": "e8840883f82f40a1acce76c8a8320feb"
+      }
+    },
+    {
+      "par_id": "df658c7768cb57bf50c8ebb2f3ba43e0eee9fa6aa429def068131fd42cda82eb",
+      "modelo": "qwen3:8b",
+      "topico": "bd-01",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C2": "5d27c9697d92466e8b4ae2536c91874d",
+        "C1": "998b8cc4df7e4289aedf363cee2b4569"
+      }
+    },
+    {
+      "par_id": "54117ee310f95cc0c5120f9f27cd39a9f8f5a1062b62d152e7b09c657374c48e",
+      "modelo": "qwen3:8b",
+      "topico": "es-02",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C1": "c378817a93374cf2895a68d41640f39f",
+        "C2": "3b49d4402d754615bdc9a556ea0eefa6"
+      }
+    },
+    {
+      "par_id": "19e624f9aa928852703b1eb2f97e0362853d5bc159b30f93a0ed5ccf76b7a341",
+      "modelo": "qwen3.5:4b",
+      "topico": "ap-03",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C1": "4fd70a415fe146e7b272ad50670a775e",
+        "C2": "227972411b6545aba45237bafa2c08c6"
+      }
+    },
+    {
+      "par_id": "a2c2908790e830639b8a5ff671ef35ce48ea0d747555f5ef3eb7592860849418",
+      "modelo": "qwen3.5:4b",
+      "topico": "bd-04",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C2": "71bd89de6adf4339a9201c3317e967dc",
+        "C1": "d809977a3eb44479a0b36d3f778a15be"
+      }
+    },
+    {
+      "par_id": "aa5f0d61063f01151e5e366cff65c3dbdcd4eceabf96df60d9639c64c110f031",
+      "modelo": "qwen3.5:4b",
+      "topico": "es-02",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C1": "77e63f8730e54e5f8752df6df8bafbd3",
+        "C2": "71c76f7e8be645d89f74a042763cef4f"
+      }
+    },
+    {
+      "par_id": "63a87071cd11fda62a67c58c4c6683ab9d658162b7413f8a782a57d181dc091e",
+      "modelo": "qwen3.5:4b",
+      "topico": "ap-04",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C2": "f8ef62ac75944a74bdf442bb76cb5614",
+        "C1": "f7573281777844c2abfa4d55933b8ef1"
+      }
+    },
+    {
+      "par_id": "3868fb9d255a03c8d3a4c816bb949329091503d4df1de955f98c0a2d5bd171fb",
+      "modelo": "qwen3.5:4b",
+      "topico": "es-04",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C2": "83a66fd5463c46dd86a2084b55b09e6b",
+        "C1": "cc222ea02fee4d1ab64ad971c92b0c9a"
+      }
+    },
+    {
+      "par_id": "e92fa593236c849d44860fa908655dada73c4933358ab16bcfe5f4f858a40b60",
+      "modelo": "qwen3.5:4b",
+      "topico": "bd-03",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C1": "d804139e51e24f24a7d5806dc9dafce9",
+        "C2": "3995521ecfc5487dab2c67babd909498"
+      }
+    },
+    {
+      "par_id": "85e4db3c5d711e85e9aaa5a6e59b3ca2cde33e2394bd4012f7a5a9c3b5cd90a8",
+      "modelo": "qwen3.5:9b",
+      "topico": "es-04",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C1": "700f1464cd1c4c12a775a36e2f432188",
+        "C2": "17d07b55249f440894f8eac6cbb5176f"
+      }
+    },
+    {
+      "par_id": "b30e9351fa9f481cac3b0fd969827c671308edb8ee143742178976a3d84471c2",
+      "modelo": "qwen3.5:9b",
+      "topico": "ap-03",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C2": "04990995b9fd4d6286a0e54bc41e2ecb",
+        "C1": "d65805fe41754d4da9d71739306aa022"
+      }
+    },
+    {
+      "par_id": "630cd188e0b751c14acdf3e575198051c7820f07f9fae5be86113da57d7483cd",
+      "modelo": "qwen3.5:9b",
+      "topico": "bd-04",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C1": "e48ad81880124ddcbf744b3da726c603",
+        "C2": "4b4b317e8f0f43b4996f1a7a86848172"
+      }
+    },
+    {
+      "par_id": "58fd4bb2b9769ac9b886132b9065ee44f12042e73492f4a13f548b02a98d8ac6",
+      "modelo": "qwen3.5:9b",
+      "topico": "es-01",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C2": "e1a5f4db97cc4d30925f0699f4d3fa41",
+        "C1": "635537cf05ae46c1bb5b24446bbf207e"
+      }
+    },
+    {
+      "par_id": "a840acdfcb307ac842a82db3b322b25b4142548e8e98a6d98baabf57dd549d03",
+      "modelo": "qwen3.5:9b",
+      "topico": "ap-02",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C1": "42a02bff187448a4ae3db418db69d408",
+        "C2": "56a8fcfcd07740edb91562eff7414318"
+      }
+    },
+    {
+      "par_id": "f5b2147911ffeddd50a6f44867d5f331441a153a1913197007325f23344f8af2",
+      "modelo": "qwen3.5:9b",
+      "topico": "bd-02",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C1": "e6cd80cd87f14e65b8b146f7b37411e6",
+        "C2": "d92cd73d68144002be29fe12b3acfac3"
+      }
+    },
+    {
+      "par_id": "fb2b94352fae23dcf90e893212b53f4b36245f43df860581419c966cda280690",
+      "modelo": "nemotron-3-nano:4b",
+      "topico": "bd-01",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C1": "5fc50976f4e64443b0f3dc635f37682d",
+        "C2": "75d7b845b2b44f2fadba161b20a503b2"
+      }
+    },
+    {
+      "par_id": "57e26890d6e2404953bd234c4f3d41e0bc19692d0f3cb3d7f84407f69f6dbd57",
+      "modelo": "nemotron-3-nano:4b",
+      "topico": "ap-03",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C1": "6762398d5f4c477eb88ef88f1a228dff",
+        "C2": "a5db6f87c9744ca8afcbe6d94608ae1c"
+      }
+    },
+    {
+      "par_id": "f374cab3cff8f1ad245dcd15bb51f87d77c3a16ef03632fd393a80aedd6f4e6c",
+      "modelo": "nemotron-3-nano:4b",
+      "topico": "ap-04",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C2": "0e0f3aad0688441ebb6aa56f1c9dd96a",
+        "C1": "7aabac9b11e84951a9a004b894dd89f4"
+      }
+    },
+    {
+      "par_id": "8b15fb8a7303eda342d7c0a22d2324cb8c5266dadfa53de8c316bb3a3572b032",
+      "modelo": "nemotron-3-nano:4b",
+      "topico": "es-01",
+      "repeticao": 3,
+      "seed": 202611103,
+      "planos": {
+        "C2": "f9618a754f19411e94bd5dbc032c2103",
+        "C1": "c128f9284b0c4669bb2f142e2efd33e4"
+      }
+    },
+    {
+      "par_id": "f861d660161936bb1c2b32f05234d33dccce488575001a9b5713e598c571fc4d",
+      "modelo": "nemotron-3-nano:4b",
+      "topico": "bd-02",
+      "repeticao": 1,
+      "seed": 202611101,
+      "planos": {
+        "C1": "8154ee522b834b958621e8f1607722c0",
+        "C2": "eb8ee04b754e4c3db742f07455c28245"
+      }
+    },
+    {
+      "par_id": "a5c4e9961591072fd404838268e5210e30c7b6163682fede32cd4eb8ae8ad220",
+      "modelo": "nemotron-3-nano:4b",
+      "topico": "es-03",
+      "repeticao": 2,
+      "seed": 202611102,
+      "planos": {
+        "C2": "b958a1ceaa4e42fcb66cda1c5b6dae74",
+        "C1": "5a7d6bacaaa741988f50193b6e7623ad"
+      }
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+Este plano de aula foi elaborado para uma disciplina de programação em nível de graduação, focando na introdução e aplicação prática das estruturas condicionais em Python.
+
+---
+
+# Plano de Aula: Estruturas Condicionais em Python
+
+## 📚 Informações Gerais
+
+| Campo | Detalhe |
+| :--- | :--- |
+| **Disciplina:** | Programação Orientada a Objetos / Introdução à Programação |
+| **Tópico:** | Estruturas Condicionais (`if`, `elif`, `else`) |
+| **Nível:** | Graduação em Computação |
+| **Duração:** | 50 minutos |
+| **Pré-requisitos:** | Conhecimento básico de sintaxe Python (variáveis, tipos de dados, entrada/saída). |
+| **Recursos:** | Computador com Python 3 instalado, Editor de Código (VS Code, PyCharm, etc.), Quadro/Projetor, Material de apoio (slides ou anotações). |
+
+## 🎯 Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante deverá ser capaz de:
+
+1. **Compreender** o papel das estruturas condicionais na tomada de decisão em programas.
+2. **Utilizar** corretamente as estruturas `if`, `elif` e `else` em Python.
+3. **Aplicar** a lógica condicional para classificar um número inteiro em três categorias distintas (positivo, negativo ou zero).
+4. **Desenvolver** código funcional que utilize operadores de comparação e estruturas condicionais aninhadas.
+
+## 📝 Estrutura da Aula (50 minutos)
+
+| Tempo (min) | Etapa | Atividade | Metodologia | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-5** | **Introdução e Aquecimento** | Revisão rápida sobre variáveis e a necessidade de tomar decisões em um código. | Exposição Dialogada | Quadro/Projetor |
+| **5-20** | **Exposição Dialogada (Teoria)** | Apresentação detalhada das estruturas `if`, `elif` e `else`. Explicação de operadores de comparação e blocos de código. | Exposição Dialogada (Professor-Aluno) | Slides/Quadro |
+| **20-30** | **Exemplo Guiado** | Implementação conjunta do problema proposto (classificação de número) no editor de código, passo a passo. | Demonstração (Code Walkthrough) | Computador, Editor de Código |
+| **30-45** | **Resolução em Duplas (Prática)** | Os alunos trabalham em duplas para implementar a solução completa, testando diferentes casos de teste. | Resolução de Exercícios em Duplas | Computador, Editor de Código |
+| **45-50** | **Conclusão e Avaliação** | Apresentação das soluções e definição dos critérios de entrega. Esclarecimento de dúvidas finais. | Feedback e Instruções | Quadro |
+
+---
+
+## 🗣️ Detalhamento das Etapas
+
+### Etapa 1: Introdução e Aquecimento (5 min)
+
+* **Abertura:** Inicie perguntando aos alunos: "Como um programa de computador toma decisões?"
+* **Conexão:** Explique que a capacidade de um programa de executar tarefas diferentes baseadas em condições é o que permite a inteligência do código. Introduza o conceito de **tomada de decisão**.
+
+### Etapa 2: Exposição Dialogada (15 min)
+
+* **Conceito de Condicionais:** Apresente o `if` como a estrutura fundamental.
+* **Operadores de Comparação:** Demonstre os operadores essenciais (`==`, `>`, `<`, `>=`, `<=`, `!=`).
+* **Estrutura `if`:** Mostre a sintaxe básica.
+* **Estrutura `if/else`:** Explique como o `else` serve como um "plano B" (o que acontece se a condição for falsa).
+* **Estrutura `if/elif/else`:** Explique a necessidade do `elif` (else if) para testar múltiplas condições sequencialmente e a importância da ordem das verificações.
+    * *Exemplo no Quadro:* Desenhe um fluxograma simples ou a estrutura lógica de classificação (Se > 0, então Positivo; Senão Se < 0, então Negativo; Senão, é Zero).
+
+### Etapa 3: Exemplo Guiado (10 min)
+
+* **Enunciado do Problema:** Apresente o desafio: "Implementar um programa que recebe um número inteiro e o classifica como **Positivo**, **Negativo** ou **Zero**."
+* **Codificação Conjunta:**
+    1. Comece no editor de código.
+    2. Peça aos alunos para definirem a variável de entrada.
+    3. Guiar a escrita da primeira condição (`if número > 0`).
+    4. Guiar a escrita da segunda condição (`elif número < 0`).
+    5. Guiar a escrita do caso final (`else`).
+    6. **Testes:** Execute o código com os três casos (ex: 10, -5, 0) para garantir que a lógica está correta.
+
+### Etapa 4: Resolução em Duplas (15 min)
+
+* **Distribuição da Tarefa:** Peça aos alunos para, em duplas, refatorarem o código guiado e adicionarem testes de borda (números muito grandes ou pequenos, se aplicável).
+* **Monitoramento:** Circule pela sala, observando as duplas, auxiliando na depuração de erros de sintaxe ou lógica, e garantindo que todos estejam aplicando o conceito de `if/elif/else` corretamente.
+* **Foco:** Incentive as duplas a discutirem a lógica: "Por que o `if` deve vir primeiro?" e "O que acontece se eu esquecer o `else`?".
+
+### Etapa 5: Conclusão e Avaliação (5 min)
+
+* **Revisão Rápida:** Peça a uma dupla para compartilhar rapidamente a solução final no quadro. Reforce os pontos chave (sequência lógica, uso correto dos operadores).
+* **Instruções de Avaliação (Entrega):**
+    * **Entrega:** O estudante deverá entregar o arquivo de código Python (`.py`).
+    * **Demonstração:** O estudante deverá demonstrar a execução do código, mostrando a saída correta para os seguintes inputs:
+        1. Um número positivo (Ex: 15)
+        2. Um número negativo (Ex: -8)
+        3. O número zero (Ex: 0)
+
+---
+
+## 📝 Avaliação do Aprendizado
+
+A avaliação será realizada por meio da entrega do código e da demonstração de sua execução, conforme os seguintes critérios:
+
+| Critério | Pontuação | Descrição |
+| :--- | :--- | :--- |
+| **Estrutura Lógica** | 50% | Uso correto e sequencial das estruturas `if`, `elif` e `else`. |
+| **Sintaxe Python** | 30% | Uso correto de operadores de comparação e sintaxe Python. |
+| **Funcionalidade** | 20% | O programa classifica corretamente os três tipos de números (positivo, negativo, zero). |
+
+**Formato de Entrega:** Código Python e um breve vídeo/captura de tela demonstrando a execução com os três casos de teste.

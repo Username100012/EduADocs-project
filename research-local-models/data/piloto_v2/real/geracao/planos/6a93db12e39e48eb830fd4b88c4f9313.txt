@@ -1,0 +1,63 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Objetivo:** Ao final da aula, o estudante deverá escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada (15 minutos)**
+ * Introdução ao SELECT e WHERE em SQL
+ * Explicação da sintaxe básica da consulta SQL
+ * Exemplo de consulta SQL com WHERE
+ * Discussão sobre a importância do filtro (WHERE) na consulta SQL
+2. **Resolução de Exercícios em Duplas (20 minutos)**
+ * Distribuição de papel e caneta para as duplas
+ * Exemplo de tabela de produtos com dados de exemplo
+ * Perguntas para resolver em duplas:
+ + Qual consulta SQL seleteria apenas os produtos com preço inferior a 50?
+ + Qual consulta SQL seleteria apenas os produtos com preço superior a 100?
+ + Qual consulta SQL excluiria os produtos com preço inferior a 20?
+3. **Avaliação (10 minutos)**
+ * Distribuição de papel e caneta para os alunos
+ * Aula do exemplo de consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100
+ * Aulas do exercício de dupla para resolver a consulta SQL
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabela de produtos com dados de exemplo
+* Quadro para anotações
+
+**Avaliação:**
+
+* O estudante deverá entregar a consulta SQL e a tabela resultante
+* O estudante deverá explicar quais registros foram excluídos pelo filtro
+
+**Conteúdo:**
+
+1. **Introdução ao SELECT e WHERE**
+ * O SELECT é usado para selecionar dados da tabela
+ * O WHERE é usado para filtrar os dados da consulta SQL
+2. **Sintaxe básica da consulta SQL**
+ * SELECT nome do campo
+ * FROM nome da tabela
+ * WHERE condição
+3. **Exemplo de consulta SQL com WHERE**
+ * Exemplo de consulta SQL que selecione apenas os produtos com preço superior a 50
+ * Discussão sobre a importância do filtro (WHERE) na consulta SQL
+4. **Resolução de Exercícios em Duplas**
+ * Perguntas para resolver em duplas:
+ + Qual consulta SQL seleteria apenas os produtos com preço inferior a 50?
+ + Qual consulta SQL seleteria apenas os produtos com preço superior a 100?
+ + Qual consulta SQL excluiria os produtos com preço inferior a 20?
+5. **Aula do Exemplo de Consulta SQL**
+ * Aula do exemplo de consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100
+ * Aulas do exercício de dupla para resolver a consulta SQL
+
+**Dicas para a Aula:**
+
+* Asegure-se de que os alunos estejam familiarizados com a sintaxe básica da consulta SQL
+* Utilize exemplos concretos para ilustrar a importância do filtro (WHERE) na consulta SQL
+* Asegure-se de que os alunos tenham tempo para resolver os exercícios em duplas
+* Asegure-se de que os alunos entendam quais registros foram excluídos pelo filtro

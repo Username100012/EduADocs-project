@@ -60,9 +60,12 @@ def carregar(caminho_banco):
         })
     df_planos = pd.DataFrame(linhas)
 
-    julg = []
+    julg, ausencias = [], []
     for j in julgamentos:
-        for criterio, resultado in json.loads(j["resultado"])["criterios"].items():
+        objeto = json.loads(j["resultado"])
+        for criterio in objeto.get("criterios_ausentes_por_citacao", []):  # adendo v3: falha por critério
+            ausencias.append({"slot_id": j["slot_id"], "julgadora": j["julgadora"], "criterio": criterio})
+        for criterio, resultado in objeto["criterios"].items():
             julg.append({"slot_id": j["slot_id"], "julgadora": j["julgadora"], "criterio": criterio,
                          "rotulo": resultado["rotulo"], "n_evidencias": len(resultado["evidencias"])})
     df_julg = pd.DataFrame(julg, columns=["slot_id", "julgadora", "criterio", "rotulo", "n_evidencias"])
@@ -96,5 +99,7 @@ def carregar(caminho_banco):
                        "quantizacao": detalhes.get("quantization_level"), "digest": dados.get("digest")})
     df_modelos = pd.DataFrame(params)
 
+    df_ausencias = pd.DataFrame(ausencias, columns=["slot_id", "julgadora", "criterio"]).merge(
+        df_planos[["slot_id", "modelo", "condicao"]], on="slot_id", how="left")
     return {"assinatura": assinatura, "planos": df_planos, "julgamentos": df_julg, "objetiva": df_obj,
-            "falhas": df_falhas, "modelos": df_modelos}
+            "falhas": df_falhas, "modelos": df_modelos, "ausencias_citacao": df_ausencias}

@@ -1,0 +1,113 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**  
+**Disciplina:** Programação de Computadores  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+
+---
+
+### **Objetivo da Aula**  
+Ao final da aula, o estudante será capaz de:  
+1. Implementar uma função em Python que receba três notas como parâmetros e retorne sua média aritmética.  
+2. Demonstrar três chamadas da função com argumentos e valores de retorno específicos.  
+
+---
+
+### **Materiais Necessários**  
+- Computadores com Python 3 instalado.  
+- Editor de código (ex: VS Code, PyCharm, ou IDLE).  
+- Conjunto de notas de exemplo (ex: (7.5, 8.0, 9.0), (6.0, 7.0, 8.0), (5.5, 6.5, 7.5)).  
+- Quadro branco para explicações e exemplos.  
+
+---
+
+### **Estrutura da Aula**  
+
+#### **1. Introdução (5 minutos)**  
+**Atividade:**  
+- **Dialogo Inicial:**  
+  *Professor:* "Como vocês calculam a média das suas notas em disciplinas? Algum já usou funções em Python para automatizar esse cálculo?"  
+  *Resposta Esperada:* Estudantes compartilham métodos manuais, como somar e dividir por 3.  
+
+- **Introdução ao Tópico:**  
+  *Professor:* "Hoje vamos aprender a criar funções em Python que recebem parâmetros e retornam valores. Isso nos ajudará a automatizar tarefas como calcular médias, tornando o código mais organizado e reutilizável."  
+
+---
+
+#### **2. Explicação Teórica (15 minutos)**  
+**Atividade:**  
+**a) Definição de Funções com Parâmetros**  
+- **Exemplo 1:**  
+  ```python  
+  def soma(a, b):  
+      return a + b  
+  ```  
+  *Professor:* "A função `soma` recebe dois parâmetros (`a` e `b`) e retorna a soma. Quando chamamos `soma(2, 3)`, ela retorna 5."  
+
+**b) Funções com Retorno**  
+- **Exemplo 2:**  
+  ```python  
+  def media(nota1, nota2, nota3):  
+      return (nota1 + nota2 + nota3) / 3  
+  ```  
+  *Professor:* "A função `media` recebe três notas, calcula a média e retorna o resultado. O retorno é essencial para usar o valor em outras partes do código."  
+
+**c) Chamada de Funções**  
+- **Exemplo 3:**  
+  ```python  
+  resultado = media(7.5, 8.0, 9.0)  
+  print(resultado)  # Saída: 8.166666666666666  
+  ```  
+  *Professor:* "Ao chamar a função, passamos os argumentos entre parênteses. O retorno é atribuído a uma variável ou impresso diretamente."  
+
+---
+
+#### **3. Resolução de Exercícios em Duplas (20 minutos)**  
+**Atividade:**  
+- **Instruções:**  
+  1. Cada dupla deve implementar a função `media(nota1, nota2, nota3)` que retorne a média aritmética.  
+  2. Testar a função com os conjuntos de notas fornecidos:  
+     - (7.5, 8.0, 9.0)  
+     - (6.0, 7.0, 8.0)  
+     - (5.5, 6.5, 7.5)  
+  3. Demonstrar as chamadas e os resultados.  
+
+- **Apoio do Professor:**  
+  - Circular entre as duplas para orientar e corrigir erros comuns (ex: divisão por 3, uso de `print` em vez de `return`).  
+  - Oferecer exemplos adicionais se necessário.  
+
+---
+
+#### **4. Avaliação e Conclusão (10 minutos)**  
+**Atividade:**  
+- **Entrega:**  
+  - Cada estudante deve entregar:  
+    1. A função `media()` com comentários explicativos.  
+    2. Três chamadas da função com argumentos e resultados.  
+    Exemplo de saída:  
+    ```python  
+    print(media(7.5, 8.0, 9.0))  # Saída: 8.166666666666666  
+    print(media(6.0, 7.0, 8.0))   # Saída: 7.0  
+    print(media(5.5, 6.5, 7.5))   # Saída: 6.5  
+    ```  
+
+- **Conclusão:**  
+  *Professor:* "Relembramos que funções são ferramentas essenciais para organizar código. Ao passar parâmetros e retornar valores, vocês garantem que o programa seja modular e reutilizável. Pratiquem mais com funções que resolvam problemas reais, como cálculos de médias, validações de entradas, etc."  
+
+---
+
+### **Avaliação**  
+- **Critérios:**  
+  - Correção da função `media()` (10 pontos).  
+  - Demonstrações das três chamadas com resultados corretos (10 pontos).  
+  - Comentários claros e sintaxe Python correta (10 pontos).  
+
+---
+
+### **Recursos Adicionais**  
+- **Exercícios Extras (opcional):**  
+  - Criar uma função que calcule a média ponderada.  
+  - Implementar um sistema que valide se as notas estão entre 0 e 10.  
+
+--- 
+
+**Observação:** O professor deve garantir que todos os estudantes compreendam a diferença entre parâmetros (variáveis na definição da função) e argumentos (valores passados na chamada).

@@ -1,0 +1,115 @@
+# Plano de Aula: Modelagem Entidade-Relacionamento (ER) para Sistemas de Empréstimos de Biblioteca
+
+**Disciplina:** Fundamentos de Banco de Dados ou Engenharia de Software  
+**Público-alvo:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Tópico:** Modelagem Entidade-Relacionamento (ER) – Caso de Uso: Sistema de Empréstimos de Biblioteca  
+**Metodologia:** Exposição dialogada e Resolução colaborativa em duplas.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o aluno será capaz de:
+*   Identificar as entidades fundamentais de um sistema de empréstimo (Biblioteca, Livro, Aluno).
+*   Definir atributos relevantes para cada entidade.
+*   Modelar relacionamentos e cardinalidades corretamente com base em regras de negócio.
+*   Justificar escolhas de cardinalidade (ex: 1:M, M:N) fundamentadas nas especificações do sistema.
+
+## 2. Recursos Necessários
+*   Quadro branco/pizarra.
+*   Marca-seladores ou canetas permanentes para o quadro.
+*   Papel milimetrado ou folhas A4 em formato duplo (para trabalho em dupla).
+*   Lápis, borracha e régua.
+
+---
+
+## 3. Roteiro da Aula (50 min)
+
+### Fase 1: Introdução e Definição do Problema (5 min)
+**Ação:** O professor projeta ou escreve no quadro o título "Sistema de Empréstimos de Biblioteca".
+
+**Diálogo Inicial:**
+*   **Prof.** (Escreve "Biblioteca" no centro do quadro): "Olá, pessoal. Hoje vamos modelar como um sistema funciona na prática. Imagine que vocês são desenvolvedores sendo contratados para criar o sistema de gestão da 'Biblioteca Universitária X'. Qual é o objetivo principal desse software?"
+*   **Discente:** (Vários respondem) "Controlar livros", "Saber quem pegou o quê", "Devolver prazos".
+*   **Prof.:** "Correto. O foco é rastrear a posse do livro entre diferentes usuários ao longo do tempo. Para modelarmos isso, precisamos decidir: Quem são os atores principais? Que dados precisamos guardar?"
+
+### Fase 2: Exposição Dialogada – Identificação de Entidades e Atributos (15 min)
+**Ação:** O professor guia a turma através da identificação dos elementos básicos usando perguntas retóricas.
+
+**Passo 1: Quem possui o livro?**
+*   **Prof.:** "Se um livro está na prateleira, ele pertence à instituição. Como chamamos essa entidade?"
+    *   *Resposta:* Biblioteca / Instituição.
+*   **Prof.:** "E quem tem a responsabilidade de devolver e pagar multas se atrasar? Quem são os usuários?"
+    *   *Resposta:* Alunos (ou Bibliotecários, mas vamos focar no Aluno para simplificar).
+
+**Passo 2: O Objeto Central**
+*   **Prof.:** "O que está sendo emprestado? É um livro. Qual o nome da entidade?"
+    *   *Resposta:* Livro.
+*   **Prof.:** "Quais informações são essenciais sobre esse livro para saber se pode ser emprestado hoje?" (Discute: Título, Autor, Anos de Edição, Número de ISBN, Disponibilidade).
+
+**Passo 3: O Evento de Empréstimo**
+*   **Prof.:** "Aqui surge uma dúvida comum. Se o João pega 'Harry Potter', isso cria uma entidade nova chamada 'Emprestimo'? Ou já temos tudo com Aluno e Livro?"
+    *   *Discussão:* O professor explica que, para rastrear datas de devolução e multas, precisamos de dados específicos sobre a transação (Data de Emissão, Data de Devolução, Valor da Multa). Isso pode ser uma entidade **Empréstimo**, mas muitas vezes é tratado como um relacionamento especial. Vamos focar no momento: Aluno pega Livro.
+
+**Construção Rápida no Quadro:**
+O professor desenha o esboço inicial:
+*   [Biblioteca] (Atributos: Código, Nome)
+*   [Aluno] (Atributos: Matrícula, Nome, CPF)
+*   [Livro] (Atributos: ISBN, Título, Autor, AnosEdicao, QtdDisponivel)
+
+### Fase 3: Resolução em Duplas – Construção do Diagrama (25 min)
+**Ação:** Os alunos formam duplas. Cada dupla recebe um papel branco e lápis. O professor circula observando e corrigindo erros conceituais.
+
+**Instruções para as Duplas:**
+1.  **Definir Entidades:** Escrever os nomes das entidades principais identificadas (Biblioteca, Aluno, Livro). *Nota: O professor pode sugerir criar uma entidade "Empréstimo" separadamente para representar o evento temporal.*
+2.  **Listar Atributos:** Para cada entidade, listar no mínimo 3 atributos críticos.
+3.  **Identificar Relacionamentos:** Como o Aluno se relaciona com o Livro? É 1 para 1 ou 1 para M (Muitos)? Justifique oralmente no papel.
+4.  **Desenhar o Diagrama:** Utilizar notação relacional básica (retângulos para entidades, elipses para atributos, linhas tracejadas ou sólidas para relacionamentos).
+
+**Dinâmica do Professor durante a resolução:**
+*   **Pitfall Antecipado:** "Muitos pensam que um livro só pode ter um autor. Vamos discutir: O atributo 'Autor' deve ser dentro da entidade Livro ou separado?" -> *Orientação:* Geralmente permanece no Livro, mas pode ser normalizado em tabelas normais futuras. Para ER inicial, fica no Livro.
+*   **Foco na Cardinalidade:** "Por que um Aluno pode pegar múltiplos livros? Porque ele é um estudante ativo." "Por que um livro pode ser emprestado para múltiplos alunos? Se for uma biblioteca com estoque alto, sim. Mas se for o modelo 'um livro em cada vez', seria diferente. Vamos assumir: **Um Aluno pode ter vários livros emprestados ao mesmo tempo?** Sim (comprimento do aluguel). **Um Livro pode estar emprestado para apenas um Aluno por vez?** Geralmente sim, até a devolução."
+
+**Exemplo de Esboço que as duplas devem chegar:**
+*   Entidade **ALUNO**: {MATRICULA, NOME, CPF}
+*   Entidade **LIVRO**: {ISBN, TITULO, AUTOR, ANOS_EDICAO}
+*   Relacionamento **EMPRESTA**: Conecta ALUNO e LIVRO.
+    *   Cardinalidade: Aluno (1...M) | Livro (1...M) ? *Correção:* Normalmente, um livro emprestado está em posse de UM aluno por vez. Então: Aluno (1..M) | Livro (1..1). Mas se o sistema permite que o mesmo livro seja devoluto e emprestado imediatamente ao outro sem "tempo morto", ainda é 1 para 1 no instante do empréstimo. Vamos assumir a regra padrão de sistemas de bibliotecas: **Um Aluno pode tomar vários livros (M), mas um Livro específico não pode ser tomado por dois alunos ao mesmo tempo (1).**
+
+*(Nota para o professor: Se o aluno criar uma entidade "Empréstimo" separada, o relacionamento será M:N entre Aluno e Livro, conectado pela entidade Emprestimo. Ambos os modelos são válidos dependendo da granularidade desejada. Recomenda-se a abordagem com entidade "Empréstimo" para melhor rastreamento temporal).*
+
+**Recomendação de Modelo para a Aula (Entidade Relacional):**
+1.  **ALUNO**
+2.  **LIVRO**
+3.  **EMPRESTIMO** (Entidade associativa)
+    *   Atributos: ID_Emprestimo, Data_Emissao, Data_Devolucao, Valor_Multa.
+    *   Relacionamentos: ALUNO (M) ---- (1) EMPRESTIMO e LIVRO (M) ---- (1) EMPRESTIMO.
+
+### Fase 4: Avaliação e Justificativa (5 min)
+**Ação:** As duplas devem entregar o diagrama desenhado no papel e responder a uma questão escrita rápida.
+
+**Tarefa de Avaliação Escrita:**
+No verso do papel, as duplas devem justificar duas cardinalidades escolhidas, citando a regra do sistema:
+
+1.  *Justifique por que um Aluno pode estar relacionado a múltiplos registros de Emprestimo (M), mas um registro de Emprestimo é exclusivo para um único Aluno (1).*
+2.  *Justifique por que um Livro pode estar em múltiplos registros de Emprestimo ao longo do tempo (M), mas em qualquer momento instantâneo, ele está ligado a apenas um registro ativo de Empréstimo (1).*
+
+**Critérios de Correção:**
+*   Diagrama claro com entidades retangulares e atributos elípticos.
+*   Identificação correta dos relacionamentos.
+*   Justificativa lógica baseada em regras de negócio (ex: "Um aluno matriculado pode solicitar vários livros simultaneamente", "Um livro físico não pode ser lido por dois pessoas ao mesmo tempo").
+
+**Feedback Final:**
+O professor projeta o diagrama ideal no quadro para comparação final e destaca os pontos fortes das soluções dos alunos, reforçando a importância da cardinalidade na integridade dos dados.
+
+---
+
+## 4. Resumo do Conteúdo Esperado (Para o Professor)
+
+Ao finalizar a aula, verifique se os alunos conseguem explicar:
+*   **Entidades:** Aluno, Livro, Emprestimo (ou apenas Aluno/Livro dependendo da abordagem).
+*   **Atributos:** Dados primários e secundários de cada entidade.
+*   **Cardinalidade 1:M:** Um Aluno tem muitos Empréstimos; Um Empréstimo tem um Aluno.
+*   **Cardinalidade M:1:** Muitos Livros podem ter histórico de empréstimos; Um Livro específico é o protagonista de um único empréstimo ativo.
+
+Este plano garante a aplicação prática do conceito através da construção manual, incentivando a reflexão sobre as regras do negócio antes de codificar.
