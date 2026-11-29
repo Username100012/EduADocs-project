@@ -1,0 +1,138 @@
+## Plano de Aula: Testes Unitários em Python para Funções de Cálculo de Desconto
+
+**Disciplina:** Engenharia de Software / Programação Orientada a Objetos (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Testes Unitários de Funções de Cálculo de Desconto em Python
+**Duração:** 50 minutos
+**Metodologia:** Exposição Dialogada seguida de Resolução de Exercícios em Duplas.
+
+---
+
+### 🎯 Objetivos de Aprendizagem
+
+**Ao final desta aula, o estudante deverá ser capaz de:**
+
+1. **Compreender** o propósito e a importância dos testes unitários no ciclo de desenvolvimento de software.
+2. **Implementar** testes unitários utilizando a biblioteca `unittest` do Python.
+3. **Verificar** corretamente casos de uso regulares e **casos de fronteira** (edge cases) em uma função de negócio específica (cálculo de desconto).
+4. **Documentar** a execução dos testes, justificando os valores esperados e os resultados obtidos.
+
+### 🛠️ Pré-requisitos
+
+* Conhecimento básico de Python 3.
+* Familiaridade com conceitos de funções e modularização.
+* Conhecimento básico sobre o conceito de "Contrato" de uma função (o que ela deve fazer sob certas condições).
+
+### 📚 Recursos Necessários
+
+* **Computador** para cada dupla (ou acesso a ambiente de desenvolvimento).
+* **Python 3** instalado.
+* **Biblioteca `unittest`** (nativa do Python).
+* **Quadro/Projetor** para a exposição.
+* **Código Base** (Fornecido pelo professor):
+    1. A função de cálculo de desconto (com um contrato definido).
+    2. Estrutura inicial do projeto.
+
+---
+
+### ⏱️ Cronograma Detalhado (50 Minutos)
+
+| Tempo (Minutos) | Atividade | Metodologia | Foco Principal |
+| :---: | :--- | :--- | :--- |
+| 0 - 5 min | **Introdução e Contextualização** | Exposição Dialogada | Por que testar? O custo da falha. |
+| 5 - 15 min | **Revisão Teórica: Testes Unitários** | Exposição Dialogada | O que é um Teste Unitário? Asserções, `unittest`, Casos Regulares vs. Fronteira. |
+| 15 - 20 min | **Análise do Contrato e Exemplo Guiado** | Exposição Dialogada / Demonstração | Análise da função de desconto fornecida e demonstração de um teste simples. |
+| 20 - 45 min | **Mão na Massa: Resolução em Duplas** | Prática Guiada (Grupos) | Implementação dos testes, cobrindo casos regulares e fronteira. |
+| 45 - 50 min | **Conclusão e Avaliação (Entrega)** | Discussão / Orientações | Revisão dos conceitos e instruções para a entrega final. |
+
+---
+
+### 📝 Desenvolvimento da Aula
+
+#### Fase 1: Introdução e Contextualização (0-5 min)
+
+**Professor:** Inicie perguntando: "Se eu construo um sistema de e-commerce, como eu garanto que o cálculo do desconto está *sempre* correto, mesmo que o código mude?"
+* **Discussão Guiada:** Apresentar o risco de bugs em sistemas financeiros/comerciais. Introduzir o Teste Unitário como uma rede de segurança automatizada.
+* **Definição:** Teste Unitário = Testar a menor parte isolada do código (a função) para garantir que ela atende ao seu contrato.
+
+#### Fase 2: Revisão Teórica (5-15 min)
+
+**Professor:** Apresentar a estrutura do `unittest`.
+* **Conceitos Chave:**
+    * **Função de Negócio (SUT - System Under Test):** A função de desconto.
+    * **Classe de Teste:** Herdar de `unittest.TestCase`.
+    * **Métodos de Teste:** Usar `test_nome_do_caso`.
+    * **Asserções (`Assert`):** Como verificamos se o resultado é o esperado (`self.assertEqual(resultado_esperado, resultado_obtido)`).
+* **Diferenciação Crucial:**
+    * **Caso Regular:** Entrada padrão, esperada (Ex: Pedido de R$ 100, desconto de 10% = R$ 90).
+    * **Caso de Fronteira (Edge Case):** Limites do contrato (Ex: Pedido de R$ 0, Pedido acima do limite máximo de desconto, valor negativo – se o contrato permitir).
+
+#### Fase 3: Análise do Contrato e Demonstração (15-20 min)
+
+**Professor:** Apresentar a **Função de Desconto** (Exemplo Fictício, que deve ser fornecido):
+
+```python
+# Função SUT (System Under Test)
+def calcular_desconto(valor_total: float, percentual: float) -> float:
+    """
+    Calcula o valor final após a aplicação de um desconto.
+    Contrato: Percentual deve estar entre 0.0 e 0.30 (30%).
+    Retorna o valor final.
+    """
+    if not (0.0 <= percentual <= 0.30):
+        raise ValueError("Percentual fora do contrato.")
+    return valor_total * (1 - percentual)
+```
+
+**Demonstração (Professor no Quadro/Projetor):**
+Mostrar como escrever o primeiro teste (Caso Regular):
+
+```python
+import unittest
+# Supondo que calcular_desconto está importada
+
+class TestDesconto(unittest.TestCase):
+    def test_desconto_regular(self):
+        # Caso Regular: R$ 100 com 10% de desconto
+        valor_esperado = 90.0
+        resultado = calcular_desconto(100.0, 0.10)
+        self.assertEqual(resultado, valor_esperado)
+```
+
+#### Fase 4: Mão na Massa – Resolução em Duplas (20-45 min)
+
+**Instrução:** Dividir a turma em duplas. Distribuir o código base e pedir que implementem os testes adicionais.
+
+**Desafio para as Duplas:**
+
+1. **Testar um Caso Regular:** (Ex: R$ 500 com 25% de desconto).
+2. **Testar um Caso de Fronteira (Limite Inferior):** (Ex: Desconto de 0% ou R$ 0.00).
+3. **Testar um Caso de Fronteira (Limite Superior):** (Ex: Desconto máximo de 30%).
+4. **Testar um Caso de Falha de Contrato:** (Ex: Desconto de 50% – deve levantar `ValueError`).
+
+**Professor:** Circular pela sala, orientando, reforçando a diferença entre o *valor esperado* (o que o contrato diz) e o *resultado obtido* (o que o código realmente fez).
+
+#### Fase 5: Conclusão e Avaliação (45-50 min)
+
+**Revisão Rápida:** Revisitar os conceitos de Caso Regular vs. Fronteira.
+
+**Instrução de Avaliação (Entrega):**
+As duplas devem submeter um arquivo de relatório (ou um Jupyter Notebook/Git) contendo:
+
+1. **O código completo** dos testes unitários implementados.
+2. **Para o Caso Regular escolhido:**
+    * O valor de entrada usado.
+    * O **Valor Esperado** (justificando pelo contrato).
+    * O **Resultado Obtido** (saída do teste).
+3. **Para o Caso de Fronteira escolhido:**
+    * O valor de entrada usado.
+    * O **Valor Esperado** (justificando pelo contrato, ex: "Deve ser 0.0" ou "Deve levantar exceção").
+    * O **Resultado Obtido** (saída do teste).
+
+---
+
+### 💡 Anotações do Professor (Checklist de Sucesso)
+
+* **Foco na Intenção:** O objetivo não é apenas fazer o teste passar, mas sim *provocar* o teste com entradas que testam os limites definidos no contrato.
+* **Erro Comum:** Confundir o teste de unidade (verificar a função) com o teste de integração (verificar a comunicação entre módulos).
+* **Avaliação:** A entrega deve demonstrar que o aluno entendeu a *filosofia* de testes, não apenas a sintaxe do `unittest`.

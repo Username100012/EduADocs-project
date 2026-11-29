@@ -1,0 +1,113 @@
+# Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Disciplina:** Programação I / Fundamentos de Computação  
+**Público-alvo:** Estudantes de Graduação em Computação  
+**Duração:** 50 minutos  
+**Tópico:** Estrutura de repetição `for` e acumulação de valores.  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante será capaz de utilizar o laço `for` para iterar sobre uma sequência de números e implementar um algoritmo que calcule a soma dos inteiros de 1 até um limite $n$ informado pelo usuário.
+
+---
+
+## Recursos Necessários
+*   Computadores com acesso à internet (ou Python instalado localmente).
+*   Ambiente de desenvolvimento: Jupyter Notebook, VS Code ou IDLE configurado com **Python 3**.
+*   Projetor para exibição do quadro/ideia principal.
+*   Enunciado do problema impresso ou projetado.
+*   Quadro branco/lousa e marcadores.
+
+---
+
+## Roteiro da Aula (Cronograma de 50 min)
+
+### 1. Introdução e Contextualização (10 minutos)
+**Atividade:** Exposição Dialogada
+
+*   **Acolhida e Revisão Rápida (2 min):** Breve menção a estruturas de repetição vistas anteriormente (`while`) e introdução ao conceito de iteração com conhecimento prévio da sequência (números naturais).
+*   **Conceito do `for` (5 min):**
+    *   Explicar que o laço `for` em Python é ideal quando sabemos quantas vezes queremos iterar ou sobre qual coleção vamos percorrer.
+    *   Apresentar a sintaxe básica: `for variavel in range(inicio, fim):`.
+    *   **Ponto Crítico:** Destacar a diferença entre `range(1, 5)` (gera 1, 2, 3, 4) e o limite desejado (1 até 5). O aluno precisa entender que o segundo parâmetro do `range` é exclusivo.
+*   **Apresentação do Problema (3 min):**
+    *   Ler em voz alta o enunciado: *"Crie um programa que receba um inteiro positivo $N$ e calcule a soma de todos os inteiros de 1 até $N$."*
+    *   Discutir brevemente com a turma: "Qual seria a forma mais 'pythonica' de fazer isso repetidamente?"
+
+### 2. Exposição Prática e Guiada (15 minutos)
+**Atividade:** Demonstração no Computador/Projetor
+
+*   **Codificação Passo a Passo (10 min):**
+    *   O professor escreve o código inicial no editor:
+        ```python
+        # Solicita o limite ao usuário
+        n = int(input("Digite um inteiro positivo: "))
+        
+        # Inicializa a variável acumuladora
+        soma = 0
+        
+        # Laço de repetição
+        for i in range(1, n + 1): # Por que n + 1?
+            soma = soma + i       # Operação de acumulação
+            
+        print(f"A soma dos inteiros de 1 até {n} é: {soma}")
+        ```
+    *   **Análise do Código:** O professor comenta cada linha, focando especificamente no `range(1, n + 1)` e na atualização da variável `soma`.
+*   **Execução e Verificação (5 min):**
+    *   Rodar o código com um valor de teste simples (ex: $N=3$).
+    *   Mostrar a saída esperada ($1+2+3 = 6$).
+    *   Perguntar à turma: "O que aconteceria se escrevêssemos `range(1, n)` em vez de `n + 1`?" (Esperar resposta sobre perder o último número).
+
+### 3. Prática em Duplas e Resolução de Exercícios (20 minutos)
+**Atividade:** Trabalho Prático com Monitoramento
+
+*   **Instruções aos Alunos (3 min):**
+    *   Formar duplas.
+    *   Cada dupla deve abrir o editor, digitar o código modelo fornecido (ou adaptá-lo se houverem dúvidas sobre a sintaxe) e testar com diferentes valores de entrada.
+*   **Desafio de Rastreamento (12 min):**
+    *   Os alunos devem preencher uma **Tabela de Rastreamento** no próprio código (pode ser um bloco de texto separado ou comentários no IDE) para dois casos específicos:
+        1.  Limite = 1
+        2.  Limite = 5
+    *   A tabela deve mostrar o valor da variável `i` em cada iteração e o estado atual da variável `soma`.
+*   **Circulação do Professor (5 min):**
+    *   O professor circula pela sala verificando se:
+        *   Estão usando a lógica correta de acumulação (`soma += i`).
+        *   A tabela de rastreamento está sendo preenchida corretamente.
+        *   Há erros comuns como esquecer o `+ 1` no `range` ou não inicializar `soma = 0`.
+
+### 4. Encerramento e Avaliação Formal (5 minutos)
+**Atividade:** Entregáveis e Feedback Rápido
+
+*   **Instruções de Entrega (2 min):**
+    *   Os alunos devem salvar o arquivo com seu nome (ex: `nome_aluno_soma.py`).
+    *   O entregável deve conter:
+        1.  O código fonte funcional.
+        2.  A saída executada para os casos $N=1$ e $N=5$.
+        3.  A tabela de rastreamento manuscrita ou gerada como texto no arquivo, explicando a evolução das variáveis.
+*   **Feedback Final (3 min):**
+    *   Relembrar a importância da complexidade algorítmica simples aqui ($O(N)$) versus fórmulas matemáticas diretas ($O(1)$), mas enfatizar que o objetivo agora é dominar a sintaxe do `for` e a lógica de acumulação.
+    *   Avisar sobre o prazo para envio dos arquivos (se for entrega física/digital fora da sala) ou recolher os dispositivos na saída.
+
+---
+
+## Critérios de Avaliação (Para o Professor)
+
+A avaliação será baseada na entrega do arquivo contendo:
+
+1.  **Código Funcional:** O programa deve rodar sem erros de sintaxe e calcular a soma corretamente para qualquer inteiro positivo $N$.
+2.  **Tabela de Rastreamento:**
+    *   Deve estar presente no código ou anexo.
+    *   Para $N=1$: Deverá mostrar 1 iteração (i=1, soma=1).
+    *   Para $N=5$: Deverá mostrar 5 iterações com a evolução correta da soma (0->1->3->6->10->15).
+3.  **Comentários:** O código deve conter comentários explicando o que cada bloco faz, demonstrando compreensão conceitual.
+
+---
+
+## Exemplo de Tabela de Rastreamento para os Alunos Preencherem
+
+| Iteração | Valor de `i` (no loop) | Operação Realizada (`soma = soma + i`) | Valor Final de `soma` |
+| :---: | :---: | :---: | :---: |
+| Início | - | Inicialização | 0 |
+| 1 | 1 | $0 + 1$ | 1 |
+| 2 | 2 | $1 + 2$ | 3 |
+| ... | ... | ... | ... |
+| n | n | $(Soma_{n-1}) + n$ | $Soma_{final}$ |
+
+*(Os alunos devem preencher os valores intermediários para N=5)*

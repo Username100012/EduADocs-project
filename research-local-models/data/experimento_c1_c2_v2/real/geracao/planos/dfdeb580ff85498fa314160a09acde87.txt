@@ -1,0 +1,42 @@
+**Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação**
+
+**Objetivos**
+
+- Entender a estrutura de um código Python com duplicação.
+- Conhecer a técnica de extração de função por refatoração.
+- Aprender a implementar a refatoração por extração de função em um código Python.
+- Avaliar a qualidade de um código Python antes e depois da refatoração.
+
+**Duração: 50 minutos**
+
+**Parte 1: Introdução e Exposição Dialogada (10 minutos)**
+
+1. Início da aula, apresente-se e explique o objetivo da aula.
+2. Pergunte ao estudante sobre a experiência com programação e como ele se sente sobre a duplicação em código.
+3. Exponha o conceito de duplicação e como ela afeta a qualidade de um código.
+4. Destaque a importância da refatoração em código Python.
+
+**Parte 2: Vídeo Demonstrativo (10 minutos)**
+
+1. Crie um vídeo simples que demonstre como a duplicação afeta a estrutura de um código Python.
+2. Mostre como a duplicação pode levar a problemas como depreciação de código, otimização desnecessária e reutilização de código mal feita.
+
+**Parte 3: Exercício em Duplas (20 minutos)**
+
+1. Crie um exemplo de código Python com duplicação simples.
+2. Peça às duplas que trabalhem em equipe para refatorar o código, removendo a duplicação.
+3. Em seguida, peça que as duplas apresentem o código refinado e discutam os resultados.
+4. Faça perguntas para avaliar a qualidade do código e a refatoração realizada.
+
+**Parte 4: Exercício Individual (10 minutos)**
+
+1. Forneça um trecho de código Python com duplicação.
+2. Peça que o estudante trabalhe sozinho para refatorar o código, removendo a duplicação.
+3. Faça um teste de regressão para verificar que o código funcione corretamente.
+4. Exiba o resultado e discuta com o estudante.
+
+**Parte 5: Avaliação e Discussão (10 minutos)**
+
+1. Avalie o trabalho do estudante, considerando a qualidade da refatoração, a preservação de resultados nos testes e a apresentação do código.
+2. Discuta com o estudante sobre a importância da refatoração em código Python e como a duplicação afeta a qualidade de um código.
+3. Peça ao estudante para compartilhar suas dúvidas ou preocupações.

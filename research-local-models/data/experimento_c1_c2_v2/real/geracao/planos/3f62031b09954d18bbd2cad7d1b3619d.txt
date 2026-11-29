@@ -1,0 +1,107 @@
+# Plano de Aula – Graduação em Computação
+
+**Disciplina:** Engenharia de Software / Análise de Sistemas  
+**Tópico:** Requisitos Funcionais e Não Funcionais em Sistemas de Informação  
+**Público-alvo:** Estudantes de Bacharelado em Ciência da Computação  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada + Resolução colaborativa (Duplas)
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante deverá ser capaz de:
+*   Diferenciar conceitualmente entre requisitos funcionais e não funcionais.
+*   Identificar exemplos práticos desses requisitos aplicados a um domínio específico (Biblioteca).
+*   Redigir requisitos claros, unívocos e mensuráveis.
+*   Classificar corretamente os requisitos e definir critérios de verificação.
+
+---
+
+## 2. Estrutura da Aula (50 min)
+
+### A. Introdução e Contextualização (10 min)
+**Atividade:** Exposição Dialogada com o Quadro.
+
+1.  **Quebra-gelo (3 min):** O professor escreve no quadro a palavra "Biblioteca" e pergunta: *"O que faz um sistema de biblioteca funcionar para o usuário, e o que faz ele ser 'bom' ou 'seguro'?*".
+    *   Os alunos respondem livremente (ex: "devolver livros", "não perder dados", "carregar rápido").
+2.  **Definições Conceituais (7 min):** O professor expõe as definições formais, usando analogias visuais no quadro:
+    *   **Requisito Funcional:** Descreve *o que* o sistema deve fazer ou um comportamento específico de interação entre entidades do domínio e o sistema.
+        *   *Fórmula mental:* "O sistema deve [ação] quando [condição]."
+    *   **Requisito Não Funcional:** Descreve *como* o sistema deve se comportar em relação a qualidades (desempenho, segurança, usabilidade).
+        *   *Fórmula mental:* "O sistema deve atender ao critério [X] com nível de [Y]."
+
+### B. Exemplo Prático e Análise Guiada (15 min)
+**Atividade:** Aplicação do conceito ao domínio da Biblioteca.
+
+O professor apresenta o cenário: *"Um sistema onde usuários cadastram, pedem empréstimo e devolvem livros."*
+
+No quadro, são listados alguns itens e a turma deve classificar junto com o professor:
+
+| Item | Classificação Rápida (Alunos) | Explicação do Professor |
+| :--- | :--- | :--- |
+| "O sistema deve permitir login com senha." | Funcional | Define uma ação de interação direta. |
+| "A busca por livro deve responder em menos de 2 segundos." | Não Funcional | Foca no tempo/resposta (performance). |
+| "O sistema deve salvar o histórico de empréstimos." | Funcional | Preserva dados e permite consulta futura (ação). |
+| "A senha não pode ser digitada em tela clara." | Não Funcional | Foca na segurança/criptografia. |
+
+**Desafio:** O professor enfatiza a importância da **mensurabilidade**. Um requisito não funciona se for "carregar rápido demais". Deve ser "carregar em menos de 2s".
+
+### C. Resolução de Exercícios em Duplas (15 min)
+**Atividade:** Prática Orientada com Materiais Físicos.
+
+*   **Organização:** A turma é dividida em duplas. Cada dupla recebe:
+    *   Papel e lápis.
+    *   Uma folha modelo de tabela de requisitos (já estruturada).
+*   **Instrução:** "Com base no cenário da biblioteca discutido, redigam dois Requisitos Funcionais e dois Não Funcionais."
+*   **Requisitos para a tarefa:**
+    1.  Deve conter o verbo de ação ou propriedade.
+    2.  Deve ser mensurável (ter um critério verificável claro).
+    3.  Deverão incluir uma coluna para o "Critério Verificável".
+
+**Exemplo sugerido para os alunos (para auxílio, não resposta):**
+*   *RF:* O sistema deve gerar um comprovante de empréstimo ao final da transação. *(Critério: Comprovante aparece na tela com QR Code)*
+*   *RNF:* A interface deve ser legível em telas de 1024x768 pixels. *(Critério: Teste visual confirma texto nítido sem aumento de zoom)*
+
+### D. Socialização e Feedback (5 min)
+**Atividade:** Troca entre duplas e correção rápida.
+
+*   As duplas leem seus requisitos em voz alta para o grupo.
+*   O professor verifica rapidamente:
+    *   A classificação está correta?
+    *   O requisito é mensurável? (Existe um critério claro?)
+*   **Correção comum:** Se um aluno escrever "O sistema deve ser seguro", o professor pede que refine para "Os dados sensíveis devem estar criptografados em repouso".
+
+### E. Tarefa de Avaliação (5 min)
+**Atividade:** Entrega da Tabela Completa.
+
+*   Os alunos finalizam a tabela em suas próprias mãos, entregando-a ao final da aula ou enviando via plataforma digital imediata.
+*   **Formato exigido:**
+    1.  Nome do Requisito.
+    2.  Classificação (F/NF).
+    3.  Critério Verificável (Como se prova que está atendido?).
+
+---
+
+## 3. Materiais Necessários
+*   Quadro e marcadores coloridos (para diferenciar RF e RNF visualmente).
+*   Folhas de papel A4 impressas com modelos de tabelas.
+*   Lápis, canetas e apaga-líguas.
+*   Projetor (opcional) para mostrar o caso de uso da biblioteca se houver slides pré-avaliados.
+
+---
+
+## 4. Critérios de Avaliação
+A avaliação será formativa e baseada na entrega da tabela pelos estudantes. Para obter pontuação total, cada requisito deve conter:
+
+1.  **Clareza e Concisão:** O requisito deve ser escrito em linguagem técnica adequada, evitando ambiguidades.
+2.  **Classificação Correta:** Diferença nítida entre "o que faz" (Funcional) e "como faz/qualidade" (Não Funcional).
+3.  **Mensurabilidade:** O critério verificável deve permitir um teste objetivo (ex: medir tempo, verificar existência de arquivo, testar login bem-sucedido), eliminando subjetividade ("deve ser bom").
+
+**Tabela Modelo para Entrega do Aluno:**
+
+| Nº | Descrição do Requisito | Classificação | Critério Verificável (Mensurável) |
+| :--- | :--- | :--- | :--- |
+| 1 | [Redigir o requisito] | [RF / RNF] | [Como se comprova que este requisito foi atendido?] |
+| 2 | [Redigir o requisito] | [RF / RNF] | [Como se comprova que este requisito foi atendido?] |
+| 3 | [Redigir o requisito] | [RF / RNF] | [Como se comprova que este requisito foi atendido?] |
+| 4 | [Redigir o requisito] | [RF / RNF] | [Como se comprova que este requisito foi atendido?] |

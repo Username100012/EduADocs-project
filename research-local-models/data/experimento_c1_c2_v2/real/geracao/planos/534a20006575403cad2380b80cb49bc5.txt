@@ -1,0 +1,53 @@
+**Plano de Aula: Refatoração por Extração de Função em Python**
+
+**Título da Aula:** Refatoração por Extração de Função em Python
+
+**Objetivo de Aprendizagem:**
+
+* Extrair uma função de um trecho de código duplicado em Python
+* Preservar os resultados observados nos testes fornecidos
+* Compreender a importância da refatoração e suas vantagens
+
+**Materiais:**
+
+* Computador com Python 3
+* Código com duplicação
+* Testes de regressão fornecidos
+* Quadro
+
+**Tempo:**
+
+* 50 minutos
+
+**Metodologia:**
+
+1. **Introdução (5 minutos)**
+ * Apresentar o tópico da aula e explicar a importância da refatoração
+ * Discutir o conceito de extração de função e suas vantagens
+2. **Exposição Dialogada (15 minutos)**
+ * Mostrar um exemplo de código duplicado em Python
+ * Discutir os problemas causados pela duplicação (repetição de código, dificuldade de manutenção, etc.)
+ * Introduzir a técnica de extração de função para resolver esses problemas
+3. **Exercícios em Duplas (20 minutos)**
+ * Distribuir os alunos em duplas e fornecer os códigos duplicados
+ * Pedir que as duplas identifiquem os problemas causados pela duplicação e sugiramam soluções
+ * Apoiar as duplas com sugestões e orientação
+4. **Resolução de Exercícios (10 minutos)**
+ * Apresentar os códigos resolvidos pelas duplas
+ * Discutir os resultados e como as duplas resolveram os problemas
+5. **Avaliação (10 minutos)**
+ * Pedir aos alunos que entreguem o código antes e depois da refatoração
+ * Executar os testes fornecidos e verificar se os resultados foram preservados
+ * Pedir que os alunos expliquem qual duplicação foi removida e como a refatoração foi feita
+
+**Avaliação:**
+
+* Entrega do código antes e depois da refatoração
+* Execução dos testes fornecidos e verificação de resultados
+* Explicação da duplicação removida e da refatoração feita
+
+**Conclusão:**
+
+* Resumir os principais pontos da aula
+* Discutir a importância da refatoração e suas vantagens
+* Encorajar os alunos a praticar a refatoração em projetos futuros.

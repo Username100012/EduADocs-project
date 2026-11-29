@@ -1,0 +1,54 @@
+**Plano de Aula: Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca**
+
+**Objetivo:** Ao final da aula, o estudante deverá construir um diagrama entidade-relacionamento que represente entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada (10 minutos)**
+ * Apresente o sistema de empréstimos de biblioteca e suas características.
+ * Explique a importância da modelagem entidade-relacionamento em sistemas de informação.
+2. **Análise do Sistema (15 minutos)**
+ * Divida os alunos em duplas e distribua a descrição do sistema.
+ * Peça que as duplas analisem o sistema e identifiquem as entidades, atributos e relacionamentos.
+3. **Resolução de Exercícios (20 minutos)**
+ * Peça que as duplas construam um diagrama entidade-relacionamento do sistema.
+ * Forneça um modelo de diagrama entidade-relacionamento básico para que os alunos possam referenciar.
+ * Circule pela sala para ajudar e responder a dúvidas.
+4. **Resumo e Justificação (5 minutos)**
+ * Peça que cada dupla apresente seu diagrama e justifique duas cardinalidades com base nas regras do sistema apresentado.
+
+**Materiais:**
+
+* Descrição de um sistema de empréstimos de biblioteca
+* Papel
+* Lápis
+* Quadro
+
+**Avaliação:**
+
+* O diagrama entidade-relacionamento construído pelos alunos.
+* Justificativa de duas cardinalidades com base nas regras do sistema apresentado.
+
+**Requisitos do Diagrama:**
+
+* Deve ser um diagrama entidade-relacionamento clássico.
+* Deve incluir as seguintes informações:
+ + Entidades
+ + Atributos
+ + Relacionamentos
+ + Cardinalidades
+
+**Regras do Sistema:**
+
+* O sistema deve ter as seguintes regras:
+ + Um empréstimo pode ter um único livro.
+ + Um livro pode ser emprestado a uma única pessoa.
+
+**Justificação das Cardinalidades:**
+
+* Deve ser justificada a cardinalidade de dois relacionamentos (ex: um empréstimo pode ter um único livro e um livro pode ser emprestado a uma única pessoa).
+* Deve ser justificada a cardinalidade de um relacionamento (ex: um empréstimo pode ter um único livro).

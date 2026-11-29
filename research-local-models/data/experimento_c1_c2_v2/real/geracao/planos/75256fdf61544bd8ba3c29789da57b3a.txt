@@ -1,0 +1,149 @@
+**Plano de Aula – Refatoração por Extração de Função em Código Python com Duplicação**
+
+**Disciplina:** Computação  
+**Tema:** Refatoração por extração de função em código Python com duplicação  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Objetivo:** Que o aluno identifique e remova duplicação de código em um trecho de código Python, mantendo os resultados observados nos testes fornecidos.
+
+---
+
+## **1. Introdução (5 minutos)**
+
+**Professor:**  
+“Hoje vamos falar sobre uma técnica importante de programação chamada **refatoração**. Uma das formas de refatorar é a **extração de função**, que visa reduzir a duplicação de código e melhorar a legibilidade e manutenibilidade do programa. Vamos ver como isso funciona com um exemplo.”
+
+- Definição de refatoração: processo de reestruturar código sem alterar seu comportamento.
+- Duplicação de código: quando um trecho de código é repetido em diferentes partes do programa.
+- Importância: facilita a manutenção, reduz erros e melhora a clareza do código.
+
+---
+
+## **2. Exposição Dialogada (10 minutos)**
+
+**Professor:**  
+“Vamos supor que temos um código que calcula a área de um retângulo e um triângulo, mas o cálculo da área do retângulo está repetido duas vezes. Vamos analisar esse exemplo.”
+
+- Exemplo de código com duplicação:
+  
+```python
+def calcular_area_retangulo_comprimento_largura(comprimento, largura):
+    return comprimento * largura
+
+def calcular_area_triangulo_base_altura(base, altura):
+    return (base * altura) / 2
+
+# Chamadas
+area_retangulo = calcular_area_retangulo_comprimento_largura(5, 3)
+area_triangulo = calcular_area_triangulo_base_altura(5, 3)
+```
+
+**Professor:**  
+“Note que a fórmula para calcular a área de um retângulo é simples: multiplicar comprimento por largura. Agora, suponha que o mesmo cálculo apareça em outro lugar do código. Isso é duplicação.”
+
+- Pergunta: “Qual é o problema com essa duplicação?”
+- Resposta: “O código fica repetido, aumenta a chance de erros e dificulta a manutenção.”
+
+**Professor:**  
+“Então, a ideia é extrair esse trecho em uma função que pode ser chamada em vários lugares. Vamos fazer isso.”
+
+---
+
+## **3. Exemplo de Refatoração (15 minutos)**
+
+**Professor:**  
+“Vamos refatorar o código acima, criando uma função que calcula a área de figuras geométricas. Vamos ver como isso funciona.”
+
+- Código refatorado:
+
+```python
+def calcular_area(figura, *args):
+    if figura == 'retangulo':
+        return args[0] * args[1]
+    elif figura == 'triangulo':
+        return (args[0] * args[1]) / 2
+    else:
+        raise ValueError("Figura não reconhecida")
+
+# Chamadas
+area_retangulo = calcular_area('retangulo', 5, 3)
+area_triangulo = calcular_area('triangulo', 5, 3)
+```
+
+**Professor:**  
+“Aqui, a função `calcular_area` é chamada com o tipo da figura e os parâmetros. Isso reduz a duplicação e torna o código mais flexível.”
+
+---
+
+## **4. Resolução de Exercícios em Duplas (15 minutos)**
+
+**Professor:**  
+“Vamos resolver juntos um exercício. Vou fornecer um código com duplicação e os testes de regressão. Você e seu colega devem refatorar o código, mantendo os resultados dos testes.”
+
+- **Código fornecido com duplicação:**
+
+```python
+def calcular_media(numeros):
+    return sum(numeros) / len(numeros)
+
+def calcular_media_altura(altura1, altura2, altura3):
+    return (altura1 + altura2 + altura3) / 3
+
+def calcular_media_altura_2(altura1, altura2, altura3):
+    return (altura1 + altura2 + altura3) / 3
+```
+
+- **Testes de regressão:**
+
+```python
+assert calcular_media([1, 2, 3]) == 2.0
+assert calcular_media_altura(2, 3, 4) == 3.0
+assert calcular_media_altura_2(2, 3, 4) == 3.0
+```
+
+**Professor:**  
+“Você e seu colega devem identificar a duplicação e refatorar o código. A função `calcular_media_altura` e `calcular_media_altura_2` são duplicadas. Vamos extrair uma função que calcula a média de três números.”
+
+- **Código refatorado:**
+
+```python
+def calcular_media_três_numeros(num1, num2, num3):
+    return (num1 + num2 + num3) / 3
+
+def calcular_media(numeros):
+    return sum(numeros) / len(numeros)
+
+# Chamadas
+media_três = calcular_media_três_numeros(2, 3, 4)
+media = calcular_media([2, 3, 4])
+```
+
+**Professor:**  
+“Vamos verificar se os testes ainda funcionam. Cada dupla deve executar os testes e garantir que os resultados sejam os mesmos.”
+
+---
+
+## **5. Conclusão e Avaliação (5 minutos)**
+
+**Professor:**  
+“Hoje aprendemos a identificar e refatorar código com duplicação, usando a técnica de extração de função. A refatoração melhora a qualidade do código, facilita a manutenção e reduz erros.”
+
+**Avaliação:**
+
+- Cada aluno deve entregar:
+  1. O código antes da refatoração.
+  2. O código após a refatoração.
+  3. A execução dos testes fornecidos.
+  4. Uma explicação do que foi refatorado e por que essa duplicação era problemática.
+
+**Professor:**  
+“Você e seu colega devem apresentar o código e explicar o que foi feito. Isso mostrará o entendimento da técnica de refatoração.”
+
+---
+
+## **Materiais Utilizados:**
+
+- Computador com Python 3.
+- Código com duplicação.
+- Testes de regressão.
+- Quadro para anotações e explicações.

@@ -1,0 +1,85 @@
+# Plano de Aula: Modelagem Entidade-Relacionamento (ER) para Sistemas de Biblioteca
+
+**Disciplina:** Fundamentos de Bancos de Dados / Introdução à Engenharia de Software  
+**Público-alvo:** Graduação em Computação  
+**Tópico:** Modelagem Entidade-Relacionamento (MELR) de um Sistema de Empréstimos de Biblioteca  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada + Resolução de exercícios em duplas  
+**Recursos necessários:** Quadro, giz/pinça, papel milimetrado (ou papel kraft), canetas coloridas, caderno do aluno.
+
+---
+
+## 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante será capaz de:
+1.  Identificar as entidades principais e secundárias de um sistema de empréstimos de biblioteca.
+2.  Diferenciar atributos primários dos relacionamentos e definir suas cardinalidades corretamente.
+3.  Construir um diagrama MELR completo representando a lógica de cadastro e empréstimo de livros.
+4.  Justificar escolhas de cardinalidade (um-para-muitos ou muitos-para-muitos) com base em regras de negócio específicas.
+
+---
+
+## 2. Estrutura da Aula (50 Minutos)
+
+### Fase 1: Contextualização e Exposição Dialogada (15 minutos)
+
+**Atividade:** O professor apresenta o cenário do sistema utilizando o quadro e desenha esboços das entidades enquanto os alunos escrevem no papel. A exposição é interativa, fazendo perguntas para verificar a compreensão prévia dos conceitos de "Entidade", "Atributo" e "Relacionamento".
+
+**Roteiro da Exposição:**
+*   **Introdução (5 min):** O professor desenha um quadro vazio e pergunta: *"Qual é o objetivo principal deste sistema?"* (Resposta esperada: Gerenciar livros, usuários e empréstimos).
+    *   *Desenho:* O professor esboça 3 retângulos básicos no quadro: `USUÁRIO`, `BIBLIOTECA` e `LIBRO`.
+*   **Definição das Entidades e Atributos (7 min):**
+    *   O professor detalha os atributos essenciais em cada retângulo com giz:
+        *   `USUÁRIO`: Nome, CPF, Data de Nascimento.
+        *   `LIBRO`: Título, Autor, Ano de Publicação, ISBN, Disponibilidade (Sim/Não).
+        *   *(Nota para debate):* O professor pergunta: *"Precisamos registrar qual biblioteca o livro pertence?"* -> Introduz-se a entidade `BIBLIOTECA` (Nome da Biblioteca, Endereço).
+    *   **Atividade no papel:** Os alunos devem copiar esses esboços no caderno e adicionar um atributo que eles próprios acham importante para cada entidade.
+*   **Definição do Relacionamento e Cardinalidades (3 min):**
+    *   O professor conecta os retângulos com linhas curvas, rotulando o relacionamento como `EMPRÉSTIMO`.
+    *   *Conceito-chave:* Explica que um usuário pode emprestar vários livros e cada livro só pode ser emprestado por um usuário (ao mesmo tempo).
+    *   **Atividade no papel:** Os alunos devem desenhar a linha de conexão entre `USUÁRIO` e `LIBRO`, marcando os números 1 e N nas extremidades.
+
+### Fase 2: Resolução de Exercícios em Duplas (30 minutos)
+
+**Organização:** Os alunos são divididos em pares. Cada dupla recebe uma folha A4 com o início do diagrama já preenchido (apenas os nomes das entidades `USUÁRIO`, `LIBRO` e `BIBLIOTECA` e um espaço vazio para o relacionamento).
+
+**Tarefa Prática:**
+1.  **Refinamento dos Atributos:** As duplas devem listar no mínimo 3 atributos por entidade, incluindo chaves primárias (ex: CPF para Usuário, ISBN para Livro, Código da Biblioteca).
+2.  **Definição do Relacionamento:**
+    *   Desenhar a linha de relacionamento entre `USUÁRIO` e `LIBRO`.
+    *   Definir as cardinalidades com base em regras fictícias do sistema apresentado no quadro:
+        *   *Regra A:* Um usuário pode fazer muitos empréstimos.
+        *   *Regra B:* Um empréstimo envolve apenas um livro específico.
+        *   *Regra C (Opcional/Desafio):* Um livro pertence a apenas uma biblioteca, mas pode ser emprestado para vários usuários ao longo do tempo.
+3.  **Justificativa Oral:** Enquanto desenham, os alunos devem explicar em voz baixa quais as regras que levaram à cardinalidade escolhida (ex: "Escolhemos 1-N porque o CPF do usuário é único, mas ele pode pegar muitos livros").
+
+**Intervenção do Professor (Circulação):**
+O professor circula entre as duplas, fazendo perguntas pontuais para corrigir erros comuns (ex: confundir atributo com relacionamento, definir cardinalidade como "0 ou 1" sem justificar). Ele não corrige diretamente, mas guia a discussão: *"Por que não seria possível um usuário pegar apenas um livro?"*
+
+### Fase 3: Síntese e Avaliação Final (5 minutos)
+
+**Entrega:** Cada dupla deve colar o diagrama final no quadro ou entregar uma cópia física.
+**Comprovativo de Aprendizagem:** Para fechar a aula, os estudantes devem responder oralmente à seguinte pergunta, citando as regras do sistema:
+> *"Explique duas cardinalidades diferentes deste diagrama e justifique por que elas foram escolhidas com base nas regras de negócio."*
+
+*Exemplo de resposta esperada:* "Temos uma cardinalidade 1-N entre Usuário e Empréstimo, pois um único usuário pode realizar múltiplos empréstimos ao longo do tempo. Temos outra cardinalidade N-1 entre Livro e Biblioteca, pois cada livro pertence a apenas uma biblioteca física específica."
+
+---
+
+## 3. Critérios de Avaliação
+
+A avaliação será formativa e baseada na entrega do produto final (o diagrama) e na argumentação oral. Os critérios são:
+
+1.  **Identificação Correta das Entidades:** Presença obrigatória de `USUÁRIO`, `LIBRO` e entidade intermediária (`EMPRÉSTIMO` ou `BIBLIOTECA`, dependendo da abordagem do professor).
+2.  **Atributos Relevantes:** Inclusão de atributos que diferenciem os registros (ex: CPF, ISBN, Título) além dos dados desnecessários.
+3.  **Uso Adequado de Cardinalidades:** O diagrama deve refletir a lógica realista (ex: um usuário não empresta o mesmo livro duas vezes simultaneamente, mas pode emprestar vários títulos diferentes).
+4.  **Argumentação Justificativa:** Capacidade do aluno de vincular a cardinalidade escolhida a uma regra específica ("Porque a biblioteca tem apenas um endereço...").
+
+---
+
+## 4. Recursos Didáticos Utilizados
+
+*   **Quadro e Giz/Pinça:** Para visualizar a estrutura global da modelagem e facilitar a intervenção em tempo real.
+*   **Papel Milimetrado/Folha A4:** Permite que o aluno visualize as conexões de forma proporcional, algo crucial em MELR para entender os "cantos" das cardinalidades.
+*   **Canetas Coloridas:** Diferenciar visualmente Entidades (retângulos), Relacionamentos (linhas curvas) e Atributos (ovalos/retângulos pequenos) facilita a revisão posterior.
+*   **Regras do Sistema (Texto no Quadro):** Servem como "dicionário" ou contrato de regras para guiar a decisão lógica durante o desenho.

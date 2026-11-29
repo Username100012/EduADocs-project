@@ -1,0 +1,65 @@
+**Plano de Aula:**
+
+I. Introdução (5 minutos)
+
+- Introdução ao tópico: "Listas em Python" e apresentação do objetivo da aula: construir uma lista contendo apenas os números pares de uma lista de inteiros.
+- Objetivo: entender o conceito de lista em Python e como construir uma lista com números pares.
+
+II. Exposição Dialogada (15 minutos)
+
+- Explicação sobre como criar uma lista em Python: "Lista = []"
+- Exploração sobre como adicionar elementos à lista: "Lista.append(número)"
+- Explicação sobre como verificar se um elemento é par ou impar: "número % 2 == 0"
+- Exemplo de como usar a lista para construir a lista de números pares.
+
+III. Resolução de Exercícios (20 minutos)
+
+- Exercício 1: Construir uma lista com números pares, preservando a ordem original.
+- Exercício 2: Construir uma lista com valores repetidos.
+- Exercício 3: Verificar se cada elemento é par ou impar.
+- Exercício 4: Combinar os exercícios 1 e 2.
+
+IV. Avaliação (10 minutos)
+
+- Avaliação: o estudante deve entregar o código para a lista de números pares e demonstrar os resultados para:
+  - Lista vazia
+  - Lista sem números pares
+  - Lista com valores repetidos
+
+**Conteúdo Exemplo:**
+
+**Lista = []**
+- Explicação: "Nós criamos uma lista vazia para armazenar os números pares."
+- Exemplo de como criar uma lista vãzia: "Lista = []"
+
+**Lista.append(número)**
+- Explicação: "Nós adicionamos números pares à lista, preservando a ordem original."
+- Exemplo de como adicionar números pares: "Lista.append(2); Lista.append(4); Lista.append(6)"
+
+**número % 2 == 0**
+- Explicação: "Nós verificamos se cada número é par ou impar, usando a operação de resto modulo 2."
+- Exemplo de como verificar números: "Exemplo de verificar números: 7 % 2 == 1"
+
+**Exercício 1**
+- Explicação: "Nós construímos uma lista com números pares, preservando a ordem original."
+- Exemplo de como construir a lista: "Lista = []; para i in range(1, 10): Lista.append(i);"
+- Exemplo de como verificar os números pares: "número % 2 == 0"
+
+**Exercício 2**
+- Explicação: "Nós construímos uma lista com valores repetidos."
+- Exemplo de como construir a lista: "Lista = [1, 2, 2, 3, 3, 3, 4, 4, 4, 4]"
+- Exemplo de como verificar os valores repetidos: "número % 2 == 0"
+
+**Exercício 3**
+- Explicação: "Nós verificamos se cada elemento é par ou impar."
+- Exemplo de como verificar os números: "Exemplo de verificar números: 7 % 2 == 1"
+- Exemplo de como verificar os valores repetidos: "Exemplo de verificar valores repetidos: 4 % 2 == 0"
+
+**Exercício 4**
+- Explicação: "Nós combinamos os exercícios 1 e 2."
+- Exemplo de como combinar os exercícios: "Lista = []; para i in range(1, 10): Lista.append(i); para j in range(1, 10): if j % 2 == 0: Lista.append(j);"
+
+**Conclusão:**
+
+- Resumo dos pontos abordados na aula.
+- Obrigação ao estudante por participar da aula e entregar o código e demonstrar os resultados para as listas vazia, sem números pares e com valores repetidos.

@@ -1,0 +1,67 @@
+**Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação**
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivos:**
+
+* Identificar e remover duplicações de código em Python por meio da técnica de extração de função.
+* Aplicar os conceitos de refatoração e manutenção de código de alta qualidade.
+
+**Materiais:**
+
+* Computador com Python 3
+* Código com duplicação
+* Testes de regressão fornecidos
+* Quadro para anotações
+
+**Seqüência da Aula:**
+
+**I. Introdução (5 minutos)**
+
+* Apresentar a importância da refatoração e manutenção de código de alta qualidade.
+* Explicar que a refatoração é um processo de melhorar o código sem mudar seu comportamento.
+* Mostrar um exemplo de código com duplicação.
+
+**II. Exposição Dialogada (15 minutos)**
+
+* Perguntar aos estudantes se eles já haviam visto código com duplicação e como resolveriam o problema.
+* Explicar que a técnica de extração de função pode ser usada para remover duplicações.
+* Mostrar um exemplo de como extrair uma função de um trecho de código duplicado.
+* Discussão em grupo sobre os benefícios da refatoração.
+
+**III. Resolução de Exercícios em Duplas (20 minutos)**
+
+* Forneça aos estudantes um trecho de código com duplicação e testes de regressão.
+* Peça que os estudantes trabalhem em duplas para extrair uma função de um trecho de código duplicado.
+* Circule pelo salão para auxiliar e orientar os estudantes.
+
+**IV. Discussão em Grupo (5 minutos)**
+
+* Peça que os estudantes compartilhem suas soluções e expliquem como removeram a duplicação.
+* Discussão em grupo sobre as soluções apresentadas.
+
+**V. Avaliação (5 minutos)**
+
+* Peça que os estudantes entreguem o código antes e depois da refatoração.
+* Execute os testes de regressão fornecidos.
+* Avalie se a duplicação foi removida e se os resultados observados nos testes permaneceram os mesmos.
+
+**Avaliação:**
+
+* Código antes e depois da refatoração.
+* Execução dos testes de regressão fornecidos.
+* Explicação de qual duplicação foi removida.
+
+**Conclusão:**
+
+* Refatoração é um processo importante para manter o código de alta qualidade.
+* A extração de função é uma técnica eficaz para remover duplicações de código.
+* A prática é fundamental para consolidar os conceitos aprendidos.
+
+**Observações:**
+
+* Certifique-se de que os estudantes entendam o conceito de refatoração e a importância de manter o código de alta qualidade.
+* Forneça apoio aos estudantes que precisarem de ajuda durante a resolução dos exercícios.
+* Avalie a eficácia da aula e faça ajustes para futuras aulas, se necessário.

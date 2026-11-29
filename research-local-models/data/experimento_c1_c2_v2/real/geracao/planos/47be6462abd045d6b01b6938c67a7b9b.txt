@@ -1,0 +1,141 @@
+**Plano de Aula: Estruturas de Repetição em Python – Laço for**
+
+**Tema:** Estruturas de repetição em Python  
+**Nível de Ensino:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Computador com Python 3, editor de código (ex.: VS Code, PyCharm), enunciado do problema, quadro, projetor (se disponível)  
+
+---
+
+### **I. Introdução (5 minutos)**
+
+**Objetivo:** Estabelecer o contexto e a importância das estruturas de repetição em programação.
+
+- **Pergunta inicial:**  
+  "Você já precisou fazer uma tarefa que precisa ser repetida várias vezes? Como isso seria feito em Python?"
+
+- **Definição de estruturas de repetição:**  
+  - Laço for: utilizado para iterar sobre uma sequência (ex.: listas, strings, range).
+
+- **Exemplo prático:**  
+  - Mostrar um exemplo simples de laço for com uma sequência de números.
+
+- **Objetivo da aula:**  
+  - Implementar um laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+
+---
+
+### **II. Explicação Teórica (10 minutos)**
+
+**Conteúdo:**
+
+1. **O que é um laço for?**  
+   - Permite iterar sobre uma sequência de valores.
+   - É útil para repetir um bloco de código um número específico de vezes.
+
+2. **Sintaxe básica do laço for em Python:**  
+   ```python
+   for variavel in range(inicio, fim):
+       # bloco de código
+   ```
+
+3. **Uso do `range()` para gerar sequências de números inteiros:**  
+   - `range(start, stop)` gera números de `start` até `stop - 1`.
+
+4. **Exemplo de uso do `range` para calcular a soma de 1 a 5:**  
+   ```python
+   soma = 0
+   for i in range(1, 6):
+       soma += i
+   print(soma)
+   ```
+
+5. **Definição do problema:**  
+   - O aluno deve criar um programa que:
+     - Pede ao usuário que informe um limite inteiro positivo.
+     - Calcula a soma dos inteiros de 1 até esse limite.
+     - Exibe o resultado.
+
+---
+
+### **III. Exercício em Duplas (25 minutos)**
+
+**Objetivo:** Os alunos trabalham em duplas para implementar o programa solicitado.
+
+**Passos:**
+
+1. **Leitura do enunciado do problema:**  
+   - Cada dupla recebe o enunciado do problema e deve entender o que precisa ser feito.
+
+2. **Implementação do código:**  
+   - Os alunos devem escrever o código em seu editor de código.
+   - O código deve:
+     - Perguntar ao usuário para informar o limite.
+     - Calcular a soma dos números de 1 até esse limite.
+     - Imprimir a soma.
+
+3. **Testes do código:**  
+   - Cada dupla testa o programa com os limites 1 e 5.
+   - Elas devem preencher uma tabela de rastreamento com os valores da soma acumulada.
+
+4. **Apoio do professor:**  
+   - O professor circula entre as duplas para orientar e corrigir dúvidas.
+
+---
+
+### **IV. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Os alunos apresentam seus códigos e tabelas de rastreamento.
+
+**Atividades:**
+
+1. **Apresentação dos códigos:**  
+   - Cada dupla apresenta o código que foi escrito e explica como funciona.
+
+2. **Discussão da tabela de rastreamento:**  
+   - Os alunos devem mostrar os valores acumulados para os limites 1 e 5.
+   - O professor orienta sobre como preencher a tabela corretamente.
+
+3. **Revisão dos conceitos:**  
+   - O professor revisa os pontos principais da aula.
+   - Perguntas finais:
+     - "Por que usamos `range(1, limite + 1)`?"
+     - "Como garantir que o limite seja positivo?"
+
+---
+
+### **V. Avaliação (5 minutos)**
+
+**Objetivo:** Verificar o domínio dos alunos sobre a implementação do laço for.
+
+**Critérios de Avaliação:**
+
+1. **Código correto:**  
+   - O programa deve calcular a soma corretamente para os limites 1 e 5.
+
+2. **Tabela de rastreamento:**  
+   - A tabela deve mostrar os valores da soma acumulada para cada número do laço.
+
+3. **Entendimento do conceito:**  
+   - O aluno deve demonstrar compreensão do uso do `for` e do `range`.
+
+**Formato da entrega:**  
+- O aluno deve entregar o código fonte e a tabela de rastreamento.
+
+---
+
+### **VI. Recomendações para a Próxima Aula**
+
+- Revisar os conceitos de variáveis, entrada e saída de dados.
+- Introduzir o uso de funções para melhorar a organização do código.
+- Trabalhar com entradas de dados com validação (ex.: garantir que o limite seja positivo).
+
+---
+
+**Final da Aula:**  
+"O que acharam do exercício? Como foi o processo de implementar um laço for para calcular a soma? Vamos conversar mais sobre isso na próxima aula."
+
+--- 
+
+**Nota:** O professor pode ajustar a duração dos blocos conforme a necessidade da aula e o ritmo dos alunos.

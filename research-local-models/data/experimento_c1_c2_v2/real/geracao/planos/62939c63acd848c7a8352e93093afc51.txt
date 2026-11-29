@@ -1,0 +1,123 @@
+**PLANO DE AULA – GRADUAÇÃO EM COMPUTAÇÃO**  
+**Disciplina:** Programação (Python)  
+**Tema:** Estruturas de Repetição em Python  
+**Duração:** 50 minutos  
+**Professor:** [Nome do Professor]  
+**Aluno:** [Nome do Aluno]  
+
+---
+
+### **1. Objetivo da Aula**  
+Ao final da aula, o estudante deverá:  
+- Explicar o conceito de estruturas de repetição (laços) em Python.  
+- Implementar um laço `for` que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado pelo usuário.  
+- Produzir um código funcional em Python 3 e uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+
+---
+
+### **2. Materiais Necessários**  
+- Computador com Python 3 instalado.  
+- Editor de código (ex: Replit, VS Code, Jupyter Notebook).  
+- Quadro branco.  
+- Enunciado do problema impresso ou exibido na tela.  
+- Acesso a um computador por aluno.
+
+---
+
+### **3. Desenvolvimento da Aula**  
+**Estrutura:** Exposição dialogada + Resolução em duplas.
+
+---
+
+#### **A. Exposição (10 minutos)**  
+**Professor:**  
+> "Hoje vamos falar sobre **estruturas de repetição**, que são fundamentais para executar operações repetidas em um programa. No Python, temos dois principais tipos: o **laço `for`** e o **laço `while`**. O laço `for` é usado quando sabemos quantas vezes queremos repetir a ação — e é isso que vamos fazer hoje.  
+>  
+> A ideia é simples: vamos somar todos os inteiros de 1 até um número que o aluno informar. Por exemplo, se o limite for 5, a soma será:  
+> 1 + 2 + 3 + 4 + 5 = 15.  
+>  
+> Para fazer isso com Python, usamos um laço `for` que vai percorrer os números de 1 até o limite. Vamos ver como isso funciona.  
+>  
+> [Mostrar no quadro a estrutura básica do laço `for` em Python]  
+> ```python
+> for i in range(1, limite + 1):
+>     soma = soma + i
+> ```  
+>  
+> Mas antes, precisamos explicar:  
+> - `range(1, limite + 1)` gera números de 1 até limite (ex: `range(1, 6)` → 1,2,3,4,5).  
+> - `limite` é uma variável que o aluno deve informar.  
+> - `soma` é a variável que acumula a soma.  
+>  
+> Vamos resolver um exemplo juntos: se o limite for 5, o laço vai rodar 5 vezes, adicionando 1, depois 2, depois 3, etc."
+
+---
+
+#### **B. Resolução em Duplas (30 minutos)**  
+**Professor:**  
+> "Agora, em duplas, vocês irão:  
+> 1. Implementar o código que calcula a soma dos inteiros de 1 até um limite informado.  
+> 2. Criar uma tabela de rastreamento da soma acumulada (ex: para limite 5, mostrar a soma após cada iteração).  
+> 3. Teste o código com os limites 1 e 5.  
+>  
+> O enunciado é:  
+> **'Crie um programa em Python que pede ao usuário um inteiro positivo e calcule a soma dos números de 1 até esse limite. Mostre a soma final e a tabela de rastreamento.'**  
+>  
+> Dica: Use `for i in range(1, limite + 1):` e mantenha uma variável `soma` inicializada em 0.  
+>  
+> [Mostrar no quadro a estrutura do código esperado]  
+> ```python
+> limite = int(input("Digite um inteiro positivo: "))
+> soma = 0
+> print("Tabela de rastreamento:")
+> print(f"{'i':<2} {'soma':<5}")
+> print("-" * 10)
+> for i in range(1, limite + 1):
+>     soma = soma + i
+>     print(f"{i:<2} {soma:<5}")
+> print(f"\nSoma final: {soma}")
+> ```
+
+**Professor (apoiando as duplas):**  
+> "Se alguém tiver dúvida, me chamem. O importante é que vocês escrevam o código e a tabela. A avaliação será baseada nisso."
+
+---
+
+#### **C. Rodada de Apresentação (10 minutos)**  
+**Professor:**  
+> "A cada dupla, vocês apresentam seu código e a tabela para os limites 1 e 5.  
+> - Primeiro, o código (rodando no computador).  
+> - Depois, a tabela impressa na tela.  
+>  
+> Exemplo de saída esperada:  
+> ```
+> Tabela de rastreamento:
+> i  soma
+> -----------
+> 1   1
+> 2   3
+> 3   6
+> 4   10
+> 5   15
+> Soma final: 15
+> ```
+
+---
+
+### **4. Avaliação**  
+- **Entrega:** Código funcional (Python 3) com a tabela de rastreamento para limites 1 e 5.  
+- **Critérios:**  
+  - Código correto e com a estrutura do laço `for`.  
+  - Tabela com as iterações e valores da soma acumulada.  
+  - Saída clara e organizada.  
+
+---
+
+### **5. Observações**  
+- A avaliação será feita em casa.  
+- Não é aceito usar `sum()` ou outras funções pré-definidas.  
+- O limite deve ser positivo (1 ou 5).  
+
+---
+
+**Fim da aula** 🎓

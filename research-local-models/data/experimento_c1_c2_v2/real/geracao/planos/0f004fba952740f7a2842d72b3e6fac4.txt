@@ -1,0 +1,126 @@
+**Plano de Aula – Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+---
+
+### **Tema da Aula:**
+**Testes Unitários de uma função de cálculo de desconto em Python**
+
+---
+
+### **Nível de Ensino:**
+Graduação em Computação
+
+---
+
+### **Duração da Aula:**
+50 minutos
+
+---
+
+### **Objetivos da Aula:**
+1. Entender o conceito de testes unitários e seu papel na garantia de qualidade de código.
+2. Implementar uma função de cálculo de desconto com contrato (docstring) e testes unitários usando o módulo `unittest`.
+3. Verificar casos regulares e casos de fronteira em testes unitários.
+4. Entender a importância de documentar a função com um contrato claro.
+5. Aplicar os conceitos em prática, com resolução de exercícios em duplas.
+
+---
+
+### **Conteúdo da Aula:**
+
+#### **1. Introdução (5 minutos)**
+- Definição de **testes unitários** e seu objetivo.
+- Breve explicação do **contrato de uma função** (docstring, parâmetros, retorno).
+- Introdução ao módulo `unittest` de Python.
+- Exemplo simples de uso do `unittest`.
+
+#### **2. Implementação da função de cálculo de desconto (10 minutos)**
+- **Função:** `calcular_desconto(preço, percentual_desconto)`
+- **Contrato (docstring):**
+  ```python
+  def calcular_desconto(preço, percentual_desconto):
+      """
+      Calcula o valor de um desconto com base em um percentual.
+
+      Parâmetros:
+      preço (float): Preço original do item.
+      percentual_desconto (float): Percentual de desconto (0 <= percentual <= 100).
+
+      Retorno:
+      float: Valor do desconto calculado.
+      """
+  ```
+- **Implementação da função:**
+  ```python
+  def calcular_desconto(preço, percentual_desconto):
+      return preço * (percentual_desconto / 100)
+  ```
+
+#### **3. Implementação dos testes unitários (15 minutos)**
+- **Testes a serem implementados:**
+  - **Caso regular:** preço = 100, percentual = 10 → desconto = 10
+  - **Caso de fronteira:** preço = 0, percentual = 100 → desconto = 0
+  - **Caso de fronteira:** preço = 100, percentual = 100 → desconto = 100
+- **Uso do `unittest`:**
+  - Criação de classe de testes herdeira de `unittest.TestCase`
+  - Métodos de teste (`test_desconto_regular`, `test_desconto_fronteira_0`, `test_desconto_fronteira_100`)
+  - Asserts para verificar resultados esperados
+
+  ```python
+  import unittest
+
+  class TestCalculoDesconto(unittest.TestCase):
+      def test_desconto_regular(self):
+          self.assertEqual(calcular_desconto(100, 10), 10)
+
+      def test_desconto_fronteira_0(self):
+          self.assertEqual(calcular_desconto(0, 100), 0)
+
+      def test_desconto_fronteira_100(self):
+          self.assertEqual(calcular_desconto(100, 100), 100)
+  ```
+
+#### **4. Execução e análise dos testes (10 minutos)**
+- Os alunos executam os testes em duplas.
+- Cada dupla deve:
+  - Explicar os valores esperados em cada teste.
+  - Verificar os resultados obtidos.
+  - Explicar o que acontece em cada caso.
+- Professora orienta e responde dúvidas.
+
+#### **5. Conclusão e reflexão (10 minutos)**
+- Revisão dos conceitos:
+  - O que é um teste unitário?
+  - Por que o contrato da função é importante?
+  - O que é um caso de fronteira?
+- Discussão sobre a importância de testar casos extremos.
+- Encerramento com a entrega dos testes e explicações dos resultados.
+
+---
+
+### **Avaliação:**
+- Os alunos devem entregar:
+  1. A função `calcular_desconto` com contrato.
+  2. Os testes unitários implementados.
+  3. Uma explicação escrita dos valores esperados e resultados obtidos em **um caso regular** e **um caso de fronteira**.
+
+---
+
+### **Materiais Necessários:**
+- Computador com Python 3 instalado.
+- Ambiente de desenvolvimento (PyCharm, VS Code, ou terminal).
+- Módulo `unittest` (já vem com Python).
+- Fichário para entrega dos testes e explicações.
+
+---
+
+### **Dica de Extensão:**
+- Os alunos podem explorar outros tipos de testes (como testes de integração ou testes de performance) em futuras aulas.
+
+--- 
+
+**Fim do Plano de Aula**  
+**Professora:** [Seu Nome]  
+**Disciplina:** Computação  
+**Turma:** [Turma]  
+**Data:** [Data]

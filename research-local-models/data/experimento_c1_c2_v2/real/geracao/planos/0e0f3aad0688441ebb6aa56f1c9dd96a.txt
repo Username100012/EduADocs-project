@@ -1,0 +1,132 @@
+**Plano de Aula – Funções com Parâmetros e Retorno em Python**  
+*Graduação em Computação – 50 minutos*
+
+---
+
+### **1. Objetivo de Aprendizagem**  
+Ao final da aula, o estudante deverá:  
+- Implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.  
+- Demonstrar pelo menos três chamadas com argumentos válidos e seus respectivos valores de retorno.
+
+---
+
+### **2. Duração**  
+50 minutos
+
+---
+
+### **3. Materiais**  
+- Computador com Python 3 instalado  
+- Editor de código (ex: IDLE, VS Code, Jupyter Notebook)  
+- Quadro branco  
+- Conjunto de notas de exemplo (ex: 8, 9, 10; 7, 8, 9; 6, 7, 8)
+
+---
+
+### **4. Metodologia**  
+**Metodologia: Exposição dialogada seguida de resolução de exercícios em duplas**
+
+---
+
+### **5. Desenvolvimento da Aula**
+
+#### **a) Exposição dialogada (15 minutos)**  
+*Foco: Conceitos-chave de funções, parâmetros e retorno*  
+
+- **Apresentação do professor (5 min):**  
+  - Explicar brevemente o que é uma função em Python.  
+  - Definir parâmetros (variáveis que recebem valores da função) e retorno (valor que a função devolve).  
+  - Mostrar exemplos simples:  
+    ```python
+    def soma(a, b):
+        return a + b
+    print(soma(3, 5))  # Saída: 8
+    ```
+
+- **Pergunta ao grupo (5 min):**  
+  - “E se quisermos calcular a média de três notas? Como podemos fazer isso com uma função?”  
+  - Discussão: os estudantes sugerem dividir a soma por 3.
+
+- **Explicação da fórmula (5 min):**  
+  - Média = (n1 + n2 + n3) / 3  
+  - Exemplo: (8 + 9 + 10) / 3 = 9  
+  - Apresentar a fórmula em linguagem clara.
+
+- **Demonstração no quadro (5 min):**  
+  - Escrever o código da função:  
+    ```python
+    def calcular_media(n1, n2, n3):
+        return (n1 + n2 + n3) / 3
+    ```
+
+---
+
+#### **b) Resolução de exercícios em duplas (30 minutos)**  
+*Tarefa: Implementar a função e testar com dados reais*  
+
+- **Dividir a turma em duplas.**  
+- Cada dupla recebe um conjunto de notas de exemplo.  
+- **Instruções para a atividade (5 min):**  
+  - Criar a função `calcular_media` que receba três parâmetros e retorne a média.  
+  - Escrever três chamadas com os valores do conjunto.  
+  - Verificar se o retorno é correto.  
+
+- **Passos do professor (10 min):**  
+  - Mostrar a estrutura do código:  
+    ```python
+    def calcular_media(n1, n2, n3):
+        return (n1 + n2 + n3) / 3
+    
+    # Chamadas
+    media1 = calcular_media(8, 9, 10)
+    media2 = calcular_media(7, 8, 9)
+    media3 = calcular_media(6, 7, 8)
+    
+    print(media1)  # Saída: 9.0
+    print(media2)  # Saída: 8.0
+    print(media3)  # Saída: 7.0
+    ```
+
+- **Circulação no laboratório (10 min):**  
+  - O professor circula, observa o código e resolve dúvidas.  
+  - Verifica se os argumentos são válidos (ex: números, não strings).  
+
+- **Ajustes finais (5 min):**  
+  - Corrigir erros comuns (ex: usar `print` dentro da função, esquecer parênteses).  
+  - Reforçar a importância do retorno (`return`).
+
+---
+
+#### **c) Avaliação (5 minutos)**  
+- **Tarefa de entrega:**  
+  Cada dupla apresenta sua função e as três chamadas em duplo.  
+  O professor verifica:  
+  - A função recebe três parâmetros.  
+  - Retorna a média aritmética.  
+  - São realizadas três chamadas com valores corretos.  
+
+---
+
+### **6. Conclusão (5 minutos)**  
+- Recapitular:  
+  - Funções podem receber dados (parâmetros) e entregar resultados (retorno).  
+  - A média é calculada dividindo a soma por 3.  
+  - O retorno é essencial para reutilizar resultados.  
+
+- **Desafio (opcional):**  
+  “E se a função tivesse mais de três notas? Como poderíamos adaptá-la?”
+
+---
+
+### **7. Avaliação (detalhada)**  
+| Critério | Descrição |  
+|---------|-----------|  
+| Função implementada | Código correto com `def calcular_media(n1, n2, n3): return (n1 + n2 + n3) / 3` |  
+| Parâmetros | Recebem três valores numéricos |  
+| Retorno | Retorna o valor da média (ex: 9.0) |  
+| Chamadas | Três chamadas com valores válidos (ex: `calcular_media(8,9,10)`) |  
+| Saída correta | Valores de retorno correspondentes às médias calculadas |  
+
+---
+
+**Aluno bem-sucedido:** Implementou a função, testou com três chamadas e mostrou os valores de retorno corretos.

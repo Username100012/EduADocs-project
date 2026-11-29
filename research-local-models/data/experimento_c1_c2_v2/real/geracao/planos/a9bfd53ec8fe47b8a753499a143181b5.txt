@@ -1,0 +1,82 @@
+## Plano de Aula: Modelagem Entidade-Relacionamento (MER) para Sistema de Empréstimos de Biblioteca
+
+**Disciplina:** Banco de Dados / Engenharia de Software (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Modelagem Entidade-Relacionamento (MER)
+**Tema Específico:** MER de um Sistema de Empréstimos de Biblioteca
+**Duração:** 50 minutos
+**Metodologia:** Exposição Dialogada $\rightarrow$ Resolução de Exercícios em Duplas
+**Recursos Necessários:** Quadro branco/lousa, Pincéis/giz, Papel, Lápis.
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Objetivo Geral:** Capacitar os estudantes a aplicar os conceitos de Modelagem Entidade-Relacionamento (MER) para representar a estrutura lógica de um sistema de informação complexo.
+
+**Objetivo Específico (Ao final da aula):** O estudante deverá ser capaz de construir um Diagrama Entidade-Relacionamento (DER) completo que represente entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca, e justificar corretamente as regras de cardinalidade.
+
+### 2. Estrutura da Aula (Cronograma Detalhado)
+
+| Tempo (min) | Atividade | Metodologia | Descrição Detalhada | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-5** | **Introdução e Contextualização** | Exposição Dialogada | Apresentação do tema (MER como ponte entre o mundo real e o modelo de dados). Apresentação do cenário: O sistema de empréstimos de uma biblioteca. | Quadro |
+| **5-15** | **Conceituação Teórica (Revisão/Aprofundamento)** | Exposição Dialogada | Revisão rápida de conceitos: Entidade, Atributo (chave primária), Relacionamento, Cardinalidade (1:1, 1:N, N:M). Foco na notação a ser utilizada (ex: Chen ou UML simplificado). | Quadro |
+| **15-25** | **Análise do Cenário (Coleta de Requisitos)** | Exposição Dialogada/Discussão | Apresentação dos elementos do sistema de biblioteca (livros, membros, empréstimos). Discussão guiada para identificar as entidades e os atributos essenciais. | Quadro |
+| **25-30** | **Mapeamento Inicial (Construção)** | Exposição Dialogada/Demonstração | Demonstração passo a passo na lousa de como transformar os requisitos em um esboço do MER, focando nas chaves e nos relacionamentos. | Quadro |
+| **30-45** | **Atividade Prática em Duplas** | Resolução de Exercícios | Os estudantes, em duplas, recebem o cenário e devem desenhar o DER completo no papel, identificando corretamente todas as cardinalidades. O professor circula, orientando e sanando dúvidas. | Papel, Lápis |
+| **45-50** | **Conclusão, Feedback e Avaliação** | Exposição Dialogada/Coleta | Breve correção dos pontos críticos do DER. Explicação da avaliação (entrega do diagrama + justificativa de 2 cardinalidades). Encerramento. | Quadro |
+
+---
+
+### 3. Detalhamento do Conteúdo e Desenvolvimento
+
+#### A. Cenário do Sistema (Para ser apresentado aos alunos)
+
+**"Sistema de Empréstimos de Biblioteca Universitária"**
+
+Uma biblioteca universitária precisa gerenciar seus recursos. O sistema deve registrar:
+
+1. **Livros:** Cada livro possui um título, ISBN (identificador único), ano de publicação e um número de exemplares disponíveis.
+2. **Membros:** Os usuários da biblioteca são registrados. Cada membro possui um ID de matrícula (identificador único), nome completo, e e-mail.
+3. **Empréstimos:** Quando um membro pega um livro, um registro de empréstimo é criado. Este registro deve conter a data do empréstimo, a data de devolução prevista e a data de devolução real (se já devolvido).
+
+**Regras de Negócio Críticas:**
+* Um livro específico (identificado pelo ISBN) pode ter vários exemplares.
+* Um membro pode pegar vários livros emprestados simultaneamente.
+* Um empréstimo sempre se refere a **um** membro e **um** exemplar específico de um livro.
+* Um exemplar específico pode estar em múltiplos registros de empréstimo ao longo do tempo (histórico).
+
+#### B. Fluxo Didático (Execução)
+
+**1. Exposição Dialogada (0-25 min):**
+* **Início:** Perguntar aos alunos: "O que precisamos armazenar sobre uma biblioteca?" (Guia para as Entidades).
+* **Entidades:** Guiar a identificação: `Membro`, `Livro`, `Empréstimo`.
+* **Atributos:** Pedir exemplos para cada entidade (Ex: Livro $\rightarrow$ Título, ISBN).
+* **Relacionamentos:** Perguntar: "Como um Membro interage com um Livro?" (Resposta: Empresta).
+* **Cardinalidades (O Ponto Chave):**
+    * *Membro $\leftrightarrow$ Empréstimo:* Um membro pode ter muitos empréstimos ($\text{1:N}$).
+    * *Livro $\leftrightarrow$ Empréstimo:* Um exemplar de livro pode participar de muitos empréstimos ($\text{1:N}$).
+    * *Observação importante:* Discutir se o relacionamento deve ser feito com a entidade `Livro` ou com uma entidade separada para os *exemplares* (para refletir a regra de múltiplos exemplares).
+
+**2. Resolução em Duplas (30-45 min):**
+* Distribuir papel e lápis.
+* Instruir as duplas a desenharem o MER completo, utilizando a notação ensinada (ex: retângulo para entidade, losango para relacionamento, elipses para atributos, notação de cardinalidade nas linhas).
+* O professor monitora, focando em garantir que as cardinalidades $\text{1:N}$ e $\text{N:M}$ (se aplicável) estejam corretamente representadas.
+
+**3. Conclusão e Avaliação (45-50 min):**
+* Solicitar que cada dupla identifique duas cardinalidades do seu diagrama e justifique *por que* elas são dessa natureza, citando as regras do sistema.
+
+---
+
+### 4. Critérios de Avaliação (Entrega Final)
+
+O estudante (ou a dupla) deverá entregar:
+
+1. **O Diagrama Entidade-Relacionamento (DER) completo** do sistema de empréstimos de biblioteca.
+2. **Uma Justificativa Escrita** detalhando, de forma clara, duas das cardinalidades presentes no diagrama, explicando como as regras de negócio do sistema suportam essa restrição (Ex: "A cardinalidade entre Membro e Empréstimo é 1:N porque um Membro pode realizar N empréstimos, mas cada registro de Empréstimo pertence a exatamente um Membro.").
+
+### Notas do Professor (Autoavaliação)
+
+* **Gerenciamento de Tempo:** O tempo de 50 minutos é apertado. É crucial ser muito conciso na exposição teórica (5-15 min) e focar a maior parte do tempo na aplicação prática (30-45 min).
+* **Dificuldade Esperada:** O maior ponto de falha dos alunos será a distinção entre o relacionamento conceitual (Livro $\leftrightarrow$ Empréstimo) e a necessidade de modelar o **Exemplar** como uma entidade intermediária para lidar corretamente com a multiplicidade de cópias. É vital reforçar isso.

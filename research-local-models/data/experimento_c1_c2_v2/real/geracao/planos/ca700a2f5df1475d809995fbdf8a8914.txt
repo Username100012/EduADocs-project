@@ -1,0 +1,83 @@
+**Plano de Aula – Computação – Graduação**  
+**Tema:** Funções com parâmetros e retorno em Python  
+**Duração:** 50 minutos  
+**Nível:** Graduação  
+**Objetivo:** Que o aluno implemente uma função que receba três notas como parâmetros e retorne sua média aritmética.  
+
+---
+
+### **1. Conteúdo da Aula**
+
+#### **a) Exposição dialogada (10 minutos)**  
+- Revisão rápida do conceito de **funções** em Python: nome, parâmetros e tipo de retorno.  
+- Explicação do **parâmetro** (variável que recebe um valor) e **retorno** (valor que a função devolve).  
+- Diferença entre parâmetro e variável.  
+- Introdução ao **peso médio**: média aritmética de três notas.  
+- Exemplo: `media = (nota1 + nota2 + nota3) / 3`.  
+
+#### **b) Demonstração no computador (15 minutos)**  
+- Abre o **Python 3** com editor (ex: IDLE, VS Code, Jupyter).  
+- Escreve e executa a função:  
+```python
+def media_notas(n1, n2, n3):
+    return (n1 + n2 + n3) / 3
+```
+- Executa com exemplos:  
+```python
+print(media_notas(8, 9, 10))  # Saída: 9.0
+```
+- Explica o fluxo: entrada → cálculo → retorno.  
+
+#### **c) Conjunto de exercícios (25 minutos)**  
+- Divide a turma em **duplas**.  
+- Distribua o seguinte exercício:  
+> Crie uma função chamada `calcular_media` que receba **três notas** como parâmetros e retorne a **média aritmética**. Use o exemplo: `calcular_media(7, 8, 9)` deve retornar `8.0`.  
+> **Consultas de verificação (para o professor):**  
+> - Função com parâmetros e retorno.  
+> - Uso de `return`.  
+> - Correção: cálculo correto da média.  
+
+---
+
+### **2. Atividades Guiadas**
+
+#### **a) Desenvolvimento em duplas (10 minutos)**  
+- Cada dupla abre o editor e implementa a função `calcular_media`.  
+- Usa as notas de exemplo:  
+  ```python
+  print(calcular_media(9, 10, 8))  # Saída: 9.0
+  ```
+
+#### **b) Exibição individual (5 minutos)**  
+- Cada aluno responde à pergunta:  
+  > "Qual é o valor retornado pela função `calcular_media(5, 6, 7)`?"  
+- O professor coletar as respostas e comparar com o código.  
+
+---
+
+### **3. Avaliação**
+
+#### **a) Tarefa entregue (15 minutos)**  
+- Cada aluno entrega:  
+  1. O código da função `calcular_media`.  
+  2. Três chamadas com seus argumentos e **valores de retorno** na planilha ou em um texto.  
+
+#### **b) Critérios de avaliação**  
+- **Correção lógica:** cálculo da média correto.  
+- **Estrutura:** função com parâmetros e `return`.  
+- **Comunicação:** os três exemplos mostram entendimento do retorno.  
+
+---
+
+### **4. Resumo da Aula**  
+- Funções em Python usam parâmetros para receber dados e `return` para enviar resultados.  
+- A média aritmética de três notas é um exemplo prático de aplicação.  
+- A função `calcular_media` foi implementada e testada com três chamadas.  
+
+---  
+**Materiais necessários:**  
+- Computadores com Python 3 e editor.  
+- Quadro branco.  
+- Conjuntos de notas de exemplo (ex: 5, 6, 7).  
+
+**Nota:** A aula foi desenvolvida com base em metodologia dialogada, promovendo interação e colaboração.

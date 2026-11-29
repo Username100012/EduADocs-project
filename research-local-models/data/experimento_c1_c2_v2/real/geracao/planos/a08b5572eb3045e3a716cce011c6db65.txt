@@ -1,0 +1,103 @@
+**Plano de Aula – Computação (Grado)**  
+**Tema:** Estruturas de Repetição em Python  
+**Duração:** 50 minutos  
+**Objetivo:** Ao final da aula, o estudante deverá implementar um laço `for` que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.  
+**Formato da aula:** Exposição dialogada – resolução de exercícios em duplas.  
+**Equipamentos:** Computador com Python 3, editor de código, quadro branco.  
+**Avaliação:** Entrega do código e da tabela de rastreamento para os limites 1 e 5.
+
+---
+
+### **I. Exposição Dialogada (10 minutos)**
+
+**Enunciado do professor:**  
+"Hoje vamos falar sobre **estruturas de repetição** em Python, especialmente o **laço `for`** e o **laço `while`**. O `for` é usado para repetir um bloco de código um número fixo de vezes. Vamos ver como ele funciona com um exemplo simples: somar todos os inteiros de 1 até um número dado."
+
+**Exemplo com laço `for`:**
+
+```python
+soma = 0
+limite = 5
+for i in range(1, limite + 1):
+    soma = soma + i
+print("A soma é:", soma)
+```
+
+**O que acontece?**  
+- `range(1, limite + 1)` gera os valores 1, 2, 3, 4, 5.  
+- Em cada iteração, `i` recebe um valor e é somado à variável `soma`.  
+- No final, `soma` contém 15 (1+2+3+4+5).
+
+**Pergunta ao aluno:**  
+"Qual o valor de `soma` ao final da execução?"
+
+---
+
+### **II. Exercício em Duplas (30 minutos)**
+
+**Tarefa:**  
+Em duplas, o estudante deverá:  
+1. Escrever um programa em Python que receba um **limite inteiro positivo** do usuário.  
+2. Use um laço `for` para calcular a soma dos inteiros de 1 até o limite informado.  
+3. Imprimir o resultado.  
+4. Criar uma **tabela de rastreamento** (em papel ou no editor) com os seguintes dados:  
+   - Limite  
+   - i (valor do loop)  
+   - soma antes da atualização  
+   - soma após a atualização  
+
+**Exemplo da tabela de rastreamento (limite = 5):**
+
+| i  | soma antes | soma após |
+|----|------------|-----------|
+| 1  | 0          | 1         |
+| 2  | 1          | 3         |
+| 3  | 3          | 6         |
+| 4  | 6          | 10        |
+| 5  | 10         | 15        |
+
+**Instruções ao professor:**  
+- Distribuir papel ou folha com a tabela para cada dupla.  
+- Provar as duplas escrevendo juntos o código e preenchendo a tabela.  
+- Verificar se o resultado final é o mesmo que o esperado.
+
+---
+
+### **III. Conclusão (5 minutos)**
+
+**Encerramento do professor:**  
+"Hoje, você aprendeu como usar o laço `for` para repetir operações. É uma estrutura essencial em programação. Lembre-se: o `for` é ideal quando você sabe quantas vezes quer repetir. E o laço `while` é melhor quando a condição de repetição depende de uma variável que muda."
+
+**Prova final (opcional):**  
+"Para testar, você pode modificar o código para somar números de 1 a 10. O que será o resultado?"
+
+---
+
+### **Avaliação (para o aluno)**
+
+- **Código (10 pontos):**  
+  ```python
+  limite = int(input("Informe o limite: "))
+  soma = 0
+  for i in range(1, limite + 1):
+      soma = soma + i
+  print("A soma é:", soma)
+  ```
+  - Código correto, sem erros de sintaxe.  
+  - Usa `range(1, limite + 1)` e atualiza `soma` corretamente.
+
+- **Tabela de rastreamento (7 pontos):**  
+  - Preenchida com os valores corretos para o limite escolhido.  
+  - Colunas: i, soma antes, soma após.  
+  - O último valor de `soma` é igual à soma dos inteiros de 1 até o limite.
+
+---
+
+### **Referências:**
+
+- Python 3: [python.org](https://www.python.org/)  
+- Estruturas de Repetição – W3Schools: [w3schools.com/python/python_loops.asp](https://www.w3schools.com/python/python_loops.asp)
+
+---  
+**Assinatura do professor:** _________________________  
+**Data:** _________________________

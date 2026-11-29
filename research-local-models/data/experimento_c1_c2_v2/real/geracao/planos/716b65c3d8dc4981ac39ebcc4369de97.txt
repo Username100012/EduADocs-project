@@ -1,0 +1,90 @@
+# Plano de Aula: Modelagem Entidade-Relacionamento (ER) para Sistemas de Empréstimos
+
+**Disciplina:** Engenharia de Software / Bases de Dados  
+**Público-alvo:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Recursos Necessários:** Quadro, pincéis/lápis de cor, papel (para os alunos), descrição do sistema impressa ou projetada.
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Identificar as entidades principais em um contexto de negócio (biblioteca).
+*   Diferenciar atributos simples, compostos e chave primária.
+*   Determinar os relacionamentos entre entidades e suas cardinalidades (1:N, 1:1, M:N).
+*   Esboçar um Diagrama Entidade-Relacionamento (DER) correto representando o sistema de empréstimos.
+
+### 2. Estrutura da Aula (Cronograma)
+
+| Tempo | Atividade | Descrição Detalhada |
+| :--- | :--- | :--- |
+| **00-10 min** | **Introdução e Contextualização** | Apresentação do problema e leitura colaborativa dos requisitos do sistema. |
+| **10-35 min** | **Construção Guiada (Exposição Dialogada)** | Identificação passo a passo de Entidades, Atributos e Relacionamentos no quadro. Discussão sobre cardinalidades. |
+| **35-45 min** | **Resolução em Duplas** | Os alunos desenharem o rascunho do diagrama com base nas discussões anteriores. |
+| **45-50 min** | **Encerramento e Avaliação** | Coleta dos desenhos, seleção de duas cardinalidades para justificativa oral/escrita rápida e feedback final. |
+
+---
+
+### 3. Desenvolvimento da Aula
+
+#### Fase 1: Introdução (10 minutos)
+*   **Apresentação do Cenário:** O professor projeta ou escreve no quadro a descrição funcional de um sistema simples de biblioteca:
+    > *"O sistema deve permitir registrar livros disponíveis e empréstimos, controlar o acervo com informações de autores, rastrear quais livros estão emprestados para quem, e saber quais livros foram devolvidos."*
+*   **Engajamento:** Perguntar à turma: *"Qual é a coisa mais importante que precisamos lembrar sobre um livro na biblioteca?"* (Resposta esperada: O Título ou ISBN). *"Quem pode pegar o livro?"* (Resposta: Membros/Leitores).
+
+#### Fase 2: Exposição Dialogada e Construção do Modelo (25 minutos)
+*   **Passo A: Identificação de Entidades**
+    *   O professor pergunta: *"O que nós criamos? Quem somos nós neste sistema?"*
+    *   Guiando a turma para identificar três entidades principais:
+        1.  **Livro**: O item físico no acervo.
+        2.  **Membro/Leitor**: A pessoa cadastrada na biblioteca.
+        3.  **Empréstimo**: O registro da transação (quem pegou o quê e quando).
+    *   *Nota didática:* Discutir brevemente se "Empréstimo" é entidade ou relacionamento. Decidir defini-lo como entidade para simplificar a representação de atributos temporais (data de saída/entrada).
+
+*   **Passo B: Atributos e Chaves Primárias**
+    *   Listar no quadro os atributos essenciais para cada entidade discutindo o que torna um atributo único.
+        *   *Livro:* ISBN, Título, Autor, Status (Disponível/Emprestado).
+        *   *Membro:* CPF/Nome, Data de Nascimento, Endereço.
+        *   *Empréstimo:* ID do Empréstimo (Chave Primária), Data Saída, Data Devolução.
+
+*   **Passo C: Relacionamentos e Cardinalidades**
+    *   Conectar as entidades no quadro.
+    *   **Relacionamento 1: Membro -> Empréstimo**
+        *   Um membro pode fazer vários empréstimos. Um empréstimo é feito por apenas um membro.
+        *   *Cardinalidade:* Muitos-para-um (M:N entre Membro e Livro, mas 1:N entre Membro e Empréstimo). Discutir a regra: *"Um leitor só pode ter uma ficha de empréstimo ativa no momento."*
+    *   **Relacionamento 2: Livro -> Empréstimo**
+        *   Um livro (físico específico) pode ser emprestado várias vezes ao longo do tempo.
+        *   *Cardinalidade:* M:N (Um livro participa de múltiplos empréstimos).
+    *   **Relacionamento 3: Autor -> Livro**
+        *   Discutir se um livro tem um ou vários autores e vice-versa, definindo a cardinalidade apropriada (geralmente 1:N ou N:N dependendo da regra do sistema).
+
+*   **Revisão Visual:** O professor desenha o esqueleto do diagrama no quadro, conectando as entidades com linhas que representam os relacionamentos identificados.
+
+#### Fase 3: Prática em Duplas (10 minutos)
+*   Os alunos se organizam em pares.
+*   Distribui-se papel e lápis para cada dupla.
+*   **Tarefa:** Com base no modelo construído no quadro, as duplas devem desenhar seu próprio DER no papel. Devem incluir:
+    *   Retângulos para entidades (com nome e chave primária sublinhada).
+    *   Ovalos para atributos importantes.
+    *   Losangos (ou linha de conexão) para relacionamentos com as cardinalidades anotadas.
+*   O professor circula pela sala, ajudando apenas quando necessário, verificando se estão aplicando a lógica discutida (ex: não confundindo o livro físico com o registro de empréstimo).
+
+#### Fase 4: Avaliação e Fechamento (5 minutos)
+*   **Coleta:** Os alunos dobram o papel com o desenho e preparam-se para entregar ao final da aula.
+*   **Tarefa de Justificativa Escrita:** No verso do papel ou em um bloco fornecido, cada aluno deve escrever:
+    1.  A justificativa lógica para a cardinalidade entre *Livro* e *Empréstimo*.
+    2.  A justificativa lógica para a cardinalidade entre *Membro* e *Empréstimo*.
+*   **Feedback Rápido:** O professor convida rapidamente dois alunos (de duplas diferentes) para lerem suas justificativas em voz alta, reforçando o conceito de integridade referencial.
+*   Encerramento: Relembrar que esse passo é fundamental antes de normalizar a base de dados e criar as tabelas SQL.
+
+---
+
+### 4. Critérios de Avaliação da Aula
+A avaliação será contínua e baseada nos seguintes entregáveis coletados ao final dos 50 minutos:
+1.  **Diagrama (Papel):** O desenho deve conter as três entidades principais, atributos definidos e linhas de relacionamento claras.
+2.  **Justificativas:** A escrita deve demonstrar compreensão das regras de negócio (ex: *"Um livro pode ser emprestado várias vezes, logo a cardinalidade é M para N"*).
+3.  **Participação:** Engajamento durante a exposição dialogada e colaboração efetiva na etapa em duplas.
+
+### 5. Materiais de Suporte Sugeridos para o Professor
+*   Imagem pré-dimensionada de um DER vazio (opcional, para referência rápida).
+*   Descrição do sistema impressa (caso não seja projetada) com os requisitos funcionais listados claramente.

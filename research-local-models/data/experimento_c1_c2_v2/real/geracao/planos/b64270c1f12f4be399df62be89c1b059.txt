@@ -1,0 +1,77 @@
+**Plano de Aula: O Tópico da Aula: GROUP BY com COUNT em SQL**
+
+**Objetivo de Aprendizagem:**
+
+- Ao final da aula, o estudante deverá escrever uma consulta que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1.  **Exposição Dialogada:**
+    -   Inicie a aula apresentando o tópico da aula, explicando o conceito de GROUP BY com COUNT em SQL, e apresentando um exemplo de como aplicar essas funcionalidades.
+    -   Discutir a importância de aplicar essas funcionalidades em um contexto real.
+2.  **Resolução de Exercícios em Duplas:**
+    -   Divida a aula em quatro grupos de dois estudantes cada.
+    -   Os grupos deverão trabalhar em conjunto para resolver os seguintes problemas:
+        -   (1) Crie uma consulta SQL que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+        -   (2) Forneça a tabela de contagens por cliente e a tabela de pedidos, então, os estudantes deverão trabalhar juntos para reorganizar a tabela de pedidos e realizar a consulta.
+        -   (3) Realize a consulta SQL e apresente os resultados.
+        -   (4) Discuta as implicações das contagens de pedidos por grupo.
+3.  **Avaliação:**
+    -   Ao final da aula, os estudantes deverão entregar a consulta SQL e a tabela de contagens por cliente, demonstrando como os registros formam cada grupo.
+
+**Exemplo de Tabela de Pedidos:**
+
+| Id | Nome do Cliente | Tipo de Pedidos | Quantidade |
+|----|-----------------|-----------------|------------|
+| 1  | João | Compra de Roupas | 2         |
+| 2  | Maria | Compra de Roupas | 1         |
+| 3  | João | Compra de Roupas | 1         |
+| 4  | Maria | Compra de Roupas | 1         |
+| 5  | João | Compra de Roupas | 2         |
+| 6  | Maria | Compra de Roupas | 1         |
+
+**Exemplo de Consulta SQL:**
+
+```sql
+SELECT 
+    Cliente, 
+    SUM(CASE 
+            WHEN TiposDePedidos = 'Compra de Roupas' THEN 1 
+            WHEN TiposDePedidos = 'Compra de Roupas' THEN 2 
+            ELSE 0 
+        END) AS Quantidade 
+FROM 
+    Pedidos 
+GROUP BY 
+    Cliente;
+```
+
+**Exemplo de Consulta SQL com Tabela de Contagens por Cliente:**
+
+```sql
+SELECT 
+    Cliente, 
+    COUNT(*) AS Quantidade 
+FROM 
+    Pedidos 
+GROUP BY 
+    Cliente;
+```
+
+**Exemplo de Consulta SQL com Tabela de Pedidos e Contagens por Cliente:**
+
+```sql
+SELECT 
+    Cliente, 
+    SUM(CASE 
+            WHEN TiposDePedidos = 'Compra de Roupas' THEN 1 
+            WHEN TiposDePedidos = 'Compra de Roupas' THEN 2 
+            ELSE 0 
+        END) AS Quantidade 
+FROM 
+    Pedidos 
+GROUP BY 
+    Cliente;
+```

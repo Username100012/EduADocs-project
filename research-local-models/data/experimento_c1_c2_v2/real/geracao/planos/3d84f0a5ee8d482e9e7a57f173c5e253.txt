@@ -1,0 +1,63 @@
+**Plano de Aula: O Tópico da Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá:
+
+1. Redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+2. Entender a importância dos requisitos em projetos de software.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada:** O professor apresenta um modelo de um sistema de biblioteca e explica os requisitos funcionais e não funcionais que ele considera necessários para um sistema de biblioteca.
+2. **Resolução de Exercícios em Duplas:** Os alunos se dividem em duplas e trabalham juntos para redigir e classificar os requisitos funcionais e não funcionais do sistema de biblioteca.
+3. **Avaliação:** Na finalização da aula, o professor avalia a tabela de requisitos, a classificação e o critério verificável de atendimento para cada requisito.
+
+**Materiais:**
+
+- Descrição de um sistema de biblioteca
+- Modelo de tabela de requisitos
+- Papel
+- Lápis
+- Quadro
+
+**Exemplo de Requisitos:**
+
+Requisito Funcional:
+1. Criar um sistema de biblioteca que permita a inserção, busca e exibição de livros.
+2. Permitir a autenticação e autorização dos usuários.
+
+Requisito Não Funcional:
+1. O sistema de biblioteca deve ser escalável e robusto.
+2. O sistema de biblioteca deve ser seguro e proteger os dados dos usuários.
+
+**Ejemplo de Requisito Funcional:**
+
+Requisito Funcional:
+1. A função de busca deve permitir a busca por título, autor e editora.
+2. A função de exibição deve permitir a exibição de livros em formato digital.
+
+**Ejemplo de Requisito Não Funcional:**
+
+Requisito Não Funcional:
+1. O sistema de biblioteca deve ser capaz de lidar com uma grande quantidade de livros e usuários.
+2. O sistema de biblioteca deve ser capaz de lidar com a alta taxa de acesso e uso dos sistemas.
+
+**Critérios de Classificação:**
+
+- Requisito Funcional:
+  - Verificável: O requisito deve ser facilmente verificável e identificável.
+  - Prioridade: O requisito deve ser priorizado em relação aos outros requisitos.
+  - Completa: O requisito deve estar completo e completo.
+- Requisito Não Funcional:
+  - Verificável: O requisito deve ser fácil de entender e verificar.
+  - Prioridade: O requisito deve ser priorizado em relação aos outros requisitos.
+  - Completa: O requisito deve estar completo e completo.
+
+**Critério Verificável de Atendimento:**
+
+- O requisito deve ser capaz de ser executado sem erros ou erros de concordância.
+- O requisito deve ser capaz de ser verificado sem dificuldade.
+- O requisito deve ser capaz de ser adaptado ao novo desenvolvimento do sistema.

@@ -1,0 +1,89 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Especificação textual de casos de uso para reserva de salas  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Quadro, lápis, papel, modelo textual de caso de uso  
+
+---
+
+### **1. Introdução (10 minutos)**  
+**Objetivo:** Ativar o conhecimento prévio e contextualizar o tema.  
+
+- O professor apresenta o sistema de reserva de salas (exemplo prático: convite, agendamento, bloqueio de horário).  
+- Pergunta interativa:  
+  - “Como o sistema sabe se uma sala está disponível?”  
+  - “O que acontece se o professor tentar reservar uma sala que já foi reservada?”  
+- O professor explica que, na modelagem de sistemas, usamos **casos de uso** para descrever comportamentos do sistema.  
+- Importa destacar: cada caso de uso inclui:  
+  - **Ator** (quem realiza a ação)  
+  - **Pré-condição** (estado inicial)  
+  - **Fluxo principal** (passo a passo da ação)  
+  - **Fluxo alternativo** (quando há uma situação crítica, como indisponibilidade)  
+
+---
+
+### **2. Exposição dialogada (15 minutos)**  
+**Objetivo:** Explicar com clareza o modelo textual de caso de uso.  
+
+- O professor escreve no quadro o caso de uso:  
+  **Caso de Uso:** *Reserva de Sala*  
+  - **Ator:** Professor  
+  - **Pré-condição:** Sala livre entre 10h e 12h  
+  - **Fluxo principal:**  
+    1. Professor solicita reserva da sala.  
+    2. Sistema verifica disponibilidade.  
+    3. Sistema reserva a sala.  
+    4. Alerta é enviado ao professor.  
+  - **Fluxo alternativo (Indisponibilidade da Sala):**  
+    1. Professor solicita reserva da sala.  
+    2. Sistema verifica disponibilidade → **SE NÃO LIVRE, então**:  
+    3. Sistema responde: “Sala indisponível. Escolha outra.”  
+
+- O professor explica a importância do fluxo alternativo:  
+  - Garante que o sistema não crie um erro, mas ofereça uma solução.  
+  - Evita que o sistema esteja "preso" ou mude o estado incorretamente.  
+
+---
+
+### **3. Atividade em Duplas (25 minutos)**  
+**Objetivo:** Aplicar o conhecimento de forma autônoma e colaborativa.  
+
+- Cada dupla recebe:  
+  - Um papel com a descrição do sistema de reserva de salas.  
+  - O modelo textual de caso de uso (com os elementos: ator, pré-condição, fluxo principal e alternativo).  
+  - Papel e lápis para escrever a especificação.  
+
+- Instruções:  
+  - Escreva a especificação textual do caso de uso **"Reserva de Sala"**, seguindo a estrutura:  
+    - Ator  
+    - Pré-condição  
+    - Fluxo principal  
+    - Fluxo alternativo (foco: indisponibilidade da sala)  
+  - Use linguagem clara e formal.  
+  - Não inclua erros de gramática ou ambiguidade.  
+
+- Os alunos trabalham em duplas, discutindo e corrigindo juntos.  
+- O professor circula pela sala, ajudando com dúvidas (ex: “O que é pré-condição?”).  
+
+---
+
+### **4. Encerramento e Avaliação (10 minutos)**  
+**Objetivo:** Consolidar o aprendizado e coletar a entrega da tarefa.  
+
+- O professor revisa um exemplo de especificação escrita por uma dupla (ex: “Ator: Professor; Pré-condição: Sala livre entre 10h e 12h; Fluxo principal: …; Fluxo alternativo: …”).  
+- Confirmação: “Vocês já entenderam que o fluxo alternativo resolve o problema da indisponibilidade?”  
+- **Avaliação:**  
+  - Os alunos entregam a especificação escrita (em papel).  
+  - O professor verifica se:  
+    - O ator é identificado.  
+    - A pré-condição é mencionada.  
+    - O fluxo principal é claro.  
+    - O fluxo alternativo trata a indisponibilidade da sala.  
+
+---
+
+**Conclusão do professor:**  
+“Hoje, você aprendeu a estruturar um caso de uso de forma textual, com todas as partes essenciais. Essa é a base para projetar sistemas corretos e sem falhas. Na próxima aula, aplicaremos isso ao design de interfaces.”  
+
+---  
+**Nota:** O plano de aula está alinhado com os objetivos da graduação em Computação, usando metodologias ativas e avaliação prática.

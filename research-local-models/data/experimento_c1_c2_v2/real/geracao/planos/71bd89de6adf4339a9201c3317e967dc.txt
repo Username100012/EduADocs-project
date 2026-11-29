@@ -1,0 +1,105 @@
+# Plano de Aula: Modelagem de Sistemas (Entidade-Relacionamento)
+
+**Curso:** Graduação em Computação  
+**Tópico:** Modelagem Entidade-Relacionamento (ERD) – Sistema de Empréstimos de Biblioteca  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada e resolução prática em duplas  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Identificar as entidades fundamentais de um sistema de empréstimos de biblioteca.
+*   Definir atributos relevantes para cada entidade, distinguindo entre primários e secundários.
+*   Estabelecer relacionamentos entre entidades com base nas regras de negócio do sistema.
+*   Determinar cardinalidades (1:1, 1:N, M:N) justificando-as logicamente.
+
+## 2. Conteúdo Programático
+*   Conceitos básicos de Modelagem Entidade-Relacionamento (ERD).
+*   Identificação de Entidades, Atributos e Chaves Primárias.
+*   Definição de Relacionamentos e suas cardinalidades.
+*   Aplicação prática: Caso de uso "Sistema de Empréstimos de Biblioteca".
+
+## 3. Recursos Didáticos
+*   Quadro branco e pincéis.
+*   Folhas de papel (folhas A4 ou Cartolina) para cada dupla.
+*   Lápis, caneta permanente e apagadores.
+*   Material de apoio projetado (slide com descrição do cenário).
+
+---
+
+## 4. Roteiro da Aula (50 minutos)
+
+### **Fase 1: Introdução e Exposição Dialogada (10 minutos)**
+
+**Objetivo:** Apresentar os conceitos teóricos necessários para a atividade prática, utilizando o quadro para ilustração.
+
+1.  **Apresentação do Cenário (2 min):**
+    *   O professor descreve brevemente o sistema: *"Imaginem uma biblioteca digital onde usuários registram-se, possuem livros em seu acervo e realizam empréstimos com prazos definidos."*
+    *   Pergunta ao público: *"Quem são os atores principais que interagem nesse fluxo?"* (Espera-se respostas como: Bibliotecário, Usuário, Livro).
+
+2.  **Revisão Rápida de Conceitos (8 min):**
+    *   Explicação concisa da estrutura ERD usando o quadro:
+        *   **Entidades:** Representadas por retângulos (ex: `Usuário`, `Livro`).
+        *   **Atributos:** Listados abaixo do retângulo com seus tipos de dados (ex: `ID` (int), `Nome` (varchar)).
+        *   **Chave Primária:** O atributo que identifica unicamente o registro.
+        *   **Relacionamentos:** Representados por losangos, definindo como as entidades se conectam.
+        *   **Cardinalidades:** Números ou notação "m" indicando a relação de quantidade (ex: 1 para muitos).
+
+### **Fase 2: Resolução de Exercícios em Duplas (30 minutos)**
+
+**Objetivo:** Aplicar os conceitos aprendidos ao caso prático, gerando o diagrama e as justificativas.
+
+1.  **Instruções para as duplas:**
+    *   Distribuir folhas de papel para cada dupla.
+    *   **Tarefa:** Criar um diagrama ERD completo para o sistema descrito na Fase 1.
+    *   O diagrama deve conter:
+        *   Entidades principais (`Usuário`, `Livro`, `Empréstimo`).
+        *   Atributos essenciais (incluindo chaves primárias).
+        *   Relacionamentos entre elas.
+        *   Cardinalidades marcadas nos relacionamentos.
+
+2.  **Dinâmica de Trabalho:**
+    *   As duplas trabalham em silêncio e autonomia, discutindo entre si para chegar ao consenso do desenho.
+    *   O professor circula pela sala observando o processo, fazendo perguntas orientadoras ("Por que um usuário pode ter vários livros?", "Um livro pode ser emprestado a mais de uma pessoa?") sem fornecer as respostas diretamente.
+
+3.  **Momento de Apresentação Rápida (5 min):**
+    *   Selecionar duas duplas para projetar seus diagramas no quadro ou expor oralmente suas escolhas principais.
+    *   O professor corrige erros comuns (ex: esquecer a entidade `Empréstimo` como ponte entre Usuário e Livro, ou definir mal a cardinalidade de um empréstimo único por pessoa).
+
+### **Fase 3: Avaliação e Feedback (10 minutos)**
+
+**Objetivo:** Verificar o domínio do conteúdo através da entrega formal e da argumentação lógica.
+
+1.  **Entrega Formal (5 min):**
+    *   Cada dupla deve entregar o diagrama final impresso ou desenhado na folha.
+    *   O professor verifica a existência obrigatória das três entidades principais e a correta identificação de chaves primárias.
+
+2.  **Justificativa de Cardinalidades (5 min):**
+    *   O professor solicita às duplas que apontem no diagrama duas cardinalidades específicas (ex: entre `Usuário` e `Empréstimo`, ou entre `Livro` e `Empréstimo`).
+    *   **Desafio:** As duplas devem explicar oralmente a lógica por trás dessa escolha.
+        *   *Exemplo de resposta esperada:* "O relacionamento entre Usuário e Empréstimo é 1:N porque um usuário pode realizar múltiplos empréstimos ao longo do tempo, mas cada empréstimo pertence a apenas um usuário."
+
+3.  **Critérios de Avaliação:**
+    *   Correta identificação das entidades e atributos principais.
+    *   Existência da entidade intermediária (`Empréstimo`) com atributos de data de entrada/saída (se aplicável).
+    *   Justificativa lógica consistente com as regras do sistema descrito na introdução.
+
+---
+
+## 5. Gabarito Esperado (Sugestão para o Professor)
+
+Para fins de correção e feedback, a estrutura ideal seria:
+
+*   **Entidades:**
+    *   `USUÁRIO` (ID, Nome, Email)
+    *   `LIVRO` (ISBN, Título, Autor)
+    *   `EMPRÉSTIMO` (ID_Emprestimo, Data_Quiou, Data_Devolucao)
+*   **Relacionamentos:**
+    *   `USUÁRIO` --(empresta)-- `EMPRÉSTIMO`: Cardinalidade **1 para N** (Um usuário faz muitos empréstimos).
+    *   `LIVRO` --(recebe)-- `EMPRÉSTIMO`: Cardinalidade **N para 1** (Vários livros podem ser emprestados em diferentes momentos, mas um registro de empréstimo específico refere-se a um livro único naquele momento).
+    *   *(Nota: Se o modelo for simplificado sem entidade ponte explícita, deve-se explicar que cada linha de empréstimo conta como uma unidade única vinculada a um usuário e um livro, mas tecnicamente a entidade `Empréstimo` é crucial para modelar datas e estado).*
+
+**Pontos chave da justificativa:**
+*   A cardinalidade deve refletir se uma entidade pode ter múltiplos registros ligados à outra (1:N) ou se há equivalência única (1:1).
+*   Explicação baseada em regras de negócio (ex: "Um livro não pode ser emprestado para duas pessoas ao mesmo tempo" vs. "Um usuário não é limitado a um empréstimo").

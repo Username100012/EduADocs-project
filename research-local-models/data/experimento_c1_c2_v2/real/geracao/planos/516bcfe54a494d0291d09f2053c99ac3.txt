@@ -1,0 +1,66 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Modelagem Entidade-Relacionamento (ER) – Sistema de Empréstimos de Biblioteca  
+**Duração:** 50 minutos  
+**Método:** Exposição dialogada + Resolução de exercícios em duplas  
+**Recursos:** Quadro, papel, lápis  
+
+---
+
+### **1. Objetivo da Aula**  
+Ao final da aula, o estudante deverá:  
+- Construir um diagrama entidade-relacionamento que represente um sistema de empréstimos de biblioteca.  
+- Identificar entidades, atributos, relacionamentos e cardinalidades.  
+- Justificar duas cardinalidades com base nas regras do sistema.
+
+---
+
+### **2. Conteúdo da Aula**
+
+#### **2.1. Exposição dialogada (10 minutos)**  
+O professor apresenta o sistema de empréstimos de biblioteca, solicitando respostas em grupo:  
+- Quais são as **entidades**?  
+- Quais atributos caracterizam cada entidade?  
+- Quais são os **relacionamentos** entre as entidades?  
+- Qual a **cardinalidade** de cada relacionamento?  
+
+Exemplos de respostas esperadas:  
+- **Entidades:** Estudante, Livro, Empréstimo  
+- **Atributos:** Estudante (nome, CPF), Livro (título, autor, ISBN), Empréstimo (data de empréstimo, data de devolução)  
+- **Relacionamento:** Um estudante empresta vários livros; um livro pode ser emprestado por vários estudantes, mas no mesmo tempo apenas um empréstimo por livro  
+
+#### **2.2. Resolução de exercícios em duplas (35 minutos)**  
+Os estudantes trabalham em duplas para:  
+1. Desenhar o diagrama entidade-relacionamento no papel.  
+2. Justificar **duas cardinalidades** com base nas regras do sistema.  
+
+**Regra 1 – Cardinalidade de "empresta":**  
+- Um **estudante** pode **emprestar** **múltiplos livros** → cardinalidade **múltipla** (1 em 1, m em 1: 1 estudante → m livros)  
+- Um **livro** pode ser emprestado por **múltiplos estudantes**, mas **só um empréstimo por vez** → cardinalidade **múltipla** (m em 1)  
+
+**Justificativa:**  
+- O estudante pode levar vários livros emprestados no mesmo período.  
+- Um livro pode ter vários empréstimos no passado, mas só um por vez.  
+
+---
+
+### **3. Atividades no Plano de Aula**  
+- **Min 0–10:** Exposição dialogada (professor elenca perguntas e recebe respostas).  
+- **Min 10–35:** Trabalho em duplas: desenho do diagrama e justificativa das cardinalidades.  
+- **Min 35–50:** Exposição de respostas (duplas leem o diagrama e justificativa).  
+
+---
+
+### **4. Avaliação**  
+- **Entrega:** Diagrama entidade-relacionamento correto no papel.  
+- **Justificativa:** Dois parágrafos explicando as cardinalidades com base nas regras do sistema.  
+
+---
+
+### **5. Conclusão**  
+A modelagem ER é a base para o design de bases de dados. Neste sistema, a cardinalidade define como as entidades se relacionam de forma lógica e operacional.
+
+---
+
+**Observações:**  
+- O professor deve supervisionar o tempo e facilitar o desenho do diagrama.  
+- As justificativas devem estar no formato: "A cardinalidade entre X e Y é m em 1 porque...".

@@ -1,0 +1,154 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** SELECT e WHERE em SQL  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+**Objetivo Geral:** Compreender e aplicar as cláusulas SELECT e WHERE em consultas SQL para filtrar dados de uma tabela.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Introduzir os conceitos de SELECT e WHERE, e sua aplicação na filtragem de dados.
+
+**Conteúdo:**
+
+- O SELECT é utilizado para recuperar dados de uma tabela.
+- O WHERE é uma cláusula que filtra os registros que serão retornados.
+- A combinação de SELECT e WHERE permite obter dados específicos com base em critérios.
+
+**Apoio:**  
+- Slide apresentando a estrutura básica de uma consulta SQL com SELECT e WHERE.
+- Exemplo de consulta genérica:  
+  ```sql
+  SELECT * FROM produtos WHERE preco > 100;
+  ```
+
+**Perguntas de reflexão:**
+- O que é a cláusula WHERE?
+- Por que usamos o SELECT com o WHERE?
+
+---
+
+### **2. Exposição Dialogada (10 minutos)**
+
+**Objetivo:** Explicar a estrutura e a funcionalidade da cláusula WHERE com exemplos práticos.
+
+**Conteúdo:**
+
+- Explicar a estrutura da consulta:  
+  ```sql
+  SELECT [colunas] FROM [tabela] WHERE [condição];
+  ```
+- Exemplo comum:  
+  ```sql
+  SELECT nome, preco FROM produtos WHERE preco > 100;
+  ```
+
+**Explicação do exemplo:**
+- **SELECT nome, preco**: seleciona apenas os campos nome e preço.
+- **FROM produtos**: da tabela produtos.
+- **WHERE preco > 100**: filtra apenas os produtos com preço acima de 100.
+
+**Perguntas:**
+- Por que usamos WHERE?
+- Como a cláusula WHERE afeta os registros retornados?
+
+**Apoio:**  
+- Quadro com a estrutura da consulta.
+- Exemplo de tabela de produtos com dados de exemplo (preço, nome, etc.).
+
+---
+
+### **3. Resolução de Exercícios em Duplas (25 minutos)**
+
+**Objetivo:** Os alunos aplicam o conhecimento em duplas, escrevendo uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100.
+
+**Materiais:**
+
+- Computador com SQLite (ou outro banco de dados).
+- Tabela "produtos" com dados de exemplo (ex.: nome, preco, categoria).
+- Quadro para anotações.
+
+**Passos:**
+
+1. **Revisão da tabela produtos:**  
+   - Os alunos devem observar a tabela e identificar os registros com preço > 100.
+
+2. **Elaboração da consulta:**  
+   - Cada dupla deve escrever a consulta SQL que selecione o nome e o preço dos produtos com preço > 100.
+
+3. **Execução da consulta:**  
+   - Cada dupla executa a consulta no SQLite e verifica os resultados.
+
+4. **Análise dos resultados:**  
+   - Os alunos devem identificar quais registros foram excluídos pelo filtro (preço > 100).
+   - Eles devem explicar o que foi feito e por quê.
+
+**Exemplo de consulta esperada:**
+```sql
+SELECT nome, preco FROM produtos WHERE preco > 100;
+```
+
+**Apoio:**
+- Quadro com a tabela de exemplo (com dados reais ou fictícios).
+- Guia de execução para os alunos.
+
+---
+
+### **4. Apresentação e Explicação dos Resultados (5 minutos)**
+
+**Objetivo:** Os alunos apresentam suas consultas e explicam os resultados obtidos.
+
+**Atividade:**
+
+- Cada dupla apresenta a consulta SQL escrita e a tabela resultante.
+- Os alunos explicam:  
+  - Qual consulta foi criada.
+  - Quais registros foram incluídos.
+  - Quais registros foram excluídos pelo filtro.
+  - Por que foi usado o WHERE.
+
+**Apoio:**
+- Quadro para anotações de cada dupla.
+- Comentários do professor sobre as respostas.
+
+---
+
+### **5. Conclusão e Avaliação (5 minutos)**
+
+**Objetivo:** Consolidar o aprendizado e avaliar o entendimento dos alunos.
+
+**Conteúdo:**
+
+- Resumo das aulas: SELECT e WHERE são usados para selecionar e filtrar dados.
+- Aula termina com a entrega de:  
+  - A consulta SQL escrita.
+  - A tabela resultante da consulta.
+  - Explicação dos registros excluídos.
+
+**Avaliação:**
+- Os alunos devem entregar:  
+  - A consulta SQL.
+  - A tabela resultante.
+  - Explicação dos registros filtrados.
+
+---
+
+### **Material de Apoio:**
+
+- Tabela de exemplo de "produtos":
+  | nome         | preco |
+  |--------------|-------|
+  | Notebook     | 1200  |
+  | Mouse        | 80    |
+  | Celular      | 1500  |
+  | Monitor      | 600   |
+  | Teclado      | 100   |
+  | Notebook     | 2000  |
+
+---
+
+**Notas:**  
+- O professor deve garantir que todos os alunos entendam a lógica de filtragem com WHERE.  
+- Recomenda-se que os alunos pratiquem com dados reais, caso houver acesso a uma base de dados.  
+- A aula é estruturada para promover o ensino ativo, com interação e prática prática.

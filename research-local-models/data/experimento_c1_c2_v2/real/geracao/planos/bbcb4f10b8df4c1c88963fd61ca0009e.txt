@@ -1,0 +1,71 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+
+---
+
+### **1. Contextualização (5 minutos)**  
+- **Professor:** "Bom dia, hoje vamos explorar como definir os requisitos de um sistema de biblioteca, tanto funcionais quanto não funcionais. Para que possamos aplicar esses conceitos, vamos trabalhar com um exemplo concreto: um sistema de biblioteca digital. Ao final da aula, cada grupo deverá apresentar dois requisitos funcionais e dois não funcionais, classificados e com critérios de medição."  
+- **Diálogo:**  
+  - *Aluno:* "E se o sistema não funcionar bem?"  
+  - *Professor:* "É justamente por isso que os requisitos não funcionais são importantes. Vamos ver como são definidos."
+
+---
+
+### **2. Exposição Interativa (15 minutos)**  
+- **Introdução:**  
+  - Diferencie requisitos funcionais (o que o sistema deve fazer) e não funcionais (como deve ser feito).  
+  - Exemplo:  
+    - *Funcional:* "O sistema deve permitir o registro de um novo livro."  
+    - *Não funcional:* "O registro deve ocorrer em menos de 2 segundos."  
+- **Apresentação no quadro:**  
+  - Mostre a tabela de requisitos com colunas:  
+    | Requisito | Tipo | Critério de Medição |  
+    |----------|------|---------------------|  
+    | O sistema deve permitir o registro de um novo livro. | Funcional | Tempo de execução ≤ 3 segundos |  
+    | O sistema deve permitir o cadastro do usuário. | Funcional | Tempo de execução ≤ 5 segundos |  
+    | O sistema deve ser acessível 24h por dia. | Não funcional | Disponibilidade 99,9% anual |  
+    | O sistema deve ter interface em português. | Não funcional | Linguagem: português (100% do texto) |  
+- **Discussão:**  
+  - "Por que o tempo de execução é um requisito não funcional?"  
+  - "Como medir se o sistema é acessível 24h por dia?"  
+
+---
+
+### **3. Atividade em Duplas (25 minutos)**  
+- **Distribuição de materiais:**  
+  - Cada dupla recebe:  
+    - Descrição do sistema de biblioteca (ex.: "Um sistema para gerenciar livros, usuários e empréstimos").  
+    - Modelo de tabela de requisitos (como o acima).  
+  - **Tarefa:**  
+    1. Redigir **dois requisitos funcionais** (o que o sistema deve fazer).  
+    2. Redigir **dois requisitos não funcionais** (como o sistema deve ser feito).  
+    3. Classificar cada requisito (funcional/não funcional) e definir um **critério verificável** (ex.: tempo de execução, disponibilidade, usabilidade).  
+- **Exemplo de saída esperada:**  
+  | Requisito | Tipo | Critério de Medição |  
+  |----------|------|---------------------|  
+  | O sistema deve permitir o registro de um novo livro. | Funcional | Tempo de execução ≤ 3 segundos |  
+  | O sistema deve ser acessível 24 horas por dia. | Não funcional | Disponibilidade 99,9% anual |  
+
+---
+
+### **4. Encerramento e Avaliação (5 minutos)**  
+- **Revisão rápida:**  
+  - "Vamos revisar: qual dos requisitos que criamos é funcional? Qual é não funcional?"  
+  - "Como você mediria se o requisito 'tempo de execução ≤ 3 segundos' está sendo atendido?"  
+- **Avaliação:**  
+  - Cada dupla entrega uma tabela com:  
+    1. Dois requisitos funcionais.  
+    2. Dois requisitos não funcionais.  
+    3. Critério verificável para cada requisito.  
+  - **Critério de aprovação:** A tabela deve estar completa e o critério deve ser mensurável (ex.: "tempo de execução medido com ferramenta X").  
+
+---
+
+**Materiais Utilizados:**  
+- Quadro, lápis, papel, descrição do sistema de biblioteca, modelo de tabela de requisitos.  
+- **Avaliação:** A tabela entregue pela dupla será avaliada com base na completude (4 requisitos), classificação correta e critério mensurável.  
+
+---  
+**Nota:** O professor monitora a atividade em duplas para garantir que os requisitos sejam relevantes e mensuráveis.

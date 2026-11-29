@@ -1,0 +1,111 @@
+## Plano de Aula: Refatoração por Extração de Função em Python com Duplicação
+
+**Curso:** Graduação em Computação
+**Disciplina:** Programação Orientada a Objetos / Estruturas de Dados / Engenharia de Software (Ajustar conforme a disciplina principal)
+**Tópico:** Refatoração de Código: Extração de Função para Eliminar Duplicação
+**Duração:** 50 minutos
+**Nível:** Graduação
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar o estudante a identificar código duplicado em Python e aplicar o princípio de extração de função (DRY - Don't Repeat Yourself) para melhorar a legibilidade, manutenibilidade e eficiência do código.
+
+**Objetivos Específicos:**
+1. Compreender os benefícios da refatoração de código.
+2. Identificar padrões de duplicação em um trecho de código.
+3. Desenvolver a habilidade de extrair um bloco de código repetitivo em uma função reutilizável.
+4. Validar a correção da refatoração através de testes de regressão.
+
+### 2. Conteúdo Programático
+
+* Revisão do conceito de Duplicação de Código.
+* Introdução ao Princípio DRY (Don't Repeat Yourself).
+* A técnica de Extração de Função.
+* Implementação prática em Python 3.
+* Testes de Regressão para validação da refatoração.
+
+### 3. Recursos Necessários
+
+* **Hardware:** Computadores com acesso ao Python 3.
+* **Software:** Ambiente de desenvolvimento Python (IDE ou editor de texto).
+* **Material de Apoio:**
+    * Quadro branco/Projetor para exposição dialogada.
+    * Código de exemplo com duplicação (fornecido abaixo).
+    * Arquivo de testes de regressão (para cada exercício).
+
+### 4. Metodologia de Ensino (50 Minutos)
+
+| Etapa | Tempo Estimado | Atividade do Professor | Atividade do Aluno | Recursos |
+| :--- | :--- | :--- | :--- | :--- |
+| **Introdução e Contextualização** | 10 min | **Exposição Dialogada:** Apresentar o problema da duplicação de código. Discutir os custos da duplicação (manutenção, bugs). Introduzir o princípio DRY e a solução: extração de função. | Participação na discussão. Anotações sobre os benefícios da refatoração. | Quadro, Apresentação de slides (conceitos). |
+| **Exposição Conceitual e Demonstração** | 10 min | **Demonstração Prática:** Apresentar o código de exemplo. Mostrar o código *antes* da refatoração, explicando onde a duplicação ocorre. Demonstrar o processo de *como* extrair a função. | Observação atenta da demonstração. Perguntas conceituais sobre a sintaxe da função. | Computador, Código de exemplo. |
+| **Resolução de Exercícios em Duplas** | 25 min | **Trabalho em Duplas:** Distribuir o exercício prático (código com duplicação + testes). Circular pela sala, auxiliando na identificação da função a ser extraída e na escrita da função. Focar em garantir que os testes sejam executados corretamente. | Trabalhar em duplas para refatorar o código. Escrever o código final e executar os testes. | Computador, Exercícios impressos/digitais, Testes de Regressão. |
+| **Conclusão e Feedback** | 5 min | **Discussão Final:** Solicitar a apresentação de um par de alunos (ou pedir que compartilhem suas soluções). Reforçar a importância de testar *sempre* após a refatoração. Resumir os pontos chave. | Apresentação das soluções. Dúvidas finais. | Quadro. |
+
+### 5. Desenvolvimento do Conteúdo (Exemplo de Estrutura)
+
+#### **A. Código de Exemplo (Para ser apresentado)**
+
+*(O professor deve preparar um código Python com uma função que realiza uma tarefa repetitiva, como calcular o custo de um item, que aparece em vários lugares do programa.)*
+
+**Exemplo Conceitual:**
+
+```python
+# Código Original com Duplicação
+def calcular_desconto_a(valor):
+    # Lógica de cálculo duplicada
+    if valor > 100:
+        return valor * 0.9
+    else:
+        return valor
+
+def processar_pedido_a():
+    valor = 150
+    desconto = calcular_desconto_a(valor)
+    print(f"Pedido A: Desconto aplicado = {desconto}")
+
+def calcular_desconto_b(valor): # Duplicação da lógica
+    if valor > 100:
+        return valor * 0.9
+    else:
+        return valor
+
+def processar_pedido_b():
+    valor = 50
+    desconto = calcular_desconto_b(valor)
+    print(f"Pedido B: Desconto aplicado = {desconto}")
+
+# --- Testes de Regressão (Para validação) ---
+assert processar_pedido_a() == 135.0
+assert processar_pedido_b() == 50.0
+```
+
+#### **B. Tarefa para os Alunos (Resolução de Exercícios)**
+
+**Instrução:** Vocês receberão um trecho de código Python contendo duplicação. Sua tarefa é:
+1. Identificar o trecho de código repetido.
+2. Extrair essa lógica em uma nova função reutilizável.
+3. Substituir as chamadas duplicadas pela nova função.
+4. **Executar os testes fornecidos** para garantir que o comportamento do código não foi alterado (Teste de Regressão).
+5. Entregar o código *antes* e *depois* da refatoração, e uma breve explicação da função extraída.
+
+### 6. Avaliação
+
+A avaliação será formativa e somativa, baseada nos seguintes critérios:
+
+1. **Entrega do Código:** Apresentação do código original e do código refatorado.
+2. **Execução dos Testes:** Verificação de que todos os testes de regressão foram executados com sucesso.
+3. **Justificativa:** Capacidade de explicar claramente qual duplicação foi removida e como a nova função resolve o problema (Princípio DRY).
+
+---
+
+### Notas do Professor (Checklist Rápido)
+
+* **Tempo:** Monitorar o tempo de resolução dos exercícios para garantir que a etapa de discussão final seja cumprida.
+* **Foco:** Reforçar que a **correção funcional (testes)** é tão importante quanto a **melhoria estrutural (refatoração)**.
+* **Diferenciação:** Para alunos mais rápidos, pedir que criem uma função que aceite argumentos opcionais (se aplicável ao código).
+
+Este plano garante que os 50 minutos sejam utilizados de forma produtiva, equilibrando teoria (exposição dialogada) com prática supervisionada (resolução de exercícios em duplas), culminando na validação rigorosa do trabalho realizado.

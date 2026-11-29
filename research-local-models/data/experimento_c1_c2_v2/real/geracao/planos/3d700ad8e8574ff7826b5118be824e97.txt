@@ -1,0 +1,66 @@
+**Plano de Aula: LEFT JOIN entre clientes e pedidos**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+* Entender a sintaxe e o significado do LEFT JOIN em SQL;
+* Aprender a utilizar o LEFT JOIN para combinar tabelas e preservar registros com valores NULL;
+* Desenvolver habilidades em resolução de problemas utilizando consultas SQL;
+
+**Materiais:**
+
+* Computador com SQLite instalado;
+* Tabelas de clientes e pedidos com dados de exemplo;
+* Quadro para anotações e discussão.
+
+**Estrutura da Aula:**
+
+1. Introdução (5 minutos)
+2. Exposição dialogada sobre LEFT JOIN (15 minutos)
+3. Resolução de exercícios em duplas (20 minutos)
+4. Avaliação (10 minutos)
+
+**Conteúdo da Aula:**
+
+**1. Introdução (5 minutos)**
+
+* Apresentação do tópico: LEFT JOIN entre clientes e pedidos.
+* Contextualização: importância da combinação de dados entre tabelas.
+
+**2. Exposição dialogada sobre LEFT JOIN (15 minutos)**
+
+* O que é LEFT JOIN?
+* Sintaxe e exemplo de consulta LEFT JOIN.
+* Explicação do significado dos valores NULL nos resultados.
+* Discussão em grupo sobre os benefícios e limitações do LEFT JOIN.
+
+**3. Resolução de exercícios em duplas (20 minutos)**
+
+* Distribuição de exercícios aos estudantes em duplas.
+* Exercícios:
+ + Escrever uma consulta LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.
+ + Identificar e explicar a presença de valores NULL nos resultados.
+* Circulação pelo salão para supervisionar e ajudar os estudantes.
+
+**4. Avaliação (10 minutos)**
+
+* Reapresentação dos objetivos da aula.
+* Revisão dos exercícios em duplas.
+* Avaliação: entrega da consulta SQL e da tabela resultante, com identificação dos valores NULL dos clientes sem pedidos.
+
+**Quadro:**
+
+* Utilizar um quadro para anotações e discussão durante a exposição dialogada.
+* Registrar os principais conceitos e exemplos discutidos durante a aula.
+
+**Computador com SQLite:**
+
+* Instalar o SQLite e criar as tabelas de clientes e pedidos com dados de exemplo.
+* Utilizar o SQLite para demonstrar e praticar a consulta LEFT JOIN.
+
+**Observações:**
+
+* Utilizar exemplos reais ou de caso para ilustrar a aplicação prática do LEFT JOIN.
+* Encorajar a discussão e a interação entre os estudantes durante a aula.
+* Avaliar a compreensão e a habilidade dos estudantes em escrever consultas SQL eficazes.

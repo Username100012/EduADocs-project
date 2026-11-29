@@ -1,0 +1,49 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivos:**
+
+1. Compreender a estrutura condicional em Python;
+2. Implementar uma estrutura if/elif/else para classificar números inteiros;
+3. Desenvolver habilidades em resolução de problemas em programação.
+
+**Materiais:**
+
+* Computador com Python 3 instalado;
+* Editor de código (ex: PyCharm, Visual Studio Code);
+* Quadro para anotações;
+
+**Exposição Dialogada (15 minutos)**
+
+1. Apresentação: "Bem-vindos à aula de estruturas condicionais em Python! Hoje vamos aprender a usar a estrutura if/elif/else para tomar decisões em nosso código."
+2. Explicação: "A estrutura condicional é usada para executar diferentes blocos de código com base em certas condições. Em Python, a estrutura mais comum é a if/elif/else."
+3. Exemplo: "Imagine que você tem uma idade e quer saber se ela é maior, igual ou menor que 18. Como você faria isso em Python?"
+
+**Resolução de Exercícios em Duplas (25 minutos)**
+
+1. Distribua um papel com o enunciado do problema: "Implemente uma estrutura if/elif/else que classifique um número inteiro como positivo, negativo ou zero."
+2. Peça que os alunos trabalhem em duplas para resolver o problema;
+3. Circule pelos grupos para auxiliar e fornecer dicas quando necessário.
+
+**Quadro e Exemplos (10 minutos)**
+
+1. Faça anotações importantes no quadro, como:
+ * A estrutura if/elif/else é usada para tomar decisões;
+ * A condição é testada e executado o bloco de código correspondente;
+ * O uso de elif é opcional, mas pode ser útil para evitar repetição de código.
+2. Mostre exemplos de código que implementam a estrutura if/elif/else para classificar números inteiros.
+
+**Avaliação (10 minutos)**
+
+1. Peça que os alunos entreguem o código implementado;
+2. Verifique se o código foi implementado corretamente;
+3. Peça que os alunos demonstrem a execução do código com um número positivo, um negativo e zero.
+
+**Conclusão (10 minutos)**
+
+1. Recapitule os principais conceitos aprendidos durante a aula;
+2. Peça que os alunos façam perguntas ou compartilhem suas impressões sobre a aula;
+3. Dê feedback e encerra a aula.

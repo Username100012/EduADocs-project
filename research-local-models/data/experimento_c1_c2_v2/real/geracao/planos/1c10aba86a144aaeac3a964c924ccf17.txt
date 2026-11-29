@@ -1,0 +1,144 @@
+**Plano de Aula – Refatoração por Extração de Função em Python com Duplicação**
+
+---
+
+### **Disciplina:** Programação de Computadores  
+**Nível de Ensino:** Graduação em Computação  
+**Duração da Aula:** 50 minutos  
+**Tópico:** Refatoração por Extração de Função em Código Python com Duplicação  
+**Objetivo de Aprendizagem:**  
+Ao final da aula, o estudante deverá extrair uma função de um trecho de código duplicado, preservando os resultados observados nos testes fornecidos.
+
+---
+
+### **Objetivos da Aula:**
+
+1. Entender o conceito de refatoração e sua importância na manutenibilidade do código.
+2. Identificar duplicação de código em um trecho de Python.
+3. Extrair uma função a partir de um trecho duplicado, mantendo a funcionalidade e os resultados dos testes.
+4. Explicar o impacto da refatoração na legibilidade e na manutenibilidade do código.
+
+---
+
+### **Metodologia:**
+
+- **Exposição Dialogada (15 minutos):**  
+  O professor apresentará o conceito de refatoração, destacando a extração de função como uma técnica comum para reduzir a duplicação de código. Serão abordados os benefícios da refatoração, como:
+  - Melhoria da legibilidade;
+  - Facilidade de manutenção;
+  - Redução de erros;
+  - Facilitação de testes.
+
+- **Exercício em Duplas (25 minutos):**  
+  Os estudantes trabalharão em duplas para resolver um problema de refatoração. Cada dupla receberá um código Python com duplicação e um conjunto de testes de regressão. A tarefa será:
+  - Identificar o trecho duplicado;
+  - Extrair uma função com o comportamento do trecho duplicado;
+  - Executar os testes e verificar se os resultados foram preservados;
+  - Explicar qual duplicação foi removida e qual função foi criada.
+
+- **Apresentação e Discussão (10 minutos):**  
+  Após o exercício, algumas duplas apresentarão seus resultados. O professor e demais alunos comentarão sobre as soluções, destacando as boas práticas e o impacto da refatoração.
+
+---
+
+### **Materiais Necessários:**
+
+- **Computadores com Python 3 instalado** (ideais: VS Code, PyCharm, ou outro ambiente de desenvolvimento);
+- **Código Python com duplicação** (exemplo abaixo);
+- **Testes de regressão fornecidos** (exemplo abaixo);
+- **Quadro branco** para ilustrar exemplos e conceitos.
+
+---
+
+### **Código Exemplo com Duplicação:**
+
+```python
+def calcular_desconto(valor, tipo_desconto):
+    if tipo_desconto == 'porcentagem':
+        return valor * 0.1
+    elif tipo_desconto == 'fixo':
+        return 10
+    else:
+        return 0
+
+def calcular_total_com_desconto(valor, tipo_desconto):
+    desconto = calcular_desconto(valor, tipo_desconto)
+    return valor - desconto
+
+def calcular_total_com_desconto2(valor, tipo_desconto):
+    desconto = calcular_desconto(valor, tipo_desconto)
+    return valor - desconto
+```
+
+---
+
+### **Testes de Regressão Exemplo:**
+
+```python
+def test_calcula_desconto_porcentagem():
+    assert calcular_desconto(100, 'porcentagem') == 10
+
+def test_calcula_desconto_fixo():
+    assert calcular_desconto(100, 'fixo') == 10
+
+def test_calcula_total_com_desconto():
+    assert calcular_total_com_desconto(100, 'porcentagem') == 90
+    assert calcular_total_com_desconto(100, 'fixo') == 90
+
+def test_calcula_total_com_desconto2():
+    assert calcular_total_com_desconto2(100, 'porcentagem') == 90
+    assert calcular_total_com_desconto2(100, 'fixo') == 90
+```
+
+---
+
+### **Avaliação:**
+
+- **Entrega do Código Antes e Depois da Refatoração:**  
+  Os estudantes devem entregar o código original e o código refatorado.
+  
+- **Execução dos Testes:**  
+  Os testes devem ser executados antes e depois da refatoração, comprovando que os resultados não mudaram.
+
+- **Explicação da Refatoração:**  
+  Cada estudante deverá explicar qual duplicação foi removida e qual função foi criada para substituir o trecho duplicado.
+
+---
+
+### **Estrutura da Aula por Momento:**
+
+| Momento | Duração | Atividade |
+|--------|--------|-----------|
+| Introdução | 5 min | Apresentação do tema e objetivos |
+| Exposição Dialogada | 15 min | Explicação sobre refatoração e extração de função |
+| Exercício em Duplas | 25 min | Resolução do problema com o código e testes |
+| Apresentação e Discussão | 5 min | Apresentação de resultados e discussão |
+| Encerramento | 5 min | Resumo e orientação para a próxima aula |
+
+---
+
+### **Avaliação de Aprendizagem:**
+
+- Os estudantes devem entregar o código antes e depois da refatoração.
+- Executar os testes e comprovar que os resultados foram preservados.
+- Explicar qual duplicação foi removida e qual função foi criada.
+
+---
+
+### **Recursos Complementares:**
+
+- Documentação oficial do Python (https://docs.python.org/3/)
+- Exemplos de refatoração em Python (GitHub, Stack Overflow, etc.)
+- Ferramentas de análise de código (SonarQube, PyLint)
+
+---
+
+### **Observações:**
+
+- É importante enfatizar que a refatoração não deve alterar o comportamento do código.
+- O foco está na redução de duplicação e na melhoria da legibilidade.
+- A refatoração é uma prática essencial no desenvolvimento de software de qualidade.
+
+--- 
+
+Se desejar, posso fornecer um modelo de relatório de avaliação ou um exemplo de código refatorado para uso na aula.

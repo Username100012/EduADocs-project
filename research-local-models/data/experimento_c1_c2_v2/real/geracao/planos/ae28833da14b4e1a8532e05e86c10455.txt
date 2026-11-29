@@ -1,0 +1,127 @@
+**Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação**
+
+---
+
+### **Disciplina:** Programação de Computadores  
+### **Curso:** Graduação em Computação  
+### **Duração:** 50 minutos  
+### **Professor:** [Nome do Professor]  
+### **Turma:** [Nome da Turma]  
+### **Data:** [Data da Aula]
+
+---
+
+## **1. Objetivo da Aula**
+
+Ao final da aula, o estudante deverá:
+
+- Identificar trechos de código duplicados em um script Python.
+- Realizar a refatoração do código, extraídos os trechos duplicados em uma função.
+- Preservar os resultados observados nos testes de regressão fornecidos.
+- Entregar o código antes e depois da refatoração.
+- Explicar qual duplicação foi removida e o impacto da refatoração.
+
+---
+
+## **2. Conteúdo da Aula**
+
+### **Tópico Principal:**
+Refatoração por Extração de Função em Código Python com Duplicação
+
+### **Subtítulos:**
+- O que é refatoração?
+- Duplicação de código: problemas e impactos
+- Extração de função: como identificar e aplicar
+- Testes de regressão: importância e validação
+
+---
+
+## **3. Metodologia**
+
+- **Exposição Dialogada (15 minutos):**
+  - Introdução ao conceito de refatoração.
+  - Discussão sobre a duplicação de código e seus impactos na manutenibilidade.
+  - Exemplo prático de código com duplicação.
+  - Explicação do conceito de extração de função.
+  - Demonstrações de como extrair uma função e aplicar testes.
+
+- **Resolução de Exercícios em Duplas (25 minutos):**
+  - Distribuição de um código com duplicação e testes de regressão.
+  - As duplas devem identificar a duplicação, extrair a função, preservar os testes e entregar o código antes e depois da refatoração.
+  - O professor circula pela sala, orienta e orienta os estudantes.
+
+- **Explicação Final (10 minutos):**
+  - Coleta de respostas das duplas.
+  - Discussão sobre o que foi feito e a justificativa da refatoração.
+  - Resumo da aula e orientações para a próxima aula.
+
+---
+
+## **4. Materiais Necessários**
+
+- **Computadores com Python 3 instalado** (com ambiente de desenvolvimento como PyCharm, VS Code ou Jupyter Notebook).
+- **Código Python com duplicação** (exemplo fornecido pelo professor).
+- **Testes de regressão** (exemplo: usando `unittest` ou `pytest`).
+- **Quadro branco** para explicações e discussões.
+- **Folha de respostas** para entrega dos códigos e explicações.
+
+---
+
+## **5. Estrutura da Aula**
+
+| **Tempo** | **Atividade** |
+|----------|----------------|
+| 0–5 min | Aula de abertura: objetivos e introdução ao tema |
+| 5–15 min | Exposição dialogada com explicações e exemplos |
+| 15–40 min | Resolução em duplas: refatoração do código e testes |
+| 40–45 min | Apresentação das respostas das duplas |
+| 45–50 min | Discussão final e resumo da aula |
+
+---
+
+## **6. Avaliação**
+
+- **Entrega de código:** Antes e depois da refatoração (formato: `.py`).
+- **Execução dos testes:** Verificação se os testes passam após a refatoração.
+- **Explicação da refatoração:** O estudante deve justificar qual duplicação foi removida e a importância dessa refatoração.
+- **Critérios de avaliação:**
+  - Correção da refatoração (extração da função).
+  - Preservação dos resultados dos testes.
+  - Clareza na explicação da refatoração.
+  - Entrega organizada e formatada.
+
+---
+
+## **7. Recursos Complementares**
+
+- **Ferramentas de refatoração:** PyCharm, VS Code, ou outros IDEs com suporte a refatoração.
+- **Exemplos de código com duplicação:** fornecidos pelo professor.
+- **Material didático:** slides com exemplos de refatoração, vídeos curtos de explanação.
+
+---
+
+## **8. Referências**
+
+- Martin, R. C. *Clean Code: A Handbook of Agile Software Craftsmanship*. Prentice Hall.
+- *Python.org* – Documentação oficial sobre refatoração.
+- *Python Testing with pytest* – livro de referência para testes de regressão.
+
+---
+
+## **9. Anotações do Professor**
+
+- **Acompanhamento:** Circular pela sala durante a atividade em duplas para orientar e auxiliar.
+- **Acompanhamento dos testes:** Verificar se os testes foram mantidos após a refatoração.
+- **Feedback:** Oferecer feedback construtivo e orientar sobre boas práticas de refatoração.
+
+---
+
+## **10. Encerramento**
+
+- Encerrar a aula com uma pergunta reflexiva:  
+  *“Por que é importante refatorar código com duplicação?”*
+- Orientar sobre a próxima aula, que abordará outros padrões de refatoração.
+
+---
+
+**Fim da aula.**

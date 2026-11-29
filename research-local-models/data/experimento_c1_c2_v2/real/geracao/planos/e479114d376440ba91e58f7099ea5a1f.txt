@@ -1,0 +1,44 @@
+**Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+**Objetivo:**
+
+*   Entender a diferença entre requisitos funcionais e não funcionais em um sistema de biblioteca.
+*   Identificar e classificar requisitos funcionais e não funcionais mensuráveis para um sistema de biblioteca.
+*   Redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+
+**Duração:**
+
+*   50 minutos
+
+**Metodologia:**
+
+1.  **Apresentação Expositiva (10 minutos):**
+    *   Introdução ao tópico de requisitos funcionais e não funcionais em sistemas de informação.
+    *   Explicação da diferença entre requisitos funcionais e não funcionais.
+    *   Exemplos de requisitos funcionais e não funcionais em um sistema de biblioteca.
+2.  **Discussão e Exemplos (15 minutos):**
+    *   Discussão em grupo sobre exemplos de requisitos funcionais e não funcionais em sistemas de biblioteca.
+    *   Exemplos de requisitos funcionais: Login, Cadastramento de livros, Pesquisa de livros.
+    *   Exemplos de requisitos não funcionais: Tempo de login, Tempo de busca, Disponibilidade de espaço.
+3.  **Exercícios em Duplas (15 minutos):**
+    *   Cada estudante receberá um papel com a descrição de um sistema de biblioteca.
+    *   Deverão redigir dois requisitos funcionais e dois requisitos não funcionais mensuráveis para o sistema de biblioteca.
+    *   Cada estudante deverá classificar os requisitos como funcionais ou não funcionais e justificar a classificação.
+4.  **Evalução (10 minutos):**
+    *   Cada estudante deverá entregar uma tabela com os quatro requisitos, sua classificação e um critério verificável de atendimento para cada requisito.
+
+**Materiais:**
+
+*   Descrição de um sistema de biblioteca.
+*   Modelo de tabela de requisitos.
+*   Papel.
+*   Lápis.
+*   Quadro.
+
+**Avaliação:**
+
+*   Tabela com os quatro requisitos (dois funcionais e dois não funcionais), sua classificação e um critério verificável de atendimento para cada requisito.
+*   Critérios de avaliação:
+    *   Adequação dos requisitos aos requisitos do sistema de biblioteca.
+    *   Correta classificação dos requisitos como funcionais ou não funcionais.
+    *   Clareza e concisão das justificativas para a classificação dos requisitos.

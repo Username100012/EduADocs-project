@@ -1,0 +1,129 @@
+# Plano de Aula: Refatoração por Extração de Função em Python
+
+**Disciplina:** Engenharia de Software / Programação Orientada a Objetos (Contexto de Graduação)
+**Tópico:** Refatoração por Extração de Função (Código Duplo)
+**Duração:** 50 minutos
+**Nível:** Graduação em Computação
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Identificar trechos de código duplicado ou complexos que ocultam a intenção do programa.
+*   Aplicar a técnica de refatoração **"Extração de Função"** para transformar um bloco de código duplo em uma função reutilizável e nomeada semanticamente.
+*   Preservar o comportamento original do software, garantindo que todos os testes de regressão continuem passando após a alteração.
+*   Explicar as vantagens da refatoração em termos de legibilidade, manutenibilidade e redução de bugs.
+
+## 2. Materiais Necessários
+*   Computadores equipados com Python 3 instalado (IDE recomendado: VS Code ou PyCharm).
+*   Repositório local contendo:
+    *   Arquivo `main.py` (com código duplo intencional).
+    *   Arquivo `tests/test_main.py` (Testes de regressão).
+    *   Script simples para rodar os testes (`pytest` ou `python -m unittest`).
+*   Quadro branco e marcadores.
+
+## 3. Metodologia
+A aula seguirá a estrutura de **Exposição Dialogada** (20 min) seguida de **Atividade Prática em Duplas** (25 min), finalizando com uma **Fechar e Feedback Rápido** (5 min).
+
+---
+
+## 4. Desenvolvimento da Aula
+
+### Fase 1: Introdução e Contextualização (10 minutos)
+*   **Abertura:** O professor apresenta o conceito de *Código Duplo* (Code Duplication) como uma "dívida técnica" perigosa que leva à inconsistência lógica e dificuldade de manutenção.
+*   **Exposição Dialogada:**
+    *   Define-se a refatoração: alterar a estrutura interna do código sem alterar seu comportamento externo.
+    *   Apresenta-se o padrão **"Extração de Função"** (refatorado por Martin Fowler): quando um trecho de código repetitivo ou uma lógica complexa aparece mais de uma vez, ele deve ser encapsulado em uma função única.
+    *   **Discussão Guiada:** Perguntar aos alunos: *"Se tivermos que mudar a regra de cálculo nesses dois lugares iguais, quantos bugs podemos introduzir ao esquecer um deles?"*
+
+### Fase 2: Análise do Cenário (10 minutos)
+*   **Apresentação do Código:** O professor projeta o conteúdo do `main.py` no quadro ou na tela. O código contém lógica duplicada para calcular uma média ponderada de notas, mas implementada de formas ligeiramente diferentes ou repetida em funções distintas que poderiam ser unificadas, além de blocos de validação repetidos.
+    *   *Exemplo hipotético do código inicial:* Duas funções `calcular_media_aluno1` e `calcular_media_aluno2` com lógica interna quase idêntica, mas com nomes de variáveis inconsistentes ou tratamento de erros diferente.
+*   **Análise dos Testes:** O professor mostra rapidamente os testes existentes.
+    *   *Regra de Ouro:* "Nunca refatore até ter certeza de que os testes passam. A refatoração é segura apenas enquanto os testes continuam verdes."
+*   **Planejamento:** Os alunos devem identificar qual bloco específico será extraído para a nova função e qual deve ser o nome adequado dessa função (baseado na sua responsabilidade).
+
+### Fase 3: Atividade Prática em Duplas (25 minutos)
+*   **Formação de Grupos:** Os estudantes são divididos em duplas.
+*   **Tarefa:**
+    1.  Analisar o arquivo `main.py` e identificar a duplicação alvo.
+    2.  Criar a nova função no topo do arquivo (ou módulo), definindo parâmetros claros que abranjam todas as chamadas anteriores.
+    3.  Atualizar as chamadas antigas para usar a nova função.
+    4.  Executar os testes (`pytest`). Se algum falhar, analisar o motivo (bugs introduzidos vs. lógica original preservada).
+    5.  **Entrega:** Salvar o código final e preparar uma breve explicação oral sobre a mudança feita.
+*   **Monitoramento:** O professor circula pela sala, auxiliando apenas quando necessário (ex: syntax errors básicos), incentivando que as duplas resolvam sozinhas para aprenderem com os erros.
+
+### Fase 4: Encerramento e Feedback (5 minutos)
+*   Uma dupla voluntária compartilha em voz alta como nomeou a nova função e qual duplicação ela resolveu.
+*   O professor destaca pontos chave: nomes semânticos, assinatura da função correta e o fluxo de testes.
+*   Entrega dos requisitos finais (ver seção de Avaliação).
+
+---
+
+## 5. Avaliação
+
+A avaliação será processual e prática, conforme os seguintes critérios:
+
+1.  **Código Antes e Depois:** O estudante deve entregar dois trechos de código no laboratório ou via plataforma LMS:
+    *   `main.py` original (com duplicação).
+    *   `main.py` refatorado (sem duplicação).
+2.  **Execução de Testes:** Demonstrar a execução dos testes fornecidos, mostrando que o status mudou de "Green" (passando antes) para "Green" (passando depois), comprovando que não houve mudança no comportamento externo.
+3.  **Explicação Oral/Documentada:** Responder à pergunta: *"Qual duplicação específica você removeu e como a nova função encapsula essa lógica?"*
+
+**Critérios de Sucesso:**
+*   Código refatorado livre de duplicação óbvia.
+*   Todos os testes passando.
+*   Nome da função extraída descrevendo claramente o que ela faz (ex: `calcular_media_ponderada` em vez de `helper_v1`).
+
+---
+
+## 6. Exemplo de Código para a Aula (Para uso do professor)
+
+### Arquivo: `main.py` (Código Inicial - Com Duplicação)
+```python
+def calcular_nota_aluno(nome, matricula):
+    notas = [8.5, 7.2]
+    peso = [1, 2]
+    # Lógica duplicada começa aqui
+    soma_produtos = sum(n * p for n, p in zip(notas, peso))
+    total_pesos = sum(peso)
+    resultado = soma_produtos / total_pesos
+    
+    if resultado >= 7.0:
+        status = "Aprovado"
+    else:
+        status = "Reprovado"
+        
+    return f"{nome} ({matricula}): {resultado:.1f} - {status}"
+
+def calcular_nota_aluno_bob(nome, matricula):
+    notas = [6.0, 9.0] # Dados diferentes para teste
+    peso = [2, 1]
+    # Lógica duplicada repetida (mesma estrutura, valores mudam)
+    soma_produtos = sum(n * p for n, p in zip(notas, peso))
+    total_pesos = sum(peso)
+    resultado = soma_produtos / total_pesos
+    
+    if resultado >= 7.0:
+        status = "Aprovado"
+    else:
+        status = "Reprovado"
+        
+    return f"{nome} ({matricula}): {resultado:.1f} - {status}"
+
+# Chamadas
+print(calcular_nota_aluno("Ana", "20230"))
+print(calcular_nota_aluno_bob("Carlos", "20231"))
+```
+
+### Arquivo: `tests/test_main.py` (Testes de Regressão)
+```python
+def test_analiza_aprovado():
+    assert "Aprovado" in calcular_nota_aluno("Ana", "20230")
+    assert "7.5" in calcular_nota_aluno("Ana", "20230") # Nota calculada correta
+
+def test_analiza_reprovado():
+    assert "Reprovado" in calcular_nota_aluno_bob("Carlos", "20231")
+```
+
+*(Nota: Após a refatoração, as duas funções no main.py serão substituídas por uma única função bem-nomeada que recebe listas dinâmicas de notas e pesos).*

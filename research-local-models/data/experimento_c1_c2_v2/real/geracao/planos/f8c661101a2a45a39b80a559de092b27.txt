@@ -1,0 +1,100 @@
+## Plano de Aula: Listas em Python
+
+**Disciplina:** Estruturas de Dados / Programação em Python (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Listas em Python (Foco em Filtragem)
+**Duração:** 50 minutos
+**Objetivo Geral:** Capacitar os alunos a manipular estruturas de dados do tipo lista em Python, aplicando conceitos de iteração e filtragem.
+**Objetivo Específico (Ao final da aula):** O estudante deverá ser capaz de construir uma nova lista contendo exclusivamente os números pares de uma lista de inteiros fornecida, mantendo a ordem original dos elementos.
+
+---
+
+### 1. Recursos Necessários
+
+* **Tecnológicos:** Computadores com Python 3 instalado, Editor de código (VS Code, PyCharm, Jupyter Notebook, etc.).
+* **Didáticos:** Quadro branco/projetor, Marcadores/Canetas.
+* **Material de Apoio:** Listas de exemplo pré-definidas.
+
+### 2. Estrutura da Aula (50 Minutos)
+
+| Fase | Tempo Estimado | Atividade Principal | Metodologia | Foco |
+| :--- | :--- | :--- | :--- | :--- |
+| **Introdução** | 5 min | Revisão e Contextualização | Exposição Dialogada | Por que listas? O que é um array dinâmico? |
+| **Desenvolvimento Teórico** | 15 min | Conceitos de Listas e Iteração | Exposição Dialogada (com exemplos no quadro) | Sintaxe, Indexação, Laços `for`, Operador Módulo (`%`). |
+| **Prática Guiada (Modelo)** | 10 min | Demonstração do Algoritmo de Filtragem | Exposição Dialogada/Codificação ao Vivo | Implementação da lógica de filtragem (Passo a passo). |
+| **Atividade em Duplas** | 15 min | Resolução de Exercícios Propostos | Trabalho Colaborativo (Duplas) | Aplicação do conhecimento na resolução de problemas. |
+| **Conclusão e Avaliação** | 5 min | Revisão, Dúvidas e Entrega da Tarefa | Discussão Dirigida | Verificação do aprendizado e definição da entrega. |
+
+---
+
+### 3. Detalhamento das Atividades
+
+#### A. Introdução (5 minutos)
+
+1. **Boas-vindas e Contextualização (2 min):** Iniciar perguntando aos alunos como eles representariam um conjunto de dados ordenado em outras linguagens (arrays). Apresentar a lista em Python como uma estrutura de dados versátil e dinâmica.
+2. **Revisão Rápida (3 min):** Perguntar o que eles sabem sobre:
+    * Criação de listas (`[]`).
+    * Acessando elementos por índice (`minha_lista[i]`).
+    * O conceito de iteração (laço `for`).
+
+#### B. Desenvolvimento Teórico: Listas e Filtragem (15 minutos)
+
+1. **Estrutura da Lista (5 min):**
+    * **Exemplo no Quadro:** Mostrar a criação de uma lista de inteiros: `numeros = [1, 4, 7, 10, 13]`.
+    * **Discussão:** Quais são os tipos de dados que podem ser armazenados? (Lembrar que listas são heterogêneas, mas o foco é em inteiros).
+2. **O Conceito de Paridade (5 min):**
+    * **Conceito Matemático:** Definir o número par usando o operador módulo (`%`). Um número $N$ é par se $N \pmod 2 = 0$.
+    * **Exemplo Prático:** Calcular $4 \pmod 2$ e $7 \pmod 2$ no quadro.
+3. **Iteração e Construção (5 min):**
+    * **Exposição:** Explicar que para criar uma nova lista filtrada, precisamos **iterar** sobre a lista original e, a cada elemento, **testar** se ele atende à condição (ser par). Se sim, adicionamos à nova lista.
+    * **Estrutura Conceitual:**
+        ```python
+        lista_original = [...]
+        lista_pares = []  # Lista vazia para armazenar os resultados
+        for elemento in lista_original:
+            if elemento % 2 == 0:
+                lista_pares.append(elemento)
+        ```
+
+#### C. Prática Guiada (Codificação ao Vivo) (10 minutos)
+
+1. **Execução em Conjunto (7 min):** O instrutor codifica o exemplo acima no editor de código, utilizando uma lista de exemplo complexa: `dados = [1, 2, 3, 4, 5, 6, 7, 8, 2, 9]`.
+2. **Análise do Resultado (3 min):** Executar o código e exibir o resultado no quadro/tela (`lista_pares` deve ser `[2, 4, 6, 8, 2]`). Reforçar a importância de **preservar a ordem**.
+
+#### D. Atividade em Duplas (15 minutos)
+
+1. **Divisão de Grupos (2 min):** Dividir a turma em duplas.
+2. **Desafio (13 min):** Distribuir ou projetar os seguintes cenários para as duplas resolverem no editor de código, implementando a lógica aprendida. O objetivo é que cada dupla escreva um script funcional.
+
+    **Desafio Central:** Construir uma nova lista contendo apenas os números pares da lista de entrada, mantendo a ordem.
+
+    **Casos de Teste Obrigatórios para Verificação (Para o relatório/entrega):**
+    1. **Lista Padrão:** `[1, 2, 3, 4, 5, 6]` $\rightarrow$ Esperado: `[2, 4, 6]`
+    2. **Lista Vazia:** `[]` $\rightarrow$ Esperado: `[]`
+    3. **Lista Sem Pares:** `[1, 3, 5, 7]` $\rightarrow$ Esperado: `[]`
+    4. **Lista com Repetições:** `[2, 4, 2, 8, 4]` $\rightarrow$ Esperado: `[2, 4, 2, 8, 4]`
+
+3. **Monitoramento:** Circular pela sala, auxiliando e orientando as duplas, focando em *como* elas estão estruturando o loop e a condição.
+
+#### E. Conclusão e Avaliação (5 minutos)
+
+1. **Revisão Rápida (2 min):** Pedir a 1 ou 2 duplas para compartilharem seus códigos e confirmarem que os quatro casos de teste foram atendidos.
+2. **Instruções de Entrega (3 min):** Deixar claro o que será avaliado:
+    * **Entrega do Código:** O script Python completo.
+    * **Demonstração dos Resultados:** O estudante deve ser capaz de executar o código e apresentar a saída correta para os quatro cenários de teste definidos.
+
+---
+
+### Avaliação (Critérios de Sucesso)
+
+O estudante será considerado bem-sucedido se:
+
+1. **Funcionalidade:** O código implementa corretamente a filtragem de números pares.
+2. **Preservação da Ordem:** A ordem relativa dos elementos pares na lista resultante é idêntica à ordem na lista original.
+3. **Robustez:** O código executa sem erros e produz o resultado esperado para os seguintes casos:
+    * Lista não vazia com pares e ímpares.
+    * Lista vazia (`[]`).
+    * Lista contendo apenas ímpares.
+    * Lista contendo números pares repetidos.
+
+***Nota para o Professor:*** *Para um aprofundamento futuro, pode-se introduzir a List Comprehension como uma alternativa mais "Pythonica" para resolver o mesmo problema, mas isso deve ser deixado para a próxima aula.*

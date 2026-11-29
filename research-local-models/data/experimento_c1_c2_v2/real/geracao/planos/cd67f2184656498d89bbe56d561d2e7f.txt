@@ -1,0 +1,138 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** GROUP BY com COUNT em SQL  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+**Objetivo:** Que o aluno compreenda e utilize a cláusula GROUP BY em conjunto com a função COUNT para agrupar registros de uma tabela e contar os registros em cada grupo. Ao final, o aluno deverá escrever uma consulta SQL que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+
+---
+
+## **1. Introdução (5 minutos)**
+
+**Professor:**  
+Boa tarde, pessoal! Hoje vamos abordar um tema importante em SQL: o uso da cláusula **GROUP BY** em conjunto com a função **COUNT()**.  
+Vamos começar com uma breve explicação sobre o que é a cláusula **GROUP BY** e como ela é usada para agrupar registros com base em valores de uma ou mais colunas.  
+Também vamos ver como a função **COUNT()** pode ser utilizada para contar o número de registros em cada grupo.
+
+**Aula de Exposição (5 minutos):**
+
+- **GROUP BY** é usada para agrupar registros com base em valores de uma ou mais colunas.
+- **COUNT()** é uma função agregada que conta o número de registros em um grupo.
+- A combinação de **GROUP BY** e **COUNT()** permite realizar análises estatísticas, como contar o número de pedidos por cliente, por exemplo.
+
+---
+
+## **2. Demonstração com SQLite (15 minutos)**
+
+**Professor:**  
+Agora, vamos abordar uma tabela de exemplo chamada **pedidos**, com as seguintes colunas:
+
+- `id_pedido` – identificador único do pedido
+- `id_cliente` – identificador do cliente que realizou o pedido
+- `data_pedido` – data do pedido
+- `valor_pedido` – valor do pedido
+
+**Passos:**
+
+1. **Abrir o SQLite** no computador.
+2. **Criar a tabela pedidos** com os dados de exemplo:
+   ```sql
+   CREATE TABLE pedidos (
+       id_pedido INTEGER PRIMARY KEY AUTOINCREMENT,
+       id_cliente INTEGER,
+       data_pedido DATE,
+       valor_pedido REAL
+   );
+   ```
+
+3. **Inserir alguns registros de exemplo:**
+   ```sql
+   INSERT INTO pedidos (id_cliente, data_pedido, valor_pedido)
+   VALUES
+   (1, '2023-10-01', 120.50),
+   (2, '2023-10-02', 80.00),
+   (1, '2023-10-03', 150.00),
+   (3, '2023-10-04', 90.00),
+   (1, '2023-10-05', 70.00),
+   (2, '2023-10-06', 60.00);
+   ```
+
+4. **Executar uma consulta para contar os pedidos por cliente:**
+   ```sql
+   SELECT id_cliente, COUNT(*) AS total_pedidos
+   FROM pedidos
+   GROUP BY id_cliente;
+   ```
+
+**Professor:**  
+Agora, vamos analisar o resultado da consulta. O resultado deve mostrar o número de pedidos por cliente.
+
+**O professor escreve a consulta no quadro e explica cada parte:**
+- `SELECT id_cliente, COUNT(*) AS total_pedidos` – seleciona o identificador do cliente e o número total de pedidos.
+- `FROM pedidos` – define a tabela de origem.
+- `GROUP BY id_cliente` – agrupa os registros com base no identificador do cliente.
+
+---
+
+## **3. Atividade em Duplas (20 minutos)**
+
+**Professor:**  
+Agora, vocês devem trabalhar em duplas e criar uma consulta SQL que agrupe os registros da tabela **pedidos** pelo identificador do cliente e conte os pedidos de cada grupo.
+
+**Instruções:**
+
+- Cada dupla receberá uma cópia da tabela **pedidos** com dados de exemplo.
+- As duplas devem escrever uma consulta SQL que:
+  - Agrupe os registros pelo `id_cliente`.
+  - Conte os registros em cada grupo.
+  - Mostre o resultado esperado.
+
+**Professor:**  
+Vamos dar um tempo para que as duplas resolvam a atividade. Após o tempo, vamos apresentar as respostas e verificar o resultado.
+
+---
+
+## **4. Apresentação e Avaliação (10 minutos)**
+
+**Professor:**  
+Agora, vamos reunir as duplas e apresentar as consultas que elas criaram. Cada dupla deve apresentar:
+
+- A consulta SQL.
+- A tabela de contagens por cliente.
+
+**Professor:**  
+Agora, vou mostrar o resultado esperado com base nos dados da tabela **pedidos**. Vamos verificar se as duplas conseguiram obter o mesmo resultado.
+
+**Professor:**  
+Agora, cada aluno deverá entregar:
+
+- A consulta SQL que agrupa os registros pelo `id_cliente` e conta os pedidos de cada grupo.
+- A tabela de contagens por cliente, mostrando o identificador do cliente e o número total de pedidos.
+
+---
+
+## **5. Conclusão (5 minutos)**
+
+**Professor:**  
+Hoje, aprendemos a utilizar a cláusula **GROUP BY** e a função **COUNT()** em SQL para agrupar registros e contar os registros em cada grupo.  
+O objetivo principal era que os alunos escrevessem uma consulta que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+
+**Professor:**  
+Agora, com o tempo restante, vamos reforçar com alguns exemplos e respostas para as duplas. Estou certo de que todos conseguiram compreender o conceito!
+
+---
+
+## **Avaliação**
+
+- **Consulta SQL correta e completa** (5 pontos).
+- **Tabela de contagens por cliente** (5 pontos).
+- **Entendimento do processo de agrupamento e contagem** (5 pontos).
+
+**Total: 15 pontos**
+
+---
+
+**Material necessário:**
+- Computador com SQLite.
+- Tabela de pedidos com dados de exemplo.
+- Quadro para anotações.
+- Folhas ou papel para anotações das duplas.

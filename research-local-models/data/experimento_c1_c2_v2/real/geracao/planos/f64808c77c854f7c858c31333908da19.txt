@@ -1,0 +1,71 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**
+
+**Objetivos:**
+
+1. Entender o conceito de GROUP BY e COUNT em SQL.
+2. Desenvolver habilidades para realizar consultas com GROUP BY e COUNT.
+3. Aplicar conceitos aprendidos em um exemplo de tabela de pedidos.
+
+**Preparação:**
+
+1. **Tabela de Pedidos:** Crie uma tabela de pedidos com os seguintes campos:
+   - `id_pedidos`: identificador do pedido
+   - `nomeCliente`: nome do cliente
+   - `dataEntrega`: data de entrega
+   - `total`: valor total do pedido
+   - `status`: status do pedido (ativo, não ativo, etc.)
+2. **Exemplo de Dados:** Adicione alguns dados para a tabela de pedidos:
+   - `id_pedidos` | `nomeCliente` | `dataEntrega` | `total` | `status`
+     - 1       | Pedro         | 2022-01-01   | 100.00   | Ativo
+     - 2       | João         | 2022-01-02   | 200.00   | Ativo
+     - 3       | Maria        | 2022-01-03   | 300.00   | Não Ativo
+     - 4       | Pedro         | 2022-01-04   | 400.00   | Ativo
+     - 5       | João         | 2022-01-05   | 500.00   | Ativo
+3. **Computador:** Utilize o SQLite para realizar as operações.
+
+**Aula:**
+
+**Parte 1: Exposição Dialogada (15 minutos)**
+
+1. **Definir o Contexto:** Explicar o contexto de grupo e conjunto e como o GROUP BY é usado para agrupar os registros.
+2. **Exemplo de Consulta:** Exibir o exemplo de consulta SQL para encontrar a quantidade total de pedidos por cliente:
+```sql
+SELECT COUNT(*) as quantidade 
+FROM pedidos 
+GROUP BY cliente;
+```
+3. **Resolução de Exercícios em Duplas:** Participe com outro aluno para realizar a mesma consulta com um grupo de clientes.
+
+**Parte 2: Resolução de Exercícios em Duplas (25 minutos)**
+
+1. **Resolução de Exercícios:** Participe com outro aluno para realizar a mesma consulta com um grupo de clientes e resumir as respostas.
+2. **Avaliação:** Avalie a resolução dos exercícios em duplas.
+
+**Parte 3: Tabela de Contagens por Cliente (15 minutos)**
+
+1. **Tabela de Contagens:** Encontre a tabela de contagens por cliente:
+```sql
+SELECT clientes.nomeCliente as cliente, COUNT(*) as quantidade
+FROM pedidos 
+JOIN clientes ON pedidos.id_cliente = clientes.id_cliente
+GROUP BY clientes.nomeCliente;
+```
+2. **Exemplo de Consulta:** Exibir o exemplo de consulta SQL para encontrar os pedidos de cada grupo de clientes:
+```sql
+SELECT clientes.nomeCliente as cliente, COUNT(*) as quantidade 
+FROM pedidos 
+JOIN clientes ON pedidos.id_cliente = clientes.id_cliente
+GROUP BY clientes.nomeCliente;
+```
+3. **Resolução de Exercícios em Duplas:** Participe com outro aluno para realizar a mesma consulta com um grupo de clientes.
+
+**Parte 4: Entrega Final (10 minutos)**
+
+1. **Entrega da Consulta:** Entregue a consulta SQL para encontrar a quantidade total de pedidos por cliente e os pedidos de cada grupo de clientes.
+2. **Avaliação:** Avalie a entrega e resuma as lições aprendidas.
+
+**Dicas de Aprendizado:**
+
+* Considere usar diferentes tipos de grupos (por exemplo, por ano, por semana, etc.) para entender melhor a aplicação do GROUP BY.
+* Use exemplos de dados reais para demonstrar a aplicação do GROUP BY e COUNT em diferentes cenários.
+* Pratique resolver exercícios em duplas para desenvolver habilidades de trabalho em equipe.

@@ -1,0 +1,113 @@
+## Plano de Aula: Testes Unitários em Python para Funções de Cálculo de Desconto
+
+**Disciplina:** [Nome da Disciplina - Ex: Engenharia de Software, Programação Orientada a Objetos]
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Testes Unitários de uma Função de Cálculo de Desconto em Python
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Objetivo Geral:** Capacitar o estudante a aplicar a metodologia de testes unitários para garantir a correção e a robustez de funções de software críticas.
+
+**Objetivo Específico:** Ao final da aula, o estudante deverá implementar testes unitários que verifiquem **casos regulares** e **valores de fronteira** de uma função de cálculo de desconto, conforme o contrato estabelecido.
+
+### 2. Materiais Necessários
+
+1. **Tecnologia:** Computador com Python 3 instalado.
+2. **Bibliotecas:** Módulo `unittest` do Python.
+3. **Código Base:** Função de cálculo de desconto pré-definida (com um contrato claro).
+4. **Recursos Visuais:** Quadro branco/Projetor para exposição.
+
+### 3. Estrutura da Aula (Cronograma Detalhado)
+
+| Tempo (Minutos) | Atividade | Metodologia | Foco Principal |
+| :---: | :--- | :--- | :--- |
+| 0 - 5 | **Introdução e Contextualização** | Exposição Dialogada | Por que testar? O custo de falhas. Definição de Teste Unitário. |
+| 5 - 15 | **Revisão Conceitual e Contrato** | Exposição Dialogada | Apresentação da função de desconto, seu contrato (premissas e garantias) e a importância dos casos de teste. |
+| 15 - 25 | **Demonstração Prática (Mão na Massa)** | Exposição Dialogada + Demonstração | Demonstração do uso do módulo `unittest` em Python. Estrutura de `TestCase`. |
+| 25 - 45 | **Resolução de Exercícios em Duplas** | Resolução Colaborativa | Aplicação prática dos conceitos em cenários definidos (Casos Regulares vs. Fronteira). |
+| 45 - 50 | **Conclusão e Avaliação** | Síntese e Instrução | Revisão dos pontos chave e esclarecimento sobre a entrega da avaliação. |
+
+---
+
+### 4. Detalhamento das Atividades
+
+#### A. Introdução e Contextualização (0-5 min)
+
+* **Discussão Inicial:** Iniciar perguntando aos alunos: "O que acontece quando um sistema falha em um cálculo financeiro?" (Conectar com relevância de negócios).
+* **Conceituação:** Definir **Teste Unitário** como a verificação isolada de uma unidade de código (uma função, um método) para garantir que ela se comporta exatamente como esperado sob diferentes condições de entrada.
+* **Objetivo da Aula:** Focar em garantir que a função de desconto cumpra *todas* suas promessas (o contrato).
+
+#### B. Revisão Conceitual e Contrato (5-15 min)
+
+* **Apresentação da Função (Exemplo Hipotético):**
+    * **Função:** `calcular_desconto(valor_original, percentual)`
+    * **Contrato (Exemplo):**
+        1. Se `percentual` for $\le 0$, o desconto deve ser 0.
+        2. Se `percentual` for $> 100$, o desconto deve ser 0 (limite superior).
+        3. Se `valor_original` for negativo, deve lançar exceção.
+        4. Se `percentual` for entre 1 e 100, o desconto é calculado corretamente.
+* **Tipos de Casos de Teste:**
+    * **Casos Regulares (Happy Path):** Entrada esperada, comportamento esperado (ex: desconto de 10% em R$ 100).
+    * **Valores de Fronteira (Edge Cases):** Limites definidos pelo contrato (ex: desconto de 0%, desconto de 100%, valor de R$ 0).
+    * **Casos de Exceção:** Entradas inválidas (ex: valor negativo).
+
+#### C. Demonstração Prática (15-25 min)
+
+* **Exposição Dialogada:** O instrutor demonstra no quadro/projetor como estruturar o teste usando `unittest`.
+* **Estrutura Mínima:**
+    ```python
+    import unittest
+    # Importar a função de desconto
+    from modulo_calculo import calcular_desconto
+
+    class TestDesconto(unittest.TestCase):
+        def test_casos_regulares(self):
+            # Teste de cenário normal
+            self.assertEqual(calcular_desconto(100, 10), 90.0)
+
+        def test_fronteira_zero(self):
+            # Teste de limite inferior
+            self.assertEqual(calcular_desconto(100, 0), 100.0)
+
+        def test_fronteira_maximo(self):
+            # Teste de limite superior
+            self.assertEqual(calcular_desconto(100, 100), 0.0)
+
+        # ... outros testes (exceções)
+    ```
+* **Ênfase:** Explicar a função `self.assertEqual()` e a importância de testar *o contrato*, não apenas o código.
+
+#### D. Resolução de Exercícios em Duplas (25-45 min)
+
+* **Divisão:** Organizar os alunos em duplas.
+* **Desafio:** Entregar um novo cenário de função de desconto (ou pedir que adaptem o exemplo) com novas regras de negócio (ex: taxa de desconto varia se o valor for acima de R$ 500).
+* **Tarefa das Duplas:**
+    1. Identificar pelo menos **um Caso Regular** e **dois Casos de Fronteira** para a nova função.
+    2. Implementar os métodos de teste correspondentes no arquivo `unittest`.
+    3. Executar os testes localmente.
+* **Monitoramento:** O instrutor circula pela sala, auxiliando nas dúvidas conceituais e técnicas, focando em como mapear a regra de negócio para um `assert`.
+
+#### E. Conclusão e Avaliação (45-50 min)
+
+* **Síntese:** Breve recapitulação: Testes unitários são a primeira linha de defesa da qualidade do software; eles validam o *contrato* da função.
+* **Instrução da Avaliação:** Informar que a avaliação consistirá na entrega do código de testes unitários (feito em dupla ou individualmente, dependendo da política da turma), onde deverão:
+    1. Executar os testes em um cenário fornecido.
+    2. Apresentar um relatório conciso explicando:
+        * Qual foi o valor esperado para um **caso regular**.
+        * Qual foi o valor esperado para um **caso de fronteira**.
+        * Qual foi o resultado obtido pelo teste (Passou/Falhou).
+
+---
+
+### 5. Avaliação (Critérios)
+
+A avaliação será formativa e somativa, baseada na entrega do código e na explicação teórica.
+
+**Critérios de Pontuação:**
+
+1. **Implementação Correta:** O código de teste unitário foi escrito utilizando `unittest` corretamente. (Peso 50%)
+2. **Cobertura de Cenários:** O estudante implementou testes que cobrem, pelo menos, um caso regular e um caso de fronteira, demonstrando compreensão do contrato. (Peso 30%)
+3. **Justificativa:** O relatório explica claramente o *porquê* cada valor foi escolhido (o que ele representa no contrato). (Peso 20%)

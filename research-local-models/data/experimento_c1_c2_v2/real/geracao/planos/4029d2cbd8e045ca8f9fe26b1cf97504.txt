@@ -1,0 +1,63 @@
+**Plano de Aula: Especificação de Casos de Uso para Reserva de Sala**
+
+**Duración:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo de Aprendizagem:**
+
+* Ao final da aula, o estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+
+**Metodologia:**
+
+1. **Introdução** (5 minutos):
+ * Apresentar o tópico de especificação de casos de uso para reserva de sala.
+ * Discutir a importância da especificação de casos de uso em desenvolvimento de software.
+2. **Exposição Dialogada** (15 minutos):
+ * Utilizar um sistema de reserva de salas como exemplo.
+ * Apresentar o modelo textual de caso de uso e explicar cada parte (ator, pré-condição, fluxo principal e fluxo alternativo).
+ * Utilizar exemplos práticos para ilustrar cada parte do caso de uso.
+3. **Resolução de Exercícios em Duplas** (20 minutos):
+ * Distribuir papéis e lápis para cada dupla.
+ * Pedir que as duplas criem um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo.
+ * Circular pela sala para ajudar e responder a dúvidas.
+4. **Debates e Análises** (10 minutos):
+ * Pedir que as duplas compartilhem seus casos de uso com o grupo.
+ * Fazer perguntas para estimular a discussão e a análise.
+5. **Conclusão** (5 minutos):
+ * Resumir os principais pontos da aula.
+ * Pedir que os alunos refletam sobre o que aprendeu.
+
+**Materiais:**
+
+* Descrição de um sistema de reserva de salas
+* Modelo textual de caso de uso
+* Papel
+* Lápis
+* Quadro
+
+**Avaliação:**
+
+* Os alunos deverão entregar a especificação textual do caso de uso.
+* Além disso, os alunos deverão demonstrar como o fluxo alternativo trata uma tentativa de reserva de sala indisponível.
+
+**Estrutura do Caso de Uso:**
+
+* **Ator:** Descrição do usuário que realiza a ação de reserva de sala.
+* **Pré-condição:** Condições necessárias para que a ação de reserva de sala possa ser realizada.
+* **Fluxo Principal:** Fluxo de ação para realizar a reserva de sala.
+* **Fluxo Alternativo:** Fluxo de ação para lidar com situações de erro ou indisponibilidade da sala.
+
+**Exemplo de Caso de Uso:**
+
+* **Ator:** Usuário com login "admin"
+* **Pré-condição:** O usuário deve estar logado no sistema.
+* **Fluxo Principal:**
+  1. O usuário seleciona a sala para reserva.
+  2. O sistema verifica se a sala está disponível.
+  3. Se a sala está disponível, o sistema marca a reserva.
+  4. O sistema envia um e-mail de confirmação ao usuário.
+* **Fluxo Alternativo:**
+  1. Se a sala não está disponível, o sistema envia um erro ao usuário.
+  2. O sistema exibe uma mensagem de erro e pede ao usuário para tentar novamente.
+  3. Se o usuário tentar novamente e a sala ainda não está disponível, o sistema envia um e-mail de notificação ao administrador do sistema.

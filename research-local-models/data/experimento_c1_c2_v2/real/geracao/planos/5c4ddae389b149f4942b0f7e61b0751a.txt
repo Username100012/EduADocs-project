@@ -1,0 +1,77 @@
+## Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas
+
+**Curso:** Graduação em Computação
+
+**Disciplina:** Engenharia de Software / Análise e Projeto de Sistemas / Requisitos de Software (Ajustar conforme a disciplina)
+
+**Tópico da Aula:** Especificação Textual de Casos de Uso para Reserva de Salas
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante deverá ser capaz de:
+
+* **Compreender** a estrutura e a importância da especificação textual de casos de uso.
+* **Identificar** os componentes essenciais de um caso de uso (ator, pré-condição, fluxo principal e fluxos alternativos).
+* **Especificar** um caso de uso completo para um sistema de reserva de salas, detalhando as interações e as exceções.
+
+### 2. Conteúdo Programático
+
+1. **Introdução aos Casos de Uso:** Definição e papel na engenharia de requisitos.
+2. **Estrutura do Caso de Uso:** Elementos chave (Ator, Pré-condição, Fluxo Principal, Fluxos Alternativos e Fluxos de Exceção).
+3. **Estudo de Caso Prático:** Aplicação da estrutura em um cenário real (Reserva de Salas).
+
+### 3. Metodologia
+
+A aula será desenvolvida através de uma abordagem **exposição dialogada** seguida de **resolução de exercícios em duplas**.
+
+**Etapas:**
+
+1. **Exposição Dialogada (20 minutos):**
+    * **Introdução (5 min):** Apresentação do tema e relevância da especificação textual de requisitos.
+    * **Explanação Teórica (10 min):** Apresentação detalhada da estrutura do Caso de Uso, utilizando o modelo textual como referência. Ênfase na clareza e na cobertura de cenários.
+    * **Discussão (5 min):** Esclarecimento de dúvidas conceituais sobre a diferença entre fluxo principal e fluxos alternativos.
+
+2. **Resolução de Exercícios em Duplas (25 minutos):**
+    * **Distribuição do Material:** Os alunos serão divididos em duplas. Cada dupla receberá o "Modelo Textual de Caso de Uso" e o "Descrição do Sistema de Reserva de Salas".
+    * **Tarefa:** As duplas deverão elaborar a especificação textual completa para o caso de uso de "Reserva de Sala", garantindo que o **fluxo alternativo para indisponibilidade da sala** esteja detalhado.
+    * **Monitoramento:** O professor circulará pela sala, auxiliando as duplas na estruturação e na aplicação correta dos conceitos.
+
+3. **Fechamento e Avaliação (5 minutos):**
+    * Solicitação de uma ou duas duplas para apresentarem brevemente seu fluxo alternativo.
+    * Orientações finais sobre a entrega da avaliação.
+
+### 4. Materiais Necessários
+
+* **Quadro/Projetor:** Para apresentação dos conceitos e do modelo.
+* **Descrição do Sistema:** Um texto descritivo (ou *User Story* inicial) do sistema de reserva de salas (ex: funcionalidades básicas, atores envolvidos).
+* **Modelo Textual de Caso de Uso:** Um *template* ou exemplo claro da estrutura a ser seguida (com campos para Ator, Pré-condição, Fluxo Principal, etc.).
+* **Material de Apoio:** Papel e lápis para anotações e elaboração dos exercícios.
+
+### 5. Avaliação
+
+A avaliação será **formativa e somativa**, focada na aplicação prática do conhecimento.
+
+**Critérios de Avaliação:**
+
+1. **Entrega da Especificação Textual (Peso maior):** A qualidade da especificação textual elaborada pela dupla.
+2. **Cobertura dos Elementos:** Inclusão correta de todos os componentes exigidos (Ator, Pré-condição, Fluxo Principal, Fluxo Alternativo).
+3. **Detalhamento do Fluxo Alternativo (Foco principal):** Capacidade demonstrada de descrever, de forma clara e lógica, como o sistema deve reagir quando a sala solicitada estiver indisponível (ex: notificação, sugestão de outra sala, cancelamento da tentativa).
+
+---
+
+### Roteiro Sugerido para o Professor (50 Minutos)
+
+| Tempo (Minutos) | Atividade | Foco Principal |
+| :---: | :--- | :--- |
+| 0 – 5 | Introdução | Apresentar objetivos e contextualizar a importância dos requisitos formais. |
+| 5 – 15 | Exposição Dialogada | Definir Casos de Uso. Apresentar a estrutura (Ator, Pré, Principal, Alternativos). |
+| 15 – 20 | Modelagem | Mostrar o "Modelo Textual" e exemplos rápidos de cada seção. |
+| 20 – 25 | Distribuição e Instruções | Dividir a turma em duplas e entregar materiais. Explicar a tarefa. |
+| 25 – 45 | Resolução de Exercícios | Monitorar, tirar dúvidas específicas e incentivar a colaboração na estruturação do caso de uso. |
+| 45 – 50 | Fechamento e Síntese | Breve discussão de um resultado. Reforçar o ponto chave (clareza no fluxo alternativo). Orientar sobre a entrega final. |

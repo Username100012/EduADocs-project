@@ -1,0 +1,126 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Estruturas Condicionais em Python  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+**Objetivo Geral:** Entender e aplicar estruturas condicionais (if/elif/else) em Python para classificar números inteiros como positivos, negativos ou zero.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+- Apresenta o tema da aula: estruturas condicionais em Python.
+- Explica brevemente o que são condições e por que elas são fundamentais em programação.
+- Introduz o conceito de tomada de decisão com `if`, `elif`, e `else`.
+- Mostra o fluxo de execução de uma estrutura condicional com exemplos simples.
+
+**Quadro:**  
+- Desenha um fluxograma básico de uma estrutura condicional.
+
+**Computador:**  
+- Mostra um exemplo de código em Python com `if/elif/else` simples, como:
+  ```python
+  num = int(input("Digite um número: "))
+  if num > 0:
+      print("Positivo")
+  elif num < 0:
+      print("Negativo")
+  else:
+      print("Zero")
+  ```
+
+---
+
+### **2. Explicação e Exemplos (10 minutos)**
+
+**Professor:**  
+- Explica cada parte da estrutura condicional:
+  - `if`: verifica uma condição.
+  - `elif`: verifica outra condição se a anterior for falsa.
+  - `else`: executa se todas as condições anteriores forem falsas.
+- Mostra o uso de operadores de comparação (`>`, `<`, `==`, etc.).
+- Discute a importância de ordenar as condições de maneira lógica.
+
+**Quadro:**  
+- Exemplo de uma estrutura condicional com múltiplas condições.
+
+**Computador:**  
+- Mostra o código do exemplo acima e executa com alguns valores de entrada.
+
+---
+
+### **3. Resolução de Exercícios em Duplas (20 minutos)**
+
+**Professor:**  
+- Distribui o enunciado do problema:
+  > Escreva um programa em Python que leia um número inteiro e classifique-o como positivo, negativo ou zero usando estruturas condicionais.
+
+**Quadro:**  
+- Exibe o enunciado do problema.
+
+**Computador:**  
+- O professor pode mostrar o código em tempo real, mas a atividade será feita em duplas.
+
+**Papel e Borracha:**  
+- Os alunos escrevem o código em seus próprios computadores.
+
+**Instruções para as duplas:**  
+- Cada dupla deve:
+  - Criar um script Python.
+  - Ler um número inteiro com `input()`.
+  - Usar `if`, `elif`, `else` para classificar o número.
+  - Testar com valores positivo, negativo e zero.
+  - Salvar o código e preparar para a apresentação.
+
+---
+
+### **4. Apresentação e Demonstração (10 minutos)**
+
+**Professor:**  
+- Peça que as duplas apresentem seu código.
+- Cada dupla executa o programa com três entradas diferentes: positivo, negativo, zero.
+- Verifica se o código está funcionando corretamente.
+- Pede que os alunos explicam como o programa funciona.
+
+**Computador:**  
+- O professor pode mostrar o código em tempo real, se houver.
+
+**Quadro:**  
+- Resumo do funcionamento da estrutura condicional.
+
+---
+
+### **5. Conclusão e Avaliação (5 minutos)**
+
+**Professor:**  
+- Resumo da aula: estruturas condicionais permitem tomar decisões baseadas em condições.
+- Destaca a importância do uso correto de `if`, `elif`, e `else`.
+- Explica como o código será avaliado:
+  - Entrega do código fonte.
+  - Demonstração de execução com três valores diferentes.
+- Pede que os alunos revisem o código e estejam preparados para a próxima aula.
+
+**Quadro:**  
+- Resumo das regras de classificação (positivo, negativo, zero).
+
+---
+
+### **Avaliação:**
+
+- **Entrega do código:** O aluno deve entregar o código fonte em formato de script Python.
+- **Demonstração de execução:** O aluno deve mostrar o programa com três valores diferentes (positivo, negativo, zero) e explicar o resultado.
+- **Nota:** A avaliação será baseada na correção do código e na capacidade de explicar o funcionamento da estrutura condicional.
+
+---
+
+### **Recursos Usados:**
+
+- **Computador:** Python 3, editor de código (ex: VS Code, PyCharm, Thonny).
+- **Quadro:** Para ilustrar fluxo e exemplos.
+- **Enunciado do problema:** Distribuído para as duplas.
+- **Papel e Borracha:** Para anotações e esboços.
+
+---
+
+**Fim da Aula.**  
+**Próxima aula:** Estruturas de laços (loops) em Python.

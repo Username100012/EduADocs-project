@@ -1,0 +1,108 @@
+# Plano de Aula: Manipulação de Listas em Python (Filtragem)
+
+**Início:** 08:30 | **Fim:** 09:20  
+**Disciplina:** Estrutura de Dados e Algoritmos  
+**Público-alvo:** Graduação em Computação  
+**Tecnologia:** Python 3, Jupyter Notebook ou VS Code com extensão Jupyter  
+**Duração:** 50 minutos  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o aluno será capaz de:
+1. Compreender a sintaxe básica de criação e acesso a listas em Python.
+2. Dominar a lógica de iteração (ciclo `for`) para processamento sequencial.
+3. Aplicar a estrutura condicional (`if/else`) para filtrar elementos baseados em uma propriedade específica (paridade).
+4. Entender o conceito de imutabilidade das listas durante a construção e a importância da ordem original dos dados.
+
+## 2. Estrutura Didática
+A aula seguirá a metodologia **Exposição Dialogada** seguida de **Atividade Prática em Duplas**.
+
+| Tempo | Fase | Atividade Principal |
+| :--- | :--- | :--- |
+| 00-10 min | Teórica Dialogada | Introdução ao conceito e definição do problema. |
+| 10-25 min | Prática Guiada (Duplas) | Desenvolvimento da solução passo a passo no código. |
+| 25-35 min | Discussão e Validação | Correção de erros comuns e verificação de casos extremos. |
+| 35-45 min | Desafio Avançado | Implementação das condições de avaliação (lista vazia, sem pares, repetidos). |
+| 45-50 min | Encerramento | Entrega do código, feedback coletivo e conclusão. |
+
+---
+
+## 3. Conteúdo Programático
+
+### Tópico: Filtragem de Dados em Listas
+*   **Conceito:** Criar uma nova lista contendo apenas elementos que satisfaçam um critério específico (ex: números pares).
+*   **Sintaxe:** Uso da função `enumerate()` (opcional, para discussões futuras) ou iteração simples sobre índices/valores.
+*   **Lógica de Controle:** Estrutura `if condition: append(value)` dentro de um `for`.
+*   **Validação:** Tratamento de listas vazias e duplikados.
+
+---
+
+## 4. Roteiro da Aula
+
+### Fase 1: Exposição Dialogada (00-10 min)
+**Propósito:** Estabelecer o problema e revisar conceitos fundamentais.
+
+*   **Professor:** Apresenta no quadro a definição de "List" em Python e apresenta um exemplo visual simples `[2, 4, 6, 8]`.
+*   **Desafio:** Pergunta à turma: *"Se tivéssemos uma lista gigante com números misturados e precisássemos encontrar apenas os pares para processar, qual seria a melhor forma de extrair esses dados sem alterar a estrutura original?"*
+*   **Interação:** Os alunos sugerem soluções (ex: "Usar `filter()`", "Criar um loop"). O professor valida, mas foca na abordagem imperativa clássica (`for` loop + `append`) para garantir compreensão da lógica de controle.
+*   **Definição do Objetivo da Aula:** *"Construiremos uma função que recebe uma lista de inteiros e retorna uma nova lista contendo apenas os números pares, mantendo a ordem em que aparecem."*
+
+### Fase 2: Resolução de Exercícios em Duplas (10-35 min)
+**Propósito:** Aplicação prática do conhecimento.
+
+*   **Organização:** Divisão da turma em duplas. Distribuição de computadores com ambiente Python configurado.
+*   **Material Auxiliador:** O professor projeta no quadro a lista de exemplo inicial: `lista_exemplo = [1, 2, 3, 4, 5, 6, 7, 8]`.
+*   **Passo a Passo da Atividade:**
+    1.  **Inicialização:** Cada dupla cria sua variável de entrada e uma lista vazia para o resultado (`lista_pares = []`).
+    2.  **Iteração:** Escrever um loop `for numero in lista_exemplo:` ou `for i in range(len(lista_exemplo)):`.
+    3.  **Filtragem:** Condicionar a adição à nova lista com `if numero % 2 == 0:`.
+    4.  **Execução:** Rodar o código e observar o resultado no console.
+
+*   **Intervenção do Professor (Circulação):**
+    *   Verificar se estão utilizando `append()` corretamente.
+    *   Alertar sobre erros comuns: tentar usar a variável de controle como índice quando não é necessário, ou esquecer de inicializar a lista vazia antes do loop.
+    *   Discutir rapidamente a diferença entre modificar a lista original versus criar uma nova (o requisito pede preservar a ordem e implicitamente não altera o input).
+
+### Fase 3: Validação de Casos Extremos e Desafio (35-45 min)
+**Propósito:** Testar a robustez do código desenvolvido.
+
+*   **Contextualização:** O professor solicita que as duplas ajustem seu código para atender aos três critérios específicos da avaliação final, sem alterar a lógica principal de filtro.
+*   **Cenários de Teste (Projetados no Quadro):**
+    1.  **Lista Vazia:** `[]` (O resultado deve ser `[]`).
+    2.  **Sem Pares:** `[1, 3, 5]` (O resultado deve ser `[]`).
+    3.  **Com Repetidos:** `[2, 4, 4, 6, 8]` (O resultado deve preservar os duplicados, ou seja, `[2, 4, 4, 6, 8]`, pois o requisito é "apenas os pares", não "pares únicos").
+*   **Discussão:** O professor questiona: *"E se a lista começar vazia? O nosso código vai quebrar?"*. As duplas devem verificar explicitamente o caso `len(lista) == 0`.
+
+### Fase 4: Encerramento e Avaliação (45-50 min)
+**Propósito:** Feedback, entrega de material e conclusão.
+
+*   **Demonstração:** Cada dupla selecionada aleatoriamente deve apresentar brevemente seu código na frente da turma, executando os três cenários solicitados para validar o funcionamento.
+*   **Entrega Formal:** As duplas devem salvar o arquivo com nome `exercicio_filtragem_par.py` (ou `.py`) contendo:
+    1.  O código da função/filtração.
+    2.  Os blocos de teste (`if __name__ == "__main__":`) aplicando as três listas de exemplo mencionadas acima.
+*   **Feedback Final:** O professor destaca o uso correto da operação módulo (`%`) e a importância do teste de cenários extremos (edge cases).
+
+---
+
+## 5. Critérios de Avaliação
+
+A avaliação será baseada na entrega do código-fonte e na execução dos testes em tempo real.
+
+| Critério | Descrição | Peso |
+| :--- | :--- | :--- |
+| **Corretude Lógica** | O código identifica corretamente os números pares usando `num % 2 == 0`. | 30% |
+| **Preservação de Ordem** | A lista de saída mantém a ordem original dos elementos encontrados. | 20% |
+| **Manejo de Casos Extremos** | O código roda sem erros (não crash) quando a entrada é: <br>1. Lista vazia.<br>2. Lista sem pares.<br>3. Lista com duplicatas. | 30% |
+| **Limpieza do Código** | Uso de variáveis claras, indentação correta e comentários básicos explicando o fluxo. | 20% |
+
+## 6. Recursos Necessários
+*   Sala de computação ou laboratório virtual.
+*   Python 3 instalado (versão 3.8+ recomendada).
+*   Editor de código (VS Code, PyCharm ou Jupyter Notebook).
+*   Quadro branco para projeção de exemplos e sintaxe.
+*   Lista impressa de exercícios (opcional) com os cenários de teste pré-definidos.
+
+## 7. Material Base Sugerido para Estudo Posterior
+*   *Python Crash Course*, capítulo sobre List Comprehension (como alternativa ao loop `for`).
+*   Documentação oficial do Python: [Collections](https://docs.python.org/3/library/collections.html).

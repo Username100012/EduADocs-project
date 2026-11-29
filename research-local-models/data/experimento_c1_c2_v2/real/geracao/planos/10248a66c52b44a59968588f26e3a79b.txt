@@ -1,0 +1,144 @@
+# Plano de Aula: Testes Unitários para Cálculo de Desconto em Python
+
+**Disciplina:** Engenharia de Software / Qualidade de Código  
+**Público-alvo:** Graduandos em Computação (Nível Inicial/Intermediário)  
+**Duração:** 50 minutos  
+**Tecnologias:** Python 3, `unittest`, Editor de Código (VS Code/Jupyter), Quadro.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a importância dos testes unitários para validar contratos de função.
+*   Identificar **casos regulares** (inputs típicos) e **valores de fronteira** (limites do domínio).
+*   Implementar uma suite de testes usando o framework `unittest` em Python.
+*   Explicar a lógica por trás dos casos testados, justificando os valores esperados com base no contrato da função.
+
+## 2. Recursos Necessários
+*   Computadores com ambiente Python 3 instalado.
+*   Módulo `unittest` (padrão na biblioteca).
+*   Código fonte da função de cálculo de desconto (fornecido pelo professor ou projetado no quadro antes da aula).
+*   Quadro branco/pincel para desenho do algoritmo e dos limites lógicos.
+
+---
+
+## 3. Conteúdo e Desenvolvimento da Aula (Cronograma)
+
+### Fase 1: Introdução e Revisão Conceitual (10 minutos)
+**Atividade:** Exposição Dialogada + Discussão no Quadro.
+
+1.  **Contextualização (5 min):**
+    *   O professor projeta ou escreve no quadro uma função simples de cálculo de desconto: `calcular_desconto(preco, taxa_desconto)`.
+    *   **Contrato da Função (Documentação verbal/escrita no quadro):**
+        *   Entradas: `preco` (float > 0), `taxa_desconto` (float entre 0.0 e 1.0).
+        *   Saída: Valor final do produto após o desconto (float >= 0).
+    *   **Pergunta Disparadora:** "O que acontece se passarmos um preço negativo? E uma taxa de 150%? O código atual lida com isso?"
+    *   Discutir brevemente sobre exceções e comportamento esperado vs. comportamento real sem testes.
+
+2.  **Conceitos Chave (5 min):**
+    *   Explicar a diferença entre **Caso Regular** (ex: Preço=100, Taxa=0.1) e **Caso de Fronteira** (ex: Preço=0.001, Taxa=0.0, Taxa=1.0, Preço muito grande).
+    *   Apresentar a estrutura básica do `unittest` (`TestCase`, `assertEqual`, `assertRaises`).
+
+### Fase 2: Mão na Massa – Implementação em Duplas (30 minutos)
+**Atividade:** Resolução de Exercícios em Par.
+
+1.  **Setup (5 min):**
+    *   As duplas recebem o arquivo `desconto.py` contendo a implementação da função (intencionalmente simplista ou com lógica básica, mas sem tratamento robusto de erros).
+    *   Criar um novo arquivo `test_desconto.py`.
+
+2.  **Desenvolvimento dos Testes (20 min):**
+    *   As duplas devem escrever as classes e métodos de teste no arquivo `test_desconto.py`.
+    *   **Requisito 1:** Implementar pelo menos 3 casos regulares.
+    *   **Requisito 2:** Implementar pelo menos 4 casos de fronteira (limite inferior, limite superior, zero, máximo permitido).
+    *   As duplas devem comentar o código indicando *por que* aquele valor foi escolhido (ex: "Testando fronteira taxa=1.0 para verificar se o preço final não fica negativo devido a imprecisão de ponto flutuante").
+
+3.  **Execução e Validação (5 min):**
+    *   Executar os testes via terminal: `python -m unittest test_desconto.py`.
+    *   Verificar se todos passam (`OK`). Se houver falha, as duplas devem discutir a causa raiz (bug na função ou expectativa de teste incorreta).
+
+### Fase 3: Encerramento e Avaliação Rápida (10 minutos)
+**Atividade:** Apresentação Oral + Feedback.
+
+1.  **Submissão para Avaliação:**
+    *   As duplas devem salvar o código e entregar uma breve documentação口头 (ou via chat/canais da turma) contendo:
+        *   O código dos testes.
+        *   A execução do terminal mostrando os resultados.
+        *   Uma explicação escrita de **um caso regular** e **um caso de fronteira** escolhidos, detalhando o valor esperado e a razão da escolha.
+
+2.  **Feedback Final:**
+    *   O professor destaca pontos comuns observados nas duplas (ex: esquecimento de importar `unittest`, má formatação das assertivas).
+    *   Reafirma a importância dos testes de fronteira para evitar bugs sutis de arredondamento ou violação de contratos.
+
+---
+
+## 4. Exemplo de Estrutura do Código Esperado (Para referência do Professor)
+
+Para auxiliar as duplas, abaixo está um esboço do que o resultado final deve se parecer:
+
+```python
+# test_desconto.py
+import unittest
+from desconto import calcular_desconto # Importando a função do módulo principal
+
+class TesteCalculoDesconto(unittest.TestCase):
+
+    def setUp(self):
+        self.preco_base = 100.0
+
+    # --- Casos Regulares ---
+    
+    def test_caso_regular_medio(self):
+        """Caso típico: Desconto de 10% sobre um valor normal."""
+        preco = 100.0
+        taxa = 0.10
+        esperado = 90.0
+        resultado = calcular_desconto(preco, taxa)
+        self.assertAlmostEqual(resultado, esperado, delta=0.001)
+
+    # --- Casos de Fronteira ---
+
+    def test_fronteira_taxa_zero(self):
+        """Fronteira inferior da taxa: sem desconto."""
+        preco = 50.0
+        taxa = 0.0
+        esperado = 50.0
+        resultado = calcular_desconto(preco, taxa)
+        self.assertAlmostEqual(resultado, esperado, delta=0.001)
+
+    def test_fronteira_taxa_maxima(self):
+        """Fronteira superior da taxa: desconto total (preço zero)."""
+        preco = 200.0
+        taxa = 1.0 
+        esperado = 0.0
+        resultado = calcular_desconto(preco, taxa)
+        self.assertAlmostEqual(resultado, esperado, delta=0.001)
+
+    def test_fronteira_preco_minimo(self):
+        """Fronteira do preço: valor muito próximo de zero."""
+        preco = 0.01
+        taxa = 0.5
+        esperado = 0.005
+        resultado = calcular_desconto(preco, taxa)
+        self.assertAlmostEqual(resultado, esperado, delta=0.001)
+
+    def test_fronteira_preco_grande(self):
+        """Fronteira do preço: valor extremamente alto para testar limites de inteiros/floats."""
+        preco = 10**9
+        taxa = 0.25
+        esperado = (preco * 0.75)
+        resultado = calcular_desconto(preco, taxa)
+        self.assertAlmostEqual(resultado, esperado, delta=0.01)
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+## 5. Critérios de Avaliação da Entrega Oral/Escreta
+
+Ao final dos 50 minutos, o professor solicitará que uma dupla apresente rapidamente:
+
+1.  **Execução:** "Mostre a tela com o comando `python -m unittest` rodando e todos os testes passando."
+2.  **Explicação do Caso Regular:** "Qual foi o cenário? (Ex: Compra normal). Qual era o valor esperado? Por que escolhemos este número?"
+3.  **Explicação do Caso de Fronteira:** "Qual foi o limite testado? (Ex: Taxa = 1.0). O que aconteceria se a função não tratasse isso corretamente? Qual é o valor esperado aqui?"
+
+**Nota de Avaliação:** A nota será baseada na correção técnica do código, na clareza da explicação dos casos e na capacidade de justificar a escolha dos valores de fronteira com base no contrato da função.

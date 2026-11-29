@@ -1,0 +1,101 @@
+## Plano de Aula: Funções com Parâmetros e Retorno em Python
+
+**Disciplina:** Programação Orientada a Objetos / Estruturas de Dados (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Funções com Parâmetros e Retorno em Python
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Geral:** Capacitar os estudantes a utilizar funções como blocos de código reutilizáveis e modulares em Python.
+**Específico (Meta da Aula):** Ao final da aula, o estudante deverá implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+
+### 2. Metodologia
+
+A aula será conduzida em duas fases principais:
+1. **Exposição Dialogada (Teoria e Demonstração):** Apresentação conceitual do que são funções, como definir, passar argumentos (parâmetros) e usar a instrução `return`.
+2. **Resolução de Exercícios em Duplas (Prática Guiada):** Aplicação imediata do conhecimento adquirido através de exercícios práticos, promovendo a colaboração.
+
+### 3. Materiais Necessários
+
+* **Tecnológicos:** Computadores com Python 3 instalado e um editor de código (VS Code, PyCharm, ou ambiente online como Google Colab).
+* **Didáticos:** Quadro branco/Projetor para anotações, slides de apoio (opcional).
+* **Conteúdo:** Conjuntos de notas de exemplo para demonstração e exercícios práticos.
+
+---
+
+### 4. Plano de Aula Detalhado (Cronograma de 50 Minutos)
+
+| Tempo Estimado | Etapa | Atividade do Professor | Atividade do Aluno | Recursos/Foco |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-5 min** | **Introdução e Revisão (Gancho)** | Apresentar o problema: "Como evitar repetir o cálculo da média várias vezes no código?" Introduzir o conceito de modularidade. | Participação ativa, respondendo a perguntas sobre repetição de código. | Quadro (Motivação) |
+| **5-15 min** | **Exposição Dialogada (Conceitos)** | **Explanação:** O que é uma função (`def`), sintaxe (`def nome(param1, param2):`), o papel dos **parâmetros** (entradas) e o papel do **`return`** (saída). Demonstração no quadro/tela do conceito de *scope* (escopo). | Tomada de notas, acompanhamento da demonstração. | Python, Quadro (Sintaxe) |
+| **15-25 min** | **Demonstração Focada (Meta da Aula)** | Apresentar o cenário: Calcular a média de três notas. Escrever e explicar o código de exemplo: `def calcular_media(n1, n2, n3): return (n1 + n2 + n3) / 3`. Fazer 3 chamadas de teste e exibir os resultados. | Observação atenta, fazendo perguntas de esclarecimento sobre a sintaxe e o fluxo de execução. | Python (Código funcional) |
+| **25-35 min** | **Prática Guiada (Início dos Exercícios)** | Dividir a turma em duplas. Distribuir o primeiro exercício (ou projetar). **Exercício 1:** Implementar a função `calcular_media` conforme o objetivo de aprendizagem. Circular pela sala, orientando e corrigindo erros conceituais. | Trabalhar em dupla, implementando o código solicitado, discutindo a melhor forma de passar os argumentos. | Computadores, Editor de Código |
+| **35-45 min** | **Prática Avançada (Desafio)** | Propor um segundo desafio (ex: Função que recebe uma lista de números e calcula a média, ou uma função que verifica se uma nota é Aprovada/Reprovada). Incentivar a dupla a refatorar ou expandir o código. | Aplicar o conceito aprendido em um contexto ligeiramente mais complexo, colaborando com o parceiro. | Computadores |
+| **45-50 min** | **Conclusão e Avaliação (Fechamento)** | Revisitar o objetivo de aprendizagem. Explicar o formato da avaliação: **Entrega do código da função e demonstração de 3 chamadas com seus respectivos valores de retorno.** Responder dúvidas finais. | Organização do material para a entrega, consolidando o aprendizado. | Quadro (Resumo) |
+
+---
+
+### 5. Detalhamento dos Conteúdos e Exemplos
+
+#### A. Conceitos Chave (Para Exposição)
+
+* **Função:** Um bloco de código nomeado que executa uma tarefa específica. Permite reuso de código (DRY - Don't Repeat Yourself).
+* **Parâmetros (Argumentos):** Variáveis listadas na definição da função (`def`), que recebem os valores de entrada necessários para a função operar.
+* **`return`:** A instrução que envia um valor de volta para o ponto do código que chamou a função.
+
+#### B. Código de Exemplo (Demonstração)
+
+**Cenário:** Calcular a média de três notas.
+
+```python
+# 1. Definição da Função
+def calcular_media(nota1, nota2, nota3):
+    """Recebe três notas e retorna a média aritmética delas."""
+    media = (nota1 + nota2 + nota3) / 3
+    return media
+
+# 2. Chamadas e Testes (Demonstração)
+print("--- Teste 1 ---")
+media_aluno_a = calcular_media(7.0, 8.5, 9.0)
+print(f"A média do Aluno A é: {media_aluno_a}")
+
+print("\n--- Teste 2 ---")
+media_aluno_b = calcular_media(4.0, 5.0, 3.0)
+print(f"A média do Aluno B é: {media_aluno_b}")
+
+print("\n--- Teste 3 ---")
+media_aluno_c = calcular_media(10.0, 10.0, 10.0)
+print(f"A média do Aluno C é: {media_aluno_c}")
+```
+
+---
+
+### 6. Avaliação
+
+**Formato:** Entrega de Código e Demonstração (Pode ser feito na próxima aula ou como tarefa).
+
+**Critérios de Sucesso (O aluno deve entregar):**
+1. **A Função Implementada:** O código completo da função `calcular_media(n1, n2, n3)` que retorna corretamente a média.
+2. **Três Chamadas Demonstrativas:** Três linhas de código que chamam a função com diferentes conjuntos de argumentos (notas).
+3. **Valores de Retorno Visíveis:** A saída do programa deve mostrar claramente o valor retornado para cada uma das três chamadas.
+
+**Exemplo de Entrega Esperada:**
+
+```python
+def calcular_media(n1, n2, n3):
+    return (n1 + n2 + n3) / 3
+
+# Chamadas de teste
+resultado1 = calcular_media(7.5, 8.0, 9.5)
+print(f"Resultado 1: {resultado1}") # Deve imprimir 8.333...
+
+resultado2 = calcular_media(5, 5, 5)
+print(f"Resultado 2: {resultado2}") # Deve imprimir 5.0
+
+resultado3 = calcular_media(1, 2, 3)
+print(f"Resultado 3: {resultado3}") # Deve imprimir 2.0
+```

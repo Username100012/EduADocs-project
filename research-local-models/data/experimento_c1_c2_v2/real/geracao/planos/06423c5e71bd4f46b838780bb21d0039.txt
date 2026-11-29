@@ -1,0 +1,53 @@
+**Plano de Aula: Especiação Textual de Casos de Uso para Reserva de Salas**
+
+**Objetivos:**
+
+- O estudante entender a especificação textual de casos de uso para reserva de salas.
+- O estudante aprender a criar um caso de uso específico para a reserva de salas.
+- O estudante aprender a identificar atores, pré-condições e fluxos principais e alternativos em um caso de uso de reserva de sala.
+- O estudante demonstrar a capacidade de criar especificações textuais de casos de uso para reserva de salas.
+
+**Preparação:**
+
+- **Bibliografia:**
+ + [Modelo Textual de Caso de Uso para Reserva de Salas]
+ + [Exemplo de Especificação Textual de Caso de Uso para Reserva de Salas]
+
+- **Software de Análise de Fluxo de Erro (SFE):**
+ + Instalar o software SFE no computador do professor.
+
+**Aula:**
+
+**Parte 1: Introdução (5 minutos)**
+
+- Introduzir o tema e explicar a importância da especificação textual de casos de uso para a reserva de salas.
+- Mostrar um modelo textual de caso de uso para reserva de salas e explicar como ele funciona.
+
+**Parte 2: Análise do Modelo Textual de Caso de Uso (15 minutos)**
+
+- Exibir o modelo textual de caso de uso para reserva de salas e fazer uma lista das atores, pré-condições e fluxos principais e alternativos.
+- Dividir a classe em duplas para discutir os elementos do caso de uso.
+- Fazer perguntas coletivas sobre os elementos do caso de uso.
+
+**Parte 3: Criação de Especificação Textual de Caso de Uso (15 minutos)**
+
+- Mostrar o exemplo de especificação textual de caso de uso para reserva de salas e pedir que os alunos criem a própria especificação textual de caso de uso.
+- Incentivar os alunos a escolher os elementos do caso de uso que melhor se aplicam à sua sala.
+- Dê um tempo limitado para que os alunos trabalhem em suas especificações textuais.
+
+**Parte 4: Discussão do Fluxo Alternativo (10 minutos)**
+
+- Mostrar a alternativa de fluxo alternativo para a tentativa de reserva de sala indisponível.
+- Discutir como o fluxo alternativo trata uma tentativa de reserva de sala indisponível e qual é a diferença com o fluxo principal.
+- Perguntas coletivas para discutir o fluxo alternativo.
+
+**Parte 5: Avaliação (10 minutos)**
+
+- Avaliar a execução da atividade e receber feedback dos alunos.
+- Pedir que os alunos entreguem a especificação textual de caso de uso e demonstrem como o fluxo alternativo trata uma tentativa de reserva de sala indisponível.
+
+**Dicas para Professores:**
+
+- Ensine os alunos a ler e analisar o modelo textual de caso de uso e a identificar os elementos do caso de uso.
+- Pergunte constantemente para os alunos acreditem na sua especificação textual de caso de uso.
+- Certifique-se de que os alunos entendam a diferença entre o fluxo principal e o fluxo alternativo.

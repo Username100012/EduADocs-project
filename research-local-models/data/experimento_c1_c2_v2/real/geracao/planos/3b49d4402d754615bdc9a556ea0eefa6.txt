@@ -1,0 +1,112 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** Especificação textual de casos de uso para reserva de salas  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Descrição de um sistema de reserva de salas, modelo textual de caso de uso, papel, lápis e quadro  
+**Avaliação:** Entrega da especificação textual e demonstração do fluxo alternativo para indisponibilidade da sala
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Contextualizar o tema e motivar os estudantes para a atividade prática.
+
+**Conteúdo:**
+- Introduzir o conceito de caso de uso como parte do modelo de requisitos de sistemas.
+- Destacar a importância de documentar os fluxos de interação entre o sistema e os atores.
+- Apresentar o sistema de reserva de salas como exemplo prático de um sistema que exige casos de uso.
+
+**Atividade Inicial:**
+- Perguntar aos alunos: *"Você já utilizou um sistema de reserva de salas? Como ele funciona?"*
+- Registrar respostas no quadro e relacionar com os conceitos de caso de uso.
+
+---
+
+### **2. Aula Expositiva (15 minutos)**
+
+**Objetivo:** Explicar os elementos básicos de um caso de uso e como aplicá-los ao sistema de reserva de salas.
+
+**Conteúdo:**
+- Definir o que é um caso de uso: uma interação entre um ator e um sistema que produz um resultado.
+- Listar os elementos de um caso de uso:
+  - **Ator:** quem interage com o sistema.
+  - **Descrição do Caso de Uso:** título ou nome.
+  - **Pré-condição:** estado do sistema antes do caso de uso.
+  - **Fluxo Principal:** a sequência de ações mais comum.
+  - **Fluxo Alternativo:** situações que podem ocorrer, como erros ou exceções.
+- Apresentar um exemplo de caso de uso para reserva de sala:
+  - **Ator:** Usuário
+  - **Descrição:** Reservar Sala
+  - **Pré-condição:** Sala está disponível e o usuário tem acesso ao sistema.
+  - **Fluxo Principal:** Usuário seleciona a sala, escolhe data e horário, confirma a reserva.
+  - **Fluxo Alternativo:** Sala já está reservada → sistema notifica o usuário.
+
+**Metodologia:**
+- Utilizar exposição dialogada, incentivando perguntas e comentários dos estudantes.
+- Ilustrar com um modelo textual de caso de uso no quadro.
+
+---
+
+### **3. Atividade Prática em Duplas (25 minutos)**
+
+**Objetivo:** Aplicar o conhecimento em uma atividade prática, com resolução em duplas.
+
+**Instruções:**
+- Os alunos devem formar duplas.
+- Cada dupla deve elaborar um caso de uso textual para o sistema de reserva de salas, incluindo:
+  - **Ator:** Usuário
+  - **Descrição do Caso de Uso:** Reservar Sala
+  - **Pré-condição:** Sala disponível e usuário autenticado
+  - **Fluxo Principal:** Selecionar sala, data, horário, confirmar
+  - **Fluxy Alternativo:** Sala indisponível → notificação
+
+**Apoio:**
+- Distribuir modelos de casos de uso para orientação.
+- Circular pela sala para orientar e ajudar as duplas.
+
+**Dicas para a Atividade:**
+- Incentivar a clareza e a precisão na descrição dos fluxos.
+- Destacar a importância de considerar situações de erro, como a indisponibilidade da sala.
+
+---
+
+### **4. Apresentação e Avaliação (5 minutos)**
+
+**Objetivo:** Validar o aprendizado e avaliar a entrega da atividade.
+
+**Atividade:**
+- Pedir que algumas duplas apresentem seus casos de uso para a turma.
+- Incentivar a participação e a crítica construtiva entre os alunos.
+- Coletar as entregas das especificações textuais para avaliação.
+
+**Avaliação:**
+- **Critérios de Avaliação:**
+  - Correção dos elementos do caso de uso (ator, descrição, pré-condição, fluxo principal e alternativo).
+  - Clareza e precisão na descrição do fluxo alternativo de indisponibilidade da sala.
+  - Demonstração do entendimento do conceito de caso de uso.
+
+---
+
+### **5. Encerramento (5 minutos)**
+
+**Objetivo:** Reforçar o aprendizado e estimular reflexões.
+
+**Atividade:**
+- Resumir os principais pontos da aula.
+- Perguntar aos alunos: *"Como o caso de uso ajuda na análise de um sistema?"*
+- Destacar a importância da documentação de requisitos para o desenvolvimento de sistemas.
+
+**Tarefa para a Próxima Aula:**
+- Revisar e aprimorar o caso de uso, incluindo mais casos de uso relacionados ao sistema de reserva de salas.
+
+---
+
+**Observações:**
+- A atividade pode ser adaptada para incluir outros atores, como administradores ou coordenadores.
+- É recomendável incluir exemplos reais de sistemas de reserva de salas para contextualizar melhor os alunos.
+
+--- 
+
+**Fim da Aula**

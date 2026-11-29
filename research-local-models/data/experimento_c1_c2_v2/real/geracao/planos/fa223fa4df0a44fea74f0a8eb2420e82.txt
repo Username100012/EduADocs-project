@@ -1,0 +1,50 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+- Entender a estrutura de funções em Python com parâmetros e retorno.
+- Implementar uma função que calcula a média aritmética de três notas.
+- Desenvolver habilidades de comunicação em duplas durante a resolução de exercícios.
+- Aprender a utilizar os recursos de Python para criar um ambiente de desenvolvimento.
+
+**Metodologia:**
+
+1.  **Introdução**: Discutir sobre as funções em Python e como elas são utilizadas para resolver problemas complexos de maneira eficiente e escalável.
+2.  **Explicação**: Explicar a estrutura básica de uma função em Python, incluindo o uso de parâmetros, valores de retorno e a sintaxe.
+3.  **Exemplo**: Implementar uma função que recebe três notas como parâmetros e retorne sua média aritmética.
+4.  **Exercícios**: Realizar exercícios em duplas para resolver problemas relacionados à função de média aritmética.
+5.  **Avaliação**: Avaliar a função implementada e realizar feedback para melhorar a solução.
+
+**Planejamento da Aula:**
+
+### 1. Introdução (5 minutos)
+
+*   **Presentação do Tópico**: Introduzir o tópico da função com parâmetros e retorno e explicar como elas são utilizadas em Python.
+*   **Exemplo de Função**: Exibir um exemplo simples de uma função que calcula a média aritmética de dois números.
+
+### 2. Explicação (15 minutos)
+
+*   **Explicação da Estrutura Básica**: Explicar a estrutura básica de uma função em Python, incluindo o uso de parâmetros, valores de retorno e a sintaxe.
+*   **Exemplo de Função**: Implementar uma função que recebe três notas como parâmetros e retorne sua média aritmética.
+
+### 3. Exemplo (10 minutos)
+
+*   **Implementação da Função**: Exibir um exemplo simples de uma função que calcula a média aritmética de três notas.
+*   **Exemplo de Usuário**: Exibir um exemplo de como o usuário pode usar a função para calcular a média aritmética de suas notas.
+
+### 4. Exercícios (15 minutos)
+
+*   **Exercícios em Duplas**: Realizar exercícios em duplas para resolver problemas relacionados à função de média aritmética.
+*   **Resolução de Exercícios**: Assegurar que os estudantes possam resolver os exercícios de forma correta e eficiente.
+
+### 5. Avaliação (10 minutos)
+
+*   **Avaliação**: Avaliar a função implementada e realizar feedback para melhorar a solução.
+*   **Prazo de Tempo**: Estabelecer um prazo de tempo para a avaliação.
+
+### 6. Conclusão (5 minutos)
+
+*   **Conclusão**: Concluir a aula com uma resenha sobre os fundamentos de funções em Python e como elas podem ser aplicadas em problemas de computação.
+*   **Aprendizado**: Encorajar os estudantes a continuar aprendendo e desenvolvendo suas habilidades em Python.

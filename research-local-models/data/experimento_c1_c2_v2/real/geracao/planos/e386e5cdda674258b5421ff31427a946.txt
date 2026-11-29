@@ -1,0 +1,84 @@
+## Plano de Aula: Listas em Python
+
+**Curso:** Graduação em Computação
+
+**Tópico:** Listas em Python
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Informações Gerais
+
+* **Disciplina:** Estruturas de Dados em Python (ou similar)
+* **Data:** [Inserir Data]
+* **Professor(a):** [Seu Nome/Nome do Professor]
+
+### 2. Objetivos de Aprendizagem
+
+**Objetivo Principal:** Ao final da aula, o estudante deverá ser capaz de construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+**Objetivos Específicos:**
+* Compreender a estrutura e as características fundamentais das listas em Python (mutabilidade, indexação, iteração).
+* Dominar o uso de *loops* (como `for`) e condicionais (`if`) para processar elementos de uma lista.
+* Aplicar a lógica de filtragem de dados em programação.
+
+### 3. Conteúdo Programático
+
+1. **Introdução às Listas em Python:** O que são, como são declaradas e suas principais características.
+2. **Acessando e Iterando:** Como percorrer os elementos de uma lista.
+3. **Estruturas de Controle:** Uso de condicionais (`if`) para tomada de decisão durante a iteração.
+4. **Aplicação Prática:** Filtragem de listas (Exemplo: Selecionar elementos que satisfazem uma condição).
+
+### 4. Metodologia
+
+A aula será estruturada em três fases principais, totalizando 50 minutos:
+
+1. **Exposição Dialogada (15 minutos):** Apresentação teórica dos conceitos e da lógica necessária para resolver o objetivo de aprendizagem.
+2. **Resolução de Exercícios em Duplas (25 minutos):** Aplicação prática dos conceitos aprendidos, com o professor circulando para auxiliar e tirar dúvidas.
+3. **Discussão e Verificação (10 minutos):** Revisão das soluções e aplicação da avaliação.
+
+### 5. Materiais Necessários
+
+* Computador com Python 3 instalado.
+* Editor de código (VS Code, PyCharm, ou similar).
+* Quadro/Projetor para anotações e exemplos.
+* Lista de exemplos pré-definidos (para a exposição).
+* Códigos de exemplo para a resolução dos exercícios.
+
+---
+
+### 6. Desenvolvimento da Aula (Passo a Passo)
+
+| Tempo (min) | Fase | Atividade do Professor | Atividade do Aluno | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0 - 5** | **Introdução** | Apresentar o tema, revisar brevemente o que é uma lista e sua importância na programação. | Participação na discussão inicial. | Quadro/Projetor |
+| **5 - 15** | **Exposição Dialogada** | Explicar a sintaxe básica de listas, como iterar sobre elas (`for`), e como usar a estrutura condicional (`if`) para verificar a paridade de um número. **Focar na lógica de filtragem.** | Anotações, perguntas sobre a sintaxe e a lógica de *loop* e *if*. | Quadro, Slides |
+| **15 - 40** | **Resolução de Exercícios em Duplas** | Propor o **Objetivo de Aprendizagem** como desafio inicial. Distribuir ou projetar a primeira lista de exemplo. Orientar as duplas a codificar a solução. Circular pela sala para fornecer *hints* e corrigir erros conceituais. | Trabalho em duplas. Tentativa de codificar a solução para o objetivo proposto. Discussão interna sobre a melhor abordagem. | Computadores, Editor de Código |
+| **40 - 45** | **Verificação Rápida** | Solicitar que algumas duplas compartilhem seus códigos (ou demonstrem a execução) para verificar se o objetivo foi alcançado corretamente. | Demonstração dos resultados no console. | Computadores |
+| **45 - 50** | **Avaliação e Encerramento** | Distribuir o roteiro da avaliação. Explicar os critérios de entrega. Responder a dúvidas finais. | Início da preparação para a avaliação individual. Dúvidas finais. | Roteiro de Avaliação |
+
+---
+
+### 7. Avaliação
+
+A avaliação será **prática e baseada na entrega de código**, verificando a capacidade do estudante de aplicar o conceito de filtragem de listas.
+
+**Tarefa de Avaliação (Individual):** O estudante deverá escrever um script Python que realize as seguintes operações em três cenários distintos:
+
+1. **Cenário 1 (Objetivo Principal):** Receber uma lista de inteiros (ex: `[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]`) e construir uma **nova lista** contendo **apenas os números pares**, mantendo a ordem original.
+2. **Cenário 2 (Lista sem números pares):** Receber uma lista onde não há números pares (ex: `[1, 3, 5, 7]`) e verificar se a lista resultante é vazia.
+3. **Cenário 3 (Lista com valores repetidos):** Receber uma lista com valores repetidos e verificar se o processo de filtragem mantém a ordem e inclui todos os pares (ex: `[2, 1, 4, 3, 2, 5, 8]`).
+
+**Critérios de Avaliação:**
+* **Correção Lógica (Peso maior):** O código deve produzir o resultado esperado em todos os três cenários.
+* **Eficiência:** Uso correto dos *loops* e condicionais.
+* **Sintaxe Python:** Uso adequado das estruturas de dados e sintaxe da linguagem.
+
+---
+
+### 8. Reflexão Pós-Aula (Para o Professor)
+
+* [Espaço para o professor anotar se o tempo foi adequado, se a metodologia funcionou bem, e quais conceitos precisaram de reforço na próxima aula.]

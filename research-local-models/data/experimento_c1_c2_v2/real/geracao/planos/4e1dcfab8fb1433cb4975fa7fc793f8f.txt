@@ -1,0 +1,55 @@
+**Plano de Aula: Estruturas de Repetição em Python**
+
+**Título da Aula:** Estruturas de Repetição em Python: Introdução ao Laço For
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá implementar um laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+
+**Duração da Aula:** 50 minutos
+
+**Metodologia:**
+
+1. **Introdução** (10 minutos):
+ * Apresentação do tópico de estruturas de repetição em Python.
+ * Explicação do conceito de laço for e sua importância em programação.
+2. **Exposição Dialogada** (15 minutos):
+ * Explicação detalhada do laço for, incluindo:
+ + Sintaxe básica do laço for.
+ + Como usar o laço for para calcular a soma de uma sequência de números.
+3. **Exercício em Duplas** (20 minutos):
+ * Distribuição dos alunos em duplas.
+ * Cada dupla recebe um problema: calcular a soma dos inteiros de 1 até um limite inteiro positivo informado.
+ * As duplas deverão trabalhar em dupla para resolver o problema utilizando o laço for.
+4. **Resolução Coletiva** (5 minutos):
+ * Apresentação de exemplos de código corretos.
+ * Discussão sobre erros comuns e como evitá-los.
+5. **Avaliação** (10 minutos):
+ * Os alunos devem entregar o código e uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+
+**Materiais:**
+
+* Computador com Python 3.
+* Editor de código (por exemplo, PyCharm, VS Code).
+* Enunciado do problema.
+* Quadro para anotações.
+
+**Avaliação:**
+
+* Código implementado pelo aluno.
+* Tabela de rastreamento da soma acumulada para os limites 1 e 5.
+
+**Critérios de Avaliação:**
+
+* Correção do código (30 pontos).
+* Completude e precisão da tabela de rastreamento (20 pontos).
+* Conhecimento demonstrado durante a aula (20 pontos).
+* Participação ativa e colaboração com a dupla (30 pontos).
+
+**Dicas para o Professor:**
+
+* Acompanhe as duplas durante o exercício para garantir que todos estejam trabalhando corretamente.
+* Forneça ajuda apenas quando necessário e de forma respeitosa.
+* Verifique regularmente os códigos entregues para evitar erros de autoavaliação.

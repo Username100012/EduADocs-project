@@ -1,0 +1,93 @@
+## Plano de Aula: Estruturas Condicionais em Python
+
+**Curso:** Graduação em Ciência da Computação / Engenharia de Computação / Sistemas de Informação (Ajustar conforme o curso)
+**Disciplina:** Programação Orientada a Objetos / Estruturas de Controle / Introdução à Programação
+**Tópico:** Estruturas Condicionais em Python (`if`, `elif`, `else`)
+**Duração:** 50 minutos
+**Nível:** Graduação (Básico/Intermediário)
+**Pré-requisitos:** Conhecimento básico de sintaxe Python (variáveis, tipos de dados, entrada/saída básica).
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar o aluno a compreender, utilizar e aplicar estruturas condicionais (`if`, `elif`, `else`) em Python para controlar o fluxo de execução de um programa baseado em condições lógicas.
+
+**Objetivos Específicos:**
+1. Compreender a sintaxe e o funcionamento das estruturas condicionais em Python.
+2. Diferenciar o uso de `if`, `elif` e `else`.
+3. Implementar lógica de decisão para classificar um número inteiro (positivo, negativo ou zero).
+4. Desenvolver habilidades de resolução de problemas de programação em duplas.
+
+### 2. Recursos Necessários
+
+* **Hardware:** Computador com acesso à internet.
+* **Software:** Python 3 instalado.
+* **Ferramentas:** Editor de código (VS Code, PyCharm, Sublime Text, etc.).
+* **Material de Apoio:** Quadro branco/projetor, canetas/projetor, slides (opcional, para exposição dialogada).
+* **Ambiente:** Necessário que os alunos tenham acesso a um ambiente de desenvolvimento configurado.
+
+### 3. Metodologia de Ensino
+
+A aula seguirá uma abordagem **Exposição Dialogada** seguida de **Resolução de Exercícios em Duplas (Prática Guiada)**.
+
+| Fase | Tempo Estimado | Atividade | Método | Foco |
+| :--- | :--- | :--- | :--- | :--- |
+| **Introdução** | 5 min | Revisão rápida e contextualização. | Exposição Dialogada | Conexão com o conhecimento prévio. |
+| **Desenvolvimento Teórico** | 15 min | Explicação das estruturas condicionais (`if`, `elif`, `else`). | Exposição Dialogada (Interativa) | Sintaxe, operadores lógicos e fluxo de controle. |
+| **Aplicação Prática (Modelagem)** | 10 min | Proposta do problema e discussão da lógica. | Exposição Dialogada + Brainstorming | Tradução do problema em código. |
+| **Prática em Duplas** | 15 min | Implementação do exercício proposto. | Resolução de Exercícios em Duplas | Codificação, depuração e colaboração. |
+| **Encerramento e Avaliação** | 5 min | Revisão das soluções e instruções para entrega. | Feedback e Instruções | Verificação da aprendizagem. |
+
+### 4. Conteúdo Programático Detalhado
+
+#### A. Introdução (5 min)
+* Breve revisão sobre variáveis e tipos de dados em Python.
+* Introdução ao conceito de **Tomada de Decisão** em programação. O que é um algoritmo condicional?
+
+#### B. Exposição Dialogada: Estruturas Condicionais (15 min)
+1. **`if`:** Explicação da estrutura básica. Quando usar.
+2. **`elif` (Else If):** Explicação sobre como testar múltiplas condições mutuamente exclusivas.
+3. **`else`:** Explicação sobre o bloco de código executado quando *nenhuma* das condições anteriores for verdadeira.
+4. **Operadores Lógicos:** Revisão rápida de operadores de comparação (`>`, `<`, `==`, etc.) e operadores lógicos (`and`, `or`, `not`).
+
+#### C. Resolução de Problema (10 min)
+* **Enunciado do Problema:** "Implementar um programa que recebe um número inteiro como entrada e o classifica. O programa deve imprimir a classificação correspondente: 'Positivo', 'Negativo' ou 'Zero'."
+* **Discussão:** O professor guia a turma na criação do fluxograma mental (ou no quadro) para definir as condições necessárias (Ex: Se for maior que zero? Se não, é negativo? Se não, é zero?).
+
+#### D. Prática em Duplas (15 min)
+* Os alunos trabalham em duplas para escrever o código Python que resolve o problema proposto.
+* O professor circula pela sala, auxiliando na sintaxe, ajudando a depurar erros de lógica e incentivando a colaboração.
+
+### 5. Avaliação (Critérios de Sucesso)
+
+**Formato de Avaliação:** Entrega do código e demonstração de execução.
+
+**Entrega Esperada:**
+1. **Código Fonte:** O script Python funcional que implementa a classificação do número.
+2. **Demonstração de Execução:** O aluno deve demonstrar, oralmente ou por meio de um vídeo/print screen, a execução do código com os seguintes casos de teste:
+    * **Caso 1:** Um número inteiro positivo (Ex: 10).
+    * **Caso 2:** Um número inteiro negativo (Ex: -5).
+    * **Caso 3:** O número zero (Ex: 0).
+
+**Critérios de Correção:**
+* **Correção Lógica (60%):** O código deve classificar corretamente todos os três casos de teste.
+* **Sintaxe Python (30%):** Uso correto de indentação, nomes de variáveis e sintaxe das estruturas condicionais.
+* **Clareza (10%):** Legibilidade do código.
+
+### 6. Reflexão e Próximos Passos (5 min)
+
+* **Revisão Rápida:** O professor revisa brevemente as soluções encontradas (se houver tempo) ou aponta exemplos de boas práticas.
+* **Conexão:** Mencionar brevemente o que será estudado na próxima aula (Ex: Estruturas de Repetição – `for` e `while`).
+* **Dúvidas Finais.**
+
+---
+
+### Observações do Professor (Checklist)
+
+* [ ] O tempo foi respeitado?
+* [ ] A exposição dialogada foi interativa?
+* [ ] Os alunos conseguiram implementar a lógica do `if/elif/else`?
+* [ ] A avaliação é clara e mensurável?
+* [ ] O ambiente de desenvolvimento estava funcional?

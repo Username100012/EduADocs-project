@@ -1,0 +1,155 @@
+# Plano de Aula: Refatoração por Extração de Função em Python
+
+**Disciplina:** Engenharia de Software / Qualidade de Código  
+**Público-alvo:** Estudantes de Graduação em Computação  
+**Duração:** 50 minutos  
+**Tema:** Refatoração por Extração de Função (Focusing on Code Duplication)  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante será capaz de identificar duplicação de código em Python, extrair uma função para reutilizar esse trecho e garantir que os testes de regressão continuem passando.
+
+---
+
+## 1. Preparação Prévia (Material Necessário)
+*   **Ambiente:** Computadores com Python 3 instalado (recomenda-se uso do VS Code ou Jupyter Notebook).
+*   **Arquivos Distribuídos:**
+    *   `codigo_inicial.py`: Contém um script com lógica repetitiva (duplicação).
+    *   `testes.py`: Arquivo contendo a suite de testes para validação de regressão.
+    *   `solucao_sugestao.pdf` (Opcional): Um exemplo final para caso o tempo aperte, mas não deve ser mostrado até o fim da prática.
+*   **Quadro/Flipchart:** Para anotar dúvidas e esboços rápidos da estrutura da nova função.
+
+---
+
+## 2. Cronograma Detalhado
+
+### A. Introdução e Contextualização (10 minutos)
+*   **Exposição Dialogada (5 min):**
+    *   O professor apresenta o conceito de *Código Duplo* (Code Smell): explica como a repetição aumenta a complexidade cognitiva, dificulta manutenção e introduz risco de inconsistência (se mudar em um lugar e esquecer no outro).
+    *   Apresenta a técnica: **Extração de Função**. Explica que o objetivo não é apenas "colar código", mas identificar a unidade lógica mínima que pode ser abstraída.
+    *   Relembra os princípios do Refactoring (Martin Fowler): "Sem alterar o comportamento externo".
+*   **Apresentação do Problema (5 min):**
+    *   O professor projeta no quadro ou tela compartilhada o arquivo `codigo_inicial.py`.
+    *   Pergunta aos alunos: *"O que vocês notam de estranho ao ler este código?"*.
+    *   Guia a discussão para apontar os trechos idênticos. Define o desafio: "Vamos transformar esse código duplicado em algo limpo, mantendo todos os testes verdes".
+
+### B. Prática Guiada e Teoria Aplicada (15 minutos)
+*   **Análise Coletiva (5 min):**
+    *   Com a turma focada na tela do professor, identificam juntos onde está a duplicação.
+    *   Discutem: Quais parâmetros são comuns? O que é específico de cada contexto?
+    *   Esboçam no quadro a assinatura da nova função (nome sugestivo, tipos dos argumentos).
+*   **Demonstração Passo a Passo (10 min):**
+    *   O professor executa o código original e roda os testes (`pytest` ou `unittest`) para mostrar que tudo está passando (base).
+    *   Executa a refatoração:
+        1.  Criação da função nova no topo do arquivo (ou em módulo separado).
+        2.  Substituição das chamadas duplicadas por chamadas à nova função, passando os argumentos corretos.
+        3.  Remoção do código redundante antigo.
+    *   Roda os testes novamente para validar que o comportamento não mudou.
+
+### C. Atividade em Duplas (20 minutos)
+*   **Instruções:**
+    *   Os estudantes formam duplas e recebem um novo caso de uso (ou trabalham no mesmo caso se houver apenas um arquivo de exercício).
+    *   **Tarefa:** Analisar o código fornecido, identificar a duplicação, extrair a função apropriada, atualizar as chamadas e executar os testes.
+    *   **Requisito:** Devem documentar brevemente no topo do arquivo ou em um bloco de comentário: *"Qual duplicação foi removida e qual é o nome da nova função criada?"*.
+*   **Circulação do Professor:**
+    *   O professor circula pela sala, auxiliando nas dúvidas sobre a passagem de argumentos (especialmente se houver variáveis locais que precisam ser capturadas) e verificando se os testes estão passando.
+
+### D. Fechamento e Avaliação Rápida (5 minutos)
+*   **Compartilhamento:** Uma dupla voluntária mostra o resultado no projetor ou descreve verbalmente a solução.
+*   **Revisão dos Critérios:** O professor reforça que uma boa extração de função deve ser:
+    1.  Pequena e coesa (Single Responsibility).
+    2.  Não quebrar testes.
+    3.  Ter um nome expressivo do que ela faz.
+*   **Entrega Formal:** Os estudantes salvam seus arquivos, mantendo a estrutura de "Antes" (pode ser uma cópia comentada ou o arquivo original fornecido) e "Depois", junto com a explicação textual da refatoração feita.
+
+---
+
+## 3. Roteiro do Professor para os Materiais de Exercício (Exemplo Prático)
+
+*Para facilitar a execução, aqui está um esboço do que deve estar no arquivo `codigo_inicial.py`:*
+
+```python
+# Exemplo de código com duplicação
+def processar_dados(lista_a):
+    resultado = []
+    for item in lista_a:
+        if item > 10:
+            resultado.append(item * 2)
+        else:
+            resultado.append(item + 5)
+    return resultado
+
+def processar_dados_lista_b(lista_b):
+    resultado = []
+    for item in lista_b:
+        if item > 10:
+            resultado.append(item * 2)
+        else:
+            resultado.append(item + 5)
+    return resultado
+
+# Código que usa as funções acima com duplicação lógica na implementação se elas fossem inline,
+# mas aqui simulamos a necessidade de refatorar logicamente dentro de um bloco maior.
+# Melhor exemplo para o exercício:
+
+def calcular_media_e_desvio(dados):
+    soma = 0
+    qtd = 0
+    for x in dados:
+        soma += x
+        qtd += 1
+    
+    # Lógica duplicada abaixo em outro lugar do script ou chamada repetida
+    if qtd > 0:
+        media = soma / qtd
+        
+        # Simulação de bloco duplo para teste
+        resultado_media = media
+        return resultado_media
+    return 0
+
+# Vamos criar um cenário onde temos duas funções iguais chamadas processar_valor
+def processar_valor(val):
+    if val % 2 == 0:
+        return val * 10
+    else:
+        return val - 5
+
+def processar_outro(valor):
+    # Duplicação exata da função acima
+    if valor % 2 == 0:
+        return valor * 10
+    else:
+        return valor - 5
+
+# Função de teste que chama ambas
+def rodar_tests():
+    print(processar_valor(4))  # Espera 40
+    print(processar_outro(3))  # Espera -2
+```
+
+*No arquivo `testes.py`:*
+```python
+import codigo_inicial
+
+assert codigo_inicial.processar_valor(4) == 40
+assert codigo_inicial.processar_outro(3) == -2
+assert codigo_inicial.processar_valor(10) == 100
+print("Todos os testes passaram!")
+```
+
+---
+
+## 4. Critérios de Avaliação (Checklist para o Professor)
+
+Ao receber a entrega dos alunos, verifique:
+
+1.  **Identificação da Duplicação:** O aluno explicou claramente qual trecho foi copiado?
+2.  **Extração Correta:** Existe uma única função criada que encapsula a lógica?
+3.  **Manutenção de Comportamento:** Os testes fornecidos estão passando no código refatorado?
+4.  **Clareza:** A nova função tem um nome descritivo (ex: `multiplicar_valores_pares` em vez de `f1`)?
+5.  **Documentação:** Houve uma explicação sobre o que mudou e por quê?
+
+---
+
+## 5. Dicas para o Professor
+
+*   **Erro Comum Alerta:** Se um aluno tentar passar o valor da variável local diretamente sem capturar no escopo da nova função (erro comum em Python ao extrair funções), intervenha rapidamente usando o quadro para explicar *onde* a função deve ser definida ou como usar argumentos explícitos.
+*   **Tempo de Gestão:** Se a atividade em duplas ficar muito longa, corte a explicação teórica inicial e vá direto para a análise do código no quadro, mantendo a prática guiada curta.

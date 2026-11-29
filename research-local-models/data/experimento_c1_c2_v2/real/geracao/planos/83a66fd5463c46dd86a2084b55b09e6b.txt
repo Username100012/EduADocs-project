@@ -1,0 +1,149 @@
+# Plano de Aula: Refatoração por Extração de Função em Python
+
+## 1. DADOS GERAIS
+*   **Disciplina:** Programação Orientada a Objetos / Engenharia de Software (Contextualizado)
+*   **Nível:** Graduação em Computação
+*   **Tópico:** Refatoração – Extração de Função para eliminação de duplicação (DRY).
+*   **Objetivo de Aprendizagem:** Ao final da aula, o estudante será capaz de identificar trechos de código duplicados em Python, extrair essas repetições como funções independentes e garantir que os resultados observados nos testes de regressão permaneçam inalterados.
+*   **Duração:** 50 minutos.
+*   **Metodologia:** Exposição dialogada (20 min) + Resolução de exercícios em duplas (30 min).
+
+## 2. OBJETIVOS ESPECÍFICOS
+1.  Compreender o conceito de Duplicação de Código e suas implicações na manutenção do software.
+2.  Identificar padrões de duplicação simples em código Python.
+3.  Aplicar a técnica de extração de função (*Function Extraction*) para refatorar código existente.
+4.  Validar alterações mediante execução de testes de regressão.
+
+## 3. RECURSOS E MATERIAIS
+*   Computadores com acesso à internet e ambiente Python 3 instalado (Jupyter Notebook ou terminal).
+*   Projetor/Quadro branco para exposição.
+*   Código-fonte inicial contendo duplicação intencional.
+*   Arquivo de testes (`test_snake_case.py`) fornecido previamente aos alunos.
+
+---
+
+## 4. DESENVOLVIMENTO DA AULA (50 MINUTOS)
+
+### Fase 1: Exposição Dialogada (20 minutos)
+
+**A. Introdução e Contextualização (5 min)**
+*   **Professor:** Apresenta o conceito de *DRY* (Don't Repeat Yourself). Explica que a duplicação de código torna o sistema frágil; qualquer mudança futura exige alteração em múltiplos locais, aumentando o risco de bugs.
+*   **Engajamento:** O professor pergunta aos alunos: *"Se precisássemos mudar a lógica de capitalização de uma palavra em todo o nosso sistema amanhã, quanto tempo levaria?"*. A resposta esperada deve enfatizar o risco e o tempo gasto.
+
+**B. Análise do Caso Prático (10 min)**
+*   O professor projeta um código Python simulado (`snake_to_title.py`) que converte strings "lowercase" para "Title Case" com duplicação desnecessária.
+    ```python
+    # Código INICIAL (Problema)
+    def process_text(text):
+        result = ""
+        words = text.split()
+        
+        # Duplicação 1: Lógica de capitalização
+        for word in words:
+            new_word = ""
+            if len(word) > 0:
+                new_word += word[0].upper()
+            else:
+                new_word = word
+            
+            # Duplicação 2: Adição do final da palavra
+            remaining = word[1:]
+            if len(remaining) > 0:
+                for char in remaining:
+                    new_word += char.lower()
+            result += new_word + " "
+        
+        return result.rstrip()
+
+    # Teste de regressão (Exemplo esperado)
+    assert process_text("hello world") == "Hello World"
+    assert process_text("python code") == "Python Code"
+    ```
+*   **Diálogo:** O professor pede aos alunos para identificar, verbalmente, onde está a repetição lógica. Eles devem apontar que o tratamento do primeiro caractere e do resto da palavra são feitos em dois lugares diferentes dentro do laço `for`.
+
+**C. Estratégia de Refatoração (5 min)**
+*   **Professor:** Explica que a solução não é apenas "copiar e colar", mas definir uma regra única e aplicá-la onde necessário. Propõe a extração da lógica comum (`process_word`) para fora do laço principal ou como método auxiliar.
+*   **Conceito Chave:** A função extraída deve receber o `word` como parâmetro e retornar a palavra processada.
+
+---
+
+### Fase 2: Resolução de Exercícios em Duplas (30 minutos)
+
+**A. Orientação Inicial (2 min)**
+*   O professor distribui os materiais (código duplicado + testes).
+*   Instrução: *"Em duplas, refatoram o código para eliminar a duplicação identificada no exemplo anterior, sem alterar o comportamento lógico."*
+
+**B. Execução Prática (18 min)**
+*   **Atividade:** Os alunos devem:
+    1.  Copiar o código inicial em seus arquivos locais.
+    2.  Criar uma nova função `process_word(word)` que realize a lógica de capitalização e minúscula.
+    3.  Substituir as duplicações no método principal por chamadas dessa função (`result += process_word(word) + " "`).
+    4.  Rodar os testes fornecidos para garantir que tudo funcione.
+
+*   *Exemplo de código esperado pelos alunos:*
+    ```python
+    def process_word(word):
+        # Lógica única extraída
+        if not word:
+            return ""
+        
+        # Primeira letra maiúscula
+        first = word[0].upper()
+        # Resto em minúsculas
+        rest = word[1:].lower()
+        
+        return first + rest
+
+    def process_text(text):
+        result = ""
+        words = text.split()
+        
+        # Uso da função extraída (sem duplicação)
+        for word in words:
+            processed = process_word(word)
+            result += processed + " "
+            
+        return result.rstrip()
+
+    # Testes
+    assert process_text("hello world") == "Hello World"
+    assert process_text("python code") == "Python Code"
+    ```
+
+**C. Troca e Validação (10 min)**
+*   Os alunos trocam os códigos com um colega da outra dupla para realizar uma revisão rápida ("code review").
+*   Verificam se a nova estrutura mantém os testes passando e se a lógica está realmente encapsulada em uma função única.
+*   O professor circula pela sala, corrigindo erros de sintaxe ou lógica de forma dialogada.
+
+---
+
+### Fase 3: Encerramento e Avaliação (10 minutos)
+
+**A. Apresentação Rápida (5 min)**
+*   Cada dupla escolhe um representante para apresentar brevemente:
+    1.  Qual duplicação foi removida?
+    2.  Como a função extraída foi implementada?
+    3.  Confiram se os testes passaram.
+
+**B. Entrega Formal (5 min)**
+*   Os alunos devem entregar o arquivo contendo:
+    *   O código refatorado (`snake_to_title_refatorado.py`).
+    *   O código original para comparação.
+    *   A saída dos testes rodados (print ou erro).
+*   **Critérios de Avaliação:**
+    *   Identificação correta da duplicação.
+    *   Correção sintática e lógica do código refatorado.
+    *   Execução bem-sucedida dos testes de regressão.
+
+## 5. CRITÉRIOS DE AVALIAÇÃO
+
+| Critério | Descrição | Peso |
+| :--- | :--- | :--- |
+| **Correção Lógica** | O código extraído funciona corretamente e não introduz novos bugs. | 40% |
+| **Validação de Testes** | Todos os testes de regressão fornecidos passam sem erros. | 30% |
+| **Qualidade do Código** | Uso adequado de nomes de variáveis, estrutura limpa e ausência de duplicação residual. | 20% |
+| **Compreensão (Oral)** | Capacidade de explicar claramente o que foi duplicado e como a extração resolveu o problema. | 10% |
+
+## 6. OBSERVAÇÕES DO PROFESSOR
+*   Caso haja dúvidas recorrentes sobre parâmetros de função ou escopo em Python, utilize o tempo da Fase 2 para uma micro-sessão de esclarecimento pontual (não estenda a aula além do cronograma).
+*   Incentive os alunos a pensarem em cenários futuros: *"Se adicionássemos mais uma regra de formatação, como seria fácil mudar agora?"*.

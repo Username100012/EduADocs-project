@@ -1,0 +1,97 @@
+# Plano de Aula: Especificação Textual de Casos de Uso (Reserva de Salas)
+
+**Disciplina:** Engenharia de Requisitos / Modelagem de Sistemas  
+**Público-alvo:** Graduação em Computação  
+**Tópico:** Especificação textual detalhada de casos de uso para sistema de reserva de salas.  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada e resolução de exercícios em duplas  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Identificar atores (sistemas ou pessoas) envolvidos no processo de reserva de salas.
+*   Estruturar uma especificação textual completa contendo: Ator, Pré-condição, Fluxo Principal e Fluxo Alternativo (para indisponibilidade).
+*   Diferenciar entre o fluxo de sucesso e os cenários de exceção em um diagrama textual de caso de uso.
+
+## 2. Conteúdo Programático
+*   Definição do Ator no contexto de reservas.
+*   Estrutura narrativa de um Caso de Uso (UC).
+*   Lógica de pré-condições (requisitos necessários antes da ação).
+*   Decomposição do Fluxo Principal (Passos sequenciais).
+*   Tratamento de Erros e Fluxo Alternativo (Sala ocupada).
+
+## 3. Recursos Necessários
+*   Quadro branco ou pardo com marcadores coloridos.
+*   Folhas de papel sulfite e canetas/lápis para os alunos.
+*   Projetor (opcional, caso tenha slides pré-preparados com o cenário base).
+
+---
+
+## 4. Roteiro da Aula (50 minutos)
+
+### Fase 1: Introdução e Contextualização (0-10 min)
+**Ação do Professor:** Exposição dialogada.
+1.  **Apresentação do Cenário:** O professor descreve rapidamente o sistema fictício "CampusBook". É um sistema onde professores, pesquisadores ou alunos podem reservar salas de reunião no campus.
+2.  **Definição do Atores:**
+    *   **Atores Humanos:** Usuário (Professor/Aluno), Administrador de Salas.
+    *   **Atores Não-Humanos:** Sistema de Calendário, Sistema de Pagamento.
+3.  **Justificativa da Especificação Textual:** Explicar que, antes de desenhar diagramas gráficos (como UML), é fundamental escrever o caso de uso como um texto narrativo claro, pois garante que a lógica seja compreendida por todas as partes interessadas.
+4.  **Revisão Rápida:** Perguntar aos alunos: *"O que precisa acontecer para uma reserva ser considerada válida desde o início?"* (Espera-se respostas sobre ter sala e estar dentro do horário).
+
+### Fase 2: Estruturação Teórica (10-25 min)
+**Ação do Professor:** Exposição dialogada focada na sintaxe do texto.
+O professor apresenta no quadro a estrutura obrigatória que os alunos devem seguir ao escreverem o caso de uso:
+
+> **Nome do Caso de Uso:** Reservar Sala  
+> **Descrição Geral:** O usuário seleciona uma sala e um horário para garantir seu uso exclusivo durante o evento agendado.  
+> 
+> **Atores:** Usuário (Principal), Sistema de Gestão de Salas  
+> 
+> **Pré-condição:** O usuário deve estar logado no sistema; A sala deve existir no banco de dados.  
+> 
+> **Fluxo Principal (Sucesso):**
+> 1. O usuário seleciona um horário disponível na tela.
+> 2. O usuário confirma a reserva.
+> 3. O sistema verifica se a sala está livre naquele momento.
+> 4. Se estiver livre, o sistema cria o registro de reserva e exibe mensagem de sucesso.
+> 
+> **Fluxo Alternativo (Indisponibilidade):**
+> *   Condutor do fluxo alternativo: A sala está ocupada no horário selecionado.
+> 1. O usuário seleciona um horário que já tem outra reserva registrada.
+> 2. O sistema detecta o conflito de horários.
+> 3. O sistema bloqueia a ação e exibe mensagem de erro indicando o horário de uso existente.
+
+*Nota: O professor enfatiza que o Fluxo Alternativo não é uma sequência, mas um desvio específico da lógica.*
+
+### Fase 3: Exercício Prático em Duplas (25-45 min)
+**Ação dos Alunos:** Resolução guiada.
+1.  **Divisão:** Os alunos são organizados em duplas. Cada dupla recebe um papel e um lápis.
+2.  **Tarefa:** Pedir aos alunos que especifiquem o caso de uso "Reservar Sala" baseado no modelo apresentado anteriormente, mas exigindo maior detalhe nos passos do Fluxo Principal.
+    *   *Desafio:* Eles devem expandir o passo 3 do Fluxo Principal para incluir a verificação da disponibilidade e o feedback visual dado ao usuário (ex: "Sala reservada com sucesso").
+3.  **Circulação:** O professor circula pela sala, verificando se as duplas estão identificando claramente os atores mencionados nas pré-condições e definindo um cenário de erro coerente (não apenas "erro genérico", mas especificamente relacionado à indisponibilidade).
+4.  **Dúvidas:** Resolver imediatos sobre a redação dos passos.
+
+### Fase 4: Socialização e Avaliação Final (45-50 min)
+**Ação do Professor:** Avaliação formativa.
+1.  **Apresentação Rápida:** Aproximadamente duas duplas leem suas especificações em voz alta para o grupo, focando na estrutura completa.
+2.  **Verificação de Critérios:** O professor avalia se as respostas contêm:
+    *   Identificação clara do Ator.
+    *   Listagem de Pré-condições relevantes.
+    *   Sequência lógica no Fluxo Principal.
+    *   Existência de um **Fluxo Alternativo** que trate explicitamente o caso da sala estar indisponível.
+3.  **Feedback:** Retornar para as duplas pontos positivos e áreas de melhoria (ex: "Lembrem-se, no fluxo alternativo, não basta dizer 'não funcionou', deve explicar *por que*").
+
+---
+
+## 5. Critérios de Avaliação (Para o Aluno)
+Para obter nota máxima na atividade desta aula, a especificação textual entregue por cada dupla deverá conter obrigatoriamente:
+1.  **Cabeçalho:** Nome do caso de uso e descrição breve.
+2.  **Atores:** Nominações corretas dos atores humanos e/ou não-humanos.
+3.  **Pré-condição:** Frase única que descreve o estado obrigatório do sistema antes da execução (ex: "O usuário deve estar autenticado").
+4.  **Fluxo Principal:** Números sequenciais (1, 2, 3...) descrevendo os passos de sucesso.
+5.  **Fluxo Alternativo:** Um bloco separado ou indentado que especifique claramente o cenário onde a sala está ocupada e a consequente ação do sistema (exibir erro).
+
+## 6. Recursos Didáticos Adicionais Sugeridos
+*   Após a aula, sugerir-se-á aos alunos a leitura de um diagrama UML de caso de uso para correlacionar com o texto escrito na aula.
+*   Recomenda-se que, na próxima aula, os casos de uso escritos sejam transformados em diagramas gráficos para reforçar a compreensão da estrutura narrativa.

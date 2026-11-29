@@ -1,0 +1,79 @@
+**Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+1. O estudante aprenderá a entender os requisitos funcionais e não funcionais de um sistema de biblioteca e a classificar os requisitos de forma estruturada.
+2. O estudante aprenderá a utilizar um modelo de tabela de requisitos para desenvolver os requisitos funcionais e não funcionais.
+3. O estudante aprenderá a avaliar a conformidade dos requisitos com um critério verificável.
+
+**Tema:** Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+
+**Exposição Dialogada:**
+
+1. Introdução: O sistema de biblioteca é um sistema de gestão de livros que permite a busca, pré-visualização e alocação de livros. O objetivo é fornecer uma experiência de usuário agradável e eficiente.
+2. Requisitos Funcionais:
+ * A capacidade de listar os livros disponíveis.
+ * A capacidade de buscar livros por título.
+ * A capacidade de previsualizar o roteiro de um livro.
+ * A capacidade de alocar um livro.
+3. Requisitos Não Funcionais:
+ * A capacidade de encontrar um livro que não esteja disponível.
+ * A capacidade de prevenir a sobrecarga de trabalho.
+ * A capacidade de fornecer informações sobre os livros.
+4. Discussão: Os requisitos funcionais e não funcionais são diferentes e complementares. Os requisitos funcionais são mais específicos e diretos, enquanto os requisitos não funcionais são mais abstratos e relacionados ao funcionamento do sistema.
+
+**Resolução de Exercícios em Duplas:**
+
+**Requisitos Funcionais:**
+
+1. Desenvolva um requisito funcionais para a lista de livros.
+ * Descrição: A lista de livros deve ser uma lista ordenada de livros, incluindo o título, autor e ano de publicação.
+ * Modelo de tabela de requisitos: | Título | Autor | Ano de Publicação |
+ * Exemplo: | Livro 1 | João Branca | 2000 |
+ * Exemplo: | Livro 2 | Maria Silva | 2015 |
+2. Desenvolva um requisito funcionais para a busca de livros por título.
+ * Descrição: A busca de livros por título deve ser feita usando uma fórmula de consulta SQL.
+ * Modelo de tabela de requisitos: | Título | Autor |
+ * Exemplo: | Livro 1 | João Branca |
+ * Exemplo: | Livro 2 | Maria Silva |
+
+**Requisitos Não Funcionais:**
+
+1. Desenvolva um requisito não funcionais para a sobrecarga de trabalho.
+ * Descrição: A sobrecarga de trabalho deve ser reduzida ao menor custo possível.
+ * Modelo de tabela de requisitos: | Custo | Objetivo |
+ * Exemplo: | $10.000 | Reduzir a sobrecarga de trabalho |
+2. Desenvolva um requisito não funcionais para a prevenção da sobrecarga de trabalho.
+ * Descrição: A prevenção da sobrecarga de trabalho deve ser implementada através da otimização do sistema e da implementação de uma política de trabalho flexível.
+ * Modelo de tabela de requisitos: | Objetivo | Custo |
+ * Exemplo: | Prevenir a sobrecarga de trabalho | $5.000 |
+
+**Classificação:**
+
+1. Requisito Funcional: A lista de livros deve ser uma lista ordenada de livros, incluindo o título, autor e ano de publicação.
+2. Requisito Funcional: A busca de livros por título deve ser feita usando uma fórmula de consulta SQL.
+3. Requisito Não Funcional: A sobrecarga de trabalho deve ser reduzida ao menor custo possível.
+4. Requisito Não Funcional: A prevenção da sobrecarga de trabalho deve ser implementada através da otimização do sistema e da implementação de uma política de trabalho flexível.
+
+**Critério Verificável:**
+
+1. A lista de livros deve ser uma lista ordenada de livros.
+2. A busca de livros por título deve ser feita usando uma fórmula de consulta SQL.
+3. A sobrecarga de trabalho deve ser reduzida ao menor custo possível.
+4. A prevenção da sobrecarga de trabalho deve ser implementada através da otimização do sistema e da implementação de uma política de trabalho flexível.
+
+**Tabela de Requisitos:**
+
+| Requerimento | Descrição | Modelo de Tabela de Requisitos |
+| --- | --- | --- |
+| Lista de Livros | A lista de livros deve ser uma lista ordenada de livros, incluindo o título, autor e ano de publicação. | Livros |
+| Busca de Livros por Título | A busca de livros por título deve ser feita usando uma fórmula de consulta SQL. | Livros |
+| Sobrecarga de Trabalho | A sobrecarga de trabalho deve ser reduzida ao menor custo possível. | Objetivos |
+| Prevenção da Sobrecarga de Trabalho | A prevenção da sobrecarga de trabalho deve ser implementada através da otimização do sistema e da implementação de uma política de trabalho flexível. | Objetivos |
+
+**Avaliação:**
+
+* O estudante deve entregar a tabela com os quatro requisitos, sua classificação e um critério verificável de atendimento para cada requisito.
+* A avaliação será feita por um professor e os membros da turma.

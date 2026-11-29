@@ -1,0 +1,53 @@
+**Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação**
+
+**Objetivos:**
+
+*   Entender a importância da refatoração em programação;
+*   Aprender a identificar e remover duplicações em código;
+*   Desenvolver habilidade em extrair funções de trechos de código duplicados.
+
+**Materiais:**
+
+*   Computador com Python 3 instalado;
+*   Código com duplicação;
+*   Testes de regressão fornecidos;
+*   Quadro para anotações.
+
+**Tempo:**
+
+*   Exposição: 10 minutos;
+*   Resolução de Exercícios: 30 minutos;
+*   Avaliação: 10 minutos.
+
+**Exposição (10 minutos):**
+
+1.  **Introdução:** Apresente o conceito de refatoração e sua importância em programação, destacando a melhoria da manutenibilidade, escalabilidade e legibilidade do código.
+2.  **Identificação de Duplicações:** Mostre como identificar duplicações em código, utilizando exemplos simples.
+3.  **Extração de Funções:** Explicite o processo de extração de funções de trechos de código duplicados, destacando a preservação dos resultados nos testes.
+
+**Resolução de Exercícios em Duplas (30 minutos):**
+
+1.  **Divida os Estudantes em Pares:** Organize os estudantes em pares para realizar os exercícios.
+2.  **Forneça o Código com Duplicação:** Distribua o código com duplicação para cada par de estudantes.
+3.  **Testes de Regressão:** Forneça os testes de regressão para que os estudantes possam verificar se a refatoração não afetou os resultados.
+4.  **Extração de Funções:** Peça que os estudantes extraiam uma função do trecho de código duplicado, preservando os resultados nos testes.
+5.  **Avaliação:** Peça que os estudantes apresentem o código antes e depois da refatoração, execute os testes fornecidos e explique qual duplicação foi removida.
+
+**Avaliação (10 minutos):**
+
+1.  **Entrega do Código:** Peça que os estudantes entreguem o código antes e depois da refatoração.
+2.  **Execução dos Testes:** Verifique se os testes de regressão foram executados com sucesso.
+3.  **Explicação da Refatoração:** Peça que os estudantes expliquem qual duplicação foi removida e como foi feita a extração de função.
+
+**Conclusão:**
+
+*   **Avaliação da Aula:** Avalie a eficácia da aula, identificando áreas de melhoria.
+*   **Feedback aos Estudantes:** Forneça feedback aos estudantes sobre suas apresentações e refatorações.
+
+**Dicas para a Aula:**
+
+*   **Use Exemplos Simples:** Utilize exemplos simples e claros para ilustrar os conceitos.
+*   **Deixe Espaço para Discussão:** Deixe espaço para discussão e perguntas dos estudantes.
+*   **Utilize Tecnologias de Ajuda:** Utilize tecnologias de ajuda, como quadro e computador, para facilitar a compreensão dos conceitos.
+
+Essa é uma sugestão de plano de aula para a graduação em Computação. Pode ser adaptada e personalizada de acordo com as necessidades e objetivos específicos da turma.

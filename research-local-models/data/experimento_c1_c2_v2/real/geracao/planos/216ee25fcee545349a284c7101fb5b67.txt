@@ -1,0 +1,54 @@
+**Plano de Aula: LEFT JOIN entre Clientes e Pedidos**
+
+**Objetivo:** Compreender a técnica de LEFT JOIN para consultar informações em tabelas relacionadas, preservando registros de uma tabela mesmo quando não há correspondência na outra.
+
+**Tempo:** 50 minutos
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabelas de clientes e pedidos com dados de exemplo
+* Quadro para anotações
+
+**Passo 1: Introdução (5 minutos)**
+
+*   **Apresentação**: O LEFT JOIN é uma técnica fundamental no SQL para consultar dados entre duas ou mais tabelas. É essencial para quem trabalha com bases de dados relacionais.
+*   **Motivação**: Entender como trabalhar com LEFT JOIN é crucial para realizar consultas complexas em sistemas de gerenciamento de bases de dados.
+
+**Passo 2: Exposição Teórica (10 minutos)**
+
+*   **Definição**: O LEFT JOIN combina todos os registros de uma tabela (a tabela da esquerda) com os registros da tabela especificada que correspondem à condição de JOIN, e os registros de a tabela da esquerda sempre são incluídos no resultado.
+*   **Exemplo**: Se tivermos duas tabelas, **Clientes** e **Pedidos**, com o LEFT JOIN, será possível consultar todos os clientes e seus pedidos. Se um cliente não tiver pedidos, ele ainda será incluído na consulta.
+*   **Quadro**: Anote os principais pontos sobre LEFT JOIN.
+
+**Passo 3: Exposição Prática (15 minutos)**
+
+*   **Conectar ao Banco de Dados**: Conecte-se ao SQLite utilizando o seu software de gestão de banco de dados.
+*   **Criar e Preencher Tabelas**: Crie as tabelas **Clientes** e **Pedidos** e preencha-as com dados de exemplo.
+*   **Executar Consulta LEFT JOIN**: Execute uma consulta LEFT JOIN para consultar todos os clientes e seus pedidos. Se um cliente não tiver pedidos, ele deve ser incluído na consulta com valores NULL para os campos de pedido.
+*   **Quadro**: Observe a tabela resultante.
+
+**Passo 4: Resolução de Exercícios em Duplas (10 minutos)**
+
+*   **Cada Aluno Recebe um Computador**: Distribua os computadores com o ambiente de desenvolvimento configurado.
+*   **Exercício**: Peça que cada aluno escreva uma consulta SQL LEFT JOIN para consultar todos os clientes e seus pedidos.
+*   **Exemplo**: Mostre o exemplo na aula.
+*   **Avaliação**: Ao final da aula, peça que entregue a consulta SQL e a tabela resultante, destacando os valores NULL dos clientes sem pedidos.
+
+**Passo 5: Avaliação (10 minutos)**
+
+*   **Entrega dos Exercícios**: Avalie as consultas SQL LEFT JOIN entregues pelos alunos.
+*   **Avaliação da Tabela Resultante**: Verifique se a tabela resultante tem os clientes sem pedidos com valores NULL nos campos de pedido.
+*   **Notação**: Anote a avaliação de cada aluno.
+
+**Conclusão (5 minutos)**
+
+*   **Resumo**: Resuma os principais pontos sobre LEFT JOIN, enfatizando a importância de preservar os registros de uma tabela mesmo quando não há correspondência na outra.
+*   **Motivação**: A técnica LEFT JOIN é essencial para realizar consultas complexas em sistemas de gerenciamento de bases de dados.
+
+**Avaliação:**
+
+*   **Consulta SQL**: Avalie a consulta SQL LEFT JOIN escrita pelo aluno.
+*   **Tabela Resultante**: Avalie a tabela resultante, destacando os valores NULL dos clientes sem pedidos.
+
+Essa é uma sugestão de plano de aula para trabalhar o LEFT JOIN entre clientes e pedidos em aulas de graduação em Computação. Lembre-se de adaptar as necessidades específicas da sua turma e do seu ambiente de ensino.

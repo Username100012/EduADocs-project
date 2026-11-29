@@ -1,0 +1,35 @@
+**Plano de Aula: Construir Listas de Números Pares em Python**
+
+**Objetivo de Aprendizagem:**
+
+- Ao final da aula, o estudante deverá construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada (15 minutos):**
+   - Presente-se e explica o conceito de listas em Python.
+   - Explora exemplos de listas simples.
+   - Discute a importância das listas na programação.
+   - Discute como as listas podem ser manipuladas.
+
+2. **Resolução de Exercícios em Duplas (25 minutos):**
+   - Cada estudo grupo de dois alunos trabalha em equipe.
+   - Eles definem um problema que envolve construir uma lista de números pares.
+   - Eles trabalham juntos para resolver esse problema, utilizando a estrutura de listas em Python.
+
+3. **Exemplos de Código e Demonstração (10 minutos):**
+   - Os professores mostram como a lista de números pares pode ser construída usando a função `list()`.
+   - Demonstra como a lista pode ser manipulada com métodos específicos (por exemplo, `insert()`, `remove()`, etc.) e como pode ser exibida.
+
+4. **Avaliação:**
+   - Os alunos entram em uma sala onde o professor entrega um exemplo de lista vazia.
+   - Eles precisam criar uma lista de números pares e exibir a lista, mostrando os resultados para uma lista vazia, uma lista sem números pares e uma lista com valores repetidos.
+   - Para cada lista, eles devem exibir o resultado e justificar por quê.
+
+**Recomendações:**
+
+- Os alunos devem usar o próprio código para construir a lista e exibir os resultados.
+- Os alunos podem usar um programa de edição de texto para criar listas.
+- Os alunos devem seguir as instruções dos professores para construir a lista de números pares.

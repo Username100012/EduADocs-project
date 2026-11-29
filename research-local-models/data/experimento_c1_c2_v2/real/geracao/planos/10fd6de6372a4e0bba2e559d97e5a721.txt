@@ -1,0 +1,94 @@
+## Plano de Aula: LEFT JOIN em SQL (Clientes e Pedidos)
+
+**Curso:** Graduação em Computação
+**Disciplina:** Banco de Dados / SQL
+**Tópico:** LEFT JOIN (Junção à Esquerda)
+**Duração:** 50 minutos
+**Nível:** Graduação
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Compreender o conceito, a sintaxe e a aplicação prática do `LEFT JOIN` em SQL para recuperar dados de múltiplas tabelas, garantindo a preservação de todos os registros da tabela da esquerda (Clientes), mesmo quando não houver correspondência na tabela da direita (Pedidos).
+
+**Objetivos Específicos:**
+* Definir o que é o `LEFT JOIN` e sua diferença em relação ao `INNER JOIN`.
+* Escrever consultas SQL utilizando a sintaxe correta do `LEFT JOIN`.
+* Aplicar o conceito na resolução de problemas práticos com dados de exemplo.
+* Analisar e interpretar o resultado de uma consulta `LEFT JOIN`, identificando valores `NULL`.
+
+### 2. Conteúdo Programático
+
+1. **Revisão Rápida:** Conceitos básicos de `JOIN` (ênfase no `INNER JOIN`).
+2. **Introdução ao LEFT JOIN:** Definição, propósito e sintaxe.
+3. **Estrutura de Dados:** Definição das tabelas de exemplo (`Clientes` e `Pedidos`).
+4. **Exposição Dialogada:** Demonstração da lógica do `LEFT JOIN`.
+5. **Prática em Dupla:** Resolução de exercícios.
+6. **Avaliação:** Entrega da consulta e análise do resultado.
+
+### 3. Recursos Necessários
+
+* **Hardware:** Computadores com acesso a um ambiente de banco de dados (SQLite).
+* **Software:** Cliente SQLite (ou ferramenta similar para execução de comandos SQL).
+* **Material de Apoio:** Quadro branco/projetor para exposição, material impresso com o enunciado dos exercícios (opcional).
+* **Banco de Dados:** Um arquivo SQLite pré-configurado com as tabelas `Clientes` e `Pedidos` e dados de exemplo.
+
+### 4. Metodologia (Passo a Passo - 50 Minutos)
+
+| Tempo Estimado | Etapa | Atividade do Professor | Atividade do Aluno | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-10 min** | **Introdução e Revisão** | Apresentar o tema, revisar brevemente `INNER JOIN`. Introduzir a necessidade de manter todos os clientes. | Participação na discussão, recall de conceitos anteriores. | Quadro/Projetor |
+| **10-25 min** | **Exposição Dialogada (Conceito)** | Explicar detalhadamente a sintaxe do `LEFT JOIN` (`SELECT ... FROM Clientes LEFT JOIN Pedidos ON ...`). Usar o quadro para desenhar o diagrama de junção (ênfase em como os `NULL`s são gerados). | Anotações, perguntas para esclarecer dúvidas sobre a lógica do `LEFT JOIN`. | Quadro, Código SQL de Exemplo |
+| **25-40 min** | **Resolução de Exercícios (Duplas)** | Apresentar o cenário prático (dados de exemplo). Dividir a turma em duplas e solicitar que escrevam a consulta `LEFT JOIN` para listar todos os clientes e seus pedidos. Circular pela sala para auxiliar e corrigir a sintaxe. | Trabalho em dupla: Escrever a consulta SQL. Discussão da lógica de junção. | Computadores, Banco de Dados SQLite |
+| **40-50 min** | **Avaliação e Fechamento** | Solicitar que as duplas apresentem suas consultas. Orientar a análise do resultado: identificar quais clientes apareceram sem pedidos (onde as colunas da tabela `Pedidos` são `NULL`). Recolhimento da atividade. | Apresentação dos resultados, análise crítica dos dados gerados. Dúvidas finais. | Resultados da execução SQL |
+
+### 5. Desenvolvimento do Conteúdo (Exemplo de Script para Exposição)
+
+**(Início da Exposição Dialogada - 10 min)**
+
+**Professor:** "Bom dia a todos. Na aula passada, vimos o `INNER JOIN`, que retorna apenas as correspondências exatas. Hoje, vamos aprender sobre o `LEFT JOIN` (ou `LEFT OUTER JOIN`). O objetivo dele é diferente: queremos manter *todos* os registros da tabela da esquerda e trazer as correspondências da tabela da direita, se existirem. Se não houver correspondência, o que acontece com as colunas da tabela da direita?"
+
+*(Pausa para resposta)*
+
+**Professor:** "Exatamente. Se um cliente não tem pedidos, as colunas da tabela `Pedidos` aparecerão preenchidas com `NULL`. A sintaxe é a seguinte: `SELECT * FROM Clientes LEFT JOIN Pedidos ON Clientes.ID = Pedidos.ClienteID;` Vamos ver como isso funciona na prática..."
+
+*(Demonstração no SQLite, mostrando o resultado de um `LEFT JOIN`.)*
+
+### 6. Avaliação da Aprendizagem
+
+**Entrega Solicitada (Para ser feita no final da aula ou como tarefa de casa):**
+
+1. **Consulta SQL:** A consulta `LEFT JOIN` completa que lista todos os clientes e seus respectivos pedidos.
+2. **Tabela Resultante:** A saída gerada pela execução da consulta SQL.
+3. **Análise Crítica:** Identificação explícita dos registros (clientes) que possuem pedidos, e a identificação dos valores `NULL` nas colunas da tabela `Pedidos` para aqueles clientes que não possuem pedidos.
+
+**Critérios de Avaliação:**
+* **Correção Sintática:** Uso correto da sintaxe `LEFT JOIN`.
+* **Lógica:** Capacidade de aplicar a lógica de junção para manter todos os registros da tabela da esquerda.
+* **Análise de Dados:** Precisão na identificação dos valores `NULL` resultantes da ausência de correspondência.
+
+---
+### Anexo: Estrutura de Dados de Exemplo (Para o Professor Configurar no SQLite)
+
+**Tabela: Clientes**
+| ID\_Cliente (PK) | Nome | Cidade |
+| :---: | :---: | :---: |
+| 1 | Ana Silva | São Paulo |
+| 2 | Bruno Costa | Rio de Janeiro |
+| 3 | Carla Mendes | Belo Horizonte |
+| 4 | Daniel Lima | Curitiba |
+
+**Tabela: Pedidos**
+| ID\_Pedido (PK) | ID\_Cliente (FK) | Valor |
+| :---: | :---: | :---: |
+| 101 | 1 | 150.00 |
+| 102 | 1 | 200.00 |
+| 103 | 3 | 50.00 |
+
+**Resultado Esperado do LEFT JOIN:**
+* Ana Silva (ID 1) terá duas linhas (com os pedidos 101 e 102).
+* Bruno Costa (ID 2) terá uma linha, com campos de pedido `NULL`.
+* Carla Mendes (ID 3) terá uma linha (com o pedido 103).
+* Daniel Lima (ID 4) terá uma linha, com todos os campos de pedido `NULL`.

@@ -1,0 +1,102 @@
+# Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Disciplina:** Algoritmos e Programação I  
+**Público-alvo:** Graduação em Ciência da Computação  
+**Duração:** 50 minutos  
+**Tópico:** Implementação do laço `for` para soma acumulada.  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante será capaz de implementar um laço `for` que calcule a soma dos inteiros de $1$ até um limite inteiro positivo informado pelo usuário, compreendendo a mecânica de inicialização, iteração e atualização de variáveis.
+
+---
+
+## 1. Materiais Necessários
+*   Computadores com Python 3 instalado (ou ambiente Jupyter Notebook/Google Colab).
+*   Editor de código (IDE ou terminal integrado).
+*   Quadro branco/pincel para diagramas.
+*   Folha com enunciado do problema impresso ou projetada.
+*   Projetor para demonstração em tempo real.
+
+---
+
+## 2. Estrutura da Aula (Cronograma)
+
+### I. Introdução e Contextualização (00:00 – 10:00)
+*   **Atividade:** Exposição Dialogada.
+*   **Conteúdo:**
+    *   Revisão rápida de variáveis e tipos de dados (`int`).
+    *   Apresentação do conceito de laço `for` em Python (diferente da sintaxe C/C++, o `for` em Python itera sobre sequências, mas podemos usar `range()` para simular contadores).
+    *   **Conceito-Chave:** A estrutura de controle `for i in range(início, fim)` cria uma sequência numérica onde a variável `i` assume cada valor sucessivamente.
+    *   **Desafio do Dia:** "Como somar todos os números de 1 até um número $N$ fornecido?"
+
+### II. Demonstração e Construção do Código (10:00 – 25:00)
+*   **Atividade:** Exposição Dialogada seguida de Codificação Guiada.
+*   **Passo a Passo no Quadro/Tela:**
+    1.  **Leitura da Entrada:** Escrever o código para ler um inteiro positivo `limite`.
+        ```python
+        limite = int(input("Digite um limite inteiro positivo: "))
+        ```
+    2.  **Inicialização (Implícita):** Explicar que não precisamos declarar a soma antes, mas sim criar uma variável acumuladora inicializada em zero dentro do escopo ou fora. *Nota para graduação:* Discutir brevemente o uso de `sum = 0` vs `acumulador = 0`.
+    3.  **O Laço:** Escrever a estrutura usando `range(1, limite + 1)`.
+        *   Explicar por que usamos `limite + 1` (o `range` é exclusivo no último valor).
+        ```python
+        soma = 0
+        for i in range(1, limite + 1):
+            # O corpo do laço será construído a seguir
+        ```
+    4.  **Corpo do Laço:** Adicionar a operação de atualização da variável acumuladora.
+        ```python
+            soma = soma + i  # ou soma += i
+        ```
+    5.  **Saída:** Adicionar o `print` final para exibir o resultado.
+*   **Interação:** Perguntar aos alunos: *"Por que não podemos fazer apenas `for i in range(limite)`?"* (Discutir a diferença entre iterar sobre os índices e iterar sobre os valores numéricos desejados).
+
+### III. Exercícios em Duplas (25:00 – 40:00)
+*   **Atividade:** Resolução Prática no Laboratório.
+*   **Instruções:**
+    *   Os alunos formam duplas.
+    *   Cada dupla deve abrir o editor de código e implementar o algoritmo discutido.
+    *   **Desafio Extra:** Tentar modificar o código para ler mais de um limite e armazenar os resultados em uma lista (opcional, para quem terminar rápido).
+    *   O professor circula pela sala, auxiliando apenas quando necessário (evitando dar a resposta pronta), focando na lógica da atualização da variável `soma`.
+
+### IV. Avaliação e Consolidação (40:00 – 50:00)
+*   **Entrega:** Cada dupla deve enviar o código finalizado para o professor antes de finalizar a aula.
+*   **Tabela de Rastreamento:** No quadro ou em uma folha anexo, as duplas devem preencher a tabela abaixo simulando a execução do programa para os limites dados.
+
+**Instruções da Tabela de Rastreamento:**
+Para cada linha da tabela, identifique o valor de `i`, o valor atual de `soma` *antes* da adição e o valor de `soma` *após* a adição.
+
+| Limite ($N$) | Iteração ($i$) | Soma Anterior | Operação (`soma + i`) | Nova Soma |
+| :---: | :---: | :---: | :---: | :---: |
+| **1** | ... | ... | ... | ... |
+| **5** | ... | ... | ... | ... |
+
+*   **Feedback Rápido:** O professor projeta uma solução modelo para a tabela do limite 5 e corrige as entregas em comum no quadro, discutindo erros comuns (como esquecer o `+1` no range ou inicializar `soma` com 1 em vez de 0).
+
+---
+
+## 3. Exemplo de Código Esperado (Solução)
+
+```python
+# Leitura do limite
+limite = int(input("Digite um limite inteiro positivo: "))
+
+# Inicialização da variável acumuladora
+soma = 0
+
+# Laço for iterando de 1 até limite (inclusive)
+for i in range(1, limite + 1):
+    soma += i  # Atualiza a soma acumulada
+
+# Exibição do resultado
+print(f"A soma dos inteiros de 1 até {limite} é: {soma}")
+```
+
+## 4. Critérios de Avaliação
+A nota da atividade será composta por:
+1.  **Funcionalidade do Código (50%):** O script roda sem erros e produz o resultado matemático correto para qualquer limite positivo inserido.
+2.  **Tabela de Rastreamento (50%):** A tabela preenchida está lógica, com os valores de `soma` sendo consistentes passo a passo, demonstrando compreensão do fluxo de execução da memória.
+
+---
+
+## 5. Observações para o Instrutor
+*   **Gestão de Tempo:** Se houver muitos alunos com dificuldades no laço `for`, reserve tempo na fase de "Exercícios" para fazer uma pergunta de verificação rápida ("Quem sabe por que usamos `limite + 1`?").
+*   **Ambiente:** Certifique-se de que o terminal ou notebook esteja configurado para aceitar entrada via `input()` (alguns ambientes online exigem parâmetros na linha de comando; se for o caso, instrua os alunos a passarem o número como argumento `sys.argv`).

@@ -1,0 +1,177 @@
+**Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação**
+
+---
+
+### **1. Dados Gerais**
+
+- **Disciplina:** Introdução à Programação
+- **Carga Horária:** 50 minutos
+- **Nível de Ensino:** Graduação em Computação
+- **Tópico da Aula:** Refatoração por extração de função em código Python com duplicação
+- **Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá extrair uma função de um trecho de código duplicado, preservando os resultados observados nos testes fornecidos.
+
+---
+
+### **2. Objetivos de Aprendizagem**
+
+- Entender o conceito de duplicação de código e os benefícios da refatoração.
+- Identificar trechos de código duplicados em um programa.
+- Extrair uma função a partir de um trecho duplicado, mantendo a funcionalidade.
+- Executar testes de regressão para verificar a correção da refatoração.
+- Explicar a duplicação removida e a justificativa da refatoração.
+
+---
+
+### **3. Metodologia**
+
+A aula será desenvolvida com a seguinte estrutura:
+
+1. **Introdução e Explicação Teórica (10 minutos)**
+2. **Exemplo Prático com Código Duplicado (15 minutos)**
+3. **Resolução de Exercício em Duplas (20 minutos)**
+4. **Apresentação e Discussão (5 minutos)**
+
+---
+
+### **4. Materiais Necessários**
+
+- Computador com Python 3 instalado
+- Código Python com duplicação (fornecido pelo professor)
+- Testes de regressão (fornecidos pelo professor)
+- Quadro de whiteboard ou papel para anotações
+- Fichas de atividade para as duplas
+
+---
+
+### **5. Desenvolvimento da Aula**
+
+#### **I. Introdução e Explicação Teórica (10 minutos)**
+
+**Objetivo:** Introduzir o conceito de duplicação de código e a importância da refatoração.
+
+- **Definição de duplicação de código:** Código que aparece mais de uma vez em diferentes partes de um programa.
+- **Benefícios da refatoração:**
+  - Melhora a legibilidade do código
+  - Reduz a complexidade
+  - Facilita a manutenção
+  - Evita erros devido a inconsistências
+- **Conceito de extração de função:** Transformar um trecho de código em uma função, com o objetivo de reutilização e melhoria da estrutura.
+
+**Exemplo:**  
+```python
+def calcular_area_retangulo_comprimento_largura(comprimento, largura):
+    return comprimento * largura
+
+print(calcular_area_retangulo_comprimento_largura(5, 3))
+print(calcular_area_retangulo_comprimento_largura(4, 6))
+```
+
+---
+
+#### **II. Exemplo Prático com Código Duplicado (15 minutos)**
+
+**Objetivo:** Mostrar um exemplo de código com duplicação e explicar como refatorar.
+
+**Código com Duplicação:**
+
+```python
+def calcular_area_retangulo(comprimento, largura):
+    return comprimento * largura
+
+def calcular_area_quadrado(lado):
+    return calcular_area_retangulo(lado, lado)
+
+print(calcular_area_quadrado(5))
+print(calcular_area_quadrado(4))
+```
+
+**Explicação:**
+- A função `calcular_area_retangulo` está sendo usada duas vezes.
+- O código pode ser refatorado para evitar a duplicação.
+
+**Refatoração:**
+
+```python
+def calcular_area_retangulo(comprimento, largura):
+    return comprimento * largura
+
+def calcular_area_quadrado(lado):
+    return calcular_area_retangulo(lado, lado)
+
+print(calcular_area_quadrado(5))
+print(calcular_area_quadrado(4))
+```
+
+**Observação:** Nenhum código foi duplicado, mas a função `calcular_area_retangulo` é reutilizada.
+
+---
+
+#### **III. Resolução de Exercício em Duplas (20 minutos)**
+
+**Objetivo:** Os alunos trabalham em duplas para refatorar um código com duplicação fornecido pelo professor.
+
+**Passos:**
+
+1. Cada dupla recebe um código com duplicação (exemplo fornecido).
+2. Identificam o trecho duplicado.
+3. Extraem o trecho duplicado em uma função.
+4. Mantêm os testes de regressão.
+5. Fazem uma apresentação curta para a turma.
+
+**Exemplo de Código com Duplicação (exemplo 2):**
+
+```python
+def calcular_media(notas):
+    soma = 0
+    for nota in notas:
+        soma += nota
+    return soma / len(notas)
+
+notas1 = [7, 8, 9]
+notas2 = [6, 7, 8]
+
+print(calcular_media(notas1))
+print(calcular_media(notas2))
+```
+
+**Refatoração:**
+- O código não tem duplicação, mas pode ser refatorado para melhor legibilidade.
+
+---
+
+#### **IV. Apresentação e Discussão (5 minutos)**
+
+**Objetivo:** Os alunos apresentam suas resoluções e explicam os passos seguidos.
+
+**Perguntas para Discussão:**
+
+- Qual parte do código foi duplicada?
+- Por que extrair uma função é importante?
+- Como você verificou que a refatoração funcionou?
+- O que você aprendeu com essa atividade?
+
+---
+
+### **6. Avaliação**
+
+- **Entrega de código antes e depois da refatoração.**
+- **Execução dos testes de regressão fornecidos.**
+- **Explicação da duplicação removida e da justificativa da refatoração.**
+
+---
+
+### **7. Recursos Complementares**
+
+- Link para material didático: [https://realpython.com/python-refactoring/](https://realpython.com/python-refactoring/)
+- Fichas de atividade: fornecidas para as duplas
+
+---
+
+### **8. Referências**
+
+- **Livro:** *Python Crash Course* – Eric Matthes
+- **Artigo:** *Refactoring: Improving the Design of Existing Code* – Martin Fowler
+
+---
+
+**Fim do Plano de Aula**

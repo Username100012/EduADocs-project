@@ -1,0 +1,60 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+**Objetivo de Aprendizagem:**
+
+* Implementar uma estrutura if/elif/else para classificar um número inteiro como positivo, negativo ou zero.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. Exposição Dialogada (10 minutos)
+2. Resolução de Exercícios em Duplas (30 minutos)
+3. Avaliação (10 minutos)
+
+**Materiais:**
+
+* Computador com Python 3
+* Editor de código
+* Enunciado do problema
+* Quadro
+
+**Exposição Dialogada (10 minutos)**
+
+1. Introdução: Explique a importância das estruturas condicionais em programação e como elas são usadas para tomar decisões baseadas em condições específicas.
+2. Conceito de Estrutura Condicional: Descreva o conceito de estrutura condicional e como ela é representada no Python.
+3. Estrutura If: Explique como a estrutura if é usada para verificar uma condição e executar um bloco de código se a condição for verdadeira.
+4. Estrutura Elif: Descreva como a estrutura elif é usada para verificar outras condições se a condição principal não for verdadeira.
+5. Estrutura Else: Explique como a estrutura else é usada para executar um bloco de código se nenhuma das condições anteriores for verdadeira.
+
+**Exemplo em Python:**
+
+```python
+x = int(input("Digite um número: "))
+
+if x > 0:
+    print("O número é positivo")
+elif x < 0:
+    print("O número é negativo")
+else:
+    print("O número é zero")
+```
+
+**Resolução de Exercícios em Duplas (30 minutos)**
+
+1. Distribua os estudantes em duplas e forneça o enunciado do problema:
+"Implemente uma estrutura if/elif/else que classifique um número inteiro como positivo, negativo ou zero."
+2. Peça que as duplas criem um programa em Python que seja capaz de realizar a classificação.
+3. Encoraje as duplas a testar o programa com diferentes valores de entrada.
+
+**Avaliação (10 minutos)**
+
+1. Peça que as duplas entrem com o código que implementaram.
+2. Verifique se o código está correto e se ele é capaz de classificar um número inteiro como positivo, negativo ou zero.
+3. Requere que as duplas demonstrem a execução do código com um número positivo, um negativo e zero.
+
+**Observações:**
+
+* O professor deve estar atento a todos os estudantes durante a aula e fornecer ajuda quando necessário.
+* As duplas devem ser capazes de explicar o funcionamento do seu código.
+* O professor deve verificar se o código está correto e se ele é capaz de realizar a classificação corretamente.

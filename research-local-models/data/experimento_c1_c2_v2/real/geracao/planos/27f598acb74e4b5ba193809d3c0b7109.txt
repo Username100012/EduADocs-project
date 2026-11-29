@@ -1,0 +1,52 @@
+**Plano de Aula: Estruturas de Repetição em Python**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+*   Entender a estrutura de repetição `for` em Python;
+*   Aplicar a estrutura de repetição `for` para calcular a soma dos inteiros de 1 até um limite inteiro positivo;
+*   Desenvolver habilidades em resolução de problemas e implementação de algoritmos em Python.
+
+**Materiais:**
+
+*   Computador com Python 3 instalado;
+*   Editor de código (por exemplo, PyCharm, Visual Studio Code);
+*   Enunciado do problema e quadro para anotações.
+
+**Aula:**
+
+**Parte 1: Exposição Dialogada (15 minutos)**
+
+1.  Apresente a estrutura de repetição `for` em Python, destacando seu uso e aplicação em situações práticas.
+2.  Explique a sintaxe básica da estrutura `for`, incluindo a declaração da variável de controle e a execução do bloco de código.
+3.  Discuta sobre a importância da variável de controle e como ela é utilizada para controlar a repetição.
+4.  Forneça exemplos simples de uso da estrutura `for`, como percorrer uma lista ou calcular a soma de uma sequência de números.
+
+**Parte 2: Resolução de Exercícios em Duplas (20 minutos)**
+
+1.  Distribua os estudantes em duplas e forneça o enunciado do problema: "Desenvolva um laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado."
+2.  Peça que as duplas resolvam o problema e implementem o laço for em Python.
+3.  Circule pelas duplas para oferecer orientação e feedback, se necessário.
+
+**Parte 3: Discussão e Revisão (10 minutos)**
+
+1.  Faça uma discussão em grupo sobre as soluções apresentadas pelas duplas.
+2.  Peça que as duplas apresentem suas soluções e expliquem como funcionam os laços for.
+3.  Forneça feedback e orientação para melhorar as soluções apresentadas.
+
+**Parte 4: Avaliação (5 minutos)**
+
+1.  Peça que as duplas entreguem o código implementado e uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+2.  Faça a avaliação das soluções apresentadas, considerando a correção do código e a clareza da tabela de rastreamento.
+
+**Avaliação:**
+
+*   Código implementado;
+*   Tabela de rastreamento da soma acumulada para os limites 1 e 5.
+
+**Notas e Considerações:**
+
+*   A duração da aula pode ser ajustada conforme necessário, considerando o tempo necessário para a exposição dialogada e a resolução dos exercícios.
+*   É importante fornecer feedback e orientação às duplas durante a resolução dos exercícios para garantir que todos estejam confortáveis com a estrutura de repetição `for`.
+*   A avaliação pode ser personalizada para atender às necessidades específicas do grupo de estudantes.

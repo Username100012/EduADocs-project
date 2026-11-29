@@ -1,0 +1,46 @@
+**Plano de Aula:**
+
+### Tópico: O Tópico da Aula é Listas em Python
+
+**Objetivo de Aprendizagem:**
+
+- Ao final da aula, o estudante deverá construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+### Duração: 50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada (5 minutos):**
+   - Inicie a aula apresentando as listas de exemplo e explicando o contexto dos trabalhos a serem realizados.
+   - Explicar as limitações e os requisitos dos alunos em relação ao que será solicitado.
+
+2. **Exercícios em Duplas (20 minutos):**
+   - Divida os alunos em duplas e distribua o material necessário para a aula.
+   - As turmas trabalhem em duplas e realizem os exercícios solicitados.
+
+3. **Resolução de Exercícios em Duplas (15 minutos):**
+   - Retorne aos alunos para a resolução dos exercícios em duplas.
+
+**Materiais:**
+
+- Computador com Python 3
+- Editor de Código
+- Listas de Exemplo
+- Quadro
+
+**Avaliação:**
+
+- **Código e Demonstração (20 minutos):**
+  - Deixe os alunos entregar o código e demonstrar os resultados para uma lista vazia, uma lista sem números pares e uma lista com valores repetidos.
+  - Avalie o código e a apresentação dos resultados.
+
+**Regras de Ação:**
+
+- Durante a aula, os alunos não devem chamar assistente ou usar linguagem técnica.
+- Os alunos devem trabalhar em duplas e respeitar as regras de comunicação.
+- O professor pode interromper a aula a qualquer momento para ajustar o tempo de duração ou para fornecer feedback.
+
+**Alternativas:**
+
+- Para a avaliação, o professor pode escolher entre uma opção do exercício e avaliar a solução apresentada pelos alunos.
+- Para o professor, pode realizar um exercício de revisão sobre as listas de exemplo para garantir que os alunos entendaam bem a regras da aula.

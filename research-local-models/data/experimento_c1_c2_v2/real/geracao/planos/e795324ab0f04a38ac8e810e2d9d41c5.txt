@@ -1,0 +1,70 @@
+## Plano de Aula: Modelagem Entidade-Relacionamento (MER) para Sistema de Empréstimos de Biblioteca
+
+**Disciplina:** Banco de Dados / Engenharia de Software (ou similar)
+**Tópico:** Modelagem Entidade-Relacionamento (MER) de um Sistema de Empréstimos de Biblioteca.
+**Público-Alvo:** Graduandos em Computação.
+**Duração:** 50 minutos.
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral:** Capacitar os estudantes a aplicar os conceitos de Modelagem Entidade-Relacionamento (MER) para representar a estrutura lógica de um sistema de informações.
+
+**Objetivo Específico (Ao final da aula):** O estudante deverá construir um Diagrama Entidade-Relacionamento (DER) que represente corretamente as entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca, justificando as escolhas conceituais.
+
+### 2. Metodologia e Estrutura da Aula (50 Minutos)
+
+A aula será dividida em três fases: Introdução Teórica (Exposição Dialogada), Prática Orientada (Resolução de Exercícios em Duplas) e Conclusão/Avaliação.
+
+| Tempo Estimado | Fase da Aula | Atividade do Professor | Atividade do Aluno | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-10 min** | **Introdução e Revisão Conceitual (Exposição Dialogada)** | Apresenta o problema do sistema de biblioteca. Revisa brevemente: O que é Entidade? O que é Atributo? O que é Relacionamento? Apresenta os conceitos de Cardinalidade (1:1, 1:N, N:M). | Participa ativamente, respondendo a perguntas de revisão e anotando os conceitos-chave. | Quadro, Pincel/Giz. |
+| **10-25 min** | **Estudo de Caso e Modelagem Guiada (Exposição Dialogada)** | Apresenta a descrição detalhada do sistema de biblioteca. Guia a turma na identificação das entidades (Livro, Usuário, Empréstimo). Discute os relacionamentos e ajuda a definir as regras de negócio que ditam as cardinalidades. | Ajuda a identificar e discutir as entidades e os relacionamentos com o professor. | Quadro, Descrição do Sistema. |
+| **25-45 min** | **Prática em Duplas (Resolução de Exercícios)** | Distribui o enunciado do exercício para as duplas. Circula pela sala, atuando como mediador, sanando dúvidas conceituais e orientando a aplicação das regras de cardinalidade. | Trabalha em duplas, desenhando o DER no papel, definindo chaves primárias e secundárias, e estabelecendo as cardinalidades. | Papel, Lápis. |
+| **45-50 min** | **Fechamento e Avaliação (Coleta)** | Solicita que cada dupla finalize seu diagrama. Explica a tarefa de avaliação (entrega do diagrama + justificativa de 2 cardinalidades). Recolhe os materiais. | Finaliza o diagrama e prepara a justificativa conceitual para a entrega. | Caderno/Papel. |
+
+### 3. Descrição do Sistema (Material de Apoio)
+
+**Sistema de Empréstimos de Biblioteca:**
+
+Uma biblioteca gerencia seus acervos e os empréstimos feitos pelos seus usuários.
+
+1. **Usuários:** São as pessoas cadastradas que podem pegar livros. Cada usuário possui um ID único, nome completo, telefone e e-mail.
+2. **Livros:** São os itens do acervo. Cada livro possui um ISBN único, título, ano de publicação e número de exemplares disponíveis.
+3. **Empréstimos:** Registra a transação de um livro emprestado. Cada empréstimo deve registrar qual usuário pegou qual livro, a data do empréstimo e a data prevista de devolução.
+
+**Regras de Negócio Críticas:**
+
+* Um Usuário pode realizar zero ou vários empréstimos.
+* Um Livro (modelo/título) pode ter vários exemplares. Cada exemplar pode ser emprestado ou não.
+* Um Empréstimo refere-se a um único Usuário e a um único exemplar de Livro.
+* Um exemplar específico de Livro pode estar em zero ou um Empréstimo por vez.
+
+### 4. Detalhamento da Modelagem Esperada (Para o Professor)
+
+**Entidades Sugeridas:**
+1. **USUÁRIO** (ID\_Usuario PK, Nome, Telefone, Email)
+2. **LIVRO** (ISBN PK, Titulo, Ano\_Publicacao)
+3. **EXEMPLAR** (ID\_Exemplar PK, ISBN FK, Status) – *Nota: É crucial diferenciar Livro (título) de Exemplar (item físico).*
+4. **EMPRESTIMO** (ID\_Emprestimo PK, Data\_Emprestimo, Data\_Devolucao\_Prevista)
+
+**Relacionamentos e Cardinalidades (Foco da Avaliação):**
+
+* **USUÁRIO $\leftrightarrow$ EMPRÉSTIMO:** Um Usuário realiza 1 ou muitos Empréstimos. Um Empréstimo pertence a exatamente 1 Usuário. **(1:N)**
+* **EXEMPLAR $\leftrightarrow$ EMPRÉSTIMO:** Um Exemplar pode estar em 0 ou 1 Empréstimo. Um Empréstimo deve referenciar exatamente 1 Exemplar. **(1:1)**
+* **LIVRO $\leftrightarrow$ EXEMPLAR:** Um Livro possui 1 ou muitos Exemplares. Um Exemplar pertence a exatamente 1 Livro. **(1:N)**
+
+### 5. Avaliação
+
+**Instrumento:** Entrega do Diagrama Entidade-Relacionamento (DER) desenhado pelas duplas.
+
+**Critérios de Correção:**
+
+1. **Completude:** Presença correta de todas as entidades e atributos essenciais.
+2. **Conexão:** Representação correta dos relacionamentos entre as entidades.
+3. **Precisão:** Definição correta das chaves primárias e estrangeiras.
+4. **Justificativa (Peso Maior):** O estudante deve selecionar **duas** cardinalidades do seu modelo e escrever uma justificativa concisa baseada nas regras de negócio do sistema.
+
+**Exemplo de Justificativa Esperada (para a cardinalidade Usuário $\leftrightarrow$ Empréstimo):**
+* *Justificativa:* "A cardinalidade é 1:N (Um para Muitos) pois, de acordo com as regras, um Usuário pode realizar vários empréstimos ao longo do tempo, mas cada registro de Empréstimo refere-se obrigatoriamente a um único Usuário."

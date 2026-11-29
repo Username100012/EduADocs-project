@@ -1,0 +1,39 @@
+**Plano de Aula: Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca**
+
+**Duração:** 50 minutos
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá construir um diagrama entidade-relacionamento que represente entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.
+
+**Materiais:**
+
+- Descrição de um sistema de empréstimos de biblioteca
+- Papel
+- Lápis
+- Quadro
+
+**Atividades:**
+
+1. **Exposição Dialogada (10 minutos):**
+   - **Introdução:** Inicie a aula apresentando a importância da modelagem de dados no desenvolvimento de sistemas, especialmente no contexto de sistemas de empréstimos de biblioteca.
+   - **Análise do Sistema:** Descreva o sistema de empréstimos de biblioteca, destacando as entidades envolvidas (ex: livros, usuários, funcionários, empréstimos), os atributos dessas entidades (ex: título do livro, CPF do usuário) e os relacionamentos entre as entidades (ex: um usuário pode emprestar vários livros).
+   - **Modelagem Entidade-Relacionamento:** Explique os conceitos básicos de modelagem entidade-relacionamento, incluindo entidades, atributos, relacionamentos e cardinalidades. Use exemplos simples para ilustrar cada conceito.
+
+2. **Resolução de Exercícios em Duplas (30 minutos):**
+   - **Desafio:** Forneça aos estudantes a descrição do sistema e peça que eles trabalhem em duplas para criar um diagrama entidade-relacionamento completo do sistema.
+   - **Suporte:** Esteja disponível para responder perguntas e oferecer orientação quando necessário. Encoraje os estudantes a questionar os conceitos se não entenderem direito.
+
+3. **Avaliação (10 minutos):**
+   - **Entrega do Diagrama:** Peça que os estudantes entreguem o diagrama entidade-relacionamento completo.
+   - **Justificativa de Cardinalidades:** Escolha dois relacionamentos importantes no sistema e peça aos estudantes que justifiquem as cardinalidades definidas para esses relacionamentos. Isso ajudará a avaliar a compreensão dos estudantes sobre os conceitos de cardinalidade e sua aplicação prática.
+
+**Conclusão:**
+
+- **Revisão dos Conceitos:** Em seguida, reveja os conceitos de modelagem entidade-relacionamento discutidos durante a aula, destacando a importância de cada elemento no processo de modelagem de dados.
+- **Feedback:** Forneça feedback aos estudantes sobre suas entregas, destacando pontos fortes e áreas de melhoria.
+
+**Observações:**
+
+- Certifique-se de que os estudantes tenham entendimento básico de banco de dados e conceitos de modelagem de dados antes de realizar essa aula.
+- Ajuste o tempo da aula de acordo com a necessidade dos estudantes. Se necessário, considere dividir a aula em duas partes para evitar sobrecarga de conteúdo.

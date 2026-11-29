@@ -1,0 +1,68 @@
+**Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas**
+
+**Objetivo:**
+
+* Compreender a importância da especificação textual de casos de uso para resolver problemas de computação.
+* Desenvolver habilidades de pensamento e resolução de problemas utilizando o modelo textual de caso de uso.
+* Aplicar a especificação textual de caso de uso para resolver problemas reais de reserva de salas.
+
+**Materiais:**
+
+* Papel, lápis e quadro
+* Descrição de um sistema de reserva de salas (por exemplo, um sistema de reserva de salas online)
+* Exemplos de casos de uso de reserva de salas (opcional)
+
+**Tempo:**
+
+* 50 minutos
+
+**Aula:**
+
+**Parte 1: Introdução (5 minutos)**
+
+* Apresente-se e explicar o objetivo da aula: especificar um caso de uso de reserva de sala utilizando o modelo textual de caso de uso.
+* Faça uma breve apresentação sobre o sistema de reserva de salas e sua importância.
+
+**Parte 2: Exposição Dialogada (15 minutos)**
+
+* Peça aos alunos que apresentem um caso de uso de reserva de sala, incluindo:
+ + Ator (quem está realizando a ação)
+ + Pré-condição (condições necessárias para que a ação seja realizada)
+ + Fluxo principal (sequência de ações para realizar a reserva)
+* Acompanhe a apresentação e forneça feedback e sugestões.
+
+**Parte 3: Resolução de Exercícios (20 minutos)**
+
+* Divida os alunos em duplas e fornecam cada dupla com um caso de uso de reserva de sala (papel, lápis e quadro).
+* Peça que as duplas resolvam o caso de uso, utilizando o modelo textual de caso de uso:
+ + Ator
+ + Pré-condição
+ + Fluxo principal
+* Acompanhe as duplas e forneça feedback e sugestões.
+
+**Parte 4: Fluxo Alternativo (10 minutos)**
+
+* Peça que as duplas demonstrem como o fluxo alternativo trata uma tentativa de reserva de sala indisponível (por exemplo, o sistema não tem salas disponíveis).
+* Acompanhe as duplas e forneça feedback e sugestões.
+
+**Parte 5: Avaliação (10 minutos)**
+
+* Peça que os alunos entreguem a especificação textual de caso de uso para a reserva de sala.
+* Peça que os alunos demonstrem como o fluxo alternativo trata uma tentativa de reserva de sala indisponível.
+
+**Avaliação:**
+
+* Avalie a especificação textual de caso de uso para a reserva de sala (20 pontos).
+* Avalie a capacidade de demonstrar o fluxo alternativo para uma tentativa de reserva de sala indisponível (30 pontos).
+* Avalie a participação e o engajamento dos alunos durante a aula (50 pontos).
+
+**Conclusão:**
+
+* Resuma os principais pontos da aula e peça aos alunos se tiverem alguma dúvida.
+* Agradeça os alunos pela sua atenção e participação.
+
+**Recomendações:**
+
+* Utilize exemplos reais de casos de uso de reserva de salas para ilustrar o conceito.
+* Forneça feedback e sugestões constantes durante a aula para ajudar os alunos a melhorar suas habilidades.
+* Peça aos alunos que resolvam problemas práticos de reserva de salas para aplicar a especificação textual de caso de uso.

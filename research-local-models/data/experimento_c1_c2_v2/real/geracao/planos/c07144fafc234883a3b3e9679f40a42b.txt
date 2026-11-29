@@ -1,0 +1,79 @@
+## Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Curso:** Graduação em Ciência da Computação/Computação
+**Disciplina:** Programação/Estruturas de Dados
+**Tópico:** Estruturas de Repetição – Laço `for` em Python
+**Duração:** 50 minutos
+**Nível:** Graduação
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar o estudante a compreender o conceito de estruturas de repetição (laços de repetição) e a utilizar o laço `for` em Python para iterar sobre sequências e realizar cálculos repetitivos.
+
+**Objetivos Específicos:**
+1. Compreender a sintaxe e a lógica por trás do laço `for` em Python.
+2. Diferenciar o uso de `for` em relação a outros tipos de laços (introdução breve).
+3. Implementar um laço `for` para calcular a soma de uma sequência de números inteiros.
+4. Desenvolver habilidades de depuração e raciocínio lógico através da resolução de exercícios em dupla.
+
+### 2. Recursos Necessários
+
+* **Equipamento:** Computadores com acesso ao **Python 3**.
+* **Software:** Editor de código (ex: VS Code, PyCharm, ou IDLE).
+* **Material de Apoio:** Quadro branco/Projetor, canetas/pincel.
+* **Material Impresso (Opcional):** Enunciado do problema.
+
+### 3. Conteúdo Programático
+
+1. **Introdução às Estruturas de Repetição:** Por que precisamos de repetição? (Automação de tarefas repetitivas).
+2. **O Laço `for` em Python:**
+    * Sintaxe básica: `for item in sequência:`.
+    * Iteração sobre sequências (listas, `range()`).
+3. **Aplicação Prática:** Cálculo de soma usando um laço `for`.
+
+### 4. Metodologia e Desenvolvimento da Aula (50 Minutos)
+
+| Tempo Estimado | Etapa | Atividades do Professor | Atividades do Aluno | Recursos/Foco |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-10 min** | **Introdução e Exposição Dialogada (Teoria)** | Apresentar o conceito de repetição. Introduzir a sintaxe do `for`. Explicar o papel da função `range()` e como ela gera sequências. | Anotações, participação na discussão sobre a necessidade de laços. | Quadro: Sintaxe do `for`. |
+| **10-20 min** | **Exposição Dialogada (Modelagem)** | Apresentar o problema proposto (Calcular a soma de 1 até um limite $N$). Modelar passo a passo como o laço `for` pode ser usado para percorrer os números e acumular a soma. | Observação atenta da modelagem do professor. Perguntas de esclarecimento sobre a lógica de acumulação. | Quadro: Exemplo de pseudocódigo/código inicial. |
+| **20-35 min** | **Resolução de Exercícios em Duplas (Prática Guiada)** | Distribuir o enunciado do problema. Orientar as duplas na implementação do código. Circular pela sala, auxiliando na sintaxe e na lógica de inicialização da variável de soma. | Trabalho em dupla: Implementação do laço `for` para a soma. Discussão interna sobre a estrutura do código. | Computadores. Foco na implementação correta do laço e da variável acumuladora. |
+| **35-45 min** | **Verificação e Demonstração** | Solicitar que as duplas executem seus códigos com os limites $N=1$ e $N=5$. Solicitar que compartilhem a saída no quadro ou oralmente. Reforçar a lógica de rastreamento. | Execução dos códigos e verificação dos resultados. Comparação dos resultados. | Verificação dos resultados esperados. |
+| **45-50 min** | **Avaliação e Conclusão** | Solicitar a entrega dos códigos e das tabelas de rastreamento. Retomar os pontos chave da aula (sintaxe, iteração, acumulação). Esclarecer dúvidas finais. | Entrega dos materiais de avaliação. Dúvidas finais. | Entrega formal. Feedback rápido. |
+
+### 5. Enunciado do Problema (Para ser distribuído)
+
+**Problema:**
+Escreva um programa em Python que solicite ao usuário um limite inteiro positivo ($N$). Em seguida, utilize um laço `for` para calcular a soma de todos os inteiros de 1 até $N$ (inclusive).
+
+**Exemplo:** Se o usuário inserir $N=5$, o programa deve calcular: $1 + 2 + 3 + 4 + 5 = 15$.
+
+**Requisito de Entrega (Avaliação):**
+1. O código Python completo que resolve o problema.
+2. Uma tabela de rastreamento mostrando a soma acumulada para os limites $N=1$ e $N=5$.
+
+| Limite ($N$) | Iteração | Número Atual | Soma Acumulada |
+| :---: | :---: | :---: | :---: |
+| 1 | 1 | 1 | 1 |
+| 1 | Fim | - | 1 |
+| 5 | 1 | 1 | 1 |
+| 5 | 2 | 2 | 3 |
+| 5 | 3 | 3 | 6 |
+| 5 | 4 | 4 | 10 |
+| 5 | 5 | 5 | 15 |
+
+### 6. Avaliação
+
+A avaliação será realizada com base nos seguintes critérios:
+
+1. **Implementação Correta (60%):** O código deve utilizar o laço `for` de forma sintaticamente correta e logicamente eficiente para calcular a soma.
+2. **Rastreamento (40%):** A tabela de rastreamento deve ser preenchida corretamente para os limites $N=1$ e $N=5$, demonstrando a compreensão do processo de acumulação.
+
+---
+**Observações do Professor:**
+
+* *Se o tempo permitir, pode-se introduzir brevemente a ideia de como o `range(1, N+1)` pode ser usado para iterar de forma mais explícita.*
+* *Reforçar a diferença entre inicializar a soma (variável) e o valor iterado (variável do laço).*

@@ -1,0 +1,87 @@
+## Plano de Aula: SELECT e WHERE em SQL
+
+**Disciplina:** Banco de Dados (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Comandos `SELECT` e `WHERE` em SQL
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral:** Capacitar os estudantes a consultar e filtrar dados em um banco de dados relacional utilizando os comandos fundamentais `SELECT` e `WHERE` em SQL.
+
+**Objetivo Específico (Ao final da aula):** O estudante deverá ser capaz de escrever uma consulta SQL que selecione o nome e o preço dos produtos cujo preço seja estritamente superior a 100.
+
+### 2. Metodologia
+
+A aula será conduzida em duas fases principais:
+1. **Exposição Dialogada (Teoria e Conceitos):** Apresentação dos comandos, sintaxe e exemplos práticos, incentivando a participação ativa dos alunos através de perguntas e respostas.
+2. **Resolução de Exercícios em Duplas (Prática Guiada):** Aplicação imediata do conhecimento adquirido em um ambiente prático (laboratório/computador), promovendo a colaboração.
+
+### 3. Materiais Necessários
+
+* **Tecnológico:** Computadores para cada dupla de estudantes, com o software **SQLite** (ou outro SGBD leve como PostgreSQL/MySQL) instalado e configurado.
+* **Dados de Exemplo:** Uma tabela pré-carregada chamada `Produtos` contendo dados variados (Nome, Preço, Categoria, etc.).
+* **Visual:** Quadro branco/Projetor para demonstração de sintaxe e exemplos.
+
+### 4. Estrutura da Aula (Cronograma Detalhado - 50 Minutos)
+
+| Tempo Estimado | Fase da Aula | Atividade do Professor | Atividade do Aluno | Recursos/Metodologia |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-5 min** | **Introdução e Revisão** | Apresentar o tema (`SELECT` e `WHERE`). Revisar brevemente o conceito de banco de dados relacional e o propósito de consultas. | Participar da revisão, fazer perguntas iniciais. | Exposição Dialogada (Quadro) |
+| **5-15 min** | **Exposição do `SELECT`** | Explicar a sintaxe básica: `SELECT coluna1, coluna2 FROM tabela;`. Demonstrar como selecionar todas as colunas (`*`) e como selecionar colunas específicas. | Anotar a sintaxe, observar a demonstração no SQLite. | Exposição Dialogada + Demonstração Prática (SQLite) |
+| **15-25 min** | **Exposição do `WHERE`** | Introduzir o comando `WHERE` como o mecanismo de filtragem. Apresentar operadores de comparação ($\text{=}, \text{>}, \text{<}, \text{>=}, \text{<=}, \text{!=}$). Focar na sintaxe: `SELECT ... FROM ... WHERE condicao;`. | Entender a função do `WHERE` e os operadores. | Exposição Dialogada + Demonstração Prática (SQLite) |
+| **25-30 min** | **Síntese e Meta de Aprendizagem** | Apresentar o objetivo específico: "Selecionar Nome e Preço onde Preço > 100". Guiar os alunos na construção mental da consulta. | Refletir sobre a combinação dos dois comandos. | Exposição Dialogada |
+| **30-45 min** | **Prática em Duplas (Aplicação)** | Distribuir a tarefa: "Escrever a consulta para selecionar Nome e Preço de produtos com preço > 100". Circular pela sala, orientando as duplas, corrigindo erros de sintaxe e incentivando a discussão sobre a lógica do filtro. | Trabalhar em dupla, escrever a consulta no SQLite, executar e verificar o resultado. | Resolução de Exercícios em Duplas (Prática Laboratorial) |
+| **45-50 min** | **Conclusão e Avaliação** | Recolher as respostas. Pedir que cada dupla apresente brevemente sua consulta e justifique, com base na tabela, quais registros foram *excluídos* pelo filtro. Resumir os pontos chave. | Apresentar a consulta e a justificativa dos registros excluídos. | Avaliação Formativa (Entrega e Discussão) |
+
+---
+
+### 5. Detalhamento da Atividade Prática (Exercício Principal)
+
+**Cenário:** A tabela `Produtos` existe no ambiente SQLite, contendo, por exemplo, os seguintes dados:
+
+| ID | Nome | Preco | Categoria |
+| :---: | :--- | :---: | :--- |
+| 1 | Mouse Óptico | 45.00 | Eletrônicos |
+| 2 | Teclado Mecânico | 180.00 | Eletrônicos |
+| 3 | Cabo USB | 22.50 | Acessórios |
+| 4 | Monitor 24" | 350.00 | Eletrônicos |
+| 5 | Webcam HD | 99.99 | Eletrônicos |
+
+**Tarefa para as Duplas:**
+1. Escrever a consulta SQL que seleciona apenas o **Nome** e o **Preço** dos produtos cujo **Preço seja superior a 100**.
+2. Apresentar a consulta SQL final.
+3. Apresentar a tabela resultante.
+4. **Justificar:** Mencionar explicitamente quais registros (por nome ou ID) foram *excluídos* pelo filtro do `WHERE`.
+
+**Resultado Esperado (Referência para o Professor):**
+
+**Consulta SQL:**
+```sql
+SELECT Nome, Preco
+FROM Produtos
+WHERE Preco > 100;
+```
+
+**Tabela Resultante:**
+| Nome | Preco |
+| :--- | :---: |
+| Teclado Mecânico | 180.00 |
+| Monitor 24" | 350.00 |
+
+**Justificativa dos Excluídos:**
+Os registros excluídos foram: Mouse Óptico (45.00), Cabo USB (22.50) e Webcam HD (99.99), pois seus preços são menores ou iguais a 100.
+
+---
+
+### 6. Avaliação
+
+**Tipo:** Formativa e Sumativa (na entrega do exercício).
+
+**Critérios de Avaliação (Para a entrega final):**
+
+1. **Correção Sintática (SELECT):** A consulta usa a sintaxe correta para selecionar as colunas (`Nome`, `Preco`).
+2. **Correção Lógica (WHERE):** A condição de filtragem (`Preco > 100`) está aplicada corretamente.
+3. **Compreensão do Filtro:** A dupla consegue identificar e listar corretamente os registros que foram *excluídos* pelo filtro, demonstrando que entendeu o conceito de exclusão de dados via `WHERE`.

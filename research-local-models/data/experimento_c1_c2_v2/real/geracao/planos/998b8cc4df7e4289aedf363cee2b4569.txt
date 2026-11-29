@@ -1,0 +1,139 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** SELECT e WHERE em SQL  
+**Duração:** 50 minutos  
+**Objetivo:** Compreender e aplicar os comandos SELECT e WHERE para filtrar registros em uma tabela de banco de dados.  
+**Conteúdo:** SQL – Comando SELECT com WHERE  
+**Materiais:** Computador com SQLite, tabela de produtos com dados de exemplo, quadro, folha de atividade  
+
+---
+
+### **1. Introdução (10 minutos)**
+
+**Professor:**  
+Vamos revisar o que vimos nas aulas anteriores sobre SQL. Lembrem-se que o SQL é uma linguagem de consulta para bancos de dados relacionais. Hoje, vamos focar em como selecionar registros específicos de uma tabela usando o comando `SELECT` combinado com o `WHERE`.
+
+**Estudantes (em forma de diálogo):**  
+- Professor: Qual é o comando usado para selecionar dados de uma tabela?  
+- Estudantes: SELECT!  
+- Professor: E como filtrar esses dados?  
+- Estudantes: Com o WHERE!
+
+**Professor:**  
+Exato! Hoje vamos aprender a usar o `SELECT` com o `WHERE` para filtrar registros com base em condições específicas. No final da aula, vocês devem ser capazes de escrever uma consulta SQL que selecione nomes e preços de produtos com preço superior a 100. Além disso, vocês vão explicar quais registros foram excluídos pelo filtro.
+
+---
+
+### **2. Aprendizado (15 minutos)**
+
+**Professor:**  
+Vamos olhar juntos a estrutura do comando `SELECT` com `WHERE`.
+
+**Comando básico:**
+```sql
+SELECT * FROM nome_da_tabela WHERE condição;
+```
+
+**Exemplo:**
+```sql
+SELECT * FROM produtos WHERE preco > 100;
+```
+
+**Professor:**  
+Agora, vamos entender os elementos:
+
+- `SELECT *` seleciona todos os campos da tabela.
+- `FROM produtos` define a tabela a ser consultada.
+- `WHERE preco > 100` filtra apenas os registros onde o campo "preco" é maior que 100.
+
+**Professor:**  
+Vamos ver uma tabela de exemplo com dados de produtos:
+
+| id | nome        | preco |
+|----|-------------|-------|
+| 1  | Caneta      | 5.00  |
+| 2  | Notebook    | 1500.00 |
+| 3  | Mouse       | 80.00  |
+| 4  | Monitor     | 300.00  |
+| 5  | Teclado     | 60.00  |
+
+**Professor:**  
+Se eu fizer a consulta `SELECT * FROM produtos WHERE preco > 100`, quais registros aparecerão?
+
+**Estudantes (em forma de diálogo):**  
+- Estudante 1: O Notebook e o Monitor.
+- Estudante 2: E o Mouse também, porque 80 é menor que 100?  
+- Professor: Não, o Mouse tem 80, que é menor que 100, então não será incluído.
+
+**Professor:**  
+Então, a consulta retornará apenas o Notebook e o Monitor.
+
+---
+
+### **3. Atividade em Duplas (15 minutos)**
+
+**Professor:**  
+Agora, vocês vão trabalhar em duplas. Cada dupla receberá um computador com o SQLite aberto e uma tabela de produtos com dados de exemplo, como a mostrada acima.
+
+**Instruções:**
+1. Crie a tabela `produtos` com os dados fornecidos.
+2. Escreva uma consulta SQL que selecione **nome e preço** dos produtos com **preço superior a 100**.
+3. Execute a consulta e obtenha a tabela resultante.
+4. Faça uma lista dos registros que foram **excluídos** pelo filtro (i.e., os com preço ≤ 100).
+
+**Professor:**  
+Lembrem-se: a consulta deve selecionar apenas os campos `nome` e `preco`, não todos os campos (`*`). E, ao final, explicar quais registros foram excluídos.
+
+---
+
+### **4. Apresentação e Avaliação (10 minutos)**
+
+**Professor:**  
+Vamos pedir que algumas duplas apresentem suas consultas e resultados.
+
+**Exemplo de apresentação:**
+- Estudante 1: "A consulta foi `SELECT nome, preco FROM produtos WHERE preco > 100;`."
+- Estudante 2: "Os registros retornados foram o Notebook (1500) e o Monitor (300)."
+- Estudante 3: "Os registros excluídos foram o Caneta (5), Mouse (80) e Teclado (60)."
+
+**Professor:**  
+Agora, todos devem entregar a consulta SQL e a tabela resultante. Além disso, explicar quais registros foram excluídos pelo filtro.
+
+---
+
+### **5. Encerramento (5 minutos)**
+
+**Professor:**  
+Hoje aprendemos a usar o `SELECT` com `WHERE` para filtrar registros com base em condições. Aprendemos a selecionar apenas campos específicos e a interpretar quais registros foram excluídos por um filtro. Isso é fundamental para análise de dados e desenvolvimento de aplicações com bancos de dados.
+
+**Professor:**  
+Para casa: Entreguem a consulta SQL, a tabela resultante e a explicação dos registros excluídos. Vamos revisar isso na próxima aula.
+
+---
+
+### **Anexo – Tabela de Produtos (Exemplo)**
+
+| id | nome        | preco |
+|----|-------------|-------|
+| 1  | Caneta      | 5.00  |
+| 2  | Notebook    | 1500.00 |
+| 3  | Mouse       | 80.00  |
+| 4  | Monitor     | 300.00  |
+| 5  | Teclado     | 60.00  |
+
+---
+
+### **Avaliação (Entrega)**
+- Consulta SQL: `SELECT nome, preco FROM produtos WHERE preco > 100;`
+- Tabela resultante:
+  | nome     | preco |
+  |----------|-------|
+  | Notebook | 1500  |
+  | Monitor  | 300   |
+- Registros excluídos:
+  - Caneta (5.00)
+  - Mouse (80.00)
+  - Teclado (60.00)
+
+---
+
+**Fim da aula.**

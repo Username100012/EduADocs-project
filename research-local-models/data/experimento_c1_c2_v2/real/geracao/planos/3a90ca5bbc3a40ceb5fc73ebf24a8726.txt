@@ -1,0 +1,105 @@
+# Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Disciplina:** Algoritmos e Programação I  
+**Curso:** Graduação em Computação  
+**Tempo Total:** 50 minutos  
+**Tópico:** Implementação de laços `for` para cálculo acumulativo.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a sintaxe e a lógica de funcionamento do comando `for` em Python.
+*   Identificar quando utilizar um laço de contagem (`range`) versus um iterador sobre uma sequência.
+*   Implementar corretamente um algoritmo que utilize `for` para calcular a soma dos inteiros de 1 até um limite $N$ fornecido pelo usuário.
+*   Validar seu código através da criação de uma tabela de rastreamento (Trace Table).
+
+## 2. Materiais Necessários
+*   Computadores com ambiente Python 3 instalado (Jupyter Notebook ou IDE preferencialmente).
+*   Editor de código.
+*   Enunciado do problema impresso ou projetado.
+*   Quadro branco/pincel para demonstração conceitual.
+
+---
+
+## 3. Desenvolvimento da Aula (Cronograma de 50 min)
+
+### Fase 1: Introdução e Revisão Conceitual (10 minutos)
+*   **Ação do Professor:** Exposição dialogada no quadro ou via projeção.
+    *   Introduzir o conceito de iteração controlada por um contador.
+    *   Escrever a sintaxe básica do `for` em Python:
+        ```python
+        for variavel in range(inicio, fim):
+            # bloco de código
+        ```
+    *   Explicar que `range(1, N+1)` gera a sequência $[1, 2, ..., N]$.
+    *   Discutir a diferença entre acumulação (`soma += valor`) e sobreposição de variáveis.
+*   **Interação:** Perguntar à turma: *"Se eu quiser somar de 1 a 5, qual seria o argumento correto do `range`?"*. Ouvir respostas e corrigir no quadro (ênfase na exclusão do limite final na função range).
+
+### Fase 2: Demonstração Guiada e Resolução do Problema (20 minutos)
+*   **Ação do Professor:** Apresentar o problema no computador.
+    *   **Enunciado:** "Crie um script que leia um inteiro positivo `limite` e imprima a soma dos inteiros de 1 até esse limite."
+*   **Passo a Passo na Tela (Live Coding):**
+    1.  Leitura da entrada: `limite = int(input("Digite o limite: "))`
+    2.  Inicialização da variável acumuladora: `soma = 0`
+    3.  Construção do laço `for`: `for i in range(1, limite + 1):`
+    4.  Operação de acumulação dentro do laço: `soma += i`
+    5.  Saída da estrutura e impressão do resultado.
+*   **Exercício Prático em Duplas (10 minutos):**
+    *   Os estudantes formam duplas.
+    *   Cada dupla deve digitar o código no seu computador, testando com valores como `3`, `4` e `5`.
+    *   O professor circula pela sala para tirar dúvidas pontuais sobre indentação ou lógica do `range`.
+
+### Fase 3: Validação e Avaliação Raciocínio (15 minutos)
+*   **Ação:** Distribuição da tarefa de avaliação escrita/na tela.
+    *   Os alunos devem entregar (ou salvar em um arquivo de texto):
+        1.  O código fonte final do programa.
+        2.  Uma **Tabela de Rastreamento** preenchida manualmente para os casos de teste:
+            *   Limite = 1
+            *   Limite = 5
+    *   **Formato da Tabela:**
+        | Iteração ($i$) | Valor do Acumulador Antes (`soma`) | Ação no Laço | Valor do Acumulador Depois (`soma`) |
+        | :--- | :--- | :--- | :--- |
+        | 1 | 0 | `soma += 1` | 1 |
+        | ... | ... | ... | ... |
+
+*   **Encerramento (5 minutos):**
+    *   Breve revisão das tabelas preenchidas no quadro (um aluno voluntário apresenta como seria o rastreamento para o limite 5).
+    *   Entrega rápida dos códigos e tabelas.
+    *   Feedback imediato sobre erros comuns observados na turma (ex: esquecer o `+1` no range ou iniciar a soma em zero sem acumulador).
+
+---
+
+## 4. Critérios de Avaliação
+
+A avaliação será baseada na entrega imediata dos seguintes itens:
+1.  **Código Funcional:** O script deve rodar sem erros e calcular corretamente a soma para qualquer inteiro positivo inserido.
+2.  **Tabela de Rastreamento:** Deve conter colunas claras indicando o estado da variável de controle (`i`) e da variável acumulada (`soma`) a cada passo, validando a lógica mental do aluno além da execução do código.
+
+---
+
+## 5. Exemplo de Resposta Esperada (Para o Professor)
+
+*Caso os alunos utilizem Limite = 5:*
+
+**Código sugerido:**
+```python
+limite = int(input("Digite o limite: "))
+soma = 0
+
+for i in range(1, limite + 1):
+    soma += i
+
+print(f"A soma dos inteiros de 1 até {limite} é: {soma}")
+```
+
+**Tabela de Rastreamento (Exemplo para Limite = 5):**
+
+| Iteração ($i$) | Valor do Acumulador Antes (`soma`) | Ação no Laço | Valor do Acumulador Depois (`soma`) |
+| :---: | :---: | :--- | :---: |
+| 1 | 0 | `soma += 1` | 1 |
+| 2 | 1 | `soma += 2` | 3 |
+| 3 | 3 | `soma += 3` | 6 |
+| 4 | 6 | `soma += 4` | 10 |
+| 5 | 10 | `soma += 5` | 15 |
+| *Fim do Loop* | | | **Resultado Final: 15** |

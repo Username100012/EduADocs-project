@@ -1,0 +1,166 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** Listas em Python  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas.  
+**Materiais:** Computador com Python 3, editor de código, listas de exemplo e quadro.  
+**Avaliação:** Entrega do código e demonstração dos resultados para listas vazias, sem números pares e com valores repetidos.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Relembrar o conceito de listas em Python e apresentar o objetivo da aula.
+
+- **Dialogo inicial:**  
+  - "O que é uma lista em Python?"
+  - "Para que servem as listas em programação?"
+  - "Quais são as operações comuns com listas?"
+
+- **Resposta esperada:**  
+  - Listas são estruturas de dados que armazenam múltiplos elementos em ordem.
+  - Podem conter diversos tipos de dados.
+  - Permitem operações como acesso por índice, iteração, e manipulação de elementos.
+
+- **Introdução ao objetivo da aula:**  
+  - "Hoje, vamos trabalhar com listas, e o objetivo é construir uma nova lista contendo apenas os números pares de uma lista de inteiros, mantendo a ordem original."
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Objetivo:** Entender como identificar números pares em uma lista e como construir uma nova lista com apenas esses elementos.
+
+- **Definição de número par:**  
+  - Um número é par se o resto da divisão por 2 for 0 (`n % 2 == 0`).
+
+- **Exemplo de lista:**  
+  ```python
+  lista_original = [10, 3, 7, 14, 5, 8, 2]
+  ```
+
+- **Passo a passo para construir a lista de pares:**  
+  1. Percorrer a lista original.
+  2. Para cada elemento, verificar se é par.
+  3. Se for, adicioná-lo a uma nova lista.
+  4. Manter a ordem dos elementos pares conforme aparecem na lista original.
+
+- **Exemplo de código:**
+  ```python
+  lista_original = [10, 3, 7, 14, 5, 8, 2]
+  lista_pares = []
+
+  for numero in lista_original:
+      if numero % 2 == 0:
+          lista_pares.append(numero)
+
+  print(lista_pares)  # Saída: [10, 14, 8, 2]
+  ```
+
+- **Explicação do código:**
+  - Loop for percorre cada elemento da lista.
+  - Condição verifica se o número é par.
+  - Se sim, adiciona-se à lista de pares.
+
+---
+
+### **3. Exercício em Duplas (20 minutos)**
+
+**Objetivo:** Aplicar o conhecimento adquirido em um exercício prático.
+
+- **Instruções:**
+  - Formar duplas de alunos.
+  - Cada dupla receberá uma lista de inteiros.
+  - O objetivo é criar uma nova lista com apenas os números pares, preservando a ordem.
+  - As duplas devem escrever o código e testar com diferentes listas.
+
+- **Listas de exemplo para as duplas:**
+  - [1, 2, 3, 4, 5, 6]
+  - [11, 13, 15, 17]
+  - [2, 4, 6, 8, 10]
+  - [10, 3, 7, 14, 5, 8, 2]
+  - [1, 1, 2, 2, 3, 3, 4, 4]
+
+- **Recomendações:**
+  - Incentivar a discussão entre os alunos.
+  - O professor pode circular para auxiliar e corrigir possíveis erros.
+  - Estimular o uso de comentários no código para melhor compreensão.
+
+---
+
+### **4. Apresentação e Avaliação (10 minutos)**
+
+**Objetivo:** Verificar o entendimento e validade do código escrito pelos alunos.
+
+- **Cada dupla apresenta:**
+  - O código que foi desenvolvido.
+  - Resultados para as listas fornecidas.
+
+- **Critérios de avaliação:**
+  - Código funcional e com lógica correta.
+  - Preservação da ordem dos elementos pares.
+  - Funcionamento para diferentes casos (lista vazia, lista sem pares, listas com repetição).
+
+- **Exemplos de testes a serem feitos:**
+  - Lista vazia: `[]` → saída: `[]`
+  - Lista sem pares: `[1, 3, 5]` → saída: `[]`
+  - Lista com valores repetidos: `[2, 2, 4, 4, 6, 6]` → saída: `[2, 2, 4, 4, 6, 6]`
+
+- **Feedback do professor:**
+  - Revisar o código apresentado.
+  - Corrigir eventuais erros.
+  - Incentivar o uso de boas práticas de programação.
+
+---
+
+### **5. Conclusão e Aprendizado (5 minutos)**
+
+**Objetivo:** Resumir o conteúdo e reforçar a importância do conceito.
+
+- **Resumo da aula:**
+  - Listas são estruturas fundamentais para armazenar e manipular dados.
+  - Identificar números pares em listas é uma aplicação comum.
+  - A preservação da ordem é importante em muitos contextos de programação.
+
+- **Reflexão:**
+  - "Como poderia aplicar esse conceito em um problema real?"
+  - "Quais outros filtros você poderia aplicar a uma lista?"
+
+- **Tarefa para casa:**
+  - Escrever um programa que receba uma lista de números via entrada do usuário e retorne apenas os pares, mantendo a ordem.
+  - Testar com diferentes cenários (vazia, sem pares, com repetição).
+
+---
+
+### **6. Anexos (opcional)**
+
+- **Exemplos de listas para testes:**
+  ```python
+  lista1 = [10, 3, 7, 14, 5, 8, 2]
+  lista2 = [1, 2, 3, 4, 5, 6]
+  lista3 = [11, 13, 15, 17]
+  lista4 = []
+  lista5 = [1, 1, 2, 2, 3, 3, 4, 4]
+  ```
+
+- **Código modelo para referência:**
+  ```python
+  def filtrar_pares(lista):
+      pares = []
+      for num in lista:
+          if num % 2 == 0:
+              pares.append(num)
+      return pares
+
+  # Testes
+  print(filtrar_pares([10, 3, 7, 14, 5, 8, 2]))  # [10, 14, 8, 2]
+  print(filtrar_pares([1, 2, 3, 4, 5, 6]))        # [2, 4, 6]
+  print(filtrar_pares([11, 13, 15, 17]))          # []
+  print(filtrar_pares([]))                        # []
+  print(filtrar_pares([1, 1, 2, 2, 3, 3, 4, 4])) # [2, 2, 4, 4]
+  ```
+
+---
+
+**Fim da aula.**

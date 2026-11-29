@@ -1,0 +1,44 @@
+**Plano de Aula: O Tópico da Aula: SELECT e WHERE em SQL**
+
+**Objetivo de Aprendizagem:**
+
+- Ao final da aula, o estudante deverá escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100.
+
+**Metodologia:**
+
+1.  **Exposição Dialogada:**
+    - Começaremos a aula demonstrando como criar uma tabela de produtos com exemplos de dados.
+    - Após a exposição, exploraremos a sintaxe básica de SELECT e WHERE no SQL.
+    - Compartilharemos exemplos de consultas para praticar.
+2.  **Resolução de Exercícios em Duplas:**
+    - Em duplas, trabalharemos em grupos para resolver exercícios práticos que envolvem a sintaxe de SELECT e WHERE.
+    - Participearão a aula para compartilhar trabalhos e feedback.
+
+**Materiais:**
+
+- Computador com SQLite.
+- Tabela de produtos com dados de exemplo (exemplo de produtos e seus respectivos preços).
+- Quadro de notas com espaço para anotações e exercícios.
+
+**Avaliação:**
+
+- Na aula, o estudante deverá entregar a consulta SQL e a tabela resultante, explicando quais registros foram excluídos pelo filtro.
+- No final da aula, realizaremos uma avaliação individual para verificar a compreensão do conceito.
+
+**Exercícios e Práticas:**
+
+- 1.  Aula de Introdução ao SELECT e WHERE: Exponha como escrever uma consulta com SELECT e WHERE, com exemplos simples.
+- 2.  Exercícios em Duplas: Trabalhe em grupos para resolver consultas práticas que envolvam SELECT e WHERE.
+- 3.  Avaliação Individual: Examine a consulta e a tabela resultante para verificar a compreensão do conceito.
+
+**Duração:**
+
+- A duração da aula é de 50 minutos.
+
+**Objetivos de Aprendizagem:**
+
+- Ao final da aula, o estudante deverá escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100.
+
+- Deve compreender a sintaxe básica de SELECT e WHERE no SQL.
+
+- Deve utilizar exemplos práticos para resolver consultas com SELECT e WHERE.

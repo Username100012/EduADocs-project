@@ -1,0 +1,124 @@
+## Plano de Aula: SELECT e WHERE em SQL
+
+**Curso:** Graduação em Ciência da Computação/Tecnologia da Informação
+**Disciplina:** Banco de Dados / Sistemas de Gerenciamento de Banco de Dados
+**Tópico:** Comandos `SELECT` e `WHERE` em SQL
+**Duração:** 50 minutos
+**Público-Alvo:** Estudantes de Graduação em Computação
+**Pré-requisitos:** Noções básicas de programação e estrutura de dados.
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar os alunos a utilizar as cláusulas `SELECT` e `WHERE` em SQL para recuperar dados específicos de um banco de dados, aplicando filtros lógicos.
+
+**Objetivos Específicos:**
+1. Compreender a sintaxe fundamental dos comandos `SELECT` e `WHERE`.
+2. Diferenciar a função de cada cláusula na recuperação de dados.
+3. Aplicar operadores de comparação (`>`) na cláusula `WHERE`.
+4. Desenvolver a habilidade de escrever consultas SQL para atender a requisitos de filtragem.
+
+### 2. Recursos Necessários
+
+* **Hardware:** Computadores com acesso a um ambiente de desenvolvimento (IDE ou editor de texto).
+* **Software:**
+    * **Sistema Gerenciador de Banco de Dados (SGBD):** SQLite (instalado e configurado).
+    * **Ferramenta de Apresentação:** Quadro branco (ou projetor) para exposição dialogada.
+* **Material de Apoio:**
+    * Script SQL pré-definido (para a criação da tabela e inserção de dados).
+    * Template de exercício para os alunos.
+
+### 3. Metodologia
+
+A aula será estruturada em três fases principais: **Exposição Dialogada**, **Prática Guiada (Resolução de Exercícios em Duplas)** e **Avaliação**.
+
+#### Fase 1: Exposição Dialogada (15 minutos)
+
+1. **Introdução (5 min):** Apresentar o contexto: Por que SQL é fundamental na área de computação (gerenciamento de dados). Definir o que são `SELECT` (recuperação) e `WHERE` (filtragem).
+2. **Explicação da Sintaxe (7 min):**
+    * Apresentar a estrutura básica: `SELECT coluna1, coluna2 FROM nome_tabela WHERE condição;`
+    * Focar na cláusula `SELECT`: Como especificar quais colunas queremos.
+    * Focar na cláusula `WHERE`: Explicação detalhada de operadores de comparação (>, <, =, !=) e operadores lógicos básicos (embora o foco seja apenas no `>`).
+3. **Demonstração no SQLite (3 min):** Executar o script de criação da tabela e inserção de dados no SQLite, demonstrando a estrutura inicial.
+
+#### Fase 2: Resolução de Exercícios em Duplas (25 minutos)
+
+1. **Distribuição do Cenário (5 min):** Apresentar a tabela de exemplo (Produtos) e o objetivo da tarefa.
+2. **Primeira Tentativa Guiada (10 min):** Propor o exercício principal: **"Escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100."**
+    * Os alunos trabalharão em duplas, utilizando o SQLite para testar suas sintaxes.
+    * O professor circula pela sala, auxiliando na sintaxe e na lógica da cláusula `WHERE`.
+3. **Discussão e Refinamento (10 min):** Solicitar que as duplas apresentem suas consultas. Discutir as diferentes formas de escrever o `WHERE` e a correção de erros comuns.
+
+#### Fase 3: Avaliação e Fechamento (10 minutos)
+
+1. **Entrega da Tarefa Final (5 min):** Solicitar que cada dupla formalize a entrega:
+    * A consulta SQL final.
+    * A tabela resultante da execução da consulta.
+    * Uma breve justificativa explicando **quais registros foram excluídos pelo filtro** (ou seja, quais produtos *não* apareceram na lista, e por quê).
+2. **Feedback e Conclusão (5 min):** Revisão rápida dos conceitos chave e esclarecimento de dúvidas finais.
+
+---
+
+### 4. Conteúdo Detalhado para o Quadro/Slides
+
+**Título:** SELECT e WHERE em SQL
+
+**1. O Comando SELECT (O que queremos ver?)**
+* **Função:** Recuperar dados de uma ou mais colunas de uma tabela.
+* **Sintaxe:** `SELECT coluna1, coluna2, ... FROM nome_da_tabela;`
+
+**2. O Comando WHERE (Como filtrar?)**
+* **Função:** Aplicar condições lógicas para restringir quais linhas serão retornadas.
+* **Sintaxe:** `... WHERE condição;`
+* **Operadores Comuns:**
+    * **Comparação:** `=`, `>`, `<`, `>=`, `<=`
+    * **Lógicos:** `AND`, `OR`, `NOT`
+
+**Exemplo Prático (Foco da Aula):**
+Se quisermos produtos com preço maior que 100:
+`SELECT Nome, Preco FROM Produtos WHERE Preco > 100;`
+
+---
+
+### 5. Avaliação (Critérios de Sucesso)
+
+A avaliação será baseada na entrega da tarefa final, verificando a proficiência prática do aluno.
+
+| Critério | Pontuação Máxima | Descrição Detalhada |
+| :--- | :--- | :--- |
+| **Correção da Consulta SQL** | 5 pontos | A consulta deve ser sintaticamente correta e executar a lógica solicitada (`SELECT Nome, Preco FROM Produtos WHERE Preco > 100;`). |
+| **Tabela Resultante** | 3 pontos | A visualização correta dos dados retornados pelo banco de dados. |
+| **Análise do Filtro (Justificativa)** | 2 pontos | Capacidade de explicar claramente quais registros foram *excluídos* pelo filtro (ex: "Foram excluídos todos os produtos com preço $\le 100$"). |
+| **Clareza e Organização** | 1 ponto | Apresentação limpa da solução. |
+| **TOTAL** | **11 Pontos** | |
+
+---
+
+### 6. Preparação do Ambiente (Pré-Aula)
+
+**Ação do Professor:**
+
+1. **Configurar o SQLite:** Garantir que o ambiente esteja funcional.
+2. **Criar o Script de Setup:** Preparar o script SQL que criará a tabela `Produtos` e inserirá dados variados (alguns preços acima de 100, outros abaixo).
+3. **Preparar o Template do Exercício:** Definir claramente o que o aluno deve entregar na fase final.
+
+**Exemplo de Script de Setup (Para o Professor):**
+
+```sql
+-- 1. Criação da Tabela
+CREATE TABLE Produtos (
+    ID INTEGER PRIMARY KEY,
+    Nome TEXT NOT NULL,
+    Preco REAL
+);
+
+-- 2. Inserção de Dados de Exemplo
+INSERT INTO Produtos (Nome, Preco) VALUES
+('Notebook Gamer', 1500.00),
+('Mouse Óptico', 45.50),
+('Monitor 4K', 1200.00),
+('Teclado Mecânico', 250.00),
+('Webcam HD', 85.00);
+```

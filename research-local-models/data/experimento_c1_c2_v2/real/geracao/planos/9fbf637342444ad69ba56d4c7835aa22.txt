@@ -1,0 +1,100 @@
+# Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Curso:** Graduação em Computação  
+**Disciplina:** Programação I / Fundamentos de Algoritmos  
+**Tópico:** Estruturas de repetição com Laço `for`  
+**Duração:** 50 minutos  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Compreender a sintaxe e a lógica por trás do laço `for` em Python.
+*   Implementar um algoritmo que utilize o laço `for` para calcular a soma dos inteiros contidos em uma sequência definida (do 1 até um limite informado).
+*   Analisar o fluxo de execução de um programa iterativo, identificando variáveis de controle e variáveis acumuladoras.
+
+### 2. Metodologia Pedagógica
+A aula seguirá a abordagem **Exposição Dialogada** seguida de **Resolução Guiada em Duplas**.
+*   **Dinâmica:** O professor atua como mediador, formulando perguntas que estimulam os alunos a raciocinar sobre o fluxo de dados antes da implementação prática.
+
+### 3. Desenvolvimento da Aula (50 minutos)
+
+#### Fase 1: Exposição Dialogada e Contextualização (15 minutos)
+*Objetivo: Introduzir o conceito de laço `for` e diferenciar do cálculo manual.*
+
+1.  **Problema Situacional (2 min):**
+    *   O professor apresenta um cenário simples: "Se eu quiser somar todos os números de 1 a 10, como faria sem usar código?"
+    *   Alunos respondem mentalmente ou em voz alta: $1+2+3...+10$.
+    *   *Pergunta ao quadro:* "Qual seria o erro humano se tivéssemos que somar de 1 a 1.000? Por isso, precisamos de automação."
+
+2.  **Introdução do Conceito (5 min):**
+    *   O professor explica que, anteriormente, usamos o laço `while` para contar quantas vezes um número muda. Hoje, vamos focar na estrutura `for`, ideal para iterar sobre uma sequência conhecida (como a lista de números inteiros).
+    *   **Sintaxe Chave:** Explicar a forma `for i in range(inicio, fim):`. Destacar que em Python, o intervalo é exclusivo no limite superior (`range` não inclui o último número).
+
+3.  **Roteamento Lógico (8 min):**
+    *   O professor desenha no quadro a estrutura básica:
+        ```python
+        soma = 0          # Variável acumuladora inicial
+        limite = input()   # Entrada do usuário
+        
+        for contador in range(1, limite + 1): # Iteração de 1 ao limite
+            soma = soma + contador              # Acúmulo da operação
+        print(soma)
+        ```
+    *   *Dialogo:* "Por que adicionamos `+ 1` no range? Como o computador entende que deve parar antes de chegar a 5 se o limite for 5?" (Os alunos debatem sobre exclusão do intervalo).
+
+#### Fase 2: Resolução de Exercícios em Duplas (25 minutos)
+*Objetivo: Aplicar o conhecimento através da codificação.*
+
+1.  **Distribuição de Tarefas (3 min):**
+    *   Os alunos recebem seus computadores, editor de código e o enunciado do problema impresso.
+    *   Cada dupla é formada por um "Programador" (focado na sintaxe) e um "Analista" (focado na lógica), com troca de papéis ao meio da aula.
+
+2.  **Desenvolvimento Guidado (17 min):**
+    *   Os alunos escrevem o código completo solicitado no Objetivo de Aprendizagem.
+    *   O professor circula pela sala, realizando *scaffolding* (apoio progressivo):
+        *   Auxilia na correção da sintaxe do `input`.
+        *   Orienta sobre a conversão de string para inteiro (`int()`).
+        *   Verifica se a lógica de acúmulo (`soma = soma + i`) está correta.
+    *   **Desafio Extra (Opcional):** Pedir que comentem o código explicando o papel de cada variável.
+
+3.  **Teste e Depuração (8 min):**
+    *   Os alunos executam o código com entradas diferentes para validar a lógica:
+        *   Entrada `5`: Esperado resultado `15`.
+        *   Entrada `10`: Esperado resultado `55`.
+    *   Se houver erro de sintaxe ou lógica, os pares devem identificar e corrigir juntos antes de continuar.
+
+#### Fase 3: Avaliação e Encerramento (10 minutos)
+*Objetivo: Consolidar o aprendizado e verificar a compreensão do processo.*
+
+1.  **Entrega Formal:**
+    *   Os alunos entregam o arquivo `.py` contendo o código funcional na solução.
+
+2.  **Tabela de Rastreamento (5 min):**
+    *   Cada aluno deve preencher individualmente uma tabela simples no caderno ou em um documento separado, demonstrando a capacidade de prever o comportamento do laço:
+    
+    | Iteração ($i$) | Valor da Variável `soma` Anterior | Operação Executada ($soma + i$) | Valor Final da Soma após Iteração |
+    | :--- | :--- | :--- | :--- |
+    | $i = 1$ | $0$ | $0 + 1$ | **?** |
+    | ... | ... | ... | ... |
+    | $i = 5$ | ? | ? | **?** (Resultado final esperado: 15) |
+
+    *   *Nota:* O professor pode projetar no quadro uma tabela parcial para auxiliar na visualização do padrão de crescimento da soma.
+
+3.  **Feedback e Conclusão:**
+    *   Breve discussão sobre a importância da variável inicial zero.
+    *   Encerramento com um lembrete sobre a próxima aula (provavelmente abordando funções ou bibliotecas).
+
+---
+
+### 4. Materiais Necessários
+*   Computadores pessoais para cada aluno/grupo com Python 3 instalado.
+*   Editor de código configurado (ex: VS Code, PyCharm, Thonny).
+*   Enunciado do problema impresso ou projetado na tela.
+*   Quadro branco/marcação digital para rascunho da lógica.
+*   Tabela de rastreamento (física ou digital) para avaliação final.
+
+### 5. Critérios de Avaliação
+A nota será atribuída com base em dois critérios principais:
+1.  **Correção do Código:** O programa deve ler o input corretamente, converter o tipo de dado, iterar da 1 até o limite informado e calcular a soma acumulada sem erros de sintaxe.
+2.  **Rastreamento Lógico:** A tabela preenchida deve demonstrar claramente, para cada passo ($i=1$ a $i=5$), os valores intermediários das variáveis, provando que o aluno compreende como a variável `soma` cresce a cada iteração.

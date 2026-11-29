@@ -1,0 +1,79 @@
+# Plano de Aula: Modelagem Entidade-Relacionamento (ER) para Sistemas de Empréstimo
+
+**Disciplina:** Engenharia de Software / Bases de Dados  
+**Público-alvo:** Graduação em Computação  
+**Tempo Total:** 50 minutos  
+**Tema:** Modelagem Entidade-Relacionamento (ER) – Caso: Sistema de Empréstimos de Biblioteca  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Identificar as principais **entidades**, seus **atributos** e suas chaves primárias no contexto de um sistema de biblioteca.
+*   Definir corretamente os **relacionamentos** entre as entidades.
+*   Determinar e justificar as **cardinalidades** (1:1, 1:N ou M:N) com base nas regras de negócio do sistema.
+*   Esboçar um diagrama ER válido usando papel e lápis, aplicando a notação escolhida (ex: Chen ou Crow's Foot).
+
+---
+
+### 2. Materiais Necessários
+*   Quadro branco e marcadores de várias cores.
+*   Papel sulfite e lápis para cada estudante (ou dupla).
+*   Um resumo impresso ou projetado com a "Descrição do Sistema" (caso de uso fictício da biblioteca).
+
+---
+
+### 3. Desenvolvimento da Aula (Cronograma)
+
+#### **A. Introdução e Contextualização (10 minutos)**
+*   **Atividade:** Exposição dialogada pelo professor.
+*   **Conteúdo:**
+    *   Breve revisão rápida: O que é uma Entidade, um Atributo e um Relacionamento?
+    *   Apresentação do cenário: "Sistema da Biblioteca Universitária".
+    *   Leitura conjunta (pela turma) das regras de negócio fundamentais:
+        1.  Existem **Membros** (alunos/professores) que podem ter apenas **um cartão** ativo no sistema, mas um membro pode ter emprestado vários livros ao longo do tempo.
+        2.  Existem **Livros** catalogados na biblioteca. Cada livro tem um único ISBN como identificador único.
+        3.  Um empréstimo é registrado quando um Membro pega um Livro específico em uma data de início e devolve em uma data final.
+        4.  Um Membro pode emprestar vários Livros simultaneamente (dentro do limite).
+        5.  Um Livro específico (exemplar físico único) só pode ser emprestado para **um** Membro por vez, mas esse mesmo exemplar foi emprestado para muitos membros em momentos diferentes.
+*   **Interação:** Perguntar aos alunos: "Se um livro for danificado e for substituído por outro idêntico, como isso afeta nosso modelo? (Dica: Isso gera uma discussão sobre se 'Livro' é o tipo ou o exemplar físico)."
+
+#### **B. Construção do Diagrama em Duplas (25 minutos)**
+*   **Atividade:** Resolução de exercícios práticos.
+*   **Instruções:**
+    1.  Os alunos formam duplas. Uma dupla recebe um papel grande e lápis.
+    2.  **Tarefa 1:** Listar as Entidades identificadas (ex: Membro, Livro, Empréstimo).
+    3.  **Tarefa 2:** Definir os atributos principais para cada entidade (ex: CPF/ID do membro, ISBN/Título do livro).
+    4.  **Tarefa 3:** Desenhar os relacionamentos entre as entidades.
+    5.  **Tarefa 4 (Crucial):** Determinar a cardinalidade de dois relacionamentos específicos e anotar no diagrama.
+        *   *Ponto focal:* Relacionamento Membro x Empréstimo (Um membro faz muitos empréstimos, um empréstimo é feito por um membro).
+        *   *Ponto focal:* Relacionamento Livro x Empréstimo (Um livro pode ser emprestado várias vezes, um empréstimo envolve um livro específico).
+*   **Circulação:** O professor circula pela sala observando o progresso, ajudando apenas quando necessário para evitar que os alunos fiquem "parados", mas permitindo que eles errarem e corrijam (aprendizado ativo).
+
+#### **C. Socialização e Fechamento (15 minutos)**
+*   **Atividade:** Correção coletiva e Avaliação.
+*   **Dinâmica:**
+    1.  Duas duplas voluntárias projetam ou levam seu rascunho ao quadro para mostrar a estrutura básica.
+    2.  O professor projeta a solução ideal no quadro, comparando com os trabalhos dos alunos.
+    3.  **Foco na Avaliação:** O professor foca especificamente nas cardinalidades anotadas pelos alunos.
+        *   Pergunta guia: *"Por que colocamos N:M aqui? E não 1:N?"* (Lembrar que o relacionamento direto é entre Membro e Empréstimo, ou Livro e Empréstimo, dependendo da granularidade definida).
+    4.  **Entrega:** Os alunos devem entregar no próximo período (ou digitalmente, se for via plataforma) o diagrama finalizado com a escrita de:
+        *   Nome das entidades e atributos.
+        *   Cardinalidades justificadas em texto curto (ex: "Membro possui muitos Empréstimos -> M:N" ou "Empréstimo conecta 1 Membro e 1 Livro").
+
+---
+
+### 4. Critérios de Avaliação
+A nota será composta pelos seguintes itens, entregues ao final da aula:
+1.  **Diagrama ER Esboçado (60%):** Clareza das entidades, atributos destacados e representação visual dos relacionamentos.
+2.  **Justificativa de Cardinalidades (40%):** Texto explicando por que duas cardinalidades específicas foram escolhidas (ex: "Escolhi N para o lado do Empréstimo porque um usuário pode realizar múltiplos empréstimos históricos").
+
+---
+
+### 5. Recursos Didáticos Sugeridos
+*   **Notação:** Recomenda-se usar a notação de Chen (retângulos para entidades, losangos para relacionamentos) ou Crow's Foot (pés de galo), mas manter consistente durante a aula.
+*   **Analogia:** Usar a analogia de "fios" conectando caixas no quadro: um fio grosso pode representar muitos links (N) e um fino apenas um (1).
+
+### 6. Observações para o Professor
+*   Se houver tempo sobrando na etapa B, incentive os alunos a pensarem em atributos complexos (ex: data de devolução, status da multa).
+*   Caso os alunos tenham dificuldade em distinguir "Livro" (o gênero) de "Exemplar do Livro" (o objeto físico), use o exemplo dado no roteiro para explicar que, na modelagem básica, geralmente modelamos o **Exemplar** como a entidade que participa do relacionamento de empréstimo.

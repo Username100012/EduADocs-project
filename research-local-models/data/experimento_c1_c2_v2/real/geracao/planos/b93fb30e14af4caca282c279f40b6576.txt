@@ -1,0 +1,102 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Requisitos funcionais e não funcionais de um sistema de biblioteca  
+**Duração:** 50 minutos  
+**Objetivo:** Identificar e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.  
+**Metodologia:** Exposição dialogada, resolução de exercícios em duplas, uso de modelo de tabela de requisitos.  
+**Recursos:** Papel, lápis, quadro, descrição de um sistema de biblioteca, modelo de tabela de requisitos.
+
+---
+
+### **1. Introdução (10 minutos)**
+
+**Objetivo:** Contextualizar o tema e estabelecer o objetivo da aula.
+
+**Atividade:**
+- Iniciar com uma pergunta aberta:  
+  *“Você já utilizou um sistema de biblioteca? Como ele funciona?”*  
+- Convidar os alunos a compartilharem suas experiências ou conhecimentos sobre sistemas de biblioteca.  
+- Introduzir o conceito de **requisitos de software** e sua importância na engenharia de software.  
+- Explicar brevemente a diferença entre **requisitos funcionais** e **requisitos não funcionais**:
+  - **Funcionais:** Definem o que o sistema deve fazer.
+  - **Não funcionais:** Definem como o sistema deve funcionar (desempenho, segurança, usabilidade, etc.).  
+- Apresentar a **descrição de um sistema de biblioteca** como referência para a atividade.
+
+---
+
+### **2. Exposição Dialogada (15 minutos)**
+
+**Objetivo:** Aprofundar os conceitos e apresentar o modelo de tabela de requisitos.
+
+**Atividade:**
+- Explorar com os alunos exemplos de requisitos funcionais e não funcionais com base na descrição do sistema de biblioteca.
+- Perguntar:  
+  *“O que o sistema de biblioteca precisa fazer para atender aos usuários?”*  
+  *“Como o sistema deve se comportar em termos de velocidade, segurança e usabilidade?”*
+- Introduzir o modelo de **tabela de requisitos** com as seguintes colunas:
+  - **Requisito**
+  - **Classificação (Funcional / Não Funcional)**
+  - **Critério Verificável de Atendimento**
+
+- Exemplificar com 2 requisitos funcionais e 2 requisitos não funcionais:
+  - **Requisito Funcional:**  
+    *“O sistema deve permitir a busca de livros por título, autor e gênero.”*
+  - **Requisito Não Funcional:**  
+    *“O sistema deve responder a uma consulta em menos de 2 segundos.”*
+- Enfatizar a importância de um **critério verificável** para garantir que o requisito possa ser testado.
+
+---
+
+### **3. Resolução de Exercícios em Duplas (15 minutos)**
+
+**Objetivo:** Aplicar os conceitos aprendidos na prática.
+
+**Atividade:**
+- Dividir a turma em duplas.
+- Entregar a cada dupla um **modelo de tabela de requisitos** e a **descrição de um sistema de biblioteca** para referência.
+- Solicitar que cada dupla:
+  - Identifique e classifique **dois requisitos funcionais** e **dois requisitos não funcionais**.
+  - Para cada requisito, defina um **critério verificável de atendimento**.
+- Circular pela sala para orientar, esclarecer dúvidas e verificar o progresso das duplas.
+
+---
+
+### **4. Apresentação e Avaliação (10 minutos)**
+
+**Objetivo:** Verificar o entendimento e garantir que os alunos entreguem a tabela com os requisitos classificados e seus critérios.
+
+**Atividade:**
+- Solicitar que as duplas entreguem a **tabela de requisitos** com os quatro requisitos (2 funcionais e 2 não funcionais), classificados e com critérios verificáveis.
+- Em seguida, convidar algumas duplas para compartilhar um exemplo de seus requisitos.
+- Revisar rapidamente os exemplos apresentados para garantir a correta classificação e a presença de critérios mensuráveis.
+- Encerrar com uma breve recapitulação dos conceitos aprendidos.
+
+---
+
+### **5. Recursos e Materiais Necessários**
+
+- **Descrição de um sistema de biblioteca** (texto ou slide)
+- **Modelo de tabela de requisitos** (fornecido ao aluno)
+- **Papel, lápis e quadro**
+- **Horário de 50 minutos** com divisão conforme descrito
+
+---
+
+### **6. Avaliação**
+
+- **Critério de Avaliação:**  
+  - **Classificação correta dos requisitos (2 funcionais e 2 não funcionais).**
+  - **Critérios verificáveis para cada requisito.**
+  - **Clareza e precisão na redação.**
+- **Entrega:** Cada aluno deverá entregar uma **tabela de requisitos** com os quatro requisitos, classificados e com critérios verificáveis.
+
+---
+
+### **7. Encerramento**
+
+- Revisar o que foi aprendido.
+- Convidar os alunos a refletirem sobre a importância dos requisitos na construção de sistemas de software.
+- Anunciar a próxima aula e seu tema.
+
+---
+
+**Observação:** O plano de aula pode ser adaptado conforme o ritmo da turma e o nível de conhecimento dos alunos. A interação e o diálogo são fundamentais para reforçar o entendimento dos conceitos.

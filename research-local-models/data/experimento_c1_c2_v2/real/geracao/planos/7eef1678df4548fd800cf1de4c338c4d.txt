@@ -1,0 +1,59 @@
+**Plano de Aula: Testes Unitários de Função de Cálculo de Desconto em Python**
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivos:**
+
+* Entender a importância dos testes unitários em programação;
+* Saber como implementar testes unitários para uma função de cálculo de desconto;
+* Aprender a identificar casos regulares e valores de fronteira para testar a função de cálculo de desconto.
+
+**Materiais:**
+
+* Computador com Python 3 e unittest instalados;
+* Função de cálculo de desconto com contrato e quadro.
+
+**Estrutura da Aula:**
+
+1. **Introdução (5 minutos)**
+
+   - Apresentar a importância dos testes unitários em programação;
+   - Explicar a funcionalidade da função de cálculo de desconto e seu contrato.
+
+2. **Exposição Dialogada (15 minutos)**
+
+   - Explicar a importância da identificação de casos regulares e valores de fronteira para testar a função de cálculo de desconto;
+   - Demonstrar como implementar testes unitários para a função de cálculo de desconto utilizando unittest;
+   - Discutir sobre a importância de cobrir todos os casos possíveis para garantir a correta execução da função.
+
+3. **Resolução de Exercícios em Duplas (20 minutos)**
+
+   - Distribuir os computadores com o ambiente de desenvolvimento configurado;
+   - Pedir que os estudantes, em duplas, implementem testes unitários para a função de cálculo de desconto;
+   - Encorajar que eles identifiquem casos regulares e valores de fronteira para testar a função.
+
+4. **Avaliação (10 minutos)**
+
+   - Pedir que os estudantes entreguem e executem os testes;
+   - Perguntar que eles expliquem os valores esperados e os resultados obtidos em um caso regular e em um caso de fronteira.
+
+**Atividades para os Estudantes:**
+
+1. **Entregar e Executar os Testes:**
+   - Os estudantes devem entregar os arquivos de testes que eles implementaram;
+   - Executar os testes e comparar os resultados obtidos com os esperados.
+
+2. **Explicar os Valores Esperados e os Resultados Obtidos:**
+   - Em um caso regular e em um caso de fronteira, os estudantes devem explicar os valores esperados e os resultados obtidos;
+   - Isso demonstra que eles entenderam a importância da identificação de casos regulares e valores de fronteira para testar a função de cálculo de desconto.
+
+**Forma de Avaliação:**
+
+* O estudante receberá nota baseada na execução correta dos testes e na clareza da explicação dos valores esperados e os resultados obtidos.
+
+**Observações:**
+
+* Durante a aula, o professor deve estar disponível para esclarecer dúvidas e ajudar os estudantes quando necessário;
+* A aula deve ser dinâmica e interativa, permitindo que os estudantes se envolvam ativamente na discussão e na implementação dos testes unitários.

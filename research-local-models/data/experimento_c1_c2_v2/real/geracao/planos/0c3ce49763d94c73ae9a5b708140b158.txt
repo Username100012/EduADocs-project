@@ -1,0 +1,60 @@
+**Plano de Aula: Listas em Python**
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração da Aula:** 50 minutos
+
+**Objetivos:**
+
+* Entender o conceito de listas em Python e suas principais operações;
+* Construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+**Materiais:**
+
+* Computador com Python 3 instalado;
+* Editor de código (por exemplo, PyCharm, Visual Studio Code);
+* Listas de exemplo;
+* Quadro para anotações.
+
+**Proloução (10 minutos)**
+
+* Apresentação do tema: listas em Python;
+* Perguntas iniciais: o que são listas? Como são utilizadas em Python?;
+* Anotação no quadro das principais operações com listas (inclusão, exclusão, manipulação).
+
+**Exposição Dialogada (20 minutos)**
+
+* Explicação detalhada sobre como criar e manipular listas em Python;
+* Discussão sobre como preservar a ordem original de elementos em uma lista;
+* Exemplos práticos de criação de listas e manipulação dos elementos.
+
+**Resolução de Exercícios em Duplas (15 minutos)**
+
+* Distribuição de exercícios relacionados à construção de listas com números pares;
+* Cada par deve responder aos exercícios e demonstrar os resultados;
+* Orientação do professor para garantir que os exercícios estejam sendo resolvidos corretamente.
+
+**Evalução (5 minutos)**
+
+* O estudante deve entregar o código e demonstrar os resultados para as seguintes listas:
+ + Uma lista vazia;
+ + Uma lista sem números pares;
+ + Uma lista com valores repetidos;
+* O professor avaliará a correta construção da lista com números pares e a preservação da ordem original.
+
+**Considerações Finais (10 minutos)**
+
+* Discussão dos principais conceitos aprendidos;
+* Perguntas finais e resolução de dúvidas;
+* Anotações finais no quadro.
+
+**Avaliação:**
+
+* O estudante deve entregar o código e demonstrar os resultados para as listas mencionadas acima;
+* O professor avaliará a correta construção da lista com números pares e a preservação da ordem original.
+
+**Observações:**
+
+* O professor deve garantir que os exercícios estejam sendo resolvidos corretamente;
+* O uso de exemplos e exercícios práticos é fundamental para o entendimento dos conceitos;
+* O tempo de cada etapa pode ser ajustado conforme necessário.

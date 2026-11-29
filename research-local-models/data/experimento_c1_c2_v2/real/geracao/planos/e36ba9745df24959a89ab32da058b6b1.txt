@@ -1,0 +1,125 @@
+**PLANO DE AULA EM PORTUGUÊS**  
+**GRADE: GRADUAÇÃO EM COMPUTAÇÃO**  
+**TÓPICO: LEFT JOIN entre clientes e pedidos**  
+**DURAÇÃO: 50 minutos**  
+**METODOLOGIA: Exposição dialogada + resolução de exercícios em duplas**  
+**MATERIAIS: Computador com SQLite, tabelas de clientes e pedidos, quadro branco ou quadro digital**
+
+---
+
+### **1. ORIENTAÇÃO DE INÍCIO (5 min)**  
+**Professora:**  
+“Bom dia, pessoal! Hoje vamos falar sobre um dos tipos mais importantes de junções em SQL: o *LEFT JOIN*. Esse tipo de junção nos permite unir duas tabelas — no nosso caso, *clientes* e *pedidos* — e mostrar **todos os registros da tabela esquerda** (clientes), mesmo que não existam registros na tabela direita (pedidos).  
+
+O objetivo da aula é que você escreva uma consulta `LEFT JOIN` que liste todos os clientes e seus pedidos, e que, para os clientes sem pedidos, os campos dos pedidos apareçam como `NULL`.”
+
+**Pergunta inicial (para envolver o grupo):**  
+“Vocês já usaram uma *LEFT JOIN*? Qual seria a diferença entre ela e uma *INNER JOIN*?”
+
+---
+
+### **2. EXPOSIÇÃO DIALOGADA (10 min)**  
+**Professora:**  
+“Vamos analisar o que é uma *LEFT JOIN*?  
+- É uma **união lógica** entre duas tabelas.  
+- Mostra **todos os registros da tabela esquerda** (clientes).  
+- Se não houver correspondência na tabela direita (pedidos), os campos da direita são preenchidos com `NULL`.  
+- É diferente de uma *INNER JOIN*, que **exclui** os registros sem correspondência em ambas as tabelas.”
+
+**Exemplo prático no quadro:**  
+| Clientes | Pedidos |
+|---------|--------|
+| João    | 101    |
+| Ana     | 102    |
+| Carlos  | NULL   |
+| Maria   | NULL   |
+
+“Se fizermos um *LEFT JOIN*, a saída será:  
+- João → 101  
+- Ana → 102  
+- Carlos → NULL (nada no pedidos)  
+- Maria → NULL (nada no pedidos)”
+
+**Pergunta para o grupo:**  
+“Por que `NULL` aparece? O que isso significa?”  
+*(Esperar: “Parece que não há pedidos para esses clientes.”)*
+
+---
+
+### **3. ATASE (10 min)**  
+**Professora:**  
+“Vamos usar o SQLite para testar essa teoria.  
+Tenho duas tabelas já criadas:  
+- `clientes` (id, nome)  
+- `pedidos` (id, cliente_id, valor)”
+
+**Mostrar no quadro os dados reais da tabela `clientes`:**  
+```
+id | nome
+1  | João
+2  | Ana
+3  | Carlos
+4  | Maria
+```
+
+**Mostrar os dados da tabela `pedidos`:**  
+```
+id | cliente_id | valor
+1  | 1          | 50
+2  | 2          | 30
+```
+
+**Pergunta para o grupo:**  
+“Qual será a consulta `LEFT JOIN` que me mostre todos os clientes e seus pedidos?”  
+*(Esperar: `SELECT * FROM clientes LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id;`)*
+
+**Confirmação:**  
+“Isso é correto? Vamos testar no SQLite!”
+
+---
+
+### **4. EXERCÍCIO EM DUPAIS (20 min)**  
+**Professora:**  
+“Dividam-se em duplas. Cada dupla recebe um computador com o SQLite e as duas tabelas já criadas.  
+Vos tarefas:  
+1. Escrevam a consulta `LEFT JOIN` correta.  
+2. Execute a consulta e mostrem o resultado na tela.  
+3. Identifiquem os clientes sem pedidos (onde os campos de pedidos são `NULL`).  
+4. Anotem os valores `NULL` no quadro.”
+
+**Exemplo de tabela resultante no quadro:**  
+| id | nome   | cliente_id | valor |  
+|----|--------|------------|-------|  
+| 1  | João   | 1          | 50    |  
+| 2  | Ana    | 2          | 30    |  
+| 3  | Carlos | NULL       | NULL  |  
+| 4  | Maria  | NULL       | NULL  |  
+
+**Professora (a cada 5 min):**  
+- “Vocês já testaram a consulta? O que veem?”  
+- “Por que `valor` é `NULL` para Carlos e Maria?”  
+- “O que acontece se houver mais clientes sem pedidos?”
+
+---
+
+### **5. CONCLUSIONES E EVALUÇÃO (5 min)**  
+**Professora:**  
+“Vamos revisar o que aprendemos:  
+- O *LEFT JOIN* mantém todos os registros da tabela esquerda.  
+- Os campos da tabela direita aparecem como `NULL` se não houver correspondência.  
+- É essencial para análises completas de dados, como relatórios de clientes sem pedidos.”
+
+**Avaliação final:**  
+“Para a entrega da aula, você deve:  
+1. Submeter a consulta SQL correta.  
+2. Submeter o resultado da consulta (tabela resultante).  
+3. Identificar os valores `NULL` e explicar por que eles existem.”
+
+**Feedback rápido:**  
+“Vocês conseguiram escrever a consulta? Vocês identificaram os clientes sem pedidos? Isso é importante para entender como os dados estão organizados no banco.”
+
+---
+
+**FIM DA AULA**  
+**Total: 50 minutos**  
+**Avaliação: Entrega da consulta e tabela resultante com identificação dos `NULL`**

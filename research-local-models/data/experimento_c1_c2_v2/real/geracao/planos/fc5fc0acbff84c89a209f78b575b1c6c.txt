@@ -1,0 +1,74 @@
+# Plano de Aula: Modelagem Entidade-Relacionamento (ER) para Sistemas de Empréstimos de Biblioteca
+
+**Público-alvo:** Graduandos em Computação
+**Tópico:** Fundamentos de Banco de Dados – Modelagem Entidade-Relacionamento
+**Duração:** 50 minutos
+**Metodologia:** Exposição dialogada e resolução de exercícios em duplas
+**Recursos necessários:** Quadro branco, marcadores coloridos (papel/lápis), quadro-negro ou projetor.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1.  Identificar as entidades principais e secundárias de um sistema de empréstimos.
+2.  Definir atributos relevantes para cada entidade.
+3.  Estabelecer relacionamentos entre entidades com base nas regras de negócio.
+4.  Determinar as cardinalidades (M:N, 1:M, etc.) fundamentadas em regras do domínio.
+
+## 2. Estrutura da Aula (50 minutos)
+
+### Fase 1: Contextualização e Introdução Dialogada (10 min)
+**Ação do Professor:** Iniciar a aula apresentando o cenário do sistema de empréstimos de biblioteca, utilizando perguntas retóricas para envolver os alunos.
+
+*   **Professor:** "Vamos imaginar uma biblioteca fictícia chamada 'Bibliotecaria'. Como você descreveria o que acontece aqui? Quem entra, o quê ele pega e como isso é registrado?"
+*   **Alunos (Interagem):** Respondem livremente sobre bibliotecários, livros, leitores e processos de troca.
+*   **Professor:** "Ótimo. Mas para um computador entender isso, precisamos traduzir esses conceitos em termos técnicos. O que nós chamamos de 'entidade'? E o que é um 'atributo'?"
+*   **Dialogo rápido:** O professor esclarece brevemente que uma entidade é um objeto do mundo real (ex: Livro) e atributos são suas características (ex: Autor, Ano).
+
+### Fase 2: Exposição Dialogada – Identificação de Entidades e Atributos (15 min)
+**Ação do Professor:** Guiar a identificação das entidades principais no quadro branco, solicitando que os alunos venham identificar os atributos.
+
+*   **Professor:** "Baseado na nossa conversa anterior, quais são os atores principais e os objetos físicos deste sistema? Não me digam apenas 'livro', pense nos dados que precisamos guardar."
+*   **Interação (Duplas):** Os alunos debatem entre si e indicam no quadro as entidades sugeridas.
+    *   *Sugestões esperadas:* Biblioteca, Bibliotecário, Leitor (ou Cliente), Livro.
+    *   *Professores correção/refinamento:* "Vamos criar um campo para o tipo de documento? Então talvez 'Livro' precise ser dividido ou ter um atributo 'Tipo'."
+*   **Definição de Atributos:** O professor lista no quadro possíveis atributos (ex: `ID_Livro`, `Título`, `ISBN`), perguntando aos alunos se faltam algo crucial para identificar o objeto unicamente.
+
+### Fase 3: Análise dos Relacionamentos e Regras de Negócio (10 min)
+**Ação do Professor:** Introduzir as regras do sistema para determinar como os objetos interagem.
+
+*   **Professor:** "Agora, imagine uma situação: Um leitor vai ao balcão pedir um livro. O bibliotecário verifica a disponibilidade e entrega o livro. Depois, o leitor devolve o livro. E um bibliotecário pode cuidar de vários livros?"
+*   **Desafio aos Alunos:** Pedir que os alunos formularem verbalmente as regras lógicas entre as entidades identificadas anteriormente.
+    *   *Exemplo:* "Um leitor pode pegar quantos livros de uma vez?" (Muitos ou um só?)
+    *   *Exemplo:* "Um livro pode ser emprestado para quantos leitores ao mesmo tempo?" (Geralmente apenas um).
+*   **Construção do Diagrama Inicial:** O professor desenha linhas conectando as entidades no quadro, deixando os nomes das conexões e números vazios para preenchimento.
+
+### Fase 4: Resolução de Exercícios em Duplas (10 min)
+**Ação dos Alunos:** As duplas recebem um "rascunho" vazio do diagrama ER e devem preencher os relacionamentos, atributos faltantes e cardinalidades com base nas regras discutidas.
+
+*   **Tarefa:**
+    1.  Definir o nome do relacionamento entre `Leitor` e `Livro` (ex: `EMPRESTA`, `TEM`).
+    2.  Definir a cardinalidade baseada na regra estabelecida na Fase 3.
+        *   *Regra:* "Um leitor pode ter vários livros emprestados, mas cada livro está em mãos de apenas um leitor por vez." -> Cardinalidade: **1:M** (Um-Leitor para Muitos-Livros).
+    3.  Definir a cardinalidade entre `Biblioteca` e `Livro`.
+        *   *Regra:* "Uma biblioteca possui muitos livros, mas cada livro pertence a apenas uma biblioteca específica." -> Cardinalidade: **1:M**.
+
+### Fase 5: Finalização e Avaliação (5 min)
+**Ação do Professor:** Revisão rápida da produção das duplas e entrega da tarefa de casa.
+
+*   **Revisão Rápida:** O professor aponta para o quadro e pergunta: "Por que colocamos M no lado do Livro na relação Empresta?" Os alunos devem responder citando a regra de negócio (um livro não pode ser emprestado simultaneamente a dois leitores).
+*   **Entrega da Tarefa:**
+    *   **Atividade Prática:** As duplas devem finalizar seus diagramas no caderno ou papel, preenchendo todos os detalhes.
+    *   **Requisito de Avaliação Específica:** O estudante deve entregar o diagrama completo e redigir uma justificativa escrita para **duas cardinalidades** diferentes escolhidas no sistema, citando explicitamente as regras do negócio que sustentam essas escolhas.
+
+---
+
+## 3. Critérios de Avaliação
+A avaliação será feita com base no relatório das duplas contendo:
+1.  **Correção do Diagrama:** As entidades (`Leitor`, `Livro`, `Biblioteca`, etc.) e atributos estejam corretamente identificados? Os relacionamentos estão bem nomeados?
+2.  **Justificativa de Cardinalidades (Critério Crítico):** O estudante conseguiu identificar duas cardinalidades distintas? As justificativas apresentadas referenciam claramente as regras do sistema discutidas em aula (ex: "Um livro não pode ser emprestado a dois leitores ao mesmo tempo"), demonstrando compreensão lógica e não apenas memorização de sintaxe ER?
+
+## 4. Materiais Didáticos Utilizados
+*   **Quadro:** Para o professor expor o cenário, as entidades iniciais e guiar o raciocínio dos relacionamentos.
+*   **Papel e Lápis (dos alunos):** Para anotar atributos e desenhar as conexões durante a resolução em duplas.
+*   **Instruções Escritas:** Um breve resumo das regras do sistema de empréstimos distribuído nas duplas para garantir padronização na análise.

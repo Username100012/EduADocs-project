@@ -1,0 +1,126 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Funções com parâmetros e retorno em Python  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Iniciar a aula com um breve resumo do tema e estabelecer o objetivo de aprendizagem.
+
+**Conteúdo:**
+- Definição de funções em Python.
+- Parâmetros de uma função.
+- Retorno de valores por meio da instrução `return`.
+- Importância de funções para organização de código.
+
+**Atividade:**
+- Professora apresenta o objetivo da aula.
+- Pergunta inicial: "O que é uma função em Python?" (resposta esperada: bloco de código reutilizável que realiza uma tarefa específica).
+- Pergunta: "Como definir uma função em Python?" (resposta esperada: `def nome_funcao(...):`).
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Objetivo:** Explicar os conceitos de funções, parâmetros e retorno em Python.
+
+**Conteúdo:**
+- Sintaxe básica de definição de funções.
+- Parâmetros posicionais e nomeados.
+- Uso da instrução `return` para retornar valores.
+- Exemplo prático de função que calcula a média de três números.
+
+**Exemplo ilustrativo:**
+```python
+def calcular_media(n1, n2, n3):
+    return (n1 + n2 + n3) / 3
+```
+
+**Perguntas para estimular a reflexão:**
+- "O que acontece se colocarmos mais ou menos de 3 parâmetros na função?"
+- "Como o retorno da função é utilizado em código?"
+
+---
+
+### **3. Prática em Duplas (25 minutos)**
+
+**Objetivo:** Os alunos trabalham em duplas para implementar a função e realizar três chamadas com exemplos de notas.
+
+**Instruções:**
+- Cada dupla recebe uma folha com:
+  - A definição da função `calcular_media(n1, n2, n3)`.
+  - Exemplos de notas (ex: 7, 8, 9).
+  - Espaço para escrever as chamadas da função e imprimir os resultados.
+
+**Exemplo de chamada:**
+```python
+media1 = calcular_media(7, 8, 9)
+print("Média 1:", media1)
+
+media2 = calcular_media(5, 6, 7)
+print("Média 2:", media2)
+
+media3 = calcular_media(10, 9, 8)
+print("Média 3:", media3)
+```
+
+**Apoio:**
+- O professor está disponível para orientar as duplas.
+- O quadro é usado para mostrar exemplos e corrigir dúvidas.
+
+---
+
+### **4. Apresentação e Discussão (5 minutos)**
+
+**Objetivo:** Os alunos apresentam suas soluções e o professor corrige e complementa.
+
+**Atividade:**
+- Cada dupla apresenta a função e as três chamadas.
+- O professor verifica se a função está correta e se os resultados estão de acordo com a lógica.
+- Discute possíveis erros comuns (ex: divisão por zero, uso de parâmetros incorretos).
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Objetivo:** Avaliar a implementação e a compreensão dos conceitos.
+
+**Critérios:**
+- Função corretamente definida com três parâmetros.
+- Uso correto da instrução `return`.
+- Correto uso de chamadas da função com exemplos de notas.
+- Demonstração do resultado esperado.
+
+**Forma de Avaliação:**
+- Os alunos entregam a função e as chamadas em seu ambiente de código.
+- O professor verifica e fornece feedback individual.
+
+---
+
+### **6. Encerramento (5 minutos)**
+
+**Objetivo:** Recolher as respostas e preparar para a próxima aula.
+
+**Conteúdo:**
+- Resumo da aula.
+- Pergunta para reflexão: "Por que as funções são importantes em programação?"
+- Anúncio da próxima aula (ex: funções com parâmetros de entrada e saída).
+
+**Apoio:**
+- Dica para casa: Revisar a função e testar com mais exemplos.
+
+---
+
+### **Materiais Necessários:**
+- Computador com Python 3 instalado.
+- Editor de código (ex: VS Code, PyCharm, ou IDLE).
+- Folhas com exercícios e exemplos.
+- Quadro para anotações e exemplos.
+- Caneta e lápis.
+
+---
+
+**Nota:** A aula foi planejada com base no nível de ensino de graduação em Computação, considerando a necessidade de fundamentos sólidos em programação, com ênfase na compreensão de funções e seus parâmetros.

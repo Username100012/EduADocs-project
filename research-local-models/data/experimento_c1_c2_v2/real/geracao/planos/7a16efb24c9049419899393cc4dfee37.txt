@@ -1,0 +1,52 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração:** 50 minutos
+
+**Objetivo de Aprendizagem:**
+
+* Implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+* Compreender a estrutura básica de uma função em Python, incluindo parâmetros e retorno.
+* Aplicar a sintaxe de definição e chamada de funções em Python.
+
+**Metodologia:**
+
+1. **Introdução (5 minutos)**: Explique brevemente o conceito de funções em programação e sua importância. Peça para que os estudantes compartilhem exemplos de situações em que as funções são úteis.
+2. **Exposição (15 minutos)**: Apresente a sintaxe básica de definição e chamada de funções em Python, utilizando a notação `def` e exemplos simples. Destaque a importância dos parâmetros e do retorno.
+3. **Exercícios em Duplas (15 minutos)**: Distribua os estudantes em duplas e peça que cada par crie uma função que receba três notas como parâmetros e retorne sua média aritmética. Encoraje-os a testar suas funções com diferentes conjuntos de notas.
+4. **Avaliação (10 minutos)**: Peça que os estudantes entreguem suas funções e demonstrem três chamadas com seus argumentos e respectivos valores de retorno.
+
+**Materiais:**
+
+* Computador com Python 3 instalado.
+* Editor de código (por exemplo, PyCharm, Visual Studio Code).
+* Conjuntos de notas de exemplo (por exemplo, 10, 8, 9).
+* Quadro para anotações.
+
+**Estrutura da Aula:**
+
+1. **Início da Aula (0-5 minutos)**
+	* Apresentação do objetivo da aula.
+	* Perguntas iniciais sobre funções em programação.
+2. **Exposição (5-20 minutos)**
+	* Definição e chamada de funções em Python.
+	* Exemplos simples.
+	* Discussão sobre parâmetros e retorno.
+3. **Exercícios em Duplas (20-35 minutos)**
+	* Distribuição dos estudantes em duplas.
+	* Criação de funções que recebam três notas e retorne sua média aritmética.
+	* Testagem das funções com diferentes conjuntos de notas.
+4. **Avaliação (35-50 minutos)**
+	* Entrega das funções.
+	* Demonstração das chamadas com argumentos e respectivos valores de retorno.
+
+**Avaliação:**
+
+O estudante será avaliado com base na entrega da função e na demonstração das chamadas com argumentos e respectivos valores de retorno. A avaliação será feita durante a aula.
+
+**Observações:**
+
+* Encoraje os estudantes a questionar e compartilhar suas ideias durante a exposição e os exercícios.
+* Peça que os estudantes compartilhem suas funções e chamadas com os colegas.
+* Certifique-se de que os estudantes entenham a estrutura básica de funções em Python e sua importância.

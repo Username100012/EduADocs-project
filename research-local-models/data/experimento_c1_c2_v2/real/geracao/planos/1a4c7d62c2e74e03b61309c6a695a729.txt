@@ -1,0 +1,56 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivos:**
+
+* Entender a estrutura condicional em Python (if, elif, else);
+* Saber como usar a estrutura condicional para classificar um número inteiro como positivo, negativo ou zero.
+
+**Materiais:**
+
+* Computador com Python 3 instalado;
+* Editor de código (ex: PyCharm, Visual Studio Code);
+* Enunciado do problema;
+* Quadro;
+
+**Preliminar (5 minutos)**
+
+* Apresentação do tópico da aula: estruturas condicionais em Python;
+* Perguntas iniciais para verificar o conhecimento prévio dos estudantes.
+
+**Exposição Dialogada (20 minutos)**
+
+* Introdução à estrutura condicional em Python: if, elif, else;
+* Explicação da sintaxe e do funcionamento da estrutura condicional;
+* Exemplos de uso da estrutura condicional para classificar números inteiros como positivos, negativos ou zero;
+* Discussão sobre a importância da estrutura condicional em programação.
+
+**Resolução de Exercícios (15 minutos)**
+
+* Distribuição de exercícios em duplas:
+ + Peça para cada dupla implementar uma estrutura if/elif/else que classifique um número inteiro como positivo, negativo ou zero;
+ + As duplas devem compartilhar seus códigos e discutir as soluções com os colegas;
+ + O professor circula para ajudar e esclarecer dúvidas.
+
+**Atividade Prática (10 minutos)**
+
+* Peça para cada dupla demonstrar sua execução com um número positivo, um negativo e zero;
+* O professor deve verificar se o código está correto e se a estrutura condicional está sendo usada corretamente.
+
+**Avaliação (10 minutos)**
+
+* As duplas devem entregar o código implementado;
+* O professor avalia o código e confirma se o estudante alcançou os objetivos da aula.
+
+**Conclusão (5 minutos)**
+
+* Resumo da aula e dos principais conceitos aprendidos;
+* Perguntas finais para verificar a compreensão do estudante.
+
+**OBSERVAÇÃO:**
+
+* O professor deve garantir que os estudantes tenham acesso a um computador com Python 3 instalado e um editor de código durante a aula;
+* O professor deve estar disponível para ajudar e esclarecer dúvidas durante a aula.

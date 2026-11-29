@@ -1,0 +1,51 @@
+**Plano de Aula: O tópico da aula é testes unitários de uma função de cálculo de desconto em Python.**
+
+**Objetivo de Aprendizagem:**
+
+- Implementar testes unitários que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto conforme seu contrato.
+
+**Duração:** A duração da aula é de 50 minutos.
+
+**Metodologia:**
+
+1. **Exposição Dialogada:** 15 minutos
+   - Introdução ao conceito de desconto de investimentos e a função de cálculo de desconto.
+   - Explicação das principais propriedades da função de cálculo de desconto.
+   - Discussão sobre as implicações práticas do uso da função de cálculo de desconto em diferentes cenários.
+
+2. **Reunião em Duplas:** 25 minutos
+   - Divisão do trabalho em duplas, onde cada estudante será responsável por uma parte específica do projeto.
+   - Exemplo de como implementar testes unitários para a função de cálculo de desconto.
+
+3. **Desenvolvimento:** 15 minutos
+   - Estudo de como implementar testes unitários para a função de cálculo de desconto em Python.
+   - Aprender a usar o módulo unittest para escrever e executar testes unitários.
+
+4. **Reunião em Duplas:** 20 minutos
+   - Reunião em duplas para discussão sobre os resultados dos testes unitários.
+   - Aprender a trabalhar em equipe, identificar possíveis erros e encontrar soluções.
+
+**Testes Unitários:**
+
+- Testar a função de cálculo de desconto em diferentes cenários:
+  - Cenário de investimento de um investidor com um patrimônio inicial de R$ 100.000,00 e um retorno de investimento de 10% ao ano.
+  - Cenário de investimento de um investidor com um patrimônio inicial de R$ 500.000,00 e um retorno de investimento de 5% ao ano.
+  - Cenário de investimento de um investidor com um patrimônio inicial de R$ 1.000.000,00 e um retorno de investimento de 20% ao ano.
+
+**Objetivos de Aprendizagem:**
+
+- Implementar testes unitários para a função de cálculo de desconto.
+- Compreender as propriedades da função de cálculo de desconto e como aplicá-la em diferentes cenários.
+- Exibir a importância do testes unitários em desenvolvimento de software.
+
+**Vantagens:**
+
+- Aumenta a confiabilidade e a precisão do software.
+- Facilita a identificação e o correção de erros.
+- Aumenta a facilidade de manutenção e atualização do software.
+
+**Desafios:**
+
+- A necessidade de testar a função de cálculo de desconto em diferentes cenários.
+- A dificuldade de implementar testes unitários eficazes.
+- A necessidade de trabalhar em equipe para resolver problemas e identificar erros.

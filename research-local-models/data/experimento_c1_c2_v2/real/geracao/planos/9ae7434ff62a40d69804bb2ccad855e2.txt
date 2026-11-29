@@ -1,0 +1,94 @@
+# Plano de Aula: Listas em Python (Filtragem)
+
+**Disciplina:** Programação I / Algoritmos e Estrutura de Dados  
+**Público-alvo:** Graduação em Computação  
+**Tempo total:** 50 minutos  
+**Tópico:** Operações com Listas, Iteração e Filtragem de Dados  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a estrutura interna de listas em Python.
+*   Utilizar loops (`for`) combinados com condicionais (`if`) para percorrer sequências de dados.
+*   Implementar lógica de filtragem para extrair elementos que atendam a um critério específico (números pares).
+*   Lidar com casos limites: listas vazias, listas sem resultados e listas com valores repetidos.
+
+---
+
+## 2. Recursos Necessários
+*   Computadores equipados com Python 3 instalado.
+*   Ambiente de desenvolvimento integrado (IDE) como VS Code, PyCharm ou Jupyter Notebook.
+*   Quadro branco/pincel para anotações conceituais.
+*   Projetor para demonstração do código em tempo real.
+
+---
+
+## 3. Desenvolvimento da Aula (Cronograma de 50 min)
+
+### Parte 1: Introdução e Conceitos (10 minutos)
+**Atividade:** Exposição Dialogada + Quadro
+1.  **Contextualização (2 min):** O professor inicia perguntando como os alunos imaginam que o computador "encontra" um item específico dentro de uma coleção grande. Introduce-se a analogia da lista como uma fila de pessoas onde queremos manter apenas quem tem uma característica específica (ex: idade par).
+2.  **Revisão Rápida (3 min):** Breve recapitulação sobre listas em Python (`[]`), índices e o conceito de iterável. Escrever no quadro: `lista = [1, 2, 3, 4, 5]`.
+3.  **O Desafio do Dia (5 min):** Apresentar a tarefa principal: *"Dada uma lista de inteiros, criei uma nova lista contendo apenas os números pares, mantendo a ordem original."*
+    *   Discutir com a turma: "Precisamos modificar a lista original?" (Não). "Como vamos checar se é par?" (`num % 2 == 0`).
+
+### Parte 2: Demonstração Guiada e Codificação (25 minutos)
+**Atividade:** Exposição Dialogada seguida de Exercícios em Duplas
+1.  **Solução Interativa no Quadro/Projetor (10 min):**
+    *   O professor escreve uma lista exemplo no quadro: `[3, 8, 1, 10, 4, 15, 6]`.
+    *   Juntos, definem a estrutura da solução. Não é necessário criar um loop `while`, mas sim um `for` iterando sobre o índice ou diretamente sobre os elementos.
+    *   **Abordagem Pedagógica:** Incentivar os alunos a tentarem escrever o código primeiro antes de mostrar a solução pronta.
+    *   **Código Alvo:**
+      ```python
+      numeros = [3, 8, 1, 10, 4, 15, 6]
+      pares = []
+
+      for numero in numeros:
+          if numero % 2 == 0:
+              pares.append(numero)
+      
+      print(pares) # Saída esperada: [8, 10, 4, 6]
+      ```
+    *   Explicar detalhadamente o que acontece em cada linha: a iteração, a verificação de resto da divisão (`%`) e o método `append()`.
+
+2.  **Exercícios em Duplas (15 min):**
+    *   Os alunos se reúnem em duplas nos computadores.
+    *   **Tarefa Prática:** Implementar a função `filtrar_pares(lista_inteiros)` que retorna uma nova lista com os pares.
+    *   O professor circula pela sala, auxiliando apenas quando necessário, focando na lógica de implementação e não apenas na sintaxe.
+    *   Os alunos devem testar sua função manualmente no terminal ou printando o resultado.
+
+### Parte 3: Avaliação e Consolidação (15 minutos)
+**Atividade:** Entrega de Código + Discussão de Casos Limite
+1.  **Entrega do Código (5 min):** Cada dupla envia o arquivo `.py` ou colar o código no repositório da turma/chatt.
+2.  **Avaliação de Robustez (10 min):**
+    *   O professor projeta três cenários de teste no quadro e pede para que as duplas verifiquem se seu código lida corretamente com eles:
+        *   **Cenário A:** Lista vazia `[]`. (Esperado: retorna `[]`).
+        *   **Cenário B:** Lista sem números pares `[1, 3, 5, 7]`. (Esperado: retorna `[]`).
+        *   **Cenário C:** Lista com valores repetidos `[2, 2, 4, 1, 4]`. (Esperado: retorna `[2, 2, 4, 4]`, preservando a ordem e multiplicidade).
+    *   Se algum grupo falhar em um desses cenários, o professor corrige no quadro rapidamente, reforçando que loops simples lidam naturalmente com repetições e listas vazias (o loop simplesmente não executa ou nunca encontra o par).
+
+---
+
+## 4. Critérios de Avaliação
+A avaliação será processual e baseada na entrega física/digital do código:
+1.  **Correção Lógica:** O código deve retornar a lista correta para todas as três condições de teste (vazia, sem pares, repetidos).
+2.  **Preservação de Ordem:** Verificar se a ordem dos elementos encontrados é igual à ordem original na lista de entrada.
+3.  **Independência de Dados:** O código não pode alterar a lista original (não deve haver reatribuição da variável `lista` dentro do bloco lógico).
+
+---
+
+## 5. Fechamento e Tarefa de Casa (2 minutos finais)
+*   Recapitular a importância de criar listas novas (`pares = []`) em vez de tentar sobrescrever a lista original enquanto iteramos (evitando bugs comuns de `RuntimeError`).
+*   **Tarefa para a próxima aula:** Refatorar o código usando uma *Compreensão de Lista* (List Comprehension) como um desafio opcional, comparando a sintaxe tradicional com a compacta.
+
+---
+
+### Roteiro Visual para o Quadro Branco (Sugestão)
+
+| Seção | Conteúdo a ser escrito no quadro |
+| :--- | :--- |
+| **Topo** | Tópico: Filtragem de Listas em Python |
+| **Centro Esq.** | Conceito: `n % 2 == 0` significa número par |
+| **Centro Dir.** | Exemplo passo-a-passo:<br>`lista = [1, 2, 3]`<br>`res = []`<br>`se 1%2!=0 -> ignora`<br>`se 2%2==0 -> res.append(2)` |
+| **Baixo** | Casos de Teste:<br>1. `[]` <br>2. `[1,3,5]` <br>3. `[2,2,4]` |

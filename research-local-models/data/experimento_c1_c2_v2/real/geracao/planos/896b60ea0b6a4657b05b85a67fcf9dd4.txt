@@ -1,0 +1,74 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Objetivo**: Ao final da aula, o estudante deverá escrever uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100.
+
+**Duração**: 50 minutos
+
+**Nível de Ensino**: Graduação em Computação
+
+**Metodologia**:
+
+1. Introdução (5 minutos)
+ * Exposição dialogada sobre a importância do SELECT e WHERE em SQL.
+ * Explicação de como utilizar SELECT e WHERE para filtrar dados em uma tabela.
+2. Exposição Dialogada (10 minutos)
+ * Explicação detalhada de como utilizar SELECT e WHERE em SQL.
+ * Exemplo de consulta SQL que selecione todos os registros de uma tabela.
+ * Discussão sobre como utilizar WHERE para filtrar dados.
+3. Exercícios em Duplas (20 minutos)
+ * Distribuição dos alunos em duplas.
+ * Cada dupla receberá uma tabela de produtos com dados de exemplo e um computador com SQLite.
+ * As duplas precisam escrever uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100.
+ * A dupla deverá explicar quais registros foram excluídos pelo filtro.
+4. Resolução de Exercícios (10 minutos)
+ * Os professores irão circular pelas duplas e ajudar os alunos a escrever a consulta SQL.
+ * Os professores também verificarão se a dupla entendeu o que foi excluído pelo filtro.
+5. Avaliação (5 minutos)
+ * Os professores irão fazer uma roda de discussão sobre as consultas SQL escritas pelas duplas.
+ * Os professores irão avaliar a consulta SQL e a tabela resultante.
+ * Os professores irão entregar feedback aos alunos sobre suas consultas SQL.
+
+**Materiais**:
+
+* Computador com SQLite
+* Tabela de produtos com dados de exemplo
+* Quadro
+
+**Avaliação**:
+
+* A consulta SQL escrita pelas duplas.
+* A tabela resultante.
+* Explicação de quais registros foram excluídos pelo filtro.
+
+**Estrutura da Tabela de Produtos**:
+
+| Coluna | Tipo de Dado |
+| --- | --- |
+| id | Inteiro |
+| nome | Vocabular |
+| preço | Real |
+
+**Dados de Exemplo**:
+
+| id | nome | preço |
+| --- | --- | --- |
+| 1 | Lápis | 20,00 |
+| 2 | Caneta | 5,00 |
+| 3 | Borracha | 10,00 |
+| 4 | Lapiseira | 15,00 |
+| 5 | Cadeira | 200,00 |
+
+**Considere as Regras de Seleção**:
+
+* Se o preço for superior a 100, a consulta deve incluir apenas os registros com esse preço.
+* Se o preço for inferior ou igual a 100, a consulta deve incluir apenas os registros com um preço menor que 100.
+
+**Exemplo de Consulta SQL**:
+
+```sql
+SELECT nome, preço
+FROM produtos
+WHERE preço > 100;
+```
+
+Espero que isso ajude! Se tiver alguma dúvida, sinta-se à vontade para perguntar.

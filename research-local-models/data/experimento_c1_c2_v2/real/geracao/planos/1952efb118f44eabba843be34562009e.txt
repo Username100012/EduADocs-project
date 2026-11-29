@@ -1,0 +1,106 @@
+## Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Disciplina:** Algoritmos e Estruturas de Dados / Programação em Python
+**Público-Alvo:** Graduandos em Computação
+**Tópico:** Estruturas de Repetição em Python (Foco no `for` loop)
+**Duração:** 50 minutos
+**Objetivo Geral:** Capacitar o estudante a utilizar estruturas de repetição em Python para automatizar tarefas de iteração.
+**Objetivo Específico (Aprendizagem):** Ao final da aula, o estudante deverá implementar um laço `for` que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado pelo usuário.
+
+---
+
+### 1. Recursos Necessários
+
+* **Hardware:** Computadores com acesso à internet e ambiente de desenvolvimento.
+* **Software:** Python 3 instalado, Editor de código (VS Code, PyCharm, ou ambiente online como Google Colab).
+* **Materiais:** Projeção (Quadro/Data Show), Quadro físico para anotações, Material impresso (Enunciado do Problema e Tabela de Rastreamento).
+
+### 2. Estrutura da Aula (50 Minutos)
+
+| Fase | Atividade | Duração Estimada | Metodologia | Foco |
+| :--- | :--- | :--- | :--- | :--- |
+| **I. Introdução e Revisão** | Apresentação do tema, motivação e revisão de conceitos básicos. | 5 min | Exposição Dialogada | Conexão com a programação. |
+| **II. Desenvolvimento Teórico** | Explanação detalhada sobre o laço `for` em Python. | 15 min | Exposição Dialogada e Demonstração | Sintaxe, `range()`, e conceito de iteração. |
+| **III. Prática Guiada (Conceitual)** | Demonstração da solução do problema alvo no quadro. | 10 min | Demonstração e Esclarecimento | Aplicação da lógica na soma acumulada. |
+| **IV. Resolução em Duplas** | Aplicação prática do conceito em grupos. | 15 min | Resolução de Exercícios em Duplas | Fixação do conhecimento e colaboração. |
+| **V. Conclusão e Avaliação** | Revisão rápida e distribuição dos requisitos de entrega. | 5 min | Feedback e Instrução | Garantir que os objetivos de avaliação sejam claros. |
+
+---
+
+### 3. Detalhamento das Atividades
+
+#### Fase I: Introdução e Revisão (5 min)
+
+* **Abertura (2 min):** Iniciar a aula perguntando aos alunos: "Como vocês escreveriam um programa que imprime os números de 1 a 10 sem repetir o comando `print()` 10 vezes?". (Esperar respostas que remetem a repetição).
+* **Motivação (3 min):** Introduzir o conceito de **automação e repetição** na programação. Apresentar as estruturas de controle de fluxo como a ferramenta essencial para evitar código repetitivo (DRY - Don't Repeat Yourself). Apresentar o laço de repetição como o foco de hoje.
+
+#### Fase II: Desenvolvimento Teórico (15 min)
+
+* **Conceito de Repetição (5 min):** Explicar o que é iteração. Diferenciar brevemente `while` (repetir enquanto uma condição for verdadeira) e `for` (repetir um número conhecido de vezes ou sobre uma sequência).
+* **Foco no `for` em Python (10 min):**
+    * **Sintaxe:** Apresentar a sintaxe básica: `for variavel in iteravel:`.
+    * **Função `range()`:** Dedicar tempo para explicar o `range(start, stop, step)`. *Exemplo chave:* Como `range(1, 6)` gera os números 1, 2, 3, 4, 5.
+    * **Demonstração no Quadro:** Escrever um código simples para iterar sobre uma lista e, em seguida, iterar sobre um intervalo numérico usando `range()`.
+
+#### Fase III: Prática Guiada (10 min)
+
+* **Enunciado do Problema (2 min):** Projetar ou entregar o enunciado: **"Implementar um programa que solicite ao usuário um número inteiro positivo ($N$) e calcule a soma de todos os inteiros de 1 até $N$ utilizando um laço `for`."**
+* **Rastreamento e Lógica (8 min):**
+    1. **Definição:** Definir a variável acumuladora (`soma = 0`).
+    2. **Iteração:** Definir o `for` loop usando `range(1, N + 1)`.
+    3. **Acumulação:** Dentro do loop, executar `soma = soma + i` (ou `soma += i`).
+    4. **Demonstração Passo a Passo:** Usar o quadro para rastrear a execução para $N=3$:
+        * Inicial: `soma = 0`
+        * $i=1$: `soma = 0 + 1 = 1`
+        * $i=2$: `soma = 1 + 2 = 3`
+        * $i=3$: `soma = 3 + 3 = 6`
+        * Resultado: 6.
+
+#### Fase IV: Resolução em Duplas (15 min)
+
+* **Divisão de Grupos (2 min):** Organizar os alunos em duplas. Distribuir o enunciado e o material de rastreamento.
+* **Execução (13 min):** As duplas devem:
+    1. Implementar o código em Python 3 no ambiente de desenvolvimento.
+    2. Executar o código para os casos de teste: **Limite = 1** e **Limite = 5**.
+    3. Preencher a tabela de rastreamento (o que foi acumulado em cada passo) para esses dois limites.
+* **Circulação do Professor:** O professor deve circular pela sala, monitorando, ajudando em bloqueios conceituais (ex: erro no `range()`, confusão na inicialização do acumulador) e incentivando a discussão entre os pares.
+
+#### Fase V: Conclusão e Avaliação (5 min)
+
+* **Verificação Rápida (3 min):** Pedir que 1 ou 2 duplas compartilhem rapidamente seus códigos e a lógica do rastreamento. Reforçar a importância de inicializar variáveis de acumulação com zero.
+* **Instrução de Entrega (2 min):** Esclarecer os requisitos da avaliação:
+    1. **Entrega 1:** O código Python funcional.
+    2. **Entrega 2:** A tabela de rastreamento preenchida (mostrando a soma acumulada para $N=1$ e $N=5$).
+
+---
+
+### 4. Avaliação
+
+**Critérios de Avaliação:**
+
+1. **Funcionalidade do Código (Peso Alto):** O programa compila e calcula corretamente a soma para qualquer inteiro positivo fornecido.
+2. **Rastreamento (Peso Alto):** A tabela de rastreamento está preenchida de forma precisa para os limites 1 e 5, demonstrando compreensão do processo de acumulação.
+
+**Formato da Entrega:** Arquivo de código (`.py`) e o documento contendo a tabela de rastreamento.
+
+---
+### **Material de Apoio (Para Distribuição)**
+
+#### **Enunciado do Problema:**
+
+> **Título:** Soma Iterativa
+>
+> **Requisito:** Desenvolver um programa em Python que solicite ao usuário um número inteiro positivo, $N$. O programa deve, em seguida, utilizar um laço `for` para calcular e exibir a soma de todos os inteiros de 1 até $N$ (inclusive).
+
+#### **Tabela de Rastreamento (Exemplo):**
+
+| Limite ($N$) | Passo ($i$) | Valor de $i$ | Soma Acumulada (Antes da Soma) | Soma Acumulada (Após a Soma) |
+| :---: | :---: | :---: | :---: | :---: |
+| **1** | Inicialização | - | 0 | 0 |
+| | 1 | 1 | 0 | 1 |
+| **5** | Inicialização | - | 0 | 0 |
+| | 1 | 1 | 0 | 1 |
+| | 2 | 2 | 1 | 3 |
+| | 3 | 3 | 3 | 6 |
+| | 4 | 4 | 6 | 10 |
+| | 5 | 5 | 10 | 15 |

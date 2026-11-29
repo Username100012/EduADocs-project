@@ -1,0 +1,111 @@
+## Plano de Aula: Refatoração por Extração de Função em Python com Duplicação
+
+**Curso:** Graduação em Computação
+
+**Disciplina:** Programação Orientada a Objetos / Estruturas de Dados / Engenharia de Software (Ajustar conforme a disciplina específica)
+
+**Tópico:** Refatoração por Extração de Função em Código Python com Duplicação
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Informações Gerais
+
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá extrair uma função de um trecho de código duplicado, preservando os resultados observados nos testes fornecidos.
+
+**Pré-requisitos:** Conhecimento básico de sintaxe Python, compreensão de funções e variáveis, e noção de boas práticas de programação (DRY - Don't Repeat Yourself).
+
+**Metodologia:** Exposição Dialogada (Teoria) seguida de Resolução de Exercícios em Duplas (Prática).
+
+**Materiais Necessários:**
+* Computador com Python 3 instalado.
+* Código de exemplo com duplicação.
+* Conjunto de testes (casos de teste) para verificação de regressão.
+* Quadro branco ou projetor para anotações e discussão.
+
+---
+
+### 2. Desenvolvimento da Aula (50 Minutos)
+
+| Tempo (Minutos) | Etapa | Atividades do Professor | Atividades dos Alunos | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-10 min** | **Introdução e Contextualização** | Apresentar o conceito de "Código Duplicado" e seus problemas (manutenção, bugs, dificuldade de leitura). Introduzir o princípio DRY (Don't Repeat Yourself). Apresentar o objetivo da aula: Refatorar usando extração de função. | Participação na discussão inicial. Anotações sobre os problemas da duplicação. | Quadro/Projetor, Slides (conceitos de DRY). |
+| **10-25 min** | **Exposição Dialogada (Teoria)** | Apresentar o código de exemplo com duplicação. Guiar a análise: 1. Identificar o trecho duplicado. 2. Discutir como a extração de uma função resolve o problema (reutilização, clareza). 3. Mostrar como adaptar as chamadas para a nova função. | Análise guiada do código. Perguntas e esclarecimentos sobre a lógica da refatoração. | Código de Exemplo (no quadro/tela). |
+| **25-40 min** | **Resolução de Exercícios em Duplas (Prática)** | Distribuir o código de exemplo e os testes. Instruir os alunos a trabalharem em duplas para refatorar o código, focando em criar a função e substituir a duplicação. Circular pela sala, oferecendo *feedback* e auxiliando na depuração. | Trabalho em duplas: Implementação da refatoração. Execução dos testes para verificar se a funcionalidade foi preservada (Testes de Regressão). | Computadores, Códigos e Testes. |
+| **40-50 min** | **Discussão, Verificação e Conclusão** | Solicitar que algumas duplas apresentem suas soluções (mostrando o código "Antes" e "Depois"). Revisar os resultados dos testes. Reforçar a importância da clareza e da manutenibilidade do código. Responder a dúvidas finais. | Apresentação das soluções. Discussão sobre as diferentes abordagens de extração. Dúvidas finais. | Quadro/Projetor. |
+
+---
+
+### 3. Material Didático Detalhado
+
+#### A. Código de Exemplo (Sugestão)
+
+**(O professor deve preparar um código claro com funções repetitivas. Exemplo abaixo):**
+
+```python
+# Código Original com Duplicação
+def calcular_area_retangulo(largura, altura):
+    """Calcula a área de um retângulo."""
+    return largura * altura
+
+def calcular_area_circulo(raio):
+    """Calcula a área de um círculo."""
+    import math
+    return math.pi * (raio ** 2)
+
+# --- Trecho que será refatorado (Duplicação) ---
+def processar_formas(tipo, dados):
+    if tipo == "retangulo":
+        # Duplicação 1
+        area = calcular_area_retangulo(dados['largura'], dados['altura'])
+        print(f"Área do Retângulo: {area}")
+    elif tipo == "circulo":
+        # Duplicação 2
+        area = calcular_area_circulo(dados['raio'])
+        print(f"Área do Círculo: {area}")
+
+# --- Testes de Regressão ---
+testes = [
+    ({"largura": 5, "altura": 10}, "retangulo"),
+    ({"raio": 3}, "circulo")
+]
+
+print("--- Executando Testes ---")
+for dados, tipo in testes:
+    processar_formas(tipo, dados)
+print("--- Fim dos Testes ---")
+```
+
+#### B. Testes de Regressão (Para Verificação)
+
+Os testes fornecidos garantem que a refatoração não quebre a funcionalidade existente.
+
+* **Teste 1:** Entrada para retângulo (Esperado: $5 \times 10 = 50$)
+* **Teste 2:** Entrada para círculo (Esperado: $\pi \times 3^2 \approx 28.27$)
+
+---
+
+### 4. Avaliação
+
+A avaliação será formativa e somativa, baseada na entrega do trabalho prático:
+
+**Critérios de Avaliação:**
+
+1. **Código Antes e Depois:** Apresentação clara do código original e da versão refatorada.
+2. **Implementação da Função:** A função extraída deve ser logicamente correta e reutilizável.
+3. **Preservação da Funcionalidade (Testes):** O código refatorado deve passar em todos os testes de regressão fornecidos.
+4. **Comentários:** Explicação clara (escrita no código ou em um breve relatório) sobre qual duplicação foi removida e como a nova função foi utilizada.
+
+**Formato de Entrega:** Entrega do arquivo Python modificado e um breve parágrafo explicando a refatoração.
+
+---
+
+### 5. Reflexão e Próximos Passos
+
+* **Para o Professor:** Observar a capacidade dos alunos de identificar o padrão de duplicação e a transição do pensamento procedural para o pensamento orientado a funções.
+* **Para os Alunos:** Refletir sobre como a extração de funções melhora a **legibilidade**, a **manutenibilidade** e a **reutilização** do código.
+
+**Próxima Aula Sugerida:** Introdução a Programação Orientada a Objetos (Classes e Objetos) como uma forma avançada de abstração e reutilização de código.

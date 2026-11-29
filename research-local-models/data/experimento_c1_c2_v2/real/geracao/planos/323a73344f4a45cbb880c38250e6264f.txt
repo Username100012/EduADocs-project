@@ -1,0 +1,67 @@
+**Plano de Aula – Estruturas Condicionais em Python**  
+**Turma:** Graduação em Computação  
+**Ano Acadêmico:** 2025  
+**Disciplina:** Programação I  
+**Aula:** 12  
+**Tema:** Estruturas condicionais em Python  
+**Duração:** 50 minutos  
+**Objetivo:**  
+Ao final da aula, o estudante deverá ser capaz de implementar uma estrutura `if/elif/else` que classifique um número inteiro como **positivo**, **negativo** ou **zero**.
+
+---
+
+### **1. Conhecimentos a serem desenvolvidos**
+- Compreensão de estruturas condicionais em Python.
+- Uso correto de `if`, `elif` e `else`.
+- Aplicação de lógica condicional para tomar decisões em programação.
+
+---
+
+### **2. Materiais didáticos**
+- Projetor com Python 3 instalado.
+- Computador com editor de código (ex: VS Code ou IDLE).
+- Quadro branco.
+- Enunciado do problema impresso ou projetado.
+- Plano de aula impresso ou digital.
+
+---
+
+### **3. Estrutura da aula**
+
+| Tempo | Atividade | Descrição |
+|-------|----------|-----------|
+| 5 min | **Abertura** | Pergunta inicial: "Como vocês já usaram decisões em programação? O que acontece se o usuário digitar um valor zero?" |
+| 10 min | **Exposição dialogada** | Explicação do enunciado: classificar um número inteiro como positivo, negativo ou zero. Mostra o fluxo: <br> - Leitura de um número <br> - Verificação com `if/elif/else` <br> - Saída do resultado. <br> Demonstração em Python: <br> ```python\nnumero = int(input("Digite um número: "))\nif numero > 0:\n    print("Positivo")\nelif numero < 0:\n    print("Negativo")\nelse:\n    print("Zero")\n``` |
+| 25 min | **Resolução em duplas** | Em duplas, os estudantes desenvolvem o código conforme o enunciado. O professor circula, esclarecendo dúvidas e garantindo uso correto de estruturas condicionais. |
+| 5 min | **Conclusão e avaliação formativa** | Reunião rápida: "O que aprendemos hoje? Qual estrutura condicional usamos? Em que situação poderia haver erro?" |
+
+---
+
+### **4. Enunciado do problema**
+> Crie um programa em Python que, a partir da leitura de um número inteiro, determine se o número é **positivo**, **negativo** ou **zero** e exiba o resultado.
+
+---
+
+### **5. Avaliação**
+- **Entrega:** Código compilado e executado pelo estudante.
+- **Execução:** O programa deve funcionar corretamente com:
+  1. Um número positivo (ex: 5)
+  2. Um número negativo (ex: -3)
+  3. Zero (ex: 0)
+- **Critérios de avaliação:**
+  - Uso correto das estruturas `if`, `elif` e `else`.
+  - Leitura e conversão do input para inteiro (`int()`).
+  - Saída do resultado exatamente como esperado.
+  - Código legível e sem erros de sintaxe.
+
+---
+
+### **6. Observações do professor**
+- O aluno deve compor o código **sem copiar** e **com colaboração em duplas**.
+- É permitido o uso do computador para testar o código individualmente, mas a entrega deve ser coletiva.
+- O professor pode usar o quadro para registrar o nome do grupo e o código final.
+
+---
+
+**Conclusão:**  
+Esta aula visa consolidar o uso de estruturas condicionais em Python, aplicando-as a um problema simples e realista. O aluno sairá da aula com um código funcional e com a certeza de que "condições" são fundamentais na lógica de programação.

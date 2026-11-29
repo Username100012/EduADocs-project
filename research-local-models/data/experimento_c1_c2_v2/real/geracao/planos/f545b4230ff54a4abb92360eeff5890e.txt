@@ -1,0 +1,55 @@
+**Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação**
+
+**Objetivos:**
+
+* Compreender a importância da refatoração em programação;
+* Aprender a identificar e remover duplicação em código Python;
+* Desenvolver habilidade em extrair funções de trechos de código duplicados.
+
+**Materiais:**
+
+* Computador com Python 3 instalado;
+* Código com duplicação (disponível no quadro);
+* Testes de regressão fornecidos (disponível no quadro);
+* Quadro para exposição e discussão.
+
+**Duração:** 50 minutos
+
+**Estrutura da Aula:**
+
+1. **Introdução (5 minutos)**
+	* Exposição dialogada sobre a importância da refatoração em programação;
+	* Discussão sobre a duplicação em código e seus efeitos negativos.
+2. **Análise do Código (10 minutos)**
+	* Exposição dialogada sobre o código com duplicação;
+	* Identificação das áreas de duplicação e discussão sobre os efeitos negativos da duplicação.
+3. **Extrair Função (15 minutos)**
+	* Exposição dialogada sobre a refatoração por extração de função;
+	* Discussão sobre as etapas para extrair uma função de um trecho de código duplicado;
+	* Demonstração da extração de função em um trecho de código duplicado.
+4. **Resolução de Exercícios em Duplas (10 minutos)**
+	* Os estudantes trabalharão em duplas para extrair funções de trechos de código duplicados;
+	* Os professores estarão disponíveis para ajudar e orientar.
+5. **Avaliação (10 minutos)**
+	* Os estudantes deverão entregar o código antes e depois da refatoração;
+	* Execução dos testes de regressão fornecidos;
+	* Explicação da duplicação removida e da refatoração realizada.
+
+**Quadro:**
+
+* No quadro, será exibido o código com duplicação e os testes de regressão;
+* Os estudantes podem fazer perguntas e discutir sobre a refatoração e a extração de função.
+
+**Avaliação:**
+
+* Código antes e depois da refatoração;
+* Execução dos testes de regressão;
+* Explicação da duplicação removida e da refatoração realizada.
+
+**Observações:**
+
+* O tempo de cada atividade pode ser ajustado de acordo com a necessidade dos estudantes.
+* É importante que os professores estejam disponíveis para ajudar e orientar durante a resolução dos exercícios.
+* A avaliação será realizada com base na entrega do código antes e depois da refatoração, execução dos testes de regressão e explicação da duplicação removida.
+
+Esperamos que este plano de aula seja útil para o desenvolvimento dos estudantes em refatoração por extração de função em código Python com duplicação.

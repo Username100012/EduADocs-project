@@ -1,0 +1,86 @@
+## Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Curso:** Graduação em Computação
+
+**Disciplina:** Programação / Estruturas de Controle
+
+**Tópico:** Estruturas de Repetição em Python – Laço `for`
+
+**Duração:** 50 minutos
+
+**Público-Alvo:** Estudantes de Graduação em Computação
+
+---
+
+### 1. Objetivos
+
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá ser capaz de implementar um laço `for` em Python para calcular a soma dos inteiros de 1 até um limite inteiro positivo informado.
+
+**Objetivos Específicos:**
+
+* Compreender o conceito e a sintaxe do laço `for` em Python.
+* Entender o funcionamento de *iteradores* e *ranges* na estrutura do `for`.
+* Aplicar o laço `for` para realizar operações iterativas (soma).
+* Desenvolver a habilidade de rastrear a execução de um algoritmo.
+
+### 2. Conteúdo Programático
+
+1. **Introdução às Estruturas de Repetição:** Por que precisamos de laços? (Automação de tarefas repetitivas).
+2. **O Laço `for` em Python:**
+    * Sintaxe básica do `for`.
+    * Uso da função `range()` para definir o intervalo de repetição.
+3. **Aplicação Prática:** Implementação do cálculo da soma de uma sequência numérica.
+
+### 3. Metodologia
+
+A aula será estruturada em três fases principais: Exposição Dialogada, Demonstração Prática e Resolução de Exercícios em Duplas.
+
+**Fases:**
+
+1. **Exposição Dialogada (15 minutos):**
+    * **Introdução (5 min):** Iniciar perguntando aos alunos como eles resolveriam o problema de somar números de 1 a 100 sem escrever 100 linhas de código. Introduzir o conceito de repetição.
+    * **Explicação Teórica (10 min):** Apresentar formalmente a sintaxe do laço `for` em Python, focando na estrutura `for item in range(inicio, fim + 1):`. Demonstrar exemplos simples (ex: imprimir números pares).
+
+2. **Demonstração Prática Guiada (10 minutos):**
+    * O professor implementa no quadro (ou no computador) o código para a atividade principal: calcular a soma dos inteiros de 1 até um limite fornecido pelo usuário.
+    * Focar na lógica de inicialização da variável de soma e na atualização dentro do laço.
+
+3. **Resolução de Exercícios em Duplas (20 minutos):**
+    * **Atividade:** Os estudantes serão divididos em duplas.
+    * **Enunciado do Problema:** "Implemente um programa em Python que solicite ao usuário um limite positivo ($N$) e, utilizando um laço `for`, calcule a soma de todos os inteiros de 1 até $N$."
+    * **Orientação:** As duplas devem codificar a solução. O professor circulará pela sala, auxiliando na sintaxe e na lógica, mas incentivando a resolução autônoma.
+
+### 4. Materiais Necessários
+
+* Computador com Python 3 instalado.
+* Editor de código (VS Code, PyCharm, ou IDE online).
+* Quadro branco/Projetor para a exposição teórica.
+* Enunciado do problema impresso ou projetado.
+
+### 5. Avaliação
+
+A avaliação será formativa e somativa, baseada na entrega do trabalho prático realizado durante a fase de resolução de exercícios.
+
+**Critérios de Avaliação:**
+
+1. **Implementação Correta:** O código deve executar a lógica solicitada (calcular a soma correta).
+2. **Uso Adequado do `for`:** Demonstração clara do uso da estrutura de repetição.
+3. **Rastreamento (Entrega Obrigatória):** O estudante deverá entregar, junto com o código, uma tabela de rastreamento da soma acumulada para os limites $N=1$ e $N=5$.
+
+**Exemplo da Tabela de Rastreamento Esperada:**
+
+| Iteração (i) | Inteiro Atual | Soma Acumulada |
+| :----------: | :-----------: | :------------: |
+| 1            | 1             | 1              |
+| 2            | 2             | 3              |
+| 3            | 3             | 6              |
+| 4            | 4             | 10             |
+| 5            | 5             | 15             |
+
+---
+
+### 6. Recursos Adicionais e Dicas para o Professor
+
+* **Para Alunos com Dificuldade:** Reforçar a diferença entre `range(N)` (que gera números de 0 até N-1) e a necessidade de somar até $N$.
+* **Dica de Otimização (Opcional, para aprofundamento):** Mencionar brevemente que, para somas maiores, existem fórmulas matemáticas ($\frac{N(N+1)}{2}$), mas enfatizar que o objetivo desta aula é **implementar a solução via laço**.
+* **Gerenciamento do Tempo:** Manter a exposição teórica concisa para garantir tempo suficiente para a prática em duplas.

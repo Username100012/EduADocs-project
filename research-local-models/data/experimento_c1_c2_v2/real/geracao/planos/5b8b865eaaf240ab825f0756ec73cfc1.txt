@@ -1,0 +1,75 @@
+# Plano de Aula: Requisitos de Sistemas para Bibliotecas Digitais
+
+**Disciplina:** Engenharia de Software / Análise de Requisitos  
+**Público-alvo:** Estudantes de Graduação em Computação (7º ou 8º semestre)  
+**Duração Total:** 50 minutos  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Diferenciar conceitos e identificar exemplos de **Requisitos Funcionais** (o que o sistema faz) e **Requisitos Não Funcionais** (como o sistema faz).
+*   Redigir requisitos claros, concisos e testáveis para um contexto específico.
+*   Classificar corretamente os requisitos em uma tabela padrão, incluindo critérios de verificação mensuráveis.
+
+## 2. Conteúdo Programático
+1.  Definição de Requisitos Funcionais vs. Não Funcionais.
+2.  Importância da mensurabilidade e verificabilidade (critérios de aceitação).
+3.  Análise de caso: Sistema de Gerenciamento de Biblioteca.
+4.  Exercício prático em duplas.
+
+## 3. Recursos Necessários
+*   Quadro branco e marcadores (cores diferentes para funcional/não funcional).
+*   Papel e lápis para os alunos.
+*   Descrição preliminar do sistema de biblioteca (projetada no quadro ou distribuída digitalmente antes da aula, caso haja projeção).
+
+---
+
+## 4. Desenvolvimento da Aula (Cronograma)
+
+### A. Introdução e Conceitos (10 minutos)
+*   **Exposição Dialogada:** O professor inicia a aula definindo os dois tipos de requisitos no contexto do ciclo de vida do software.
+    *   *Pergunta disparadora:* "Se eu pedir um carro, o que significa que ele 'tem freio' (funcional) versus 'freia em 30 metros' (não funcional)?"
+*   **Contextualização:** Apresenta-se brevemente uma descrição simplificada do **Sistema de Biblioteca** alvo: um software que gerencia empréstimos, devoluções, cadastro de livros e usuários.
+*   **Discussão Rápida:** O professor lista 3 exemplos no quadro e convida a turma a classificar (ex: "Poder buscar um livro por ISBN" vs. "O sistema não pode travar com mais de 100 usuários").
+
+### B. Atividade Prática em Duplas (30 minutos)
+*   **Organização:** Os alunos formam-se em duplas e recebem uma folha de papel com o cabeçalho: "Tabela de Requisitos".
+*   **Instrução da Tarefa:**
+    1.  Cada dupla deve listar **2 Requisitos Funcionais** focados na operação do usuário (ex: empréstimo, busca).
+    2.  Cada dupla deve listar **2 Requisitos Não Funcionais** focados na qualidade técnica (ex: tempo de resposta, segurança, consistência).
+    3.  **Desafio Crítico:** Para cada um dos 4 requisitos, a dupla deve escrever um **"Critério Verificável"** (uma condição mensurável ou lógica que prova que o requisito foi atendido).
+        *   *Exemplo de erro comum a evitar:* Escrever "O sistema deve ser rápido".
+        *   *Correção esperada:* "O sistema deve retornar resultados de busca em menos de 2 segundos com 95% das requisições."
+*   **Circulação:** O professor circula pela sala, observando o progresso, auxiliando nas dúvidas de redação e garantindo que todos estejam utilizando os dados do cenário da biblioteca.
+
+### C. Encerramento e Correção Rápida (10 minutos)
+*   **Socialização:** Duas duplas voluntárias projetam ou leem suas tabelas para a turma.
+*   **Feedback Construtivo:** O professor destaca pontos fortes e corrige ambiguidades na formulação dos critérios de verificação, enfatizando a importância do número, da unidade de medida e do limite lógico.
+*   **Entrega Formal:** Confirma-se que as folhas com os quatro requisitos classificados e seus critérios serão recolhidas como tarefa para avaliação formal (ou entregues imediatamente se for atividade pontual).
+
+---
+
+## 5. Estrutura da Tabela de Requisitos (Modelo para o Aluno)
+
+Para facilitar a atividade, o professor sugere este formato no quadro:
+
+| Tipo de Requisito | Descrição do Requisito (Cenário Biblioteca) | Critério Verificável / Mensurável |
+| :--- | :--- | :--- |
+| **Funcional** | *(Ex: O sistema deve permitir que um usuário reserve um livro indisponível)* | *(Ex: Ao clicar em "Reservar", o status do livro muda para 'Reservado' e a notificação é enviada ao usuário em até 1 minuto).* |
+| **Funcional** | | |
+| **Não Funcional** | *(Ex: O sistema deve garantir segurança nas transações de empréstimo)* | *(Ex: Todas as alterações no banco de dados devem ser validadas via hash SHA-256 e o acesso não autorizado será bloqueado imediatamente).* |
+| **Não Funcional** | | |
+
+---
+
+## 6. Critérios de Avaliação
+
+A avaliação será baseada na entrega da **Tabela de Requisitos** preenchida durante a aula. O item será avaliado conforme os seguintes critérios:
+
+1.  **Quantidade:** Presença exata de 2 requisitos funcionais e 2 não funcionais (Peso: 20%).
+2.  **Classificação Correta:** Distinção clara entre o que o sistema *faz* (funcional) e como ele *desempenha/comportamento* (não funcional). (Peso: 30%).
+3.  **Mensurabilidade:** Os critérios de verificação devem conter dados quantificáveis (tempo em segundos, percentagem de sucesso, número máximo de usuários, tipo de criptografia, etc.), evitando termos vagos como "rápido" ou "seguro" sem especificação. (Peso: 40%).
+4.  **Coerência Contextual:** Os requisitos devem fazer sentido no domínio de um sistema de biblioteca real. (Peso: 10%).
+
+**Nota Final:** A entrega deve ser feita até o final da aula (ou conforme prazo estipulado pelo professor).

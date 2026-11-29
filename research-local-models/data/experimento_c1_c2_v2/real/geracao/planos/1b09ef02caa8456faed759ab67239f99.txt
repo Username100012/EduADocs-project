@@ -1,0 +1,42 @@
+**Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas**
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivos:**
+
+*   Entender a importância da especificação textual de casos de uso em sistemas de reserva de salas.
+*   Aplicar o modelo textual de caso de uso para documentar os requisitos do sistema.
+*   Analisar os fluxos de uma reserva de sala em sistemas de gestão de recursos.
+
+**Materiais:**
+
+*   Papel e lápis para os alunos
+*   Quadro para exposição
+*   Descrição de um sistema de reserva de salas (disponível no link: [link para a descrição do sistema](link))
+*   Modelo textual de caso de uso (disponível no anexo)
+
+**Exposição Dialogada (20 minutos)**
+
+1.  **Introdução**: "Hoje vamos explorar como especificar casos de uso de reserva de salas de forma textual. Vamos começar com um exemplo de sistema de reserva de salas."
+2.  **Descrição do Sistema**: "O sistema de reserva de salas é responsável por permitir que os usuários reservem salas para encontros ou reuniões. O sistema deve verificar se a sala está disponível no horário escolhido e permitir a reserva se estiver."
+3.  **Modelo Textual de Caso de Uso**: "Vamos usar o modelo textual de caso de uso para documentar os requisitos do sistema. O modelo tem 4 partes principais: ator, pré-condição, fluxo principal e fluxo alternativo."
+4.  **Explicação do Modelo**: "O ator é o que executa o caso de uso. A pré-condição é o que deve estar presente antes que o caso de uso ocorra. O fluxo principal é o caminho principal que o caso de uso segue. E o fluxo alternativo é o que acontece se algo sair do planejado."
+
+**Resolução de Exercícios em Duplas (20 minutos)**
+
+1.  **Especificação do Caso de Uso**: "Agora, vocês devem especificar um caso de uso de reserva de sala. Por exemplo, você pode escolher um caso de uso de 'reservar sala' ou 'cancelar reserva'."
+2.  **Especificação do Caso de Uso em Duplas**: "Os alunos devem escolher um caso de uso de reserva de sala e especificá-lo em duplas. Eles devem considerar as 4 partes principais do modelo textual de caso de uso."
+3.  **Demonstração do Fluxo Alternativo**: "Agora, os alunos devem demonstrar como o fluxo alternativo trata uma tentativa de reserva de sala indisponível."
+
+**Avaliação (10 minutos)**
+
+1.  **Entrega da Especificação Textual**: "Cada aluno deve entregar a especificação textual do caso de uso escolhido."
+2.  **Demonstração do Fluxo Alternativo**: "Os alunos devem demonstrar como o fluxo alternativo trata uma tentativa de reserva de sala indisponível."
+
+**Conclusão (10 minutos)**
+
+1.  **Resumo da Aula**: "Nesta aula, vocês aprenderam a especificar casos de uso de reserva de salas de forma textual utilizando o modelo textual de caso de uso."
+2.  **Importância da Especificação**: "A especificação textual é importante para garantir que os requisitos do sistema sejam documentados de forma clara e precisa."
+3.  **Prática Futura**: "Vocês podem aplicar esse conhecimento em futuras aulas de projeto de software, onde vocês precisarão documentar os requisitos do sistema."

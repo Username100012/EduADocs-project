@@ -1,0 +1,96 @@
+**Plano de Aula: Estruturas de Repetição em Python**
+
+**Título:** Estruturas de Repetição em Python: Laços For
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração da Aula:** 50 minutos
+
+**Objetivos:**
+
+* Compreender a sintaxe e o uso de laços for em Python.
+* Implementar um laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo.
+* Entender a importância da variável de controle e da condição do laço for.
+
+**Quadro:**
+
+| Título | Conteúdo |
+| --- | --- |
+| 1.0 | Introdução às estruturas de repetição em Python |
+| 1.1 | Sintaxe e uso de laços for |
+| 1.2 | Implementação de um laço for para calcular a soma dos inteiros |
+| 2.0 | Exercícios em duplas para prática e avaliação |
+| 2.1 | Rastreamento da soma acumulada para os limites 1 e 5 |
+
+**Exposição Dialogada:**
+
+**1.0 - Introdução às estruturas de repetição em Python**
+
+Olá, alunos! Hoje vamos falar sobre estruturas de repetição em Python. Você já trabalhou com estruturas de repetição antes, como for, while, etc.? Vamos mergulhar mais fundo nesse tópico e entender como usá-lo para resolver problemas em Python.
+
+**1.1 - Sintaxe e uso de laços for**
+
+A sintaxe básica de um laço for é:
+```
+for expressão in variável:
+    # código a ser executado
+```
+Onde `expressão` é a expressão que será usada para iterar sobre a variável e `variável` é a variável que será usada para armazenar os valores.
+
+**1.2 - Implementação de um laço for para calcular a soma dos inteiros**
+
+Vamos implementar um laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo. Qual é o nome da variável que armazenará os limites? Qual é o nome da variável que armazenará a soma?
+
+**Exercícios em Duplas:**
+
+1. Implemente um laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo.
+2. Rastreiem a soma acumulada para os limites 1 e 5.
+
+**Resolução de Exercícios:**
+
+**Exemplo 1:**
+```python
+# Defina a variável que armazenará o limite
+limite = 10
+
+# Defina a variável que armazenará a soma
+som = 0
+
+# Implemente o laço for
+for i in range(1, limite + 1):
+    som += i
+
+# Imprima o resultado
+print(som)
+```
+**Exemplo 2:**
+```python
+# Defina a variável que armazenará o limite
+limite1 = 1
+limite2 = 5
+
+# Defina a variável que armazenará a soma
+som1 = 0
+som2 = 0
+
+# Implemente os laços for
+for i in range(1, limite1 + 1):
+    som1 += i
+
+for i in range(1, limite2 + 1):
+    som2 += i
+
+# Imprima os resultados
+print(f"Soma para o limite {limite1}: {som1}")
+print(f"Soma para o limite {limite2}: {som2}")
+```
+**Avaliação:**
+
+* O aluno entregará o código implementado para calcular a soma dos inteiros de 1 até um limite inteiro positivo.
+* O aluno entregará uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+
+**Duração da Aula:** 50 minutos
+
+**Conclusão:**
+
+Hoje, vocês aprenderam sobre estruturas de repetição em Python, especificamente sobre laços for. Você também pratica e avalia seus conhecimentos com exercícios em duplas. Lembre-se de que a prática é fundamental para dominar as estruturas de repetição em Python!

@@ -1,0 +1,147 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** LEFT JOIN entre tabelas de clientes e pedidos  
+**Duração:** 50 minutos  
+**Objetivo:** O estudante deve ser capaz de escrever uma consulta SQL utilizando LEFT JOIN para listar todos os clientes e seus pedidos, preservando clientes sem pedidos.  
+**Materiais:** Computador com SQLite, tabelas de clientes e pedidos com dados de exemplo, quadro branco, folhas de atividade.  
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+Boa tarde, pessoal! Hoje vamos explorar um conceito importante em SQL: o **LEFT JOIN**. Já sabemos que os joins são ferramentas essenciais para combinar dados de tabelas diferentes. Mas, e se queremos listar todos os clientes, mesmo que alguns não tenham pedidos? Nesse caso, o LEFT JOIN é o caminho certo.
+
+**Estudante:**  
+E qual a diferença entre LEFT JOIN e INNER JOIN?
+
+**Professor:**  
+Ótima pergunta! O INNER JOIN só retorna registros que existem em ambas as tabelas. Já o LEFT JOIN retorna **todos os registros da tabela da esquerda**, e os registros da tabela da direita que correspondem, caso existam. Se não houver correspondência, os campos da tabela da direita são preenchidos com **NULL**.
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Professor:**  
+Vamos supor que temos duas tabelas:
+
+- **Clientes**: ID_Cliente, Nome, CPF  
+- **Pedidos**: ID_Pedido, ID_Cliente, Data, Valor  
+
+Queremos listar todos os clientes e, se houver, seus pedidos. O LEFT JOIN fará isso. A sintaxe é:
+
+```sql
+SELECT clientes.Nome, pedidos.ID_Pedido, pedidos.Data
+FROM clientes
+LEFT JOIN pedidos
+ON clientes.ID_Cliente = pedidos.ID_Cliente;
+```
+
+**Professor:**  
+Note que, mesmo que um cliente não tenha pedidos, ele aparecerá na lista, com os campos da tabela Pedidos como **NULL**.
+
+---
+
+### **3. Demonstrações (10 minutos)**
+
+**Professor:**  
+Vamos abrir o SQLite e criar as tabelas com dados de exemplo:
+
+```sql
+CREATE TABLE clientes (
+    ID_Cliente INTEGER PRIMARY KEY,
+    Nome TEXT NOT NULL,
+    CPF TEXT
+);
+
+CREATE TABLE pedidos (
+    ID_Pedido INTEGER PRIMARY KEY,
+    ID_Cliente INTEGER,
+    Data TEXT,
+    Valor REAL
+);
+
+INSERT INTO clientes (ID_Cliente, Nome, CPF) VALUES
+(1, 'João Silva', '123.456.789-00'),
+(2, 'Maria Oliveira', '987.654.321-00'),
+(3, 'Pedro Santos', '111.222.333-44');
+
+INSERT INTO pedidos (ID_Pedido, ID_Cliente, Data, Valor) VALUES
+(101, 1, '2024-03-01', 150.00),
+(102, 1, '2024-03-05', 75.00),
+(103, 2, '2024-03-10', 200.00),
+(104, 3, '2024-03-15', 100.00);
+```
+
+**Professor:**  
+Agora, vamos executar a consulta com LEFT JOIN e ver a saída. Observe que o cliente 3 (Pedro) tem um pedido, e o cliente 2 (Maria) tem um pedido. Mas se tivesse um cliente sem pedidos, ele apareceria também.
+
+---
+
+### **4. Atividade em Duplas (15 minutos)**
+
+**Professor:**  
+Agora, vocês vão trabalhar em duplas. Cada dupla receberá um conjunto de tabelas e uma pergunta. O objetivo é escrever a consulta SQL utilizando LEFT JOIN e identificar os clientes sem pedidos, mostrando os valores NULL.
+
+**Exercício:**  
+Dado as tabelas de **clientes** e **pedidos**, escreva uma consulta que liste todos os clientes com seus pedidos. Se um cliente não tiver pedidos, mostre **NULL** para os campos de pedidos.
+
+**Tabelas de Exemplo (para uso nas duplas):**
+
+**Clientes:**
+| ID_Cliente | Nome         | CPF         |
+|------------|--------------|-------------|
+| 1          | João Silva   | 123.456.789-00 |
+| 2          | Maria Oliveira | 987.654.321-00 |
+| 3          | Pedro Santos  | 111.222.333-44 |
+| 4          | Ana Souza     | 444.555.666-77 |
+
+**Pedidos:**
+| ID_Pedido | ID_Cliente | Data       | Valor  |
+|-----------|------------|------------|--------|
+| 101       | 1          | 2024-03-01 | 150.00 |
+| 102       | 1          | 2024-03-05 | 75.00  |
+| 103       | 2          | 2024-03-10 | 200.00 |
+| 104       | 3          | 2024-03-15 | 100.00 |
+
+**Professor:**  
+Vamos monitorar as duplas, ajudando quando necessário. O objetivo é que vocês entendam o funcionamento do LEFT JOIN e como ele preserva registros da tabela da esquerda.
+
+---
+
+### **5. Apresentação e Avaliação (10 minutos)**
+
+**Professor:**  
+Agora, vamos ouvir algumas duplas que apresentaram suas consultas. Por favor, mostrem a consulta SQL e a tabela resultante.
+
+**Avaliação:**  
+O estudante deve entregar:
+
+1. A consulta SQL com LEFT JOIN que lista todos os clientes e seus pedidos.  
+2. A tabela resultante, identificando os valores **NULL** dos clientes sem pedidos.  
+3. Um pequeno resumo sobre o funcionamento do LEFT JOIN.
+
+---
+
+### **6. Conclusão (5 minutos)**
+
+**Professor:**  
+Hoje aprendemos sobre o LEFT JOIN, que é essencial para manter todos os registros da tabela da esquerda, mesmo que não haja correspondência na tabela da direita. Essa técnica é muito útil em sistemas de vendas, lojas virtuais, e qualquer sistema que precise relacionar dados de clientes e transações.
+
+**Estudante:**  
+E como posso identificar clientes sem pedidos com LEFT JOIN?
+
+**Professor:**  
+Ótima pergunta! Na consulta, se o cliente não tiver pedidos, os campos da tabela Pedidos serão preenchidos com NULL. Você pode verificar isso na tabela resultante.
+
+---
+
+### **Material para Entrega**
+
+- Consulta SQL com LEFT JOIN  
+- Tabela resultante com valores NULL para clientes sem pedidos  
+- Identificação dos valores NULL
+
+---
+
+**Observação Final:**  
+O aluno deve ser incentivado a testar a consulta no SQLite e verificar a saída. Isso reforça o aprendizado prático e a compreensão do conceito.

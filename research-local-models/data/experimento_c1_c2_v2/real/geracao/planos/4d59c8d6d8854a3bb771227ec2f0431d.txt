@@ -1,0 +1,118 @@
+## Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Curso:** Graduação em Ciência da Computação
+**Disciplina:** Programação Estruturada / Algoritmos
+**Tópico:** Estruturas de Repetição em Python (Foco em `for`)
+**Duração:** 50 minutos
+**Nível:** Graduação
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Geral:** Compreender o conceito de repetição em programação e dominar o uso do laço `for` em Python para iteração controlada.
+
+**Específico (Objetivo Final da Aula):** Ao final desta aula, o estudante deverá ser capaz de implementar um laço `for` em Python que calcule a soma de todos os inteiros de 1 até um limite positivo fornecido pelo usuário.
+
+### 2. Recursos Necessários
+
+* **Hardware:** Computadores com acesso à internet.
+* **Software:** Python 3 instalado, Editor de Código (ex: VS Code, PyCharm, Jupyter Notebook).
+* **Materiais:** Quadro branco/Projetor, Marcadores, Enunciado do Problema impresso/projetado.
+
+### 3. Metodologia de Ensino
+
+* **Exposição Dialogada (Teoria e Conceitos):** 15-20 minutos.
+* **Resolução de Exercícios em Duplas (Prática Guiada):** 25-30 minutos.
+
+---
+
+### 4. Cronograma Detalhado (50 Minutos)
+
+| Tempo (Min.) | Etapa da Aula | Atividade do Professor | Atividade do Aluno | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-5** | **Introdução e Revisão** | Apresentação do tema (Estruturas de Repetição). Revisão rápida de conceitos de variáveis e entrada de dados em Python. Pergunta geradora: "Quando precisamos fazer a mesma coisa várias vezes?" | Participação na discussão, lembrança de conceitos básicos. | Quadro |
+| **5-15** | **Exposição Teórica: O Laço `for`** | Explicação detalhada do `for` em Python: Sintaxe (`for item in iteravel:`), iteração sobre sequências (range(), listas). Demonstração prática no editor de código sobre como usar `range(a, b)`. | Observação atenta, anotações, acompanhamento da demonstração no código. | Projetor, Editor de Código |
+| **15-20** | **Conceitos Chave para o Problema** | Apresentação do problema: "Calcular a soma dos inteiros de 1 até $N$." Discussão sobre a necessidade de uma **variável acumuladora** (inicializada em zero). Demonstração do esqueleto do código. | Formulação mental da lógica: Iniciar soma=0, iterar de 1 até N, somar o valor atual. | Quadro, Projetor |
+| **20-25** | **Prática Guiada Inicial** | Guia passo a passo para montar o código: 1. Pedir o limite $N$. 2. Inicializar `soma = 0`. 3. Implementar o `for` usando `range()`. 4. Acumular a soma. 5. Imprimir o resultado. | Digitação do código no editor de código, acompanhando o professor. | Computador, Editor de Código |
+| **25-50** | **Resolução em Duplas e Consolidação** | Distribuição do enunciado. Os alunos trabalham em duplas para refinar o código, testar com diferentes limites e preencher a tabela de rastreamento. O professor circula pela sala, auxiliando, corrigindo erros de lógica e sintaxe. | Trabalho colaborativo em duplas. Implementação do código completo. Preenchimento da tabela de rastreamento para limites 1 e 5. | Enunciado, Computadores, Quadro |
+| **50** | **Encerramento e Avaliação** | Recolhimento dos códigos e das tabelas. Breve resumo dos pontos aprendidos. | Entrega do material solicitado. | Caderno/Plataforma |
+
+---
+
+### 5. Detalhamento do Conteúdo e Problema
+
+#### 5.1. Exposição Dialogada (Teoria)
+
+**Tópico:** O Laço `for` em Python.
+**Foco:** Iteração sobre sequências.
+
+* **Conceito:** O laço `for` executa um bloco de código repetidamente, uma vez para cada elemento em um *iterável* (como listas, strings ou, no nosso caso, a sequência gerada por `range()`).
+* **Função `range()`:** Explicar que `range(start, stop)` gera uma sequência de números inteiros, **incluindo o `start` mas parando ANTES do `stop`**.
+    * Exemplo prático: `range(1, 6)` gera 1, 2, 3, 4, 5.
+* **Acumulador:** Reforçar o conceito de variável de estado (`soma = 0`) que será modificada a cada iteração.
+
+#### 5.2. Enunciado do Problema (Para as Duplas)
+
+**Problema:** Implementar um programa em Python que solicite ao usuário um número inteiro positivo $N$. O programa deve então calcular e exibir a soma de todos os números inteiros começando de 1 até $N$ (inclusive).
+
+**Requisitos de Entrega:**
+1. O código Python funcional.
+2. Uma tabela de rastreamento da variável `soma` para os limites de entrada $N=1$ e $N=5$.
+
+**Estrutura Esperada (Esqueleto para guiar):**
+
+```python
+# 1. Solicitar N
+try:
+    N = int(input("Digite um limite inteiro positivo: "))
+except ValueError:
+    print("Entrada inválida.")
+    N = 0 # Tratamento básico de erro
+
+# 2. Inicializar acumulador
+soma_total = 0
+
+# 3. Implementar o laço for
+# O range deve ir de 1 até N+1 para incluir N
+for i in range(1, N + 1):
+    # 4. Acumular
+    soma_total = soma_total + i
+
+# 5. Exibir resultado
+print(f"A soma de 1 até {N} é: {soma_total}")
+```
+
+#### 5.3. Tabela de Rastreamento (Exemplo de Avaliação)
+
+O aluno deve preencher a tabela demonstrando como a variável `soma_total` evolui:
+
+**Caso 1: Limite N = 1**
+
+| Iteração ($i$) | Valor de $i$ | Soma Anterior | Soma Nova ($\text{Soma Anterior} + i$) |
+| :---: | :---: | :---: | :---: |
+| 1 | 1 | 0 | 1 |
+
+**Caso 2: Limite N = 5**
+
+| Iteração ($i$) | Valor de $i$ | Soma Anterior | Soma Nova ($\text{Soma Anterior} + i$) |
+| :---: | :---: | :---: | :---: |
+| 1 | 1 | 0 | 1 |
+| 2 | 2 | 1 | 3 |
+| 3 | 3 | 3 | 6 |
+| 4 | 4 | 6 | 10 |
+| 5 | 5 | 10 | 15 |
+
+---
+
+### 6. Avaliação
+
+A avaliação será **formativa e somativa**, baseada na entrega dos seguintes itens ao final dos 50 minutos:
+
+1. **Código Fonte:** O arquivo `.py` contendo a solução correta para o problema. (Verificação da sintaxe correta do `for` e da lógica de acumulação).
+2. **Tabela de Rastreamento:** O preenchimento correto das tabelas para $N=1$ e $N=5$. (Verificação da compreensão do fluxo de execução e do estado da variável).
+
+### 7. Reflexão e Adaptações (Para o Professor)
+
+* **Se o tempo for curto:** Priorizar a demonstração do conceito de `range()` e a implementação do laço. A discussão teórica pode ser resumida.
+* **Se os alunos tiverem dificuldade:** Reforçar a diferença entre `range(N)` (que vai até $N-1$) e `range(N+1)` (que vai até $N$). Utilizar o quadro para simular a execução passo a passo (tracing) do código.

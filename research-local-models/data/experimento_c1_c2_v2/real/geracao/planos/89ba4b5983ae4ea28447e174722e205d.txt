@@ -1,0 +1,55 @@
+**Plano de Aula: Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca**
+
+**Objetivo:** Construir um diagrama entidade-relacionamento que represente entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.
+
+**Duradação:** 50 minutos
+
+**Nível de Ensenho:** Graduação em Computação
+
+**Materiais:**
+
+* Papel
+* Lápis
+* Quadro
+* Descrição de um sistema de empréstimos de biblioteca
+
+**Avaliação:**
+
+* O estudante deverá entregar o diagrama entidade-relacionamento.
+* O estudante deverá justificar duas cardinalidades com base nas regras do sistema apresentado.
+
+**Plano de Aula:**
+
+**Parte 1: Exposição Dialogada (10 minutos)**
+
+1. **Introdução:** Apresente o tópico da aula e explicar a importância da modelagem entidade-relacionamento em sistemas de computação.
+2. **Descrição do Sistema:** Apresente uma descrição de um sistema de empréstimos de biblioteca, incluindo as entidades, atributos, relacionamentos e regras do sistema.
+3. **Exemplos:** Mostre exemplos de como os empréstimos de biblioteca podem ser representados em um sistema de computação.
+
+**Parte 2: Construção do Diagrama Entidade-Relacionamento (20 minutos)**
+
+1. **Identificação das Entidades:** Peça aos estudantes que identifiquem as entidades do sistema de empréstimos de biblioteca (por exemplo, Usuário, Livro, Empréstimo).
+2. **Atributos:** Peça aos estudantes que identifiquem os atributos de cada entidade (por exemplo, Nome, Idade, Titulo do Livro).
+3. **Relacionamentos:** Peça aos estudantes que identifiquem os relacionamentos entre as entidades (por exemplo, um usuário pode emprestar um livro, um livro pode ser emprestado a um usuário).
+4. **Cardinalidades:** Peça aos estudantes que identifiquem as cardinalidades dos relacionamentos (por exemplo, um usuário pode emprestar vários livros, um livro pode ser emprestado por vários usuários).
+
+**Parte 3: Resolução de Exercícios em Duplas (20 minutos)**
+
+1. **Exercícios:** Distribua exercícios que exigam que os estudantes construam diagramas entidade-relacionamento para diferentes cenários do sistema de empréstimos de biblioteca.
+2. **Resolução:** Peça aos estudantes que trabalhem em duplas para resolver os exercícios e criar os diagramas entidade-relacionamento.
+3. **Avaliação:** Circule pelas duplas para avaliar os diagramas entidade-relacionamento e oferecer feedback.
+
+**Parte 4: Justificação de Cardinalidades (10 minutos)**
+
+1. **Justificação:** Peça aos estudantes que justifiquem duas cardinalidades do sistema de empréstimos de biblioteca com base nas regras do sistema apresentado.
+2. **Avaliação:** Peça aos estudantes que entreguem os diagramas entidade-relacionamento e as justificações das cardinalidades.
+
+**Conclusão:**
+
+* Conclua a aula destacando a importância da modelagem entidade-relacionamento em sistemas de computação.
+* Peça aos estudantes que compartilhem suas experiências e dúvidas sobre a modelagem entidade-relacionamento.
+
+**Revisão:**
+
+* Peça aos estudantes que revisitem os diagramas entidade-relacionamento e as justificações das cardinalidades.
+* Ofereça feedback e orientação para os estudantes que precisarem de ajuda adicional.

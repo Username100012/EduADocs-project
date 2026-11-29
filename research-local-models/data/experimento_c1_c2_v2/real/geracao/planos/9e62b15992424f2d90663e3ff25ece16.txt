@@ -1,0 +1,75 @@
+# Plano de Aula: Requisitos Funcionais e Não Funcionais em Sistemas de Bibliotecas
+
+**Disciplina:** Engenharia de Software / Arquitetura de Sistemas  
+**Público-alvo:** Estudantes de Graduação em Computação (6º ou 7º semestre)  
+**Duração Total:** 50 minutos  
+**Metodologia:** Aula expositiva dialogada + Resolução prática em duplas  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Diferenciar conceitualmente requisitos funcionais (o que o sistema faz) de requisitos não funcionais (como o sistema se comporta).
+*   Identificar critérios de mensurabilidade e verificabilidade para cada tipo de requisito.
+*   Redigir formalmente dois requisitos funcionais e dois não funcionais específicos para um domínio de biblioteca, associando um critério de teste a cada um.
+
+---
+
+### 2. Recursos Necessários
+*   Quadro branco e marcadores de cores diferentes (ex: vermelho para funcionais, azul para não funcionais).
+*   Papel pautado ou caderno dos alunos.
+*   Lápis e canetas.
+*   Material de apoio impresso ou projetor com um *caso de uso* simplificado de um sistema de biblioteca (contextualização do problema).
+
+---
+
+### 3. Estrutura da Aula (Cronograma)
+
+#### **Introdução e Contextualização (10 minutos)**
+*   **Atividade:** Exposição dialogada.
+*   **Conteúdo:**
+    *   Apresentação de um cenário: O professor descreve brevemente as dores de uma biblioteca tradicional (livros perdidos, filas longas, empréstimos manuais) e introduz a necessidade de um sistema computacional para resolver essas questões.
+    *   **Definição Conceitual:**
+        *   **Requisito Funcional (RF):** Descreve o comportamento do sistema sob condições específicas. Responde à pergunta: *"O que o sistema deve fazer?"* (Ex: Buscar livro, Emitir nota fiscal).
+        *   **Requisito Não Funcional (RNF):** Restringe o ambiente de desenvolvimento ou define atributos qualitativos da qualidade. Responde à pergunta: *"Como o sistema deve se comportar?"* (Ex: Velocidade, Segurança, Usabilidade).
+    *   **Importância da Mensurabilidade:** Explicação de que um requisito bom deve ser testável. Um RF não pode ser vago ("deve ser rápido") e um RNF precisa ter métricas definidas (ex: "menos de 2 segundos", "99,9% de disponibilidade").
+
+#### **Desenvolvimento Teórico Breve (5 minutos)**
+*   Discussão rápida no quadro sobre a tabela de requisitos.
+*   Exemplos visuais no quadro:
+    *   *RF:* "O sistema deve permitir que o usuário reserve um livro." -> *Critério:* O botão 'Reservar' aparece e atualiza o status para 'Reservado'.
+    *   *RNF:* "O sistema deve ser seguro." -> *Critério:* Nenhum dado sensível é armazenado em texto puro; conformidade com LGPD.
+
+#### **Atividade Prática: Resolução de Exercícios (25 minutos)**
+*   **Organização:** Os estudantes formam duplas (se já não estiverem agrupadas).
+*   **Tarefa:** Distribuir uma folha contendo um "Cenário de Sistema" (uma descrição simples de funcionalidades desejadas para a biblioteca, ex: controle de empréstimo, busca por ISBN, notificação de vencimento).
+*   **Instruções:**
+    1.  Analisar o cenário e identificar oportunidades de requisitos.
+    2.  Redigir no papel pautado:
+        *   2 Requisitos Funcionais claros e acionáveis.
+        *   2 Requisitos Não Funcionais com métricas específicas (performance, segurança, etc.).
+    3.  Para cada item, definir um **Critério Verificável** (como saber que o requisito foi atendido?).
+*   **Papel do Professor:** Circular pela sala, observando as duplas, tirando dúvidas pontuais e garantindo que os alunos não estejam apenas copiando ideias vagas, mas sim especificando métricas (ex: em vez de "rápido", escrever "resposta < 1s").
+
+#### **Encerramento e Avaliação (10 minutos)**
+*   **Socialização Rápida:** Pedir a duas duplas voluntárias para lerem seus requisitos no quadro. O professor valida rapidamente se as definições seguem o padrão de mensurabilidade.
+*   **Entrega Formal:** Informar que a atividade será considerada avaliada apenas quando a tabela completa (4 requisitos + critérios) estiver preenchida e entregue ao professor até o final da aula ou no início da próxima.
+*   **Fechamento:** Reforçar que bons requisitos economizam custos de desenvolvimento e evitam retrabalho, sendo a base do contrato entre cliente e desenvolvedor.
+
+---
+
+### 4. Critérios de Avaliação (Checklist para o Professor)
+A nota será atribuída com base na entrega da tabela contendo os quatro requisitos, verificando-se:
+1.  **Clareza:** A redação está livre de ambiguidades?
+2.  **Classificação Correta:** RFs foram identificados como funções do sistema; RNFs como atributos de qualidade.
+3.  **Mensurabilidade:** Os RNFs possuem números/unidades (ex: ms, %, MB)? Os RFs possuem pré-condições e pós-condições implícitas?
+4.  **Critério Verificável:** Há uma forma clara de testar se o requisito foi cumprido?
+
+---
+
+### Exemplo Guiado para o Aluno (Para ser usado durante a explicação)
+
+| Tipo | Requisito Proposto (Exemplo Ruim) | Requisito Revisado (Exemplo Bom - Mensurável) | Critério Verificável |
+| :--- | :--- | :--- | :--- |
+| **Funcional** | "O sistema deve ser fácil de usar." | "O sistema deve permitir a busca de livros pelo ISBN ou título parcial." | Ao digitar "Harry Potter", o resultado exato aparece na lista. |
+| **Não Funcional** | "O sistema deve ser rápido." | "A página de resultados da busca deve carregar em menos de 1 segundo com um dataset de 10.000 livros." | Cronometrar o tempo entre o clique no botão e a renderização dos resultados. |

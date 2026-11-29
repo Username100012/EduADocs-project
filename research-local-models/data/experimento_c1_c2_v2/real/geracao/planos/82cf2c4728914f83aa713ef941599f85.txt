@@ -1,0 +1,58 @@
+## Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação
+
+**Disciplina:** Programação Orientada a Objetos / Engenharia de Software (ou similar)
+**Tópico:** Refatoração por Extração de Função em Código Python com Duplicação
+**Nível de Ensino:** Graduação em Computação
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral:** Capacitar os estudantes a identificar e resolver problemas de duplicação de código (Código Duplicado) utilizando a técnica de refatoração por extração de função em Python.
+
+**Objetivo Específico (Aprendizagem):** Ao final da aula, o estudante deverá ser capaz de extrair uma função de um trecho de código duplicado, garantindo que a funcionalidade original seja preservada ao passar por testes de regressão.
+
+### 2. Conteúdo Programático
+
+1. **Introdução à Refatoração:** O que é e por que refatorar (manutenibilidade, legibilidade, redução de complexidade).
+2. **Código Duplicado (Code Duplication):** Identificação e impacto negativo (violação do Princípio DRY - Don't Repeat Yourself).
+3. **Técnica de Extração de Função (Extract Method/Function):** Como isolar lógica repetida em uma função reutilizável.
+4. **Validação:** Importância dos testes de regressão para garantir que a refatoração não introduza *bugs*.
+
+### 3. Metodologia e Cronograma (50 Minutos)
+
+| Tempo Estimado | Atividade | Metodologia | Descrição da Ação do Professor |
+| :---: | :--- | :--- | :--- |
+| **0-10 min** | **Introdução e Contextualização (Exposição Dialogada)** | Exposição Dialogada | Apresentar o conceito de dívida técnica. Mostrar um exemplo simples de código Python com duplicação clara. Discutir o custo de manter código repetido. Introduzir a "Extração de Função" como a solução. |
+| **10-20 min** | **Demonstração Prática (Exposição Dialogada)** | Demonstração em Tempo Real | Apresentar o código de exemplo com a duplicação. Guiar a turma passo a passo: 1. Identificar o bloco repetido. 2. Definir a assinatura da nova função (nome, parâmetros). 3. Mover o código para a função. 4. Substituir os trechos antigos pela chamada da nova função. |
+| **20-25 min** | **Verificação de Regressão (Exposição Dialogada)** | Demonstração/Discussão | Executar o código *antes* e *depois* da refatoração, rodando os testes de regressão fornecidos. Enfatizar que a função de teste deve passar em ambos os cenários. |
+| **25-45 min** | **Exercício em Duplas (Mão na Massa)** | Resolução em Duplas | Distribuir o código de desafio (com duplicação mais complexa). Os alunos trabalham em duplas para aplicar a extração de função, mantendo a passagem dos testes. O professor circula pela sala, oferecendo *coaching* e tirando dúvidas pontuais. |
+| **45-50 min** | **Conclusão e Avaliação (Fechamento)** | Discussão Guiada | Solicitar que algumas duplas apresentem a solução. Reforçar o conceito DRY. Explicar os critérios da avaliação (entrega do código antes/depois, execução dos testes e explicação da remoção da duplicação). |
+
+### 4. Materiais Necessários
+
+* **Hardware:** Computador com acesso à internet e IDE/Terminal configurado com Python 3.
+* **Software:** Python 3.
+* **Recursos:**
+    * **Quadro/Projetor:** Para anotações conceituais e demonstração do código.
+    * **Código de Desafio:** Um script Python contendo pelo menos dois blocos de código idênticos ou muito similares que realizam uma operação específica (ex: cálculo de impostos ou processamento de dados em dois cenários diferentes).
+    * **Testes de Regressão:** Um conjunto de funções de teste (`assert` statements ou um framework como `unittest`) que validam a saída correta do código original.
+
+### 5. Avaliação da Aprendizagem
+
+A avaliação será **formativa e somativa** (baseada na entrega do exercício):
+
+1. **Entrega do Código (Peso 60%):** Os estudantes deverão submeter dois arquivos/trechos:
+    * O código original (com duplicação).
+    * O código refatorado (com a função extraída).
+2. **Validação Funcional (Peso 30%):** Demonstração de que ambos os códigos (original e refatorado) passam com sucesso em todos os testes de regressão fornecidos.
+3. **Justificativa (Peso 10%):** Uma breve explicação escrita (ou verbal) indicando *qual* duplicação foi removida e *por que* a extração da função melhorou a qualidade do código.
+
+---
+
+### Orientações Pedagógicas para o Professor
+
+* **Foco no *Porquê*:** Não ensine apenas *como* mover o código, mas sim *por que* isso é importante para um engenheiro de software (manutenibilidade, complexidade cíclica).
+* **Cuidado com o Paradigma:** Reforce que refatorar não é mudar o comportamento, mas sim melhorar a estrutura interna, e que os testes são a garantia desse comportamento.
+* **Gerenciamento do Tempo:** Os 25 minutos de exercício em dupla são cruciais. Mantenha a intervenção do professor focada em desobstruir o raciocínio, e não em dar a resposta pronta.

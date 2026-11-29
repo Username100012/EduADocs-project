@@ -1,0 +1,157 @@
+# Plano de Aula: Testes Unitários para Cálculo de Descontos
+
+**Disciplina:** Engenharia de Software / Qualidade de Software  
+**Público-alvo:** Estudantes de Graduação em Computação (4º ou 5º período)  
+**Duração:** 50 minutos  
+**Tópico:** Implementação e análise de testes unitários (`unittest`) para uma função de cálculo de desconto.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a importância dos **casos regulares** (fluxo normal) e **valores de fronteira** (limites do contrato).
+*   Implementar testes unitários utilizando o framework padrão `unittest` do Python.
+*   Analisar um contrato funcional para identificar cenários de teste adequados.
+*   Executar os testes, interpretar resultados (pass/fail) e justificar as escolhas dos casos de teste baseadas no contrato da função.
+
+## 2. Recursos Necessários
+*   Computadores com Python 3 instalado.
+*   Acesso à internet (opcional, para documentação, mas o foco é ambiente local).
+*   Editor de código (ex: VS Code, PyCharm ou Jupyter Notebook).
+*   Projetor para demonstração inicial.
+
+---
+
+## 3. Roteiro da Aula (Cronograma de 50 min)
+
+### Parte 1: Introdução e Contextualização (10 minutos)
+**Metodologia:** Exposição Dialogada / Debate Guiado.
+
+1.  **Aquecimento (3 min):** Perguntar à turma: *"O que acontece se lançarmos um software com bugs em uma promoção de Black Friday?"* Discutir brevemente a relação entre testes unitários e estabilidade do negócio.
+2.  **Conceitos-Chave (5 min):**
+    *   Explicar o conceito de **Contrato da Função**: O que a função promete entregar? Quais são as entradas válidas e os limites aceitáveis?
+    *   Diferenciar **Casos Regulares** (ex: desconto padrão dentro do intervalo esperado) de **Valores de Fronteira** (ex: valor zero, limite máximo de preço, 0% e 100% de desconto).
+    *   Breve revisão da estrutura básica de uma classe `unittest.TestCase`.
+3.  **Apresentação do Desafio (2 min):** Mostrar o código da função de cálculo de desconto no quadro ou projetor. Definir o contrato matematicamente para a sessão.
+
+### Parte 2: Resolução de Exercícios em Duplas (30 minutos)
+**Metodologia:** Trabalho Prático Guiado.
+
+1.  **Formação e Entrega do Material (2 min):** Os alunos dividem-se em duplas e recebem o arquivo `desconto.py` no computador.
+2.  **Análise do Contrato (8 min):**
+    *   Ler a documentação da função `calcular_desconto(preco, porcentagem)`.
+    *   Identificar juntos os limites de entrada: `preco >= 0`, `porcentagem` entre 0 e 100.
+    *   Discutir qual seria o comportamento esperado se passar desses limites (deveria lançar erro ou retornar valor específico?).
+3.  **Implementação dos Testes (15 min):**
+    *   Criar a classe de teste herdando de `unittest.TestCase`.
+    *   Escrever métodos para casos regulares (ex: preço R$ 100,00 com 10% de desconto).
+    *   Escrever métodos para valores de fronteira (ex: preço = 0, porcentagem = 0, porcentagem = 100, porcentagem = -1, porcentagem = 101).
+    *   Utilizar `assertEqual` ou `assertTrue`/`assertFalse` conforme o contrato.
+4.  **Execução e Validação (3 min):** Rodar os testes (`python test_desconto.py`) para garantir que tudo passe.
+
+### Parte 3: Encerramento e Avaliação Oral (10 minutos)
+**Metodologia:** Apresentação Rápida / Debate de Resultados.
+
+1.  **Rodagem dos Testes (5 min):** Cada dupla roda o script nos seus computadores. O professor circula para ajudar em eventuais erros de sintaxe ou lógica.
+2.  **Avaliação Oral e Explicação (5 min):**
+    *   Duas duplas voluntárias (ou as que terminarem primeiro) compartilham sua tela.
+    *   Devem explicar:
+        *   Qual foi um caso regular escolhido e qual era o valor esperado?
+        *   Qual foi um caso de fronteira escolhido e por que é importante testá-lo?
+        *   Como eles lidaram com entradas inválidas (ex: porcentagem negativa)?
+    *   O professor feedbacka rapidamente sobre a qualidade dos testes propostos.
+
+---
+
+## 4. Material de Apoio para o Professor (Conteúdo da Aula)
+
+### A. Contrato da Função (`desconto.py`)
+Para esta aula, utilizaremos a seguinte especificação formal:
+
+```python
+def calcular_desconto(preco: float, porcentagem: float) -> float:
+    """
+    Calcula o preço final após aplicar uma porcentagem de desconto.
+
+    Contratos:
+        preco (float): Valor do produto. Deverá ser >= 0.
+        porcentagem (float): O desconto em percentual (ex: 10 para 10%). 
+                             Deverá estar entre 0 e 100 inclusive.
+    
+    Retorno:
+        float: Preço final. Se preco for 0 ou porcentagem for 0, retorna preco.
+               Se porcentagem for 100, retorna 0.
+               
+    Comportamento esperado fora do contrato (Definição para a aula):
+        - Se preco < 0: Deve lançar ValueError.
+        - Se porcentagem < 0 ou > 100: Deve lançar ValueError.
+    """
+    if preco < 0 or not (0 <= porcentagem <= 100):
+        raise ValueError("Entrada fora do contrato permitido.")
+    
+    valor_desconto = preco * (porcentagem / 100)
+    return preco - valor_desconto
+```
+
+### B. Estrutura Esperada dos Testes (`test_desconto.py`)
+Os estudantes devem criar algo similar a:
+
+```python
+import unittest
+from desconto import calcular_desconto
+
+class TesteDesconto(unittest.TestCase):
+    
+    def test_caso_regular(self):
+        # Caso Regular: Preço normal e desconto padrão
+        preco = 100.0
+        porc = 10.0
+        esperado = 90.0
+        resultado = calcular_desconto(preco, porc)
+        self.assertEqual(resultado, esperado, f"Esperava {esperado}, goto {resultado}")
+
+    def test_fronteira_zero(self):
+        # Fronteira: Porcentagem zero (sem desconto)
+        preco = 50.0
+        porc = 0.0
+        esperado = 50.0
+        resultado = calcular_desconto(preco, porc)
+        self.assertEqual(resultado, esperado)
+
+    def test_fronteria_maximo(self):
+        # Fronteira: Porcentagem 100 (preço zero)
+        preco = 200.0
+        porc = 100.0
+        esperado = 0.0
+        resultado = calcular_desconto(preco, porc)
+        self.assertEqual(resultado, esperado)
+
+    def test_fronteira_limite_inferior_preco(self):
+        # Fronteira de entrada inválida: Preço negativo
+        with self.assertRaises(ValueError):
+            calcular_desconto(-10.0, 50.0)
+
+    def test_fronteira_limite_superior_porcentagem(self):
+        # Fronteira de entrada inválida: Porcentagem > 100
+        with self.assertRaises(ValueError):
+            calcular_desconto(100.0, 150.0)
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+---
+
+## 5. Critérios de Avaliação (Checklist para o Professor)
+
+Durante a fase de apresentação oral (últimos 10 min), verifique se:
+
+*   [ ] O aluno identificou corretamente um **caso regular** e o valor esperado no contrato.
+*   [ ] O aluno escolheu pelo menos um **valor de fronteira** válido (limite do domínio) ou inválido (teste de erro).
+*   [ ] A explicação verbal conectou a escolha do teste à definição do contrato da função.
+*   [ ] Os testes foram executados com sucesso no computador do aluno antes da apresentação.
+
+## 6. Dicas para o Professor
+*   **Gerenciamento de Tempo:** Se houver dificuldade na implementação sintática, foque apenas na lógica dos casos de teste e deixe a correção de erros menores para casa ou próxima aula.
+*   **Inclusão:** Em duplas, incentive que um aluno foque na leitura do contrato/teoria enquanto o outro codifica, alternando as funções conforme o tempo passar.
+*   **Contexto Real:** Mencione que em empresas reais, testes de fronteira são frequentemente automatizados em pipelines de CI/CD (GitLab CI, GitHub Actions), mas a lógica de descoberta dos cenários é humana.

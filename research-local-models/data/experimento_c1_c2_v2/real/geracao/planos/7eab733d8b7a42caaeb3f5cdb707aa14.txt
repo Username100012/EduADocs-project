@@ -1,0 +1,46 @@
+**Plano de Aula: Listas em Python**
+
+**Título da Aula:** "Extração de Números Pares de uma Lista com Python"
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+*   Exposição Dialogada (10 minutos): Introdução aos conceitos básicos de listas em Python e explicação da tarefa a ser realizada.
+*   Resolução de Exercícios em Duplas (20 minutos): Divisão da classe em duplas e distribuição de uma lista de exemplo para cada dupla. Cada dupla deverá resolver o exercício em si, utilizando o Python 3, e discutir os resultados com a outra dupla.
+*   Resolução Individual (10 minutos): Cada estudante trabalhará individualmente para resolver o exercício, utilizando o Python 3 e utilizando o editor de código de preferência.
+*   Avaliação Individual (10 minutos): O estudante apresentará o código e demonstrará os resultados para a lista vazia, lista sem números pares e lista com valores repetidos.
+
+**Materiais:**
+
+*   Computador com Python 3
+*   Editor de código
+*   Listas de exemplo
+*   Quadro
+
+**Avaliação:**
+
+*   Entrega do código e demonstração dos resultados para:
+    *   Uma lista vazia
+    *   Uma lista sem números pares
+    *   Uma lista com valores repetidos
+
+**Agenda:**
+
+**0-5 minutos:** Introdução aos conceitos básicos de listas em Python e explicação da tarefa a ser realizada.
+
+**5-15 minutos:** Resolução de Exercícios em Duplas e discussão dos resultados.
+
+**15-30 minutos:** Resolução Individual e apresentação dos resultados.
+
+**30-50 minutos:** Avaliação Individual e apresentação dos resultados.
+
+**Conclusão:**
+
+A aula deve ser concluída com uma sessão de perguntas e respostas para reforçar os conceitos aprendidos durante a aula.

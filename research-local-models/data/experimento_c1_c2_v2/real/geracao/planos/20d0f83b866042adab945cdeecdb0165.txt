@@ -1,0 +1,54 @@
+**Plano de Aula: Listas em Python**
+
+**Título da Aula:** Listas em Python - Extração de Números Pares
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração da Aula:** 50 minutos
+
+**Objetivos:**
+
+* Compreender a estrutura e operações básicas de listas em Python.
+* Aprender a usar a condição "if" para filtrar números pares em uma lista.
+* Praticar a resolução de problemas de maneira independente e em duplas.
+
+**Esquema da Aula:**
+
+**Parte 1: Exposição Dialogada (10 minutos)**
+
+1. Apresentação do tópico: Introdução às listas em Python e importância de entender como elas funcionam.
+2. Exemplo de lista: mostre uma lista de inteiros na quadro (por exemplo, [1, 2, 3, 4, 5, 6]).
+3. Explicação: Explique que uma lista é uma coleção de valores armazenados em uma ordem lógica.
+4. Prática: Peça aos alunos para explicar o que é uma lista e como ela funciona.
+
+**Parte 2: Resolução de Exercícios em Duplas (20 minutos)**
+
+1. Exemplo de lista vazia: mostre uma lista vazia e pergunte aos alunos se ela contém números pares.
+2. Exercício 1: peça aos alunos em duplas que crie uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original. Use uma lista como exemplo: [1, 2, 3, 4, 5, 6]. A dupla deve demonstrar o resultado no editor de código.
+3. Exercício 2: peça aos alunos em duplas que crie uma lista com valores repetidos e demonstre como extrair apenas os números pares dessa lista. Use uma lista como exemplo: [2, 4, 6, 8, 10].
+4. Resolução coletiva: discuta os resultados com as duplas e faça perguntas para garantir que os alunos entendam a lógica de extração de números pares.
+
+**Parte 3: Prática e Avaliação (20 minutos)**
+
+1. Prática: peça aos alunos que criem suas próprias listas e demonstrem como extrair apenas os números pares dessa lista. Use a lista de inteiros como exemplo: [1, 2, 3, 4, 5, 6].
+2. Avaliação: peça aos alunos que entreguem o código e demonstrem os resultados para:
+ * Uma lista vazia
+ * Uma lista sem números pares
+ * Uma lista com valores repetidos
+3. Feedback: ofereça feedback e sugestões para melhorar a solução dos alunos.
+
+**Materiais Necessários:**
+
+* Computadores com Python 3 instalado
+* Editor de código (por exemplo, PyCharm, Visual Studio Code)
+* Quadro e marcadores
+* Lista de inteiros (por exemplo, [1, 2, 3, 4, 5, 6])
+* Lista vazia
+* Lista sem números pares
+* Lista com valores repetidos
+
+**Avaliação:**
+
+* Entrega do código
+* Demonstração dos resultados para as listas mencionadas anteriormente
+* Participação ativa durante a aula

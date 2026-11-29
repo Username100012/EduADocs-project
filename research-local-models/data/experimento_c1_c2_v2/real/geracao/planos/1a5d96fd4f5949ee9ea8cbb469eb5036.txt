@@ -1,0 +1,55 @@
+**Plano de Aula: LEFT JOIN entre Clientes e Pedidos**
+
+**Objetivo de Aprendizagem:** O estudante deverá escrever uma consulta LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. Exposição Dialogada (10 minutos)
+2. Resolução de Exercícios em Duplas (30 minutos)
+3. Avaliação (10 minutos)
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabelas de clientes e pedidos com dados de exemplo
+* Quadro
+
+**Exposição Dialogada (10 minutos)**
+
+1. Apresente o conceito de LEFT JOIN e sua importância no SQL.
+2. Explique como funciona a LEFT JOIN, destacando a preservação de registros sem correspondência.
+3. Mostre exemplo de como usar a LEFT JOIN para relacionar tabelas.
+
+**Resolução de Exercícios em Duplas (30 minutos)**
+
+1. Distribua os estudantes em duplas e forneça os dados de exemplo para as tabelas clientes e pedidos.
+2. Peça que as duplas escrevam uma consulta SQL que realize um LEFT JOIN entre as tabelas clientes e pedidos.
+3. As duplas devem entregar a consulta SQL e a tabela resultante, identificando os valores NULL dos clientes sem pedidos.
+4. O professor circula entre as duplas, oferecendo orientação e feedback.
+
+**Avaliação (10 minutos)**
+
+1. Peça que as duplas entreguem a consulta SQL e a tabela resultante.
+2. Avalie a consulta SQL e a tabela resultante, verificando se atendem aos requisitos da aula.
+3. Identifique os valores NULL dos clientes sem pedidos na tabela resultante.
+
+**Quadro e Notas**
+
+* Use o quadro para anotar as dúvidas e feedbacks das duplas.
+* Anote as observações e feedbacks na avaliação.
+
+**Estrutura da Aula:**
+
+* Introdução (2 minutos)
+* Exposição Dialogada (10 minutos)
+* Resolução de Exercícios em Duplas (30 minutos)
+* Avaliação (10 minutos)
+* Conclusão (8 minutos)
+
+**Observações:**
+
+* O professor deve verificar se as duplas estão entendendo a lógica da LEFT JOIN e como usá-la em consultas SQL.
+* O professor deve orientar as duplas que estão tendo dificuldade em escrever a consulta SQL.
+* O professor deve avaliar a consulta SQL e a tabela resultante para verificar se atendem aos requisitos da aula.

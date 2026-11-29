@@ -1,0 +1,43 @@
+**Plano de Aula: LEFT JOIN entre Clientes e Pedidos**
+
+**Durante a Aula (50 minutos)**
+
+**Parte 1: Introdução e Exposição (10 minutos)**
+
+*   Introdução ao conceito de JOIN e suas tipos (INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN).
+*   Explicação do LEFT JOIN e sua função em combinar tabelas.
+*   Exemplo prático de como o LEFT JOIN pode ser usado em um cenário de negócios.
+
+**Parte 2: Preparação do Ambiente (10 minutos)**
+
+*   Utilize um computador com SQLite e criar as tabelas de clientes e pedidos com dados de exemplo.
+*   Mostre a tabela de clientes e a tabela de pedidos, e explique como elas são estruturadas.
+*   Mostre como executar a consulta SQL para combinar as tabelas.
+
+**Parte 3: Exposição e Exercício (15 minutos)**
+
+*   Apresente a consulta SQL para o LEFT JOIN entre as tabelas de clientes e pedidos, utilizando a estrutura da tabela e o conceito de NULL.
+*   Explique a função de NULL no contexto do LEFT JOIN.
+*   Distribua papéis de papel para o professor e estudantes, onde os clientes e pedidos estao presentes.
+
+**Parte 4: Resolução de Exercícios em Duplas (15 minutos)**
+
+*   Divide os alunos em duplas e distribui papéis de papel para cada uma deles.
+*   Pedir que as duplas escrevam uma consulta SQL para o LEFT JOIN entre as tabelas de clientes e pedidos, preservando clientes sem pedidos.
+*   Forneça tempo para que as duplas escrevam e revisitem suas consultas.
+*   Após o tempo de revisão das consultas, reunir as duplas e discutir os resultados.
+*   Mostrar a tabela resultante e identificar os valores NULL dos clientes sem pedidos.
+*   Avaliar as consultas escritas e oferecer feedback.
+
+**Parte 5: Conclusão (10 minutos)**
+
+*   Revisar a importância do LEFT JOIN em combinar tabelas de forma eficaz.
+*   Discutir como a consulta SQL escrita pode ser usada em cenários de negócios.
+*   Concluir a aula com uma reflexão sobre os conceitos aprendidos durante a aula.
+
+**Avaliação**
+
+*   Obter as consultas SQL escritas e as tabelas resultantes das duplas.
+*   Avaliar as consultas escritas, considerando a clareza, a precisão e a eficácia.
+*   Oferecer feedback e correção.
+*   Revisar a compreensão dos conceitos ao final da aula.

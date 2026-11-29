@@ -1,0 +1,76 @@
+## Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+
+**Disciplina:** Engenharia de Software / Análise de Sistemas (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Geral:** Compreender a diferença entre requisitos funcionais e não funcionais e saber aplicá-los no contexto de um sistema de software real.
+
+**Específico:** Ao final da aula, o estudante deverá ser capaz de **redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis** para um sistema de biblioteca.
+
+### 2. Materiais Necessários
+
+* **Para o Professor:** Projetor (opcional, para exibir slides/tabela modelo), Quadro Branco/Lousa, Pincel/Giz.
+* **Para os Alunos:** Papel, Lápis.
+* **Recurso de Apoio:** Descrição básica de um Sistema de Biblioteca (fornecida pelo professor).
+* **Modelo:** Tabela de Requisitos (a ser preenchida na avaliação).
+
+### 3. Estrutura da Aula (Cronograma de 50 Minutos)
+
+| Tempo (Minutos) | Etapa da Aula | Atividade do Professor | Atividade do Aluno | Foco Principal |
+| :---: | :--- | :--- | :--- | :--- |
+| **0 - 5 min** | **Introdução e Engajamento** | Apresentação do tema. Pergunta disparadora: "O que faz um sistema de biblioteca ser *bom*?" (Incentivar respostas além de "funcionar"). | Resposta à pergunta, ativação de conhecimento prévio. | Contextualização |
+| **5 - 15 min** | **Exposição Dialogada (Teoria)** | Definição clara de Requisitos de Software. Detalhamento: **Requisitos Funcionais (O que o sistema FAZ)** vs. **Requisitos Não Funcionais (Como o sistema FAZ)**. Exemplos contrastantes (Ex: "O sistema deve permitir empréstimo" vs. "O tempo de resposta do empréstimo deve ser < 2s"). | Anotações, participação ativa em exemplos propostos pelo professor. | Conceituação Teórica |
+| **15 - 25 min** | **Aplicação ao Caso (Estudo de Caso)** | Apresentação da Descrição do Sistema de Biblioteca. Exemplificação guiada: O professor lidera a identificação de 1 RF e 1 RNF, modelando-os na Tabela de Requisitos. | Observação, acompanhamento da modelagem no quadro. | Modelagem Prática |
+| **25 - 45 min** | **Resolução em Duplas (Prática)** | Distribuição do exercício. Instrução clara: "Em duplas, identifiquem 2 RF e 2 RNF para o sistema, seguindo o modelo." Monitoramento ativo, circulando pela sala para tirar dúvidas conceituais. | Discussão em dupla, redação dos requisitos e preenchimento da tabela. | Fixação e Aplicação |
+| **45 - 50 min** | **Conclusão e Avaliação** | Coleta dos trabalhos. Revisão rápida dos conceitos chave (Diferença entre RF e RNF, importância da mensurabilidade). Informação sobre a entrega final. | Entrega da tabela preenchida. | Verificação de Aprendizagem |
+
+---
+
+### 4. Detalhamento Metodológico
+
+#### A. Exposição Dialogada (20 minutos)
+
+1. **Definição:** Iniciar definindo requisitos como a ponte entre a necessidade do usuário e a solução técnica.
+2. **Foco Funcional (RF):** Enfatizar que são comportamentos específicos do sistema. Usar verbos de ação (Ex: "Sistema *deve permitir*", "Sistema *deve calcular*").
+3. **Foco Não Funcional (RNF):** Enfatizar que são atributos de qualidade (restrições). Classificar brevemente (Desempenho, Segurança, Usabilidade, Confiabilidade). **Crucial:** Reforçar que RNFs devem ser *mensuráveis*.
+4. **Exemplo de Mensurabilidade:** Se o requisito é "O sistema deve ser rápido", ele é fraco. Se é "O sistema deve processar a busca em menos de 3 segundos", ele é mensurável.
+
+#### B. Resolução de Exercícios em Duplas (20 minutos)
+
+1. **Entrega do Cenário:** Apresentar a descrição do Sistema de Biblioteca (Exemplo: "O sistema deve gerenciar catálogo de livros, registrar empréstimos, permitir cadastro de usuários e notificar sobre devoluções atrasadas.").
+2. **Tarefa:** Cada dupla deve preencher uma tabela seguindo o modelo abaixo.
+3. **Papel do Professor:** Circular, atuando como consultor. Se uma dupla focar em um RF, questionar: "Isso é uma limitação de qualidade ou uma ação que o sistema executa?"
+
+---
+
+### 5. Avaliação (Entrega Final)
+
+**Formato:** Tabela de Requisitos (Entregue ao final dos 50 minutos).
+
+**Critérios de Sucesso:** O estudante deve entregar uma tabela contendo exatamente 4 requisitos, cumprindo os seguintes requisitos para cada um:
+
+1. **Requisito Identificado:** (O texto claro do requisito).
+2. **Classificação:** (RF ou RNF).
+3. **Critério Verificável de Atendimento:** (Como saberemos que o requisito foi cumprido? Deve ser quantificável/testável).
+
+#### Modelo Sugerido de Tabela (Para ser preenchida):
+
+| ID | Requisito (O que/Como) | Classificação (RF/RNF) | Critério Verificável de Atendimento |
+| :---: | :--- | :--- | :--- |
+| R1 | *Ex: O sistema deve permitir o cadastro de um novo livro.* | RF | O usuário deve conseguir salvar o registro sem erros de validação. |
+| R2 | *Ex: O tempo de busca de um título deve ser inferior a 2 segundos.* | RNF | Testar a busca 100 vezes sob carga média e verificar o tempo médio de resposta. |
+| R3 | | | |
+| R4 | | | |
+
+---
+### Observações Pedagógicas para o Professor
+
+* **Gestão do Tempo:** A transição da teoria para a prática deve ser rápida. Se o tempo estiver apertado, simplifique o número de exemplos na fase de exposição e concentre-se em garantir que as duplas cheguem a um produto final.
+* **Reforço:** Reforce constantemente a diferença entre "o que" (Funcional) e "quão bem" (Não Funcional).
+* **Mensurabilidade:** Este é o ponto mais importante para a graduação. Garanta que os alunos entendam que um requisito de qualidade sem métrica é apenas uma opinião.

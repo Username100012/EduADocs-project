@@ -1,0 +1,35 @@
+**Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas**
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração:** 50 minutos
+
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante será capaz de especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+
+**Metodologia:**
+
+1. **Exposição Dialogada (10 minutos)**: Introduzir o conceito de especificação textual de casos de uso, destacando a importância da modelagem de requisitos em desenvolvimento de software. Utilizar o modelo textual de caso de uso para exemplificar como descrever os elementos essenciais de um caso de uso.
+
+2. **Descrição de um Sistema de Reserva de Salas (15 minutos)**: Descrever um sistema de reserva de salas como um exemplo concreto para a prática. Explique como o sistema permite que os usuários reservem salas para eventos, considerando a disponibilidade das salas e a prioridade das reservas.
+
+3. **Resolução de Exercícios em Duplas (20 minutos)**: Distribuir um exemplo de caso de uso específico para reserva de salas, pedindo que os alunos trabalhem em duplas para especificá-lo textualmente. O exemplo poderia incluir a descrição de um caso de uso que envolva reserva de sala, considerando ator, pré-condição, fluxo principal e fluxo alternativo para casos específicos, como indisponibilidade da sala.
+
+4. **Resolução de Exercícios em Grupo (5 minutos)**: Após os alunos terem trabalhado em duplas, solicitar que eles compartilhem suas especificações em grupo, destacando as semelhanças e diferenças entre as abordagens.
+
+**Materiais:**
+
+- Descrição de um sistema de reserva de salas.
+- Modelo textual de caso de uso.
+- Papel e lápis para anotações.
+- Quadro para exposição das especificações.
+
+**Avaliação:**
+
+- Requerimento de que os estudantes entreguem a especificação textual de um caso de uso de reserva de sala, incluindo ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+- Solicitar que os estudantes demonstrem como o fluxo alternativo trata uma tentativa de reserva de sala indisponível, destacando a importância do fluxo alternativo na modelagem dos requisitos.
+
+**Observações:**
+
+- Aproveitar o tempo de exposição dialogada para responder perguntas e clarificar dúvidas dos alunos.
+- Avisar os alunos sobre a importância de apresentar suas soluções de forma clara e concisa, enfatizando a eficácia da especificação textual.
+- Considerar a possibilidade de incluir um exemplo de sistema de reserva de salas disponível online para os alunos explorarem em casa, ampliando a experiência prática.

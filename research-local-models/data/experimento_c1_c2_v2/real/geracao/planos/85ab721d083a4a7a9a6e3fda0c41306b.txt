@@ -1,0 +1,128 @@
+**Plano de Aula: Listas em Python**
+
+**Disciplina:** Computação  
+**Carga horária:** 50 minutos  
+**Tema:** Listas em Python  
+**Nível:** Graduação em Computação  
+**Objetivo:** Ao final da aula, o estudante deverá construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Contextualizar o conceito de listas em Python e sua importância em programação.
+
+**Conteúdo:**
+
+- Definição de lista em Python: estrutura de dados ordenada e mutável.
+- Características: armazenamento de múltiplos elementos, índice, ordem.
+- Aplicação: armazenar sequências de dados, processamento de informações, etc.
+
+**Atividade:**  
+- Professor apresenta a definição de lista, mostrando exemplos como `[1, 2, 3, 4]`.
+- Mostra o uso de índices para acessar elementos.
+- Introduz o conceito de *list comprehension* como uma forma eficiente de processar listas.
+
+---
+
+### **2. Exposição Dialogada (10 minutos)**
+
+**Objetivo:** Explorar como processar listas para extrair elementos com certas propriedades (números pares).
+
+**Conteúdo:**
+
+- Exemplo: Dada uma lista de inteiros, extrair apenas os pares.
+- Exemplo de código:
+  ```python
+  lista = [1, 2, 3, 4, 5, 6]
+  pares = [x for x in lista if x % 2 == 0]
+  print(pares)
+  ```
+- Discussão: O que acontece se a lista estiver vazia? Como lidar com listas sem pares?
+- Introdução ao conceito de *list comprehension* e sua utilidade.
+
+**Atividade:**  
+- Professor pergunta: "Como manter a ordem original da lista ao filtrar os pares?"
+- Estudantes respondem, com base no exemplo apresentado.
+
+---
+
+### **3. Resolução de Exercícios em Duplas (20 minutos)**
+
+**Objetivo:** Os alunos trabalham em duplas para resolver um problema prático com listas.
+
+**Instruções:**
+
+- Cada dupla recebe uma tarefa: criar um programa em Python que, dado uma lista de inteiros, retorna uma nova lista contendo apenas os números pares, mantendo a ordem original.
+- As duplas devem:
+  1. Criar uma lista de exemplo.
+  2. Processar a lista para obter os pares.
+  3. Imprimir a lista resultante.
+  4. Testar com três cenários:
+     - Lista vazia.
+     - Lista sem números pares.
+     - Lista com valores repetidos.
+- O professor acompanha o processo e fornece ajuda individualizada conforme necessário.
+
+**Exemplo de lista de exemplo:**
+- `lista = [1, 3, 5, 7, 9, 2, 4, 6, 8]`
+
+**Avaliação:**
+- As duplas devem entregar o código.
+- O professor verifica se o código está correto e se o resultado está conforme esperado.
+- Os alunos devem demonstrar o resultado para as três situações.
+
+---
+
+### **4. Discussão e Conclusão (10 minutos)**
+
+**Objetivo:** Revisar o conteúdo e reforçar o entendimento dos conceitos.
+
+**Conteúdo:**
+
+- Revisão do código apresentado.
+- Discussão sobre a importância da ordem na lista.
+- Perguntas:
+  - O que acontece se o código não usar *list comprehension*?
+  - Como garantir que a lista não seja modificada originalmente?
+- Professor apresenta os exemplos de resultados esperados para as três situações.
+
+**Atividade:**
+- Estudantes apresentam seus códigos e resultados.
+- Professor fornece feedback e corrige eventuais erros.
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Objetivo:** Avaliar o domínio dos conceitos e a capacidade de resolver o problema proposto.
+
+**Critérios de Avaliação:**
+
+- Código correto e funcional.
+- Preservação da ordem original.
+- Funcionamento com as três situações (vazia, sem pares, com repetições).
+- Entrega e apresentação dos resultados.
+
+---
+
+### **Material Necessário:**
+
+- Computador com Python 3 instalado.
+- Editor de código (ex.: VS Code, Thonny).
+- Exemplos de listas de inteiros.
+- Quadro para anotações.
+- Fichas de atividade para os alunos.
+
+---
+
+### **Referências:**
+
+- *Python Crash Course* – Eric Matthes
+- *Automate the Boring Stuff with Python* – Al Sweigart
+- Aulas teóricas de programação e estruturas de dados da disciplina.
+
+---
+
+**Nota Final:**  
+Este plano de aula busca integrar teoria e prática, desenvolvendo habilidades de pensamento computacional e programação. A abordagem em duplas promove a colaboração, a prática e a resolução de problemas.

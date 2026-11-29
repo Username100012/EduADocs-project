@@ -1,0 +1,78 @@
+**Plano de Aula: Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca**
+
+**Objetivo:** Conhecer a modelagem entidade-relacionamento e criar um diagrama entidade-relacionamento para representar entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.
+
+**Duración:** 50 minutos
+
+**Materiais:**
+
+* Papel
+* Lápis
+* Quadro
+* Descrição do sistema de empréstimos de biblioteca (anexada)
+
+**Avaliação:**
+
+* Obter o diagrama entidade-relacionamento construído
+* Justificar duas cardinalidades com base nas regras do sistema apresentado
+
+**Plano da Aula:**
+
+**Parte 1: Introdução e Explicação (10 minutos)**
+
+* Apresentar o conceito de modelagem entidade-relacionamento e sua importância na análise de sistemas.
+* Expor brevemente a estrutura de um diagrama entidade-relacionamento.
+* Esclarecer as regras básicas do sistema de empréstimos de biblioteca (anexadas).
+
+**Parte 2: Construção do Diagrama Entidade-Relacionamento (20 minutos)**
+
+* Apresentar o sistema de empréstimos de biblioteca e seus componentes (anexado).
+* Fazer uma exposição dialogada sobre as entidades, atributos e relacionamentos do sistema.
+* Pedir aos alunos para criar um diagrama entidade-relacionamento com as seguintes informações:
+ + Entidades (Ex: Livro, Usuário, Empréstimo)
+ + Atributos (Ex: título do livro, nome do usuário, data de empréstimo)
+ + Relacionamentos (Ex: um livro pode ser emprestado por um usuário, um usuário pode emprestar um livro a outro usuário)
+ + Cardinalidades (Ex: a relação entre Livro e Usuário, a relação entre Usuário e Empréstimo)
+
+**Parte 3: Resolução de Exercícios em Duplas (15 minutos)**
+
+* Dividir os alunos em duplas e distribuir papel, lápis e quadro.
+* Pedir aos alunos para trabalhar em duplas para resolver os exercícios apresentados abaixo:
+
+Exercício 1: Qual é a entidade principal do sistema de empréstimos de biblioteca?
+
+Exercício 2: Qual é a relação entre Livro e Empréstimo?
+
+Exercício 3: Qual é a cardinalidade da relação entre Usuário e Empréstimo?
+
+**Parte 4: Revisão e Entrega do Diagrama (5 minutos)**
+
+* Pedir aos alunos para apresentar seu diagrama entidade-relacionamento.
+* Revisar o diagrama e discutir quaisquer dúvidas ou questões.
+
+**Avaliação:**
+
+* Obter o diagrama entidade-relacionamento construído.
+* Justificar duas cardinalidades com base nas regras do sistema apresentado.
+
+**Regras do Sistema de Empréstimos de Biblioteca:**
+
+* Um livro pode ser emprestado por um usuário.
+* Um usuário pode emprestar um livro a outro usuário.
+* Um livro pode ser devolvido a outro usuário.
+* Um usuário pode devolver um livro a uma biblioteca.
+
+**Descrição do Sistema de Empréstimos de Biblioteca:**
+
+A biblioteca tem um sistema de empréstimos que permite aos usuários emprestar livros para uma determinada quantidade de tempo. O sistema é composto por entidades como Livro, Usuário, Empréstimo e Biblioteca. As entidades são relacionadas entre si de acordo com as seguintes regras:
+
+* Um livro pode ser emprestado por um usuário.
+* Um usuário pode emprestar um livro a outro usuário.
+* Um livro pode ser devolvido a outro usuário.
+* Um usuário pode devolver um livro a uma biblioteca.
+
+**Exercícios:**
+
+1. Qual é a entidade principal do sistema de empréstimos de biblioteca?
+2. Qual é a relação entre Livro e Empréstimo?
+3. Qual é a cardinalidade da relação entre Usuário e Empréstimo?

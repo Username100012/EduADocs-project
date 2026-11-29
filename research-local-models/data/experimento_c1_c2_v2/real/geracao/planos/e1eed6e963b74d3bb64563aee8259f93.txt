@@ -1,0 +1,95 @@
+## Plano de Aula: Listas em Python - Filtragem de Números Pares
+
+**Disciplina:** Estruturas de Dados / Programação em Python
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Listas em Python (Foco em Filtragem)
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral da Aula:** Capacitar os alunos a manipular estruturas de dados dinâmicas (listas) em Python, aplicando lógica condicional para filtrar elementos de acordo com um critério específico.
+
+**Objetivo Específico de Aprendizagem (OEA):** Ao final da aula, o estudante deverá ser capaz de construir uma nova lista contendo **apenas os números pares** de uma lista de inteiros original, **preservando a ordem original** dos elementos.
+
+### 2. Metodologia e Estrutura do Tempo (50 Minutos)
+
+| Fase | Tempo Estimado | Atividades do Professor | Atividades do Aluno | Recursos |
+| :--- | :--- | :--- | :--- | :--- |
+| **Introdução e Revisão** | 10 min | Apresentar o tema. Revisar conceito de lista em Python (criação, acesso, iteração). Introduzir o conceito de paridade ($\text{número} \pmod 2 = 0$). | Participar da discussão, lembrar a sintaxe de listas e o operador módulo (`%`). | Quadro, Slides (se houver) |
+| **Desenvolvimento Teórico (Exposição Dialogada)** | 15 min | Explicar a lógica da filtragem: Iteração sobre a lista original $\rightarrow$ Teste condicional (usando `if` e `%`) $\rightarrow$ Adição ao novo resultado. Demonstrar a solução passo a passo no editor de código. | Observar a demonstração, fazer perguntas sobre a lógica de iteração e a condição `if`. | Computador com Python, Editor de Código |
+| **Prática Guiada (Exercícios em Duplas)** | 20 min | Dividir a turma em duplas. Apresentar os exercícios de avaliação (lista vazia, sem pares, com repetições). Circular pela sala, auxiliando nas dificuldades conceituais ou de sintaxe. | Trabalhar em duplas para implementar a solução para os casos de teste propostos, discutindo a melhor abordagem. | Computador com Python, Lista de Exercícios |
+| **Conclusão e Avaliação** | 5 min | Coletar o código/soluções. Reforçar o conceito aprendido (filtragem condicional). Apontar o próximo tópico (ex: *list comprehensions*). | Apresentar brevemente o código desenvolvido e demonstrar a execução nos casos solicitados. | Sistema de entrega/Verificação |
+
+### 3. Materiais Necessários
+
+1. **Hardware:** Computadores com acesso à internet e capacidade de rodar Python 3.
+2. **Software:** Python 3 instalado, Editor de código (ex: VS Code, PyCharm, Jupyter Notebook).
+3. **Recursos Visuais:** Quadro branco/Projetor para anotações conceituais e demonstração de sintaxe.
+4. **Material de Apoio:** Listas de exemplo pré-definidas para os exercícios.
+
+### 4. Detalhamento da Aula
+
+#### A. Introdução e Revisão (10 min)
+
+* **Pergunta Motivadora:** "Se eu tenho uma lista de notas de alunos, como eu conseguiria, de forma programática, criar uma nova lista contendo apenas as notas acima de 7.0?" (Conectar o conceito de filtragem ao mundo real).
+* **Revisão Rápida:**
+    * Sintaxe de Listas: `minha_lista = [1, 2, 3]`
+    * Iteração: `for elemento in minha_lista:`
+    * Operador Módulo: `numero % 2 == 0` (Define paridade).
+
+#### B. Desenvolvimento Teórico (15 min) - A Solução Ideal
+
+O professor demonstrará a construção da lista filtrada utilizando o laço `for` tradicional, focando na clareza do processo:
+
+**Exemplo no Quadro/Código:**
+```python
+lista_original = [1, 2, 3, 4, 5, 6, 7, 8]
+lista_pares = []  # Inicialização da lista vazia para o resultado
+
+for numero in lista_original:
+    # Teste condicional: Se o resto da divisão por 2 for zero, o número é par.
+    if numero % 2 == 0:
+        # Adiciona o número à nova lista
+        lista_pares.append(numero)
+
+print(lista_pares) # Resultado esperado: [2, 4, 6, 8]
+```
+
+**Discussão Guiada:** O professor deve enfatizar:
+1. **Preservação da Ordem:** Por que a lista `lista_pares` mantém a ordem dos pares da `lista_original`? (Porque estamos iterando na ordem original).
+2. **Eficiência:** Este método tem complexidade $O(n)$ (linear), pois precisamos olhar cada elemento uma vez.
+
+#### C. Prática Guiada em Duplas (20 min)
+
+Os alunos trabalham em pares para implementar a lógica demonstrada, adaptando-a aos cenários de teste.
+
+**Cenários de Teste (Para serem implementados):**
+
+1. **Lista Padrão:** `[1, 2, 3, 4, 5, 6]` $\rightarrow$ Esperado: `[2, 4, 6]`
+2. **Lista Vazia:** `[]` $\rightarrow$ Esperado: `[]` (Teste de robustez)
+3. **Lista Sem Pares:** `[1, 3, 5, 7, 9]` $\rightarrow$ Esperado: `[]` (Teste de condição falha)
+4. **Lista com Repetições:** `[2, 4, 2, 8, 4]` $\rightarrow$ Esperado: `[2, 4, 2, 8, 4]` (Teste de preservação da ordem e inclusão de duplicatas)
+
+*O professor monitora, corrigindo erros de sintaxe (`append` vs. atribuição) e reforçando o uso do `if`.*
+
+#### D. Conclusão e Avaliação (5 min)
+
+* **Entrega:** As duplas devem submeter o arquivo de código (.py) contendo a função que realiza a filtragem e a demonstração dos resultados para os 4 cenários de teste.
+* **Revisão Final:** Brevemente, o professor pode introduzir a *List Comprehension* como uma alternativa mais "pythônica" para o mesmo problema, preparando o terreno para a próxima aula.
+
+---
+
+### 5. Critérios de Avaliação
+
+A avaliação será realizada pela entrega do código e pela demonstração correta dos resultados para os cenários solicitados.
+
+**Critérios de Sucesso (Passou/Falhou):**
+
+1. **Funcionalidade:** O código deve ser capaz de retornar uma lista contendo **somente** os números pares.
+2. **Preservação da Ordem:** A ordem dos pares na lista resultante deve ser idêntica à ordem na lista original.
+3. **Robustez (Testes):** O código deve executar corretamente (sem erros) e produzir os resultados esperados para:
+    * Lista vazia.
+    * Lista sem números pares.
+    * Lista contendo números pares repetidos.

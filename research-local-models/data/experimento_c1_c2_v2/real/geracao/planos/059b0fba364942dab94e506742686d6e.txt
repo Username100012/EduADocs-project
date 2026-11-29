@@ -1,0 +1,62 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**
+
+**Objetivos:**
+
+* Compreender o conceito de funções em Python e suas aplicações;
+* Saber como criar e utilizar funções com parâmetros e retorno;
+* Aprender a calcular a média aritmética de três notas utilizando funções em Python.
+
+**Material didático:**
+
+* Computador com Python 3 instalado;
+* Editor de código (ex.: PyCharm, Visual Studio Code, etc.);
+* Conjunto de notas de exemplo (para exercícios);
+* Quadro para anotações.
+
+**Tempo da aula:** 50 minutos
+
+**Estrutura da aula:**
+
+1. **Introdução (5 minutos)**
+	* Exposição dialogada: "O que são funções em Python? Por que são importantes?"
+2. **Funções em Python (15 minutos)**
+	* Exposição dialogada: "Como criar e utilizar funções em Python?"
+	* Anotações no quadro: "def nome_da_função(parâmetros):"
+	* Exemplos práticos: "criar uma função que retorne um valor"
+3. **Funções com parâmetros (15 minutos)**
+	* Exposição dialogada: "como criar e utilizar funções com parâmetros"
+	* Anotações no quadro: "def nome_da_função(parâmetro1, parâmetro2):"
+	* Exemplos práticos: "criar uma função que receba dois parâmetros e retorne a soma"
+4. **Funções com retorno (10 minutos)**
+	* Exposição dialogada: "como criar e utilizar funções com retorno"
+	* Anotações no quadro: "def nome_da_função(parâmetros): return valor"
+	* Exemplos práticos: "criar uma função que receba um parâmetro e retorne o dobro"
+5. **Exercício prático (10 minutos)**
+	* Resolução de exercícios em duplas: "criar uma função que receba três notas e retorne a média aritmética"
+	* Avisos: "utilizar a biblioteca random para gerar notas aleatórias"
+6. **Avaliação (5 minutos)**
+	* Pequena avaliação: "entregar a função e demonstrar três chamadas com seus argumentos e respectivos valores de retorno"
+
+**Exercício prático:**
+
+* Crie uma função chamada `media_aritimetica` que receba três parâmetros (nota1, nota2 e nota3) e retorne a média aritmética dessas notas.
+* Utilize a biblioteca `random` para gerar três notas aleatórias e chame a função com essas notas.
+* Demonstração da função com três chamadas e respectivos valores de retorno.
+
+**Avaliação:**
+
+* Entregar a função `media_aritimetica` e demonstrar três chamadas com seus argumentos e respectivos valores de retorno.
+
+**Conclusão:**
+
+* Compreender o conceito de funções em Python e suas aplicações.
+* Saber como criar e utilizar funções com parâmetros e retorno.
+* Aprender a calcular a média aritmética de três notas utilizando funções em Python.
+
+**Observações:**
+
+* Utilizar a exposição dialogada para explicar os conceitos e evitar a exposição monológica.
+* Utilizar o quadro para anotações e exemplos práticos.
+* Utilizar o editor de código para demonstrar exemplos práticos e exercícios práticos.
+* Utilizar a biblioteca `random` para gerar notas aleatórias.
+* Revisar e corrigir as avaliações entregues pelos estudantes.

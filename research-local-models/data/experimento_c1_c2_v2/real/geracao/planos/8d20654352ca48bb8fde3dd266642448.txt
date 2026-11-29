@@ -1,0 +1,66 @@
+**Plano de Aula: LEFT JOIN entre Clientes e Pedidos**
+
+**Título:** Analisando Relações entre Clientes e Pedidos com LEFT JOIN
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante escreverá uma consulta SQL utilizando LEFT JOIN para listar todos os clientes e seus pedidos, preservando clientes sem pedidos.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada** (10 minutos):
+ * Introdução ao conceito de LEFT JOIN.
+ * Explicação de como o LEFT JOIN é utilizado para combinar tabelas quando há registros faltantes.
+ * Exemplo prático com as tabelas de clientes e pedidos.
+2. **Resolução de Exercícios em Duplas** (20 minutos):
+ * Estudantes trabalharão em duplas para resolver um exercício prático utilizando LEFT JOIN.
+ * Exercício: Escreva uma consulta SQL utilizando LEFT JOIN para listar todos os clientes e seus pedidos.
+ * Aulas de orientação e apoio para ajudar os estudantes.
+3. **Discussão e Revisão** (10 minutos):
+ * Revisão dos conceitos abordados durante a aula.
+ * Discussão sobre os possíveis erros e desafios ao utilizar LEFT JOIN.
+
+**Materiais:**
+
+* Computador com SQLite.
+* Tabelas de clientes e pedidos com dados de exemplo.
+* Quadro para anotar e discutir.
+
+**Avaliação:**
+
+* Estudantes entregam a consulta SQL utilizada durante a aula.
+* Tabela resultante com os dados dos clientes e pedidos.
+* Identificação dos valores NULL dos clientes sem pedidos.
+
+**Tabela de Clientes:**
+
+| ID | Nome | Endereço | Fone |
+| --- | --- | --- | --- |
+| 1  | João | Rua 1 | (11) 1234-5678 |
+| 2  | Maria | Rua 2 | (11) 9012-3456 |
+| 3  | Pedro | Rua 3 | (11) 3456-7890 |
+| 4  | Ana  | Rua 4 | (11) 5678-9012 |
+
+**Tabela de Pedidos:**
+
+| ID | Cliente ID | Data | Valor |
+| --- | --- | --- | --- |
+| 1  | 1        | 2022-01-01 | 100.00 |
+| 2  | 2        | 2022-01-02 | 200.00 |
+| 3  | 3        | 2022-01-03 | 300.00 |
+| 4  | 4        | 2022-01-04 | 400.00 |
+| 5  | 3        | 2022-01-05 | 500.00 |
+
+**Exemplo de Consulta SQL:**
+
+```sql
+SELECT c.ID, c.Nome, c.Endereco, c.Fone, p.ID AS PedidoID, p.Data, p.Valors
+FROM clientes c
+LEFT JOIN pedidos p ON c.ID = p.ClienteID;
+```
+
+**Conclusão:**
+
+Ao final da aula, os estudantes deverão ter uma compreensão sólida sobre como utilizar o LEFT JOIN para combinar tabelas quando há registros faltantes. A avaliação será feita com base na consulta SQL escrita e na tabela resultante, identificando os valores NULL dos clientes sem pedidos.

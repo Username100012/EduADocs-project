@@ -1,0 +1,111 @@
+# Plano de Aula: Agrupamento e Contagem em SQL (`GROUP BY` + `COUNT`)
+
+**Disciplina:** Bases de Dados I / Fundamentos de SQL  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Tópico:** Uso combinado de `GROUP BY` e `COUNT()` para agregação de dados.
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a lógica por trás da cláusula `GROUP BY` no contexto do modelo relacional.
+*   Identificar quais colunas devem ser incluídas na consulta quando se utiliza funções de agregação (`COUNT`, `SUM`, etc.).
+*   Escrever uma consulta SQL válida que agrupa registros de uma tabela de pedidos pelo identificador do cliente e conta a quantidade de pedidos por grupo.
+*   Interpretar os resultados gerados, correlacionando o número de linhas agrupadas com a contagem apresentada.
+
+---
+
+### 2. Recursos e Materiais Necessários
+*   Computadores equipados com ambiente SQLite (via terminal, CLI ou ferramenta gráfica como DB Browser for SQLite).
+*   Arquivo de script SQL (`pedidos.sql`) contendo o script de criação da tabela `pedidos` e o *seed data* (dados de exemplo).
+    *   *Estrutura sugerida para a tabela:* `id_pedido`, `id_cliente`, `data`, `valor`.
+*   Quadro branco/pincel ou projetor para visualização das consultas.
+
+---
+
+### 3. Metodologia da Aula
+A aula seguirá o roteiro de **Exposição Dialogada** (teoria e demonstração prática) seguido de **Resolução de Exercícios em Duplas**.
+
+#### Cronograma Detalhado (50 minutos)
+
+| Tempo | Atividade | Descrição |
+| :--- | :--- | :--- |
+| **00-10 min** | **Introdução e Contextualização** | Apresentação do problema real: "Precisamos saber quantos pedidos cada cliente fez, não apenas listar os pedidos individuais". Explicação conceitual de `GROUP BY`. |
+| **10-25 min** | **Demonstração Prática (Exposição)** | Professor executa no quadro/projetor:<br>1. Seleção simples (`SELECT *`)<br>2. Tenta `SELECT id_cliente, COUNT(*) FROM pedidos GROUP BY id_cliente` (mostrando erro comum de sintaxe ou lógica).<br>3. Correta a sintaxe e explica como o banco cria "buckets" virtuais para os grupos. |
+| **25-40 min** | **Atividade em Duplas** | Os alunos trabalham com o script SQLite.<br>**Desafio:** Criar uma consulta que agrupe por `id_cliente` e conte os pedidos.<br>**Requisito Extra:** Mostrar como visualizar os dados brutos vs. agrupados para entender a formação dos grupos. |
+| **40-45 min** | **Socialização de Soluções** | Várias duplas apresentam suas consultas. O professor corrige erros comuns (ex: esquecer de colocar a coluna não agregada na cláusula `SELECT`). |
+| **45-50 min** | **Encerramento e Avaliação** | Entrega da folha de resposta (consultas escritas) e recapitulação rápida dos conceitos chave. |
+
+---
+
+### 4. Desenvolvimento da Aula (Roteiro do Professor)
+
+#### A. Introdução (10 minutos)
+*   Comece perguntando: *"Se eu tenho uma tabela com 1.000 linhas de pedidos, como mostro rapidamente quem são os clientes mais ativos?"*
+*   Explique que `SELECT *` retorna duplicatas se um cliente fez vários pedidos. Para resolver isso, usamos **Agregação**.
+*   Defina `GROUP BY`: É o comando que diz ao banco: "Trate linhas com o mesmo valor nesta coluna como um único bloco (grupo) para calcular funções matemáticas sobre eles".
+
+#### B. Demonstração Teórica e Sintaxe (15 minutos)
+No quadro ou via terminal no projetor, execute os seguintes passos:
+
+1.  **Carregamento de Dados:**
+    ```sql
+    -- Exemplo de estrutura da tabela 'pedidos'
+    CREATE TABLE pedidos (
+        id_pedido INTEGER PRIMARY KEY,
+        id_cliente INTEGER,
+        valor REAL
+    );
+    
+    -- Inserção de dados de exemplo (simulados)
+    INSERT INTO pedidos VALUES (1, 101, 50.00);
+    INSERT INTO pedidos VALUES (2, 101, 60.00);
+    INSERT INTO pedidos VALUES (3, 102, 45.00);
+    ```
+
+2.  **A Lógica do Erro Comum:**
+    Mostre a consulta incorreta: `SELECT id_cliente, COUNT(*) FROM pedidos GROUP BY id_cliente;`
+    *   *Nota:* Em muitos SGBDs (incluindo SQLite padrão), essa sintaxe na verdade é válida se as colunas listadas no `SELECT` forem também incluídas na cláusula `GROUP BY`. No entanto, para fins didáticos de SQL padrão ANSI, enfatize a regra: **Toda coluna no SELECT que não for agregada deve estar no GROUP BY**.
+    *   Correção ideal: `SELECT id_cliente, COUNT(*) AS total_pedidos FROM pedidos GROUP BY id_cliente;`
+
+3.  **Execução e Explicação:**
+    ```sql
+    SELECT 
+        id_cliente, 
+        COUNT(*) AS quantidade_pedidos,
+        SUM(valor) AS faturamento_total -- Opcional para enriquecer o exemplo
+    FROM pedidos
+    GROUP BY id_cliente
+    ORDER BY quantidade_pedidos DESC;
+    ```
+    *   Explique como o SQLite "varre" a tabela, identifica onde `id_cliente` muda, e inicia um contador. Quando `id_cliente` volta a ser igual ao anterior, ele soma as ocorrências.
+
+#### C. Atividade Prática em Duplas (15 minutos)
+Entregue o arquivo de dados ou projeção para as duplas.
+
+**Enunciado da Tarefa:**
+> "Utilizando o banco de dados `pedidos.db` (ou a conexão direta), escreva uma consulta que:
+> 1. Agrupe os registros pelo `id_cliente`.
+> 2. Conte quantos pedidos cada cliente fez.
+> 3. Alie um alias chamativo para a coluna de contagem (ex: `num_pedidos`).
+> 4. Ordene o resultado pelo maior número de pedidos primeiro."
+
+**Ponto de Atenção no Quadro:**
+Peça que as duplas tentem rodar uma consulta onde esqueçam colocar `id_cliente` na cláusula `SELECT`. Peça que elaborem a pergunta: *"Por que o banco rejeitou minha query?"* para discutir a regra das colunas não agregadas.
+
+#### D. Encerramento e Entrega (10 minutos)
+*   Circule entre as mesas para tirar dúvidas pontuais sobre sintaxe (`AS`, `ORDER BY`, `GROUP BY`).
+*   Peça para duas duplas voluntárias lerem suas consultas finais.
+*   **Avaliação:** Solicite que as duplas salvem o texto da consulta final em um arquivo de texto simples (`.sql`) e entreguem até o fim da aula, além de anotar qual foi a tabela resultante visualizada no terminal.
+
+---
+
+### 5. Critérios de Avaliação
+Para considerar a atividade concluída com sucesso, o par de estudantes deve entregar:
+1.  **O Código SQL:** Um script limpo contendo a consulta final (`SELECT`, `FROM`, `GROUP BY`, `ORDER BY`).
+2.  **A Evidência Visual (Descrição):** Uma breve descrição ou "print" mental (anotado) mostrando que a tabela resultante possui duas colunas principais: o identificador do cliente e a contagem, com valores distintos para cada grupo único de cliente.
+
+### 6. Dicas para o Professor
+*   **Gestão de Tempo:** Se os alunos demorarem demais na sintaxe básica, intervenha prontamente mostrando o exemplo no quadro. O foco é a lógica de agrupamento, não apenas digitação.
+*   **Erros Educativos:** Não corrija imediatamente se eles esquecerem de colocar `id_cliente` no `SELECT`. Deixe que vejam a mensagem de erro do SQLite ("column id_cliente is ambiguous" ou similar) como parte da aprendizagem.

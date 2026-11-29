@@ -1,0 +1,116 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Especificação textual de casos de uso para reserva de salas  
+**Duração:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Objetivo:** Que o aluno compreenda e utilize a técnica de especificação textual de casos de uso, com foco em um sistema de reserva de salas, incluindo ator, pré-condição, fluxo principal e fluxo alternativo para a situação de indisponibilidade da sala.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+- Bem-vindos ao nosso encontro de hoje. Vamos falar sobre **especificação textual de casos de uso**, um dos métodos fundamentais para documentar o comportamento de um sistema.
+
+- O tema de hoje é **reserva de salas**, um sistema comum em instituições de ensino. Vamos explorar como especificar um **caso de uso** para esse sistema, com foco em um cenário em que a sala está **indisponível**.
+
+- Para isso, vamos utilizar **modelagem textual de casos de uso**, com um **ator** (usuário), **pré-condição**, **fluxo principal** e **fluxo alternativo**.
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Professor:**  
+- Vamos primeiro revisar os conceitos:
+
+1. **Casos de uso** são descrições do que um ator pode fazer com o sistema.
+2. **Ator** é um usuário ou entidade que interage com o sistema.
+3. **Pré-condição** é o estado ou condição que o sistema deve ter antes de executar o caso de uso.
+4. **Fluxo principal** é a sequência de ações mais comum que o sistema executa.
+5. **Fluxo alternativo** é uma sequência de ações que o sistema executa quando ocorre uma condição diferente (ex.: a sala está indisponível).
+
+- Vamos agora desenhar, no quadro, um **modelo textual de caso de uso** para o sistema de reserva de salas.
+
+---
+
+### **3. Modelo Textual de Caso de Uso (15 minutos)**
+
+**Professor:**  
+- Vamos desenhar no quadro o modelo textual do caso de uso:
+
+**Caso de Uso:** Reservar uma sala  
+**Ator:** Usuário  
+**Pré-condição:** O usuário está autenticado no sistema e selecionou uma sala disponível.
+
+**Fluxo principal:**
+1. O usuário seleciona uma sala e uma data/hora.
+2. O sistema verifica a disponibilidade da sala na data/hora selecionada.
+3. Se a sala estiver disponível, o sistema reserva a sala e exibe uma confirmação.
+4. O usuário finaliza o processo.
+
+**Fluxo alternativo:**
+1. O usuário seleciona uma sala e uma data/hora.
+2. O sistema verifica a disponibilidade da sala na data/hora selecionada.
+3. Se a sala estiver **indisponível**, o sistema exibe uma mensagem informando que a sala não está disponível.
+4. O usuário escolhe outra sala ou data/hora.
+
+- Agora, vamos **discutir** como esse fluxo alternativo é tratado no sistema. O que acontece quando a sala está indisponível?
+
+---
+
+### **4. Exercício em Duplas (15 minutos)**
+
+**Professor:**  
+- Vamos dividir a sala em duplas. Cada dupla deverá:
+
+1. Especificar **um caso de uso** para o sistema de reserva de salas.
+2. Incluir **ator**, **pré-condição**, **fluxo principal** e **fluxo alternativo**.
+3. O fluxo alternativo deve tratar a situação em que a sala está **indisponível**.
+4. Cada dupla deverá **explicar** sua especificação oralmente, com base no modelo textual.
+
+- Dica: Use papel e lápis para anotar suas ideias. O modelo pode ser baseado no que vimos no quadro, mas com variações.
+
+---
+
+### **5. Apresentação e Discussão (5 minutos)**
+
+**Professor:**  
+- Cada dupla apresentará seu caso de uso em **1 minuto**.
+- O professor fará comentários e corrigirá eventuais erros.
+- Pode haver uma **revisão coletiva** do modelo, com foco no fluxo alternativo.
+
+---
+
+### **6. Conclusão (5 minutos)**
+
+**Professor:**  
+- Hoje, vocês aprenderam a especificar um **caso de uso textual** para um sistema de reserva de salas.
+- O caso de uso deve incluir: ator, pré-condição, fluxo principal e fluxo alternativo.
+- O fluxo alternativo deve tratar a situação em que a sala está **indisponível**.
+- O trabalho de hoje será entregue como **especificação textual** do caso de uso, com o fluxo alternativo bem definido.
+
+- Em aulas futuras, veremos como transformar esse modelo em **modelos gráficos** (como UML).
+
+---
+
+### **Avaliação**
+
+- Os alunos deverão **entregar** a especificação textual do caso de uso, com os elementos mencionados.
+- A entrega será feita em **duplas** e deve incluir:
+  - Título do caso de uso
+  - Ator
+  - Pré-condição
+  - Fluxo principal
+  - Fluxo alternativo (para a situação de indisponibilidade)
+
+---
+
+**Materiais necessários:**
+- Lápis
+- Caneta
+- Papel
+- Quadro para desenho
+- PIZZA (para o professor)
+
+---
+
+**Bom trabalho!** 😊

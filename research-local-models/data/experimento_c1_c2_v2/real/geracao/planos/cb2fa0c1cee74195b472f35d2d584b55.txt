@@ -1,0 +1,96 @@
+**PLANO DE AULA EM PORTUGUÊS**  
+**Instituição:** Universidade de [Nome da Instituição]  
+**Disciplina:** Computação  
+**Turma:** 3º Ano, 2º Semestre  
+**Professor:** [Nome do Professor]  
+**Data:** [Inserir data]  
+**Duração:** 50 minutos  
+**Tópico:** Estruturas condicionais em Python  
+
+---
+
+### **OBJETIVO DE APARECER**  
+Ao final da aula, o estudante deverá implementar uma estrutura **if/elif/else** que classifique um número inteiro como **positivo**, **negativo** ou **zero**.
+
+---
+
+### **CONTEÚDOS A APARECER**  
+- Diferença entre os três tipos de números: positivo, negativo e zero.  
+- Conceito de **estrutura condicional** em Python.  
+- Sintaxe correta de **if, elif e else** no Python.  
+- Uso de **comparações** com operadores `>`, `<` e `==`.  
+- **Execução do código** para validar o resultado.
+
+---
+
+### **MATERIAIS**  
+- Computador com Python 3 instalado.  
+- Editor de código (ex: VS Code, Thonny, Replit).  
+- Enunciado do problema impresso ou projetado no quadro.  
+- Quadro branco ou projetor.  
+- Impressão de exemplos de código.
+
+---
+
+### **METODOLOGIA**  
+- **Exposição dialogada** com perguntas, explicações e interação.  
+- **Trabalho em duplas** para resolver exercícios.  
+- **Desenvolvimento e execução** do código.  
+- **Apresentação e avaliação** do resultado.
+
+---
+
+### **PLANO DA AULA**
+
+| **Minuto** | **Atividade** | **Responsável** | **Avaliação** |
+|------------|----------------|------------------|----------------|
+| 0–5        | Boas-vindas e introdução ao tema. Pergunta: “Como classificamos um número no mundo real?” | Professor | Participação |
+| 5–15       | Exposição dialogada: Definição de números (positivo, negativo, zero). Explicação de `if`, `elif`, `else`. | Professor | Compreensão |
+| 15–25      | Exemplo de código no quadro: classificar número 5, -3, 0. | Professor | Observação |
+| 25–35      | **Trabalho em duplas**: resolver o enunciado: “Crie um programa que pede um número inteiro e mostre se é positivo, negativo ou zero.” | Alunos | Execução e correção |
+| 35–40      | Revisão rápida: erros comuns (ex: usar `=` em vez de `==`). | Professor | Participação |
+| 40–48      | **Execução do código** em dupla. Mostrar a saída. | Alunos | Apresentação |
+| 48–50      | Conclusão e entrega do código. Avaliação final. | Professor | Entrega e execução |
+
+---
+
+### **ATIVIDADE PRINCIPAL**  
+**Enunciado do Problema:**  
+Crie um programa em Python que pede ao usuário para digitar um número inteiro e mostre se o número é:  
+- **Positivo** (se for maior que zero),  
+- **Negativo** (se for menor que zero),  
+- **Zero** (se for igual a zero).
+
+**Sugestão de código:**  
+```python
+numero = int(input("Digite um número inteiro: "))
+
+if numero > 0:
+    print("Número positivo")
+elif numero < 0:
+    print("Número negativo")
+else:
+    print("Número zero")
+```
+
+---
+
+### **AVALIAÇÃO**  
+- **Código entregue corretamente.**  
+- **Execução com três casos:**  
+  - Número positivo (ex: 10) → saída: “Número positivo”  
+  - Número negativo (ex: -5) → saída: “Número negativo”  
+  - Número zero (ex: 0) → saída: “Número zero”  
+- **Apresentação clara do resultado.**  
+
+---
+
+### **REFORÇO**  
+- Na próxima aula, estudaremos **estruturas de repetição** em Python.  
+- Dica: “O Python não tem `switch`, mas temos `if`, `elif` e `else` para decidir o que fazer dependendo do que você sabe.”
+
+---
+
+**FIM DO PLANO DE AULA**  
+**Assinatura do Professor:** ___________________  
+**Assinatura do Aluno:** ___________________

@@ -1,0 +1,113 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** Estruturas condicionais em Python  
+**Nível de Ensino:** Graduação em Computação  
+**Duração da Aula:** 50 minutos  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá implementar uma estrutura `if/elif/else` que classifique um número inteiro como positivo, negativo ou zero.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas.  
+**Materiais:** Computador com Python 3, editor de código, enunciado do problema, quadro.  
+**Avaliação:** Entrega do código e demonstração da execução com um número positivo, negativo e zero.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+- **Objetivo da aula:** Apresentar e explorar as estruturas condicionais em Python (`if`, `elif`, `else`) e aplicá-las em um problema prático.
+- **Contextualização:** As estruturas condicionais são fundamentais para a tomada de decisões em programação. Elas permitem que um programa execute diferentes blocos de código com base em condições.
+- **Pergunta inicial:**  
+  *"Como você faria para classificar um número como positivo, negativo ou zero com o uso de condições?"*
+
+---
+
+### **2. Exposição Dialogada (10 minutos)**
+
+- **Revisão rápida:**  
+  - O que é uma estrutura condicional?  
+  - Qual é a sintaxe básica de `if` em Python?  
+  - O que é `elif` e `else`?  
+  - Como funciona a prioridade de execução em condições aninhadas?
+
+- **Exemplo em aula (no quadro):**
+
+```python
+num = int(input("Digite um número: "))
+
+if num > 0:
+    print("O número é positivo.")
+elif num < 0:
+    print("O número é negativo.")
+else:
+    print("O número é zero.")
+```
+
+- **Discussão:**  
+  - Por que usamos `elif` e não `if` novamente?  
+  - O que acontece se o número for zero?  
+  - O que acontece se o programa não tiver um `else`?
+
+---
+
+### **3. Atividade em Duplas (25 minutos)**
+
+- **Objetivo:** Implementar um programa que classifique um número inteiro como positivo, negativo ou zero, usando as estruturas condicionais.
+- **Instruções:**
+  - Cada dupla receberá um enunciado com o problema.
+  - Devem elaborar o código em Python.
+  - Devem testar com valores: um positivo, um negativo e o zero.
+  - Devem comentar o código para facilitar a compreensão.
+
+**Enunciado da Atividade:**  
+*"Escreva um programa que leia um número inteiro do usuário e classifique-o como positivo, negativo ou zero, utilizando as estruturas `if`, `elif` e `else`."*
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+- **Cada dupla apresenta seu código.**
+- **Discutir:**  
+  - Como o programa foi estruturado?  
+  - Quais são as vantagens de usar `if/elif/else` nesse caso?  
+  - O que acontece se o usuário digitar um valor não inteiro? (Discussão de possíveis melhorias)
+- **Reforço teórico:**  
+  - Importância da ordem das condições.  
+  - Uso de `else` para capturar casos não previstos.
+
+---
+
+### **5. Avaliação (10 minutos)**
+
+- **Entrega do Código:**  
+  - Cada estudante deve entregar o código que responde ao enunciado.
+- **Demonstração da Execução:**  
+  - Cada dupla deve demonstrar a execução do código com os seguintes valores:
+    - Número positivo (ex: 10)
+    - Número negativo (ex: -5)
+    - Número zero (ex: 0)
+- **Critérios de Avaliação:**
+  - Correção do código.
+  - Uso adequado das estruturas condicionais.
+  - Demonstrações com os três valores solicitados.
+
+---
+
+### **6. Encerramento (5 minutos)**
+
+- **Resumo da aula:**
+  - A estrutura `if/elif/else` permite que o programa tome decisões com base em condições.
+  - Essa estrutura é essencial para programação condicional.
+  - O uso de `elif` e `else` permite a classificação de valores em diferentes categorias.
+- **Questão para reflexão:**
+  - *"Em quais situações você acha que o uso de estruturas condicionais é fundamental?"*
+
+- **Próxima aula:** Introdução a estruturas de repetição (loops) em Python.
+
+---
+
+### **Materiais Adicionais para Estudo**
+
+- [Documentação oficial do Python: Estruturas de controle](https://docs.python.org/3/tutorial/controlflow.html)
+- Exercícios complementares com estruturas condicionais.
+- Problemas práticos com classificação de números e outros tipos de dados.
+
+---
+
+**Fim da aula.**

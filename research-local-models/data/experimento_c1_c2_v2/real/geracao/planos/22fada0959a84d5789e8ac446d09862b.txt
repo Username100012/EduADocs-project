@@ -1,0 +1,54 @@
+**Plano de Aula: Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca**
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivos:**
+
+* Conhecer as regras de um sistema de empréstimos de biblioteca;
+* Identificar as entidades, atributos e relacionamentos que compõem o sistema;
+* Construir um diagrama entidade-relacionamento (DER) que represente o sistema;
+* Compreender as cardinalidades nos relacionamentos entre as entidades.
+
+**Materiais:**
+
+* Papel e lápis para cada aluno;
+* Quadro para exposição;
+* Descrição de um sistema de empréstimos de biblioteca (disponível na Internet ou elaborado pelo professor).
+
+**Estrutura da Aula:**
+
+1. **Introdução e Exposição (10 minutos)**
+
+   - O professor apresenta a descrição de um sistema de empréstimos de biblioteca, destacando suas regras e características.
+   - O professor faz perguntas para estimular a reflexão e a compreensão do sistema entre os alunos.
+
+2. **Análise do Sistema e Construção do DER (20 minutos)**
+
+   - Em duplas, os alunos devem identificar as entidades, atributos, relacionamentos e cardinalidades que o sistema apresenta.
+   - Eles devem fazer um esboço do diagrama entidade-relacionamento na folha de papel, utilizando os materiais disponibilizados.
+   - O professor circula entre as duplas para orientar e fornecer feedback.
+
+3. **Resolução de Exercícios em Duplas (10 minutos)**
+
+   - O professor distribui exercícios que solicitam a justificação de duas cardinalidades específicas do sistema, com base nas regras do sistema.
+   - Em duplas, os alunos devem discutir e resolver os exercícios, com o objetivo de aplicar a teoria aprendida à prática.
+
+4. **Apresentação e Avaliação (10 minutos)**
+
+   - As duplas apresentam seus diagramas entidade-relacionamento, destacando as entidades, relacionamentos e cardinalidades.
+   - O professor avalia a qualidade do DER e a justificativa das cardinalidades apresentadas.
+   - O professor fornece feedback sobre a qualidade dos diagramas e os exercícios resolvidos.
+
+**Avaliação:**
+
+- O aluno entrega o diagrama entidade-relacionamento completo, com as entidades, relacionamentos e cardinalidades identificadas e justificadas.
+- O aluno justifica duas cardinalidades específicas do sistema, baseadas nas regras do sistema apresentado.
+- A qualidade da justificativa e a clareza do diagrama entidade-relacionamento são avaliados.
+
+**Considerações Finais:**
+
+- O professor pode ajustar a duração dos itens da aula de acordo com a necessidade do grupo.
+- O uso de um sistema de empréstimos de biblioteca como exemplo real facilita a compreensão dos conceitos.
+- A interação entre os alunos durante a resolução dos exercícios em duplas promove a troca de ideias e o aprendizado colaborativo.

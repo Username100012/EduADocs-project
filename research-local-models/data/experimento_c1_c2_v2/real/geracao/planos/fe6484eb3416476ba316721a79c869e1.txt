@@ -1,0 +1,72 @@
+## Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+
+**Curso:** Graduação em Computação
+**Disciplina:** Engenharia de Software / Análise e Projeto de Sistemas
+**Tópico:** Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+**Duração:** 50 minutos
+**Nível:** Graduação
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral:**
+Capacitar os estudantes a identificar, analisar e documentar requisitos funcionais e não funcionais para o projeto de um sistema de biblioteca, compreendendo sua importância no ciclo de vida do desenvolvimento de software.
+
+**Objetivos Específicos:**
+1. Definir e diferenciar claramente os conceitos de requisitos funcionais e não funcionais.
+2. Compreender a importância de requisitos mensuráveis para a qualidade do sistema.
+3. Aplicar a modelagem de requisitos em um formato estruturado (tabela).
+4. Desenvolver a habilidade de redigir requisitos claros e verificáveis.
+
+### 2. Conteúdo Programático
+
+1. Introdução aos Requisitos de Software.
+2. Definição e características dos Requisitos Funcionais (O que o sistema *deve fazer*).
+3. Definição e características dos Requisitos Não Funcionais (Como o sistema *deve ser* – performance, segurança, usabilidade, etc.).
+4. Exemplificação: Aplicação dos conceitos em um Sistema de Biblioteca.
+5. Modelagem e Classificação de Requisitos.
+
+### 3. Recursos Didáticos
+
+* **Materiais:** Papel (sulfite ou A4), Lápis, Quadro branco/lousa e pincel/giz.
+* **Recursos Tecnológicos:** (Opcional, para projeção de slides com exemplos).
+* **Material de Apoio:** Roteiro da aula e exemplos pré-preparados.
+
+### 4. Metodologia (Duração: 50 minutos)
+
+| Tempo (Minutos) | Etapa da Aula | Atividades do Professor | Atividades dos Alunos | Estratégias |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-10 min** | **Introdução e Exposição Dialogada (Conceituação)** | Apresentar o tema. Iniciar com uma discussão: "O que é um sistema de biblioteca digital? O que um sistema de biblioteca *precisa* fazer?". Definir formalmente Requisitos Funcionais (RF) e Não Funcionais (RNF). | Participação na discussão inicial. Anotação dos conceitos principais. | Exposição Dialogada, Sondagem de Conhecimento Prévio. |
+| **10-20 min** | **Aprofundamento e Modelagem** | Detalhar as características de cada tipo de requisito. Apresentar o **Modelo de Tabela de Requisitos** (Estrutura: ID, Tipo, Descrição, Critério de Verificação). Explicar a importância de requisitos mensuráveis. | Observação atenta. Anotação da estrutura da tabela. Perguntas de esclarecimento sobre a diferença entre RF e RNF. | Exposição Formal, Demonstração da Estrutura. |
+| **20-35 min** | **Exposição Dialogada e Exemplificação** | Apresentar um cenário prático: "Desenvolver os requisitos para um Sistema de Biblioteca". Guiar a turma na criação de exemplos. Exemplo: Criar 2 RFs e 2 RNFs para o sistema. | Discussão em grupo sobre como transformar necessidades em requisitos formais. Formulação de ideias. | Brainstorming guiado, Exemplificação Prática. |
+| **35-45 min** | **Resolução de Exercícios em Duplas** | Distribuir o papel e lápis. Propor o desafio: "Em duplas, redijam e classifiquem 2 Requisitos Funcionais e 2 Requisitos Não Funcionais mensuráveis para o sistema de biblioteca." Circular pela sala para auxiliar e tirar dúvidas. | Trabalho em dupla: Redação, classificação e definição do critério de verificação para os 4 requisitos. | Aprendizagem Colaborativa, Prática Guiada. |
+| **45-50 min** | **Fechamento e Entrega** | Solicitar que as duplas apresentem brevemente um dos seus exemplos (ou coletar as tabelas para correção rápida). Reforçar a importância da rastreabilidade e da mensurabilidade. Feedback final. | Apresentação dos resultados. Dúvidas finais. Organização do material. | Feedback Imediato, Síntese Final. |
+
+### 5. Avaliação
+
+**Instrumento de Avaliação:** Entrega da Tabela de Requisitos.
+
+**Critérios de Avaliação:**
+
+O estudante será avaliado com base na entrega de uma tabela contendo **quatro (4) requisitos** para o sistema de biblioteca, atendendo aos seguintes critérios:
+
+1. **Identificação Correta:** Classificação precisa (Funcional ou Não Funcional) para cada requisito.
+2. **Clareza e Especificidade:** Os requisitos devem ser claros, concisos e descrever uma necessidade do sistema.
+3. **Mensurabilidade (RNF):** Os requisitos não funcionais devem ser quantificáveis (ex: "tempo de resposta inferior a 2 segundos").
+4. **Critério Verificável:** Para cada um dos quatro requisitos, deve haver um **Critério de Atendimento** claro e objetivo que permita testar se o requisito foi implementado corretamente.
+
+***Exemplo de Estrutura da Tabela Esperada (Para referência do professor):***
+
+| ID | Tipo (RF/RNF) | Descrição do Requisito | Critério de Verificação |
+| :---: | :---: | :--- | :--- |
+| RF01 | Funcional | O sistema deve permitir que o usuário busque livros por título ou autor. | O usuário deve conseguir realizar a busca em menos de 3 segundos. |
+| RNF01 | Não Funcional | O sistema deve garantir uma disponibilidade de serviço de 99.5% durante o horário de funcionamento. | Monitoramento do sistema deve confirmar disponibilidade acima de 99.5% durante o período de teste. |
+| RF02 | Funcional | O sistema deve permitir o empréstimo e devolução de livros por usuários cadastrados. | O sistema deve registrar o empréstimo e a devolução com sucesso em 100% das transações testadas. |
+| RNF02 | Não Funcional | O tempo de resposta da consulta de catálogo deve ser inferior a 2 segundos sob carga de 50 usuários simultâneos. | Teste de carga deve demonstrar que a latência média da consulta é $\le 2$ segundos. |
+
+---
+
+### 6. Reflexão do Professor (Para Pós-Aula)
+
+*(Espaço reservado para o professor anotar se o tempo foi adequado, se os alunos entenderam a diferença entre RF e RNF, e quais ajustes serão feitos na próxima aula.)*

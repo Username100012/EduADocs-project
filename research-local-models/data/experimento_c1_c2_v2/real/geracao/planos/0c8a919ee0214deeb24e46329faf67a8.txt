@@ -1,0 +1,53 @@
+**Plano de Aula: Estruturas de Repetição em Python**
+
+**Durada:** 50 minutos
+
+**Objetivos:**
+
+- Desenvolver a compreensão de estruturas de repetição em Python.
+- Implementar um laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo informado.
+- Entender como usar o método `sum()` para calcular a soma de uma lista ou sequência de números.
+- Utilizar um ambiente de desenvolvimento de código para testar o código.
+
+**Enunciado do Problema:**
+
+Escrive um programa em Python que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado. O programa deve pedir ao usuário qual é o limite e exibir a soma dos inteiros de 1 até esse limite.
+
+**Quadro:**
+
+| **Limite de Soma** | **Soma Calculada** | **Limites** |
+| --- | --- | --- |
+|  | - |  |
+|  | - | 5 |
+|  | - |  |
+|  | - |  |
+
+**Resolução de Exercícios em Duplas:**
+
+- **Parte 1: Implementação do Laço For**
+
+  * Os alunos deverão criar um programa em Python que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+  * Eles devem usar um laço for para implementar a estrutura de repetição.
+  * Eles devem utilizar o método `sum()` para calcular a soma dos inteiros e exibir a soma e os limites solicitados.
+  * Eles devem implementar a função `soma(n)` que calcule a soma de todos os números de 1 até `n`.
+  * Eles devem exibir a soma dos números de 1 até `n` e os limites solicitados.
+  * Os alunos devem utilizar um ambiente de desenvolvimento de código para testar o código e garantir que a função `soma(n)` calcula corretamente a soma de todos os números de 1 até `n`.
+
+- **Parte 2: Entenda a Implementação do Laço For**
+
+  * Os alunos devem explicar por que a função `soma(n)` foi implementada de forma eficiente para calcular a soma de todos os números de 1 até `n`.
+  * Eles devem explicar como a função `soma(n)` utiliza o método `sum()` para calcular a soma de todos os números e exibir a soma e os limites solicitados.
+  * Eles devem destacar os pontos de solução mais eficientes e alegáveis.
+
+**Evalucação:**
+
+- A avaliação será feita com base na apresentação do trabalho, no tempo gasto na implementação do laço for e no entendimento da implementação.
+- Os alunos serão avaliados em termos de correção do código, tempo gasto e apresentação do trabalho.
+- Para a tabela de rastreamento, os alunos devem exibir a soma calculada e os limites solicitados para cada valor de `n`.
+
+**Observações:**
+
+- Os alunos devem trabalhar individualmente durante a aula.
+- Os alunos devem utilizar um ambiente de desenvolvimento de código para testar o código.
+- Os alunos devem utilizar um editor de código que suporte a sintaxe Python 3.
+- Os alunos devem utilizar os recursos fornecidos pelo ambiente de desenvolvimento de código para resolver o problema.

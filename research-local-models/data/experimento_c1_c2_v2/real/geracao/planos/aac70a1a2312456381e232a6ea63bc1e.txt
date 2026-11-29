@@ -1,0 +1,50 @@
+**Plano de Aula: Selecionando dados com WHERE em SQL**
+
+**Duração:** 50 minutos
+
+**Objetivo:** Aprender a utilizar o comando SELECT e WHERE em SQL para selecionar dados de uma tabela de produtos.
+
+**Preparação:**
+
+*   Computador com SQLite instalado e tabela de produtos com dados de exemplo.
+*   Quadro para escrever a consulta SQL e a tabela resultante.
+*   Exposição dialogada para explicar o uso do comando SELECT e WHERE.
+
+**Exposição Dialogada:**
+
+1.  **Introdução** (5 minutos):
+    *   Explicar o papel do comando SELECT em SQL.
+    *   Definir o uso do comando WHERE.
+    *   Exemplo de como utilizar o comando SELECT e WHERE em uma consulta SQL.
+2.  **Uso do comando SELECT e WHERE** (15 minutos):
+    *   Explicar o uso do comando SELECT com exemplos.
+    *   Explicar como utilizar o comando WHERE para filtrar dados.
+    *   Exemplo de como utilizar o comando SELECT e WHERE em uma consulta SQL.
+3.  **Exemplo de consulta** (15 minutos):
+    *   Exibir a tabela de produtos com dados de exemplo.
+    *   Explicar como utilizar o comando SELECT e WHERE para selecionar os dados desejados.
+    *   Exibir a tabela resultante com os dados selecionados.
+
+**Resolução de Exercícios em Duplas:**
+
+1.  **Exercício 1** (15 minutos):
+    *   Escrever uma consulta SQL para selecionar o nome e o preço dos produtos com preço inferior a 100.
+    *   Utilizar a exposição dialogada para explicar a utilização do comando SELECT e WHERE.
+2.  **Exercício 2** (15 minutos):
+    *   Escrever uma consulta SQL para selecionar o nome e o preço dos produtos com preço superior a 100.
+    *   Utilizar a exposição dialogada para explicar a utilização do comando SELECT e WHERE.
+3.  **Exercício 3** (15 minutos):
+    *   Escrever uma consulta SQL para selecionar o nome e o preço dos produtos com preço entre 100 e 200.
+    *   Utilizar a exposição dialogada para explicar a utilização do comando SELECT e WHERE.
+
+**Avaliação:**
+
+*   **Comando SQL e tabela resultante**: O estudante deve escrever a consulta SQL e a tabela resultante.
+*   **Exclusão de registros**: O estudante deve explicar quais registros foram excluídos pelo filtro.
+*   **Observação**: O estudante deve observar a tabela resultante e explicar quais registros foram excluídos pelo filtro.
+
+**Dicas:**
+
+*   O estudante deve utilizar a exposição dialogada para explicar a utilização do comando SELECT e WHERE.
+*   O estudante deve utilizar exemplos para ilustrar a utilização do comando SELECT e WHERE.
+*   O estudante deve observar a tabela resultante e explicar quais registros foram excluídos pelo filtro.

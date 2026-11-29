@@ -1,0 +1,110 @@
+**Plano de Aula – Computação (Gratuação)**  
+**Duração:** 50 minutos  
+**Tema:** Requisitos funcionais e não funcionais de um sistema de biblioteca  
+**Objetivo de aprendizagem:** Ao final da aula, o estudante deverá redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas.  
+**Materiais:** Descrição do sistema de biblioteca, modelo de tabela de requisitos, papel, lápis, quadro.  
+**Avaliação:** Entrega de tabela com os quatro requisitos, sua classificação, e um critério verificável de atendimento para cada requisito.
+
+---
+
+### **1. Introdução (10 minutos)**
+
+**Desenvolvedor:** Professor  
+**Ação:**  
+- Cumprimento e apresentação rápida da matéria.  
+- Pergunta inicial no quadro: *“O que você sabe sobre requisitos em sistemas de informação?”*  
+- Explicação breve:  
+  > “Requisitos são as necessidades que o sistema deve atender. Existem dois tipos: funcionais (o que o sistema faz) e não funcionais (como ele o faz). Vamos falar de um sistema de biblioteca.”
+
+**Foco:** Conectar a experiência do aluno com o tema.
+
+---
+
+### **2. Exposição dialogada (15 minutos)**
+
+**Desenvolvedor:** Professor  
+**Ação:**  
+- Leitura em voz alta de uma **descrição do sistema de biblioteca**:  
+  > “O sistema deve permitir que usuários empruntem livros, devoluam empréstimos e consultem o estoque. Deve ser rápido, seguro e acessível em qualquer momento.”
+
+- **Perguntas guiadas no quadro ou em sala:**  
+  1. O que esse sistema faz? → *Funcional*  
+  2. O que o sistema faz com o que faz? → *Não funcional*  
+  3. O que medimos para dizer que o sistema é “rápido”? → *Não funcional*  
+  4. O que medimos para dizer que o sistema é “seguro”? → *Não funcional*
+
+- Exemplo de requisitos gerados:  
+  - **Funcional:** “O sistema permite o empréstimo de livros por até 15 dias.”  
+  - **Não funcional:** “O tempo de resposta da consulta ao estoque deve ser ≤ 2 segundos.”
+
+- **Classificação no quadro:**  
+  - Requisitos funcionais → **F**  
+  - Requisitos não funcionais → **NF**
+
+**Foco:** Discutir e classificar requisitos, destacando a diferença entre F e NF.
+
+---
+
+### **3. Atividade em duplas (20 minutos)**
+
+**Desenvolvedor:** Alunos (duplas)  
+**Ação:**  
+- Cada dupla recebe um **modelo de tabela de requisitos** com 4 campos:  
+  1. ID (1, 2, 3, 4)  
+  2. Requisito (descrição)  
+  3. Tipo (F ou NF)  
+  4. Critério mensurável (ex: tempo, segurança, usabilidade)  
+- As duplas **redigem e classificam** seus próprios requisitos para um sistema de biblioteca.  
+- Exemplo:  
+  | ID | Requisito | Tipo | Critério mensurável |  
+  |----|-----------|------|----------------------|  
+  | 1 | O sistema permite o empréstimo de livros por até 15 dias. | F | Tempo máximo de empréstimo = 15 dias |  
+  | 2 | O sistema deve responder em no máximo 2 segundos na consulta ao estoque. | NF | Tempo de resposta ≤ 2 s |  
+  | 3 | O sistema deve proteger os dados do usuário contra acesso não autorizado. | NF | Níveis de acesso definidos |  
+  | 4 | O sistema deve ser usado com facilidade por usuários sem conhecimento técnico. | NF | Índice de satisfação ≥ 80% em pesquisa rápida |
+
+- As duplas **preenchem a tabela** e **justificam a classificação**.
+
+**Foco:** Aplicar o conhecimento de forma colaborativa, com foco em mensurabilidade.
+
+---
+
+### **4. Conclusão (5 minutos)**
+
+**Desenvolvedor:** Professor  
+**Ação:**  
+- Recebimento das tabelas das duplas (exemplo em quadro).  
+- Reforço do objetivo: *“Ao final da aula, você deverá ter redigido e classificado dois requisitos funcionais e dois não funcionais mensuráveis.”*  
+- Mensagem final:  
+  > “Requisitos bons são claros, mensuráveis e alinhados às necessidades. Isso é a base do design de sistemas.”
+
+---
+
+### **Avaliação**
+
+**Critério:** Tabela com  
+- 2 requisitos funcionais  
+- 2 requisitos não funcionais  
+- Classificação (F ou NF)  
+- Critério mensurável para cada requisito (ex: tempo ≤ 2 s, uso ≥ 80%)
+
+**Exemplo de avaliação:**
+
+| ID | Requisito | Tipo | Critério mensurável |  
+|----|-----------|------|----------------------|  
+| 1 | O sistema permite o empréstimo de livros por até 15 dias. | F | Tempo máximo de empréstimo = 15 dias |  
+| 2 | O sistema deve responder em no máximo 2 segundos na consulta ao estoque. | NF | Tempo de resposta ≤ 2 s |  
+| 3 | O sistema deve ser acessível via tablet com teclado virtual. | NF | Índice de uso ≥ 90% (pesquisa rápida) |  
+| 4 | O sistema deve impedir duplicação de empréstimo do mesmo usuário. | F | Número de duplicações = 0 |
+
+---
+
+**Observações:**  
+- A avaliação será feita por observação e entrega.  
+- As duplas devem apresentar sua tabela com justificativa.  
+- O professor pode corrigir em tempo real, destacando boas práticas e erros comuns (ex: critério não mensurável).
+
+---
+
+**Fim da aula.**

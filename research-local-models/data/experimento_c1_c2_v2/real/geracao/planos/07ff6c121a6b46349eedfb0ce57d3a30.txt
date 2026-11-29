@@ -1,0 +1,118 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Modelagem Entidade-Relacionamento (ER) de um Sistema de Empréstimos de Biblioteca  
+**Duração:** 50 minutos  
+**Nível:** Pós-graduação em Computação  
+**Metodologia:** Exposição dialogada + Resolução de exercícios em duplas  
+**Materiais:** Quadro, lápis, papel, descrição do sistema (impressa ou projetada), exemplos de diagramas ER  
+
+---
+
+### **I. Introdução (10 min)**
+
+**Objetivo:** Ativar o conhecimento prévio sobre o conceito de modelo de dados e relacionamentos.
+
+**Atividade:**  
+- A professora apresenta brevemente o **sistema de empréstimos de biblioteca** (ex.: empréstimo de livros, devolução, atrasos).  
+- Pergunta ao público:  
+  - “Quais são as principais entidades desse sistema?”  
+  - “Como se relacionam os alunos com os livros?”  
+  - “Como se representa o fato de um livro ser emprestado por mais de um aluno ao mesmo tempo?”  
+- Anota as respostas no quadro e relaciona-as às ideias de **entidade**, **atributo** e **relacionamento**.
+
+> **Nota:** O aluno que responder corretamente ganha um ponto (para incentivo à participação).
+
+---
+
+### **II. Exposição Dialogada (15 min)**
+
+**Objetivo:** Explicar os conceitos de modelo ER e os elementos principais: entidade, atributo, relacionamento, cardinalidade.
+
+**Conteúdo a ser abordado:**  
+- O que é um **diagrama ER**?  
+- **Entidade:** um objeto real do sistema (ex: Aluno, Livro).  
+- **Atributo:** característica da entidade (ex: ID_Aluno, Nome, Data_Nascimento).  
+- **Relacionamento:** conexão entre entidades (ex: empresta).  
+- **Cardinalidade:** quantas vezes uma entidade pode participar de um relacionamento (ex: um aluno empresta ou não empresta um livro).
+
+**Exemplo prático (mostrado no quadro):**  
+- Entidades: `Aluno`, `Livro`  
+- Atributos:  
+  - `Aluno(AlunoID, Nome, Data_Nascimento)`  
+  - `Livro(LivroID, Título, Autor)`  
+- Relacionamento: `empresta`  
+- Cardinalidade: `Aluno` → `Livro` (1:1 ou 1:N)  
+- Justifica: Um aluno pode emprestar vários livros ao mesmo tempo (1:N); um livro pode ser emprestado por mais de um aluno (1:N).
+
+> **Ação:** Pergunte à turma: “A cardinalidade 1:N significa que...?”  
+> Anote respostas e corrija.
+
+---
+
+### **III. Atividade em Duplas – Construção do Diagrama ER (20 min)**
+
+**Objetivo:** Aplicar o conhecimento ao modelo real do sistema.
+
+**Atividade:**  
+- Divida a turma em duplas.  
+- Distribua o papel com o **modelo de sistema de empréstimos** (descrição simplificada):  
+  - Entidades: Aluno, Livro, Empréstimo  
+  - Atributos:  
+    - Aluno: AlunoID, Nome, Data_Nascimento  
+    - Livro: LivroID, Título, Autor  
+    - Empréstimo: EmpréstimoID, Data_Empréstimo, Data_Devolução  
+  - Relacionamentos:  
+    - Um Aluno pode emprestar vários Livros (múltiplos empréstimos)  
+    - Um Livro pode ser emprestado por vários Alunos (múltiplos empréstimos)  
+    - Cada Empréstimo é entre um Aluno e um Livro  
+- O aluno deve:  
+  1. Identificar as **entidades** (Aluno, Livro, Empréstimo)  
+  2. Listar os **atributos** de cada entidade  
+  3. Desenhar o **diagrama ER** com os relacionamentos e cardinalidades  
+  4. Justificar **duas cardinalidades** com base no sistema  
+
+**Exemplo de justificativa:**  
+- “A cardinalidade entre Aluno e Empréstimo é 1:N porque um aluno pode ter várias empréstimos.”  
+- “A cardinalidade entre Livro e Empréstimo é 1:N porque um livro pode ter várias empréstimos ao longo do tempo.”
+
+> **Dica:** Forneça um modelo de tabela de avaliação (1 a 5) para avaliação rápida.
+
+---
+
+### **IV. Reunião e Apresentação (10 min)**
+
+**Objetivo:** Reforçar o aprendizado e avaliar o progresso.
+
+- Cada dupla apresenta seu diagrama e justifica as duas cardinalidades.  
+- O professor corrige e destaca os pontos fortes e as dificuldades.
+
+---
+
+### **V. Encerramento (5 min)**
+
+**Objetivo:** Consolidar a aprendizagem e conectar à prática.
+
+- Reforce: “No sistema de empréstimos, o ER é a base da modelagem de dados. Ele nos ajuda a organizar informações e a gerar consultas.”  
+- Pergunta final: “Qual entidade você achou mais importante no modelo? Por quê?”
+
+---
+
+### **Avaliação**
+
+- **Principal:** Entrega do diagrama ER e justificativa das duas cardinalidades.  
+- **Critérios de avaliação:**  
+  - Correção das entidades e atributos  
+  - Desenho do diagrama com relacionamentos e cardinalidades  
+  - Justificativa clara e correta das cardinalidades (baseada no sistema)  
+  - Participação e trabalho em dupla
+
+---
+
+### **Referências (para o professor):**
+
+- Livro: *Fundamentos de Computação* – G. A. D. P. F.  
+- Modelo do sistema de empréstimos (exemplo: Biblioteca Pública Municipal)  
+- Ferramentas: Lucidchart, Draw.io, ou desenho à mão
+
+---
+
+**Fim da aula.**

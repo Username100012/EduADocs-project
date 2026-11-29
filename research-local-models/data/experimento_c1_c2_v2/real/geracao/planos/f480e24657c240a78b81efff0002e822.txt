@@ -1,0 +1,38 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**
+
+**Objetivo de Aprendizagem:**
+
+- Implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Introdução (5 minutos):**
+   - Introduzir o conceito de funções e parâmetros em Python.
+   - Explorar os exemplos de funções simples e como elas podem ser usadas em projetos.
+
+2. **Exposição Dialogada (15 minutos):**
+   - Realizar uma sessão de exposição dialogada onde os alunos sejam apresentados a uma função que calcula a média aritmética de três notas recebidas como argumentos.
+   - Explicar o uso de parâmetros, tipos de dados e as opções para calcular a média.
+
+3. **Desenvolvimento (15 minutos):**
+   - Foram fornecidos exemplos de como implementar a função para calcular a média aritmética de três notas.
+   - Os alunos poderão usar os conjuntos de notas de exemplo para testar a função.
+
+4. **Resolução de Exercícios em Duplas (15 minutos):**
+   - Os alunos se dividiram em duplas e foram fornecidos com os conjuntos de notas de exemplo.
+   - Em conjunto, eles implementaram a função e realizaram três chamadas com os argumentos correspondentes nos conjuntos de notas.
+
+5. **Avaliação (10 minutos):**
+   - Os alunos devem entregar a função implementada e demonstrar três chamadas com seus argumentos e respectivos valores de retorno.
+   - O professor avaliará a implementação da função, considerando aspectos como:
+     - Especificidade dos parâmetros
+     - Uso correto de notação e sintaxe
+     - Execução correta e eficiente
+
+**Evaluando a Implementação:**
+
+*   **Função Implementada:** A função implementada deve ser apropriada para calcular a média aritmética de três notas.
+*   **Notas de Exemplo:** Os conjuntos de notas de exemplo devem ser apropriados para testar a função.
+*   **D demonstration:** Demonstrar três chamadas com os argumentos e respectivos valores de retorno é um aspecto importante para avaliar a implementação da função.

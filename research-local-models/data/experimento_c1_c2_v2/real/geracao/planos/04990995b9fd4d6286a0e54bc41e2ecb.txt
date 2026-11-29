@@ -1,0 +1,117 @@
+# Plano de Aula: Listas em Python (Filtração de Números Pares)
+
+**Disciplina:** Programação I / Algoritmos e Estrutura de Dados  
+**Nível:** Graduação em Computação  
+**Tópico:** Manipulação de Listas e Filtragem de Dados  
+**Duração Total:** 50 minutos  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a estrutura interna de listas em Python (mutabilidade e ordenação).
+*   Implementar lógica condicional (`if/else`) dentro de loops para filtrar dados.
+*   Construir uma nova lista contendo **apenas** os números pares de uma sequência original, preservando rigorosamente a ordem dos elementos encontrados.
+
+## 2. Metodologia
+A aula seguirá o modelo **Exposição Dialogada + Prática Guiada**:
+1.  **Introdução e Revisão (10 min):** O professor expõe conceitos teóricos breves, fazendo perguntas para verificar a compreensão prévia sobre listas e operadores aritméticos.
+2.  **Demonstração Guiada (15 min):** Resolução em tempo real no quadro e terminal de um problema desafiador (filtragem), discutindo diferentes abordagens (loop explícito vs. *list comprehension*).
+3.  **Atividade em Duplas (20 min):** Os alunos aplicam o conceito proposto com casos de teste específicos.
+4.  **Encerramento e Avaliação Rápida (5 min):** Correção conjunta dos requisitos de entrega.
+
+---
+
+## 3. Recursos Necessários
+*   Computadores com Python 3 instalado (recomenda-se Jupyter Notebook ou IDE como VS Code/PyCharm).
+*   Projetor para exibição do código no quadro virtual.
+*   Quadro branco e marcadores (para rascunho de lógica).
+*   Lista impressa de exemplos (casos extremos) para consulta rápida.
+
+---
+
+## 4. Cronograma Detalhado
+
+### Parte 1: Introdução e Revisão (10 minutos)
+**Atividade:** Exposição Dialogada
+*   **Contextualização:** O professor pergunta: *"Como armazena-se uma coleção ordenada de números em Python?"*. Discute a diferença entre `list` e `tuple`.
+*   **Conceitos Chave:**
+    *   Acesso por índice (`lista[i]`).
+    *   Iteração sobre listas usando `for item in lista:`.
+    *   O operador módulo (`%`) para verificar paridade: `n % 2 == 0` indica número par.
+*   **Diálogo:** Perguntar aos alunos se sabem como criar uma lista vazia dinamicamente durante um loop.
+
+### Parte 2: Demonстраção e Desenvolvimento do Algoritmo (15 minutos)
+**Atividade:** Resolução no Quadro/Terminal
+O professor projeta o problema no terminal e resolve passo a passo, convidando os alunos a sugerirem linhas de código.
+
+**Cenário:** Dada uma lista `numeros = [3, 8, 1, 4, 7, 10, 2, 5]`.
+**Desafio:** Criar `pares` contendo apenas `[8, 4, 10, 2]`, mantendo a ordem.
+
+**Abordagem Sugerida (Foco na Pedagogia):**
+1.  Inicializar uma lista vazia: `pares = []`.
+2.  Iterar sobre cada número na lista original.
+3.  Aplicar condição: `if numero % 2 == 0:`.
+4.  Se verdadeiro, adicionar à nova lista: `pares.append(numero)`.
+5.  *(Opcional para discussão)*: Mostrar a alternativa de *List Comprehension*: `[n for n in numeros if n % 2 == 0]` e discutir quando usar uma vs. outra (legibilidade vs. desempenho em grandes volumes).
+
+**Execução ao Vivo:**
+*   Rodar com a lista completa.
+*   Rodar com **lista vazia**: `[]`.
+*   Rodar com **lista sem pares**: `[1, 3, 5]` -> Resultado esperado: `[]`.
+*   Rodar com **valores repetidos**: `[2, 4, 2, 4, 2]` -> Resultado esperado: `[2, 4, 2, 4, 2]` (enfatizar que não é um *set*, a ordem e duplicatas são preservadas).
+
+### Parte 3: Atividade em Duplas (20 minutos)
+**Instrução:**
+Os alunos devem trabalhar em pares para implementar a solução no seu editor de código. Eles devem criar uma função `filtrar_pares(lista_inteiros)` que retorne a nova lista.
+
+**Requisitos de Implementação (Base para Avaliação):**
+O código deve ser robusto o suficiente para lidar com:
+1.  Listas vazias (`[]`).
+2.  Listas onde nenhum elemento é par.
+3.  Listas com números repetidos e negativos (ex: `[-4, -3, -2]`).
+
+**Desafio Extra (Opcional para grupos rápidos):**
+Fazer o código lidar com entradas que não são inteiros (lógica de erro básica ou tratamento), embora o foco seja a filtragem numérica.
+
+### Parte 4: Encerramento e Avaliação (5 minutos)
+**Atividade:** Demonstração Rápida
+Cada dupla escolhe uma tela (ou projeta) para mostrar ao professor/ turma:
+1.  O código final da função.
+2.  A saída para os três casos de teste obrigatórios:
+    *   Lista Vazia.
+    *   Lista sem Pares.
+    *   Lista com Valores Repetidos.
+
+**Critérios de Avaliação:**
+*   **Correção Lógica:** O código retorna a sublista correta mantendo a ordem?
+*   **Casos Extremos:** O programa trava ou dá erro em lista vazia? (Deve retornar `[]`).
+*   **Higiene do Código:** Uso correto de indentação e variáveis descritivas.
+
+---
+
+## 5. Exemplo de Código Esperado (Para referência do professor)
+
+```python
+def filtrar_pares(lista_inteiros):
+    # Inicialização da lista resultante vazia
+    pares = []
+    
+    # Iteração sobre a lista original
+    for numero in lista_inteiros:
+        # Verificação da condição de paridade
+        if numero % 2 == 0:
+            pares.append(numero)
+            
+    return pares
+
+# Testes rápidos no terminal para demonstração final
+print(filtrar_pares([]))              # Saída: []
+print(filtrar_pares([1, 3, 5]))      # Saída: []
+print(filtrar_pares([2, 4, 2, 6]))   # Saída: [2, 4, 2, 6]
+```
+
+## 6. Considerações Finais
+*   **Dificuldade:** Moderada (nível inicial de graduação).
+*   **Ponto de Atenção:** Garantir que os alunos não usem `del` ou sobrescrevam a lista original por índice incorreto, o que quebraria a ordem.
+*   **Extensão:** Para turmas com mais tempo no próximo encontro, discutir a complexidade temporal $O(n)$ e como *list comprehensions* são sintaticamente mais concisos.

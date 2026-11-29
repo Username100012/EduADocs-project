@@ -1,0 +1,100 @@
+# Plano de Aula: Agregação de Dados em SQL (GROUP BY e COUNT)
+
+**Disciplina:** Bases de Dados / Linguagem SQL  
+**Nível:** Graduação em Computação  
+**Duração Total:** 50 minutos  
+**Tópico:** Agrupamento de registros (`GROUP BY`) combinado com função de contagem (`COUNT`).
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a sintaxe e a lógica por trás da cláusula `GROUP BY`.
+*   Utilizar corretamente a função agregadora `COUNT()` junto com `GROUP BY`.
+*   Escrever uma consulta SQL que agrupe registros de uma tabela de pedidos pelo identificador do cliente e calcule o número total de pedidos por cliente.
+*   Interpretar os resultados gerados, entendendo como os dados brutos são transformados em grupos lógicos.
+
+### 2. Materiais Necessários
+*   Computadores com ambiente **SQLite** (via terminal ou ferramenta gráfica como DB Browser for SQLite ou SQLFiddle).
+*   Tabela de exemplo (`pedidos`) pré-populada com dados simulados.
+*   Quadro branco/marcador para anotações da sintaxe e lógica.
+
+---
+
+### 3. Desenvolvimento da Aula (Cronograma de 50 minutos)
+
+#### **A. Introdução e Exposição Dialogada (15 minutos)**
+
+**Minuto 0-5: Contextualização e Revisão Rápida**
+*   O professor inicia perguntando aos alunos: *"Como sabemos quantos pedidos foram feitos hoje sem contar manualmente no Excel?"*
+*   Breve revisão da estrutura básica de uma consulta `SELECT` (`SELECT colunas FROM tabela WHERE condições`).
+*   Apresentação do cenário: Temos uma tabela `pedidos` com as colunas `id_cliente`, `data_pedido` e `valor`. O objetivo é responder à pergunta: *"Quem são os clientes mais ativos e quantos pedidos cada um fez?"*.
+
+**Minuto 5-10: Conceito de `GROUP BY`**
+*   **Explicação no Quadro:** Desenhar uma tabela lógica mostrando que, ao agrupar, as linhas idênticas na coluna `id_cliente` são colapsadas em uma única linha.
+*   **Analogia:** Comparar o processo a um "resumo de relatórios": se temos 5 recibos da mesma pessoa no caixa, queremos ver apenas 1 linha dizendo "Pessoa X: 5 recibos".
+*   **Regra de Ouro (Diálogo):** Perguntar à turma: *"Se eu quiser contar pedidos, posso fazer `SELECT COUNT(*) FROM pedidos`?"* (Sim, total geral). *"E se quero saber por cliente? E preciso adicionar uma cláusula extra antes do ORDER BY ou WHERE?"*
+    *   *Conceito chave:* Qualquer coluna não agrupada e não agregada deve estar na lista de grupos.
+
+**Minuto 10-15: Sintaxe da Consulta**
+*   Escrever no quadro a estrutura padrão:
+    ```sql
+    SELECT id_cliente, COUNT(*) AS total_pedidos
+    FROM pedidos
+    GROUP BY id_cliente;
+    ```
+*   Explicar o significado de `COUNT(*)` (conta todas as linhas do grupo) vs `COUNT(coluna)` (conta valores não nulos). Neste caso, usaremos `COUNT(*)`.
+*   Mencionar que essa consulta retorna apenas um registro por cliente, não pelos pedidos individuais.
+
+#### **B. Demonstração Prática no Computador (5 minutos)**
+
+**Minuto 15-20: Execução ao Vivo**
+*   O professor acessa o SQLite com a tabela de exemplo (`pedidos`).
+*   Mostra os dados brutos (exibindo as primeiras 10 linhas para ilustrar que há repetições de `id_cliente`).
+*   Roda a consulta ensinada.
+*   **Análise dos Resultados:** Destaca no quadro como o resultado final se parece com uma tabela menor, onde cada linha representa um grupo único de pedidos.
+
+#### **C. Resolução de Exercícios em Duplas (20 minutos)**
+
+**Minuto 20-40: Atividade Prática**
+*   Os alunos são divididos em duplas e recebem o acesso a seus terminais com a tabela `pedidos` carregada.
+*   **Desafio:** Escrever a consulta que agrupa por `id_cliente` e conta os pedidos.
+*   **Reta Final (2 minutos):** O professor projeta uma variação do desafio: *"Agora, vamos ordenar a lista para ver quem é o cliente com mais pedidos."*
+    *   Alunos devem adicionar `ORDER BY total_pedidos DESC`.
+*   **Circulação:** O professor circula pelas mesas, verificando se as sintaxes estão corretas e ajudando casos de erro comum (ex: esquecer a vírgula entre colunas, ou tentar ordenar por coluna não selecionada sem agregação).
+
+#### **D. Encerramento e Avaliação (10 minutos)**
+
+**Minuto 40-50: Entrega e Feedback Imediato**
+*   Cada dupla envia sua consulta final para o professor (via chat de sala, email ou compartilhamento de tela).
+*   **Verificação Rápida:** O professor projeta as consultas das duplas no quadro/projetor.
+    *   Se correto: Confirmação e elogio à lógica aplicada.
+    *   Se houver erro (ex: erro de sintaxe ou grupo inválido): Correção rápida explicando por que o SQL rejeitou a query (violando regras do `GROUP BY`).
+*   **Conclusão:** Reafirmar que `GROUP BY` é fundamental para análise de dados (Business Intelligence), permitindo transformar milhões de linhas transacionais em relatórios executivos legíveis.
+
+---
+
+### 4. Critérios de Avaliação
+A avaliação será formativa e imediata, baseada na entrega prática durante a aula:
+1.  **Correção da Sintaxe:** A consulta deve ser válida no SQLite (sem erros de sintaxe).
+2.  **Lógica do Agrupamento:** O resultado deve mostrar exatamente um registro por `id_cliente`.
+3.  **Contagem Precisa:** O valor de `COUNT(*)` deve refletir corretamente o número de linhas na tabela original para aquele cliente específico.
+4.  **Clareza:** A consulta deve incluir um alias (ex: `AS total_pedidos`) para facilitar a leitura, demonstrando boas práticas de programação.
+
+### 5. Exemplo de Tabela de Dados (`pedidos`) para Uso em Sala
+
+Para fins didáticos, a tabela pode conter dados como:
+
+| id_pedido | id_cliente | valor |
+| :--- | :--- | :--- |
+| 101 | A | 100.00 |
+| 102 | A | 50.00 |
+| 103 | B | 200.00 |
+| 104 | A | 75.00 |
+| 105 | B | 90.00 |
+| 106 | C | 150.00 |
+
+*Esperado no resultado:*
+*   Cliente A: 3 pedidos
+*   Cliente B: 2 pedidos
+*   Cliente C: 1 pedido

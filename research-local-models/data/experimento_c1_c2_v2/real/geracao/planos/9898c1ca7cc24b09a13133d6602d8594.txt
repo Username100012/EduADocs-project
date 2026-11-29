@@ -1,0 +1,33 @@
+**Plano de Aula: Estruturas de Repetição em Python**
+
+**Objetivos:**
+
+1. O estudante entenda a estrutura de repetição em Python e como implementá-la utilizando um laço for.
+2. O estudante aprenda a calcular a soma dos inteiros de 1 até um limite inteiro positivo informado.
+3. O estudante desenvolve habilidades em trabalhar em equipe para implementar um laço for.
+
+**Durante a Aula:**
+
+**Tópico 1: Introdução e Exposição Dialogada**
+
+- Introdução: Presente-se e explica a importância de estruturas de repetição em Python.
+- Explicação: Explica a estrutura de repetição em Python e como ela é usada em exemplos práticos.
+- Exemplo: Exibe um exemplo de como a estrutura de repetição em Python pode ser usada para ler números e calcular a soma.
+
+**Tópico 2: Implementação do Laço For**
+
+- Introdução: Explica a importância de implementar um laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo informado.
+- Exposição Dialogada: Peça ao estudante que implemente um laço for em Python para calcular a soma dos inteiros de 1 até um limite inteiro positivo informado.
+- Exemplo de Implementação: Exibe um exemplo de como o laço for pode ser implementado em Python.
+- Resolução de Exercícios em Duplas: Peça ao estudante que trabalhe em duplas com o colega para implementar o laço for.
+
+**Tópico 3: tabela de rastreamento**
+
+- Introdução: Explica a importância de criar uma tabela de rastreamento para visualizar a soma acumulada.
+- Exposição Dialogada: Peça ao estudante que crie uma tabela de rastreamento para visualizar a soma acumulada até um limite de 1 e 5.
+- Exemplo de Tabela de Rastreamento: Exibe um exemplo de tabela de rastreamento para visualizar a soma acumulada até um limite de 1 e 5.
+
+**Avaliação:**
+
+- Código Implementado: O estudante deverá entregar o código implementado em Python para calcular a soma dos inteiros de 1 até um limite inteiro positivo informado.
+- Tabela de Rastreamento: O estudante deverá entregar uma tabela de rastreamento da soma acumulada para os limites 1 e 5.

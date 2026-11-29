@@ -1,0 +1,81 @@
+**Plano de Aula**
+
+**Objetivos:**
+
+- Entender a teoria básica do GROUP BY e COUNT em SQL.
+- Desenvolver habilidades para executar consultas SQL para agrupar e contar registros.
+- Desenvolver habilidades para resolver problemas de computação utilizando SQLite.
+
+**Duração:** 50 minutos
+
+** cronograma:**
+
+- Introdução e teoria básica do GROUP BY e COUNT (5 minutos)
+- Exemplo de uso do GROUP BY e COUNT em SQLite (15 minutos)
+- Exercícios de resolução de problemas (15 minutos)
+- Discussão final e revisão do resultado (10 minutos)
+
+**Exemplo de uso do GROUP BY e COUNT em SQLite:**
+
+Suponha que tenhamos uma tabela de pedidos `pedidos` com os seguintes dados:
+
+| id | cliente | produto | valor | total |
+|----|---------|----------|-------|-------|
+| 1  | Pedro   | iPhone  | 1000 | 1000 |
+| 2  | João   | iPad    | 800  | 800  |
+| 3  | Maria   | MacBook  | 1200 | 1200 |
+| 4  | José   | laptop   | 900  | 900  |
+| 5  | Carla   | smartphone| 800  | 800  |
+| 6  | Ana    | tablet   | 700  | 700  |
+| 7  | Luana  | smartwatch| 900  | 900  |
+
+Agora, vamos aplicar o GROUP BY e COUNT para identificar os pedidos de cada cliente:
+
+```sql
+SELECT cliente, SUM(CASE WHEN valor > 1000 THEN 1 ELSE 0 END) AS pedidos_1000,
+       SUM(CASE WHEN valor > 800 THEN 1 ELSE 0 END) AS pedidos_800,
+       SUM(CASE WHEN valor > 900 THEN 1 ELSE 0 END) AS pedidos_900
+FROM pedidos
+GROUP BY cliente
+```
+
+**Exercícios de resolução de problemas:**
+
+1. Resolva para os seguintes pedidos:
+
+a) Pedidos com valor superior a 1000;
+b) Pedidos com valor superior a 800;
+c) Pedidos com valor superior a 900.
+
+2. Faça uma consulta para encontrar os clientes que pediram mais de 1000, 800 e 900.
+
+**Discussão final e revisão do resultado:**
+
+- Discuta os resultados e compartilhe exemplos de como os pedidos foram agrupados pelos clientes.
+- Revisar os resultados e responder a alguma pergunta sobre como os pedidos foram agrupados pelo cliente.
+
+**Exemplo de consulta SQL:**
+
+```sql
+SELECT cliente, COUNT(*) AS pedidos
+FROM pedidos
+GROUP BY cliente;
+```
+
+**Exemplo de tabela de contagens por cliente:**
+
+| cliente | pedidos |
+|---------|---------|
+| Pedro   | 2       |
+| João   | 1       |
+| Maria   | 2       |
+| José   | 1       |
+| Carla   | 2       |
+| Ana    | 1       |
+| Luana  | 1       |
+
+**Dicas:**
+
+- Certifique-se de usar o GROUP BY e COUNT de forma correta para garantir a interpretação correta dos resultados.
+- Use exemplos para ilustrar a solução e melhorar a compreensão.
+- Lembre-se de verificar os dados de exemplo e ajustar a consulta ou tabela de pedidos conforme necessário.

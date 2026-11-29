@@ -1,0 +1,81 @@
+# Plano de Aula: Consultas SQL Avançadas – LEFT JOIN
+
+**Disciplina:** Bases de Dados / Programação (Eletiva ou Obrigatória de Graduação em Computação)  
+**Tópico:** Utilização da cláusula `LEFT JOIN` entre tabelas Entidade-Relacionamento.  
+**Duração Total:** 50 minutos.  
+**Público-alvo:** Estudantes de graduação em Ciência da Computação (Nível intermediário, com conhecimento prévio de SELECT, WHERE e INNER JOIN).
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a semântica do `LEFT JOIN` em contraste com o `INNER JOIN`.
+*   Escrever uma consulta SQL que liste todos os registros de uma tabela principal (Clientes), incluindo aqueles que não possuem correspondência na tabela secundária (Pedidos).
+*   Interpretar corretamente as colunas preenchidas com `NULL` no resultado final, identificando-as como indicadores de "sem pedidos".
+
+---
+
+## 2. Preparação dos Materiais
+O professor deve preparar previamente um ambiente virtualizado ou acessar um repositório online com:
+*   Um script SQL que cria duas tabelas (`clientes` e `pedidos`) e popula-as com dados reais (alguns clientes devem não ter pedidos para simular o cenário de teste).
+*   Acesso ao terminal do SQLite instalado em todas as máquinas da turma ou uma sala de laboratório equipados.
+*   Quadro branco/lousa digital para anotações manuais durante a explicação.
+
+---
+
+## 3. Desenvolvimento da Aula (Cronograma)
+
+### Parte 1: Introdução e Revisão (10 minutos)
+*   **Atividade:** Exposição Dialogada + Perguntas Rápidas.
+*   **Conteúdo:**
+    *   Breve revisão do conceito de `JOIN` interno (`INNER JOIN`): "Apenas quem tem par".
+    *   Apresentação do problema prático: *"O que acontece se eu quiser listar todos os clientes cadastrados, mesmo aqueles que ainda não compraram nada?"*
+    *   Definição conceitual do `LEFT JOIN`: Retorna todos os registros da tabela à esquerda e as correspondências da tabela à direita. Se não houver correspondência, as colunas da direita são preenchidas com `NULL`.
+
+### Parte 2: Demonstração no Quadro/Lousa (10 minutos)
+*   **Atividade:** Construção visual da lógica.
+*   **Ação do Professor:**
+    1.  Desenhar esquematicamente duas tabelas lado a lado (`clientes` | `pedidos`).
+    2.  Marcar no quadro quais linhas serão incluídas e quais colunas receberão `NULL`.
+    3.  Escrever a sintaxe básica:
+        ```sql
+        SELECT clientes.nome, pedidos.data_pedido
+        FROM clientes
+        LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id;
+        ```
+    4.  Destacar a importância da ordem das tabelas (`FROM` vem primeiro, o `JOIN` segue). Se invertermos para `RIGHT JOIN`, o comportamento muda (relembrar rapidamente se necessário, mas focar no LEFT).
+
+### Parte 3: Mão na Massa – Exercícios em Duplas (25 minutos)
+*   **Atividade:** Resolução prática no computador (SQLite).
+*   **Instruções Passadas aos Alunos:**
+    1.  Abrir o terminal e carregar o script de exemplo (`load_database.sql`).
+    2.  Verificar os dados: Executar `SELECT * FROM clientes;` e contar quantos têm pedidos vs. quantos não têm.
+    3.  **Desafio:** Escrever a consulta `LEFT JOIN` solicitada no plano.
+    4.  **Refinamento:** Modificar a consulta para exibir apenas as colunas relevantes (`nome_cliente`, `id_pedido`).
+    5.  **Análise de Dados:** Identificar visualmente quais linhas possuem `NULL` na coluna `data_pedido`.
+*   **Circulação do Professor:** Orientar duplas que travaram com a sintaxe ou confundiram a direção da junção.
+
+### Parte 4: Encerramento e Entrega (5 minutos)
+*   **Atividade:** Coleta de resultados e feedback rápido.
+*   **Ação:**
+    *   Pedir para duas duplas voluntárias projetarem seus resultados na tela.
+    *   Discutir brevemente: "Por que o cliente 'Ana Souza' aparece com `NULL` no campo de pedido?" (Resposta esperada: Porque ela não tem registros na tabela de pedidos).
+    *   Explicar como esses dados podem ser usados em filtros de negócio (ex: `WHERE pedidos.data IS NOT NULL`).
+
+---
+
+## 4. Avaliação e Entregáveis
+Para considerar o aluno aprovado no exercício da aula, ele deve entregar (salvar em um arquivo `.sql` ou enviar pelo chat da turma) até o final do período:
+
+1.  **Código SQL:** A consulta completa que realiza o `LEFT JOIN`.
+2.  **Saída Esperada:** Um printscreen ou bloco de código mostrando a tabela resultante com os dados.
+3.  **Identificação de NULLs:** Uma breve anotação indicando quantos clientes apareceram com valor `NULL` na coluna de pedidos, confirmando que a consulta capturou corretamente os clientes sem compras.
+
+**Critério de Sucesso:** A consulta retorna todos os clientes da tabela principal e preserva a integridade dos dados da tabela secundária apenas quando existe vínculo explícito; linhas não vinculadas devem apresentar `NULL` nas colunas da tabela direita.
+
+---
+
+## 5. Dicas para o Professor
+*   **Cuidado com a Sintaxe:** Muitos estudantes confundem a ordem das tabelas em `LEFT JOIN`. Enfatize que a tabela à esquerda de `LEFT JOIN` é obrigatória no resultado.
+*   **Contexto de Negócio:** Use exemplos reais (ex: "Clientes inativos", "Usuários cadastrados mas sem login"). Isso ajuda a fixar o conceito de `NULL` não como erro, mas como um dado válido representando ausência de informação.
+*   **Gestão de Tempo:** Se a turma for avançada, reduza a exposição teórica e aumente o tempo do exercício em duplas.

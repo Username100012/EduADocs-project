@@ -1,0 +1,80 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+**Título:** "Estruturas Condicionais em Python: Classificação de Números"
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração da Aula:** 50 minutos
+
+**Objetivos:**
+
+* Entender a necessidade de estruturas condicionais em programação;
+* Conhecer as estruturas if, elif e else em Python;
+* Aplicar estruturas condicionais para classificar números.
+
+**Materiais:**
+
+* Computador com Python 3
+* Editor de código (por exemplo, PyCharm, Visual Studio Code)
+* Quadro para exibir o enunciado do problema
+
+**Avaliação:**
+
+* Entregar o código de classificação de números;
+* Demonstrar a execução do código com um número positivo, negativo e zero.
+
+**Aula:**
+
+**Parte 1: Exposição Dialogada (10 minutos)**
+
+1. Apresente-se e introduza o tópico da aula: estruturas condicionais em Python.
+2. Explique a importância de estruturas condicionais em programação, destacando a necessidade de tomar decisões lógicas.
+3. Introduza as estruturas if, elif e else, explicando suas funções e exemplos.
+
+**Parte 2: Exposição Dialogada (10 minutos)**
+
+1. Mostre um exemplo de código que utiliza uma estrutura if para classificar um número:
+```python
+x = 5
+if x > 0:
+    print("O número é positivo")
+```
+2. Explique como a estrutura if funciona, destacando a condição e a ação a ser executada.
+3. Introduza a estrutura elif, explicando como ela se relaciona com a estrutura if.
+
+**Parte 3: Exposição Dialogada (10 minutos)**
+
+1. Mostre um exemplo de código que utiliza estruturas if e elif para classificar um número:
+```python
+x = 5
+if x > 0:
+    print("O número é positivo")
+elif x < 0:
+    print("O número é negativo")
+else:
+    print("O número é zero")
+```
+2. Explique como a estrutura elif funciona, destacando a condição e a ação a ser executada.
+3. Introduza a estrutura else, explicando como ela se relaciona com as estruturas if e elif.
+
+**Parte 4: Resolução de Exercícios em Duplas (20 minutos)**
+
+1. Divida os alunos em duplas e forneça um enunciado do problema:
+**Enunciado:** "Escreva um programa que utilize estruturas if, elif e else para classificar um número inteiro como positivo, negativo ou zero."
+2. Forneça os seguintes números para cada dupla:
+ * Positivo: 5
+ * Negativo: -3
+ * Zero: 0
+3. As duplas devem escrever o código de classificação de números e demonstrar sua execução.
+4. Circule pelas duplas, ajudando-as a resolver qualquer problema que surja.
+
+**Parte 5: Avaliação (10 minutos)**
+
+1. Peça que cada dupla entregue o código de classificação de números.
+2. Verifique se o código está correto e demonstra a execução com os números fornecidos.
+3. Forneça feedback e sugestões para melhorar o código.
+
+**Conclusão:**
+
+* Agradeça os alunos pela participação e divulgue o próximo tópico da aula.
+* Peça que os alunos leiam o material de estudo e pratiquem os conceitos aprendidos durante a aula.

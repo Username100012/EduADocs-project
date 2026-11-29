@@ -1,0 +1,50 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Duração:** 50 minutos
+
+**Objetivo de Aprendizagem:**
+
+* Escrever uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100.
+* Entender a sintaxe e o uso dos comandos SELECT e WHERE em SQL.
+
+**Materiais:**
+
+* Computador com SQLite instalado
+* Tabela de produtos com dados de exemplo
+* Quadro para anotações
+
+**Preliminar (5 minutos)**
+
+* Apresentar a tabela de produtos com dados de exemplo.
+* Explique o objetivo da aula: aprender a usar os comandos SELECT e WHERE em SQL.
+
+**Exposição Dialogada (20 minutos)**
+
+* Introduzir os comandos SELECT e WHERE em SQL.
+* Explicar a sintaxe do comando SELECT: `SELECT coluna1, coluna2 FROM tabela`.
+* Explicar a sintaxe do comando WHERE: `WHERE condição`.
+* Dar exemplo de consulta que selecione todos os registros da tabela: `SELECT * FROM produtos`.
+* Dar exemplo de consulta que selecione apenas o nome e o preço dos produtos: `SELECT nome, preco FROM produtos`.
+* Dar exemplo de consulta que selecione os produtos com preço superior a 100: `SELECT nome, preco FROM produtos WHERE preco > 100`.
+
+**Resolução de Exercícios em Duplas (15 minutos)**
+
+* Distribuir os estudantes em duplas.
+* Peça que cada dupla escreva uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100.
+* Encorajar as duplas a pedir ajuda se necessário.
+
+**Avaliação (10 minutos)**
+
+* Peça que cada estudante entregue a consulta SQL escrita e a tabela resultante.
+* Peça que expliquem quais registros foram excluídos pelo filtro.
+* Avaliar a consulta SQL e a explicação dos estudantes.
+
+**Conclusão (10 minutos)**
+
+* Discutir as consultas SQL escritas e as explicações dos estudantes.
+* Encerrar a aula com uma revisão rápida dos comandos SELECT e WHERE em SQL.
+
+**Atividade para Casa:**
+
+* Peça que os estudantes escrevam uma consulta SQL que selecione os produtos com preço inferior a 50.
+* Peça que os estudantes expliquem a consulta SQL escrita e a tabela resultante.

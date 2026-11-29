@@ -1,0 +1,76 @@
+**PLANO DE AULA EM PORTUGUÊS**  
+**GRADE:** Graduação em Computação  
+**TÓPICO:** GROUP BY com COUNT em SQL  
+**DURAÇÃO:** 50 minutos  
+**MATERIAIS:**  
+- Computador com SQLite instalado  
+- Tabela de pedidos (exemplo: tabela chamada `pedidos` com os seguintes campos: `id`, `cliente_id`, `data`, `valor`)  
+- Dados de exemplo:  
+  | id  | cliente_id | data       | valor |  
+  |-----|------------|------------|-------|  
+  | 1   | 101        | 2023-04-01 | 50.00 |  
+  | 2   | 102        | 2023-04-02 | 30.00 |  
+  | 3   | 101        | 2023-04-03 | 75.00 |  
+  | 4   | 103        | 2023-04-04 | 20.00 |  
+  | 5   | 101        | 2023-04-05 | 15.00 |  
+  | 6   | 102        | 2023-04-06 | 40.00 |  
+  | 7   | 104        | 2023-04-07 | 60.00 |  
+
+**OBJETIVO DE APENARMENTO:**  
+Ao final da aula, o estudante deverá escrever uma consulta SQL que agrupe os registros da tabela `pedidos` pelo campo `cliente_id` e conte os pedidos de cada grupo, utilizando a função `COUNT`.
+
+**METODOLOGIA:**  
+Exposição dialogada seguida de resolução de exercícios em duplas.
+
+**ESTRUTURA DA AULA (50 minutos):**
+
+1. **Abertura (5 minutos):**  
+   - Boas-vindas e apresentação da aula.  
+   - Pergunta inicial: *“Como podemos contar quantos pedidos cada cliente fez?”*  
+   - Iniciativa de discussão: os alunos sugerem abordagens, como usar `COUNT()` ou `GROUP BY`.
+
+2. **Exposição dialogada (10 minutos):**  
+   - Explicação teórica:  
+     - O que é `GROUP BY` em SQL?  
+     - Função `COUNT()` e como ela funciona com grupos.  
+     - Exemplo simples: `SELECT cliente_id, COUNT(*) FROM pedidos GROUP BY cliente_id;`  
+   - Demonstração na tela com o SQLite e a tabela `pedidos`.  
+   - Perguntas frequentes:  
+     - O que acontece se não usar `GROUP BY`?  
+     - Como a função `COUNT()` é útil?  
+
+3. **Exercício em duplas (25 minutos):**  
+   - Dividir a turma em duplas.  
+   - Cada dupla recebe uma cópia da tabela `pedidos` (ou acesso ao computador com os dados).  
+   - Exercício:  
+     *“Escreva uma consulta SQL que liste cada cliente_id e o número total de pedidos (COUNT) que cada cliente fez. Use GROUP BY cliente_id e COUNT(*)”.*  
+   - Orientação:  
+     - Mostrar a estrutura da tabela.  
+     - Escrever a consulta corretamente.  
+     - Rodar a consulta e verificar o resultado.  
+   - Circulação da sala para ajudar e estimular a troca de ideias.
+
+4. **Encerramento (10 minutos):**  
+   - Reunião geral: cada dupla apresenta sua consulta e resultado.  
+   - Explicar como os dados foram agrupados:  
+     - Cliente 101: 3 pedidos  
+     - Cliente 102: 2 pedidos  
+     - Cliente 103: 1 pedido  
+     - Cliente 104: 1 pedido  
+   - Conclusão: o uso de `GROUP BY` e `COUNT` permite resumir dados de forma eficiente.  
+   - Avaliação: entregar a consulta e a tabela de contagens (como resultado da consulta).
+
+---
+
+**AValiação:**  
+O estudante deve entregar:  
+1. A consulta SQL correta com `GROUP BY cliente_id` e `COUNT(*)`.  
+2. A tabela de contagens por cliente (exemplo:  
+   | cliente_id | qtd_ordenas |  
+   |------------|-------------|  
+   | 101        | 3           |  
+   | 102        | 2           |  
+   | 103        | 1           |  
+   | 104        | 1           |  
+
+A correção será feita verificando a estrutura da consulta, a execução e a interpretação dos resultados.

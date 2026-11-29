@@ -1,0 +1,134 @@
+**Plano de Aula – Estruturas Condicionais em Python**
+
+**Disciplina:** Graduação em Computação  
+**Tema:** Estruturas Condicionais em Python  
+**Duração:** 50 minutos  
+**Carga Horária:** 50 minutos  
+**Objetivo:** O aluno deverá implementar uma estrutura `if/elif/else` que classifique um número inteiro como positivo, negativo ou zero.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+Olá, pessoal! Hoje vamos aprender sobre estruturas condicionais em Python, que são fundamentais para a tomada de decisões em um programa. Vamos começar com um pouco de teoria.
+
+**Pergunta inicial:**
+- O que você entende por "tomada de decisão" em programação?
+- Como uma estrutura condicional ajuda no controle do fluxo de execução de um programa?
+
+**Explicação:**
+- As estruturas condicionais permitem que o programa execute diferentes blocos de código com base em condições lógicas.
+- Em Python, usamos `if`, `elif` e `else` para isso.
+- A estrutura `if/elif/else` permite verificar múltiplas condições.
+
+**Anotações no quadro:**
+- `if` – se a condição for verdadeira, execute o bloco.
+- `elif` – se a condição anterior for falsa, verifica essa condição.
+- `else` – se todas as condições forem falsas, execute este bloco.
+
+---
+
+### **2. Exemplo Prático (10 minutos)**
+
+**Professor:**  
+Vamos ver um exemplo simples. Vamos escrever um programa que classifica um número inteiro como positivo, negativo ou zero.
+
+**Passos:**
+1. Peça ao usuário que digite um número inteiro.
+2. Use uma estrutura `if/elif/else` para classificar o número.
+3. Exiba a classificação.
+
+**Código:**
+
+```python
+numero = int(input("Digite um número inteiro: "))
+
+if numero > 0:
+    print("O número é positivo.")
+elif numero < 0:
+    print("O número é negativo.")
+else:
+    print("O número é zero.")
+```
+
+**Professor:**  
+Vamos executar esse código juntos. Vamos testar com alguns valores.
+
+**Anotações no quadro:**
+- `input()` – para obter entrada do usuário.
+- `int()` – para converter a entrada em número inteiro.
+- `>`, `<`, `==` – operadores de comparação.
+
+---
+
+### **3. Prática em Duplas (25 minutos)**
+
+**Professor:**  
+Agora, vocês vão resolver este problema em duplas. Cada dupla deverá:
+- Escrever o código em seu editor de código.
+- Testar com três valores: positivo, negativo e zero.
+- Entregar o código fonte e demonstrar a execução.
+
+**Instruções para as duplas:**
+- Use o editor de código (ex: VS Code, Thonny, ou outro).
+- Nome do arquivo: `classificacao_numeros.py`.
+- Inclua comentários no código explicando cada parte.
+- Testem com os valores: 5, -3, 0.
+
+**Professor:**  
+Vamos revisar o código em duplas. Quem tem dúvidas, pode perguntar.
+
+---
+
+### **4. Avaliação (5 minutos)**
+
+**Professor:**  
+Agora, cada grupo deverá:
+- Entregar o código fonte.
+- Mostrar a execução com três valores diferentes.
+- Explicar como a estrutura `if/elif/else` funciona no seu código.
+
+**Critérios de avaliação:**
+- Código correto e bem estruturado.
+- Entendimento das condições e fluxo de execução.
+- Demonstração clara da execução com exemplos.
+
+---
+
+### **5. Conclusão (5 minutos)**
+
+**Professor:**  
+Hoje aprendemos a usar estruturas condicionais em Python. Vimos como usar `if/elif/else` para classificar números. Lembrem-se: a tomada de decisão é essencial para a programação.
+
+**Pergunta final:**
+- Por que a estrutura `else` é importante?
+- Como você usaria essa estrutura em um programa real?
+
+**Anotações no quadro:**
+- `else` é usado para o caso em que todas as condições anteriores são falsas.
+- Exemplo prático: classificação de números, validação de entradas, etc.
+
+---
+
+### **Materiais Necessários:**
+
+- Computador com Python 3 instalado.
+- Editor de código (ex: Thonny, VS Code).
+- Enunciado do problema (anexado ao plano).
+- Quadro para anotações e exemplos.
+
+---
+
+### **Estrutura do Enunciado do Problema (Exemplo):**
+
+**Enunciado:**
+
+Escreva um programa em Python que classifique um número inteiro como positivo, negativo ou zero. O programa deve:
+- Solicitar ao usuário que digite um número inteiro.
+- Utilizar uma estrutura `if/elif/else` para classificar o número.
+- Imprimir a classificação correspondente.
+
+---
+
+**Fim do Plano de Aula**

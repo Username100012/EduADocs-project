@@ -1,0 +1,99 @@
+# Plano de Aula: Estruturas Condicionais em Python
+
+**Disciplina:** Fundamentos da Programação  
+**Público-alvo:** Graduação em Computação  
+**Tópico:** Estruturas condicionais (if/elif/else)  
+**Tempo estimado:** 50 minutos  
+**Metodologia:** Exposição dialogada e resolução de exercícios em duplas.
+
+---
+
+## 1. Objetivos de Aprendizagem
+
+Ao final da aula, o estudante será capaz de:
+*   Compreender a sintaxe das estruturas condicionais (`if`, `elif`, `else`) no Python 3.
+*   Aplicar lógicas de decisão para classificar valores numéricos.
+*   Implementar e testar um programa que categorize números inteiros (positivo, negativo ou zero).
+*   Diagnosticar erros comuns relacionados a indentação e operadores de comparação.
+
+## 2. Recursos Didáticos
+
+*   Computadores com sistema operacional configurado para rodar Python 3.
+*   Editor de código instalado (ex: VS Code, PyCharm ou Thonny).
+*   Quadro branco/negro e marcadores.
+*   Enunciados impressos ou projetados na tela (disponibilizados nas duplas).
+
+---
+
+## 3. Desenvolvimento da Aula (50 min)
+
+### 3.1. Fase de Exposição Dialogada (20 minutos)
+
+**Fase A: Contextualização e Problema Real (5 min)**
+*   **Professor:** Apresenta um cenário do cotidiano, como a verificação de saldo bancário ou temperatura.
+    *   *"Imaginem que temos um sistema que recebe uma temperatura em graus Celsius. Como o programa deve reagir se a temperatura for superior a 25°C?"*
+    *   Discutir brevemente a diferença entre atribuição (`=`) e comparação (`==`), enfatizando que computadores confundem os dois, mas humanos não.
+*   **Interação:** Perguntar aos alunos quais seriam as consequências se usássemos o operador de atribuição incorretamente na lógica.
+
+**Fase B: Introdução à Sintaxe (10 min)**
+*   O professor escreve no quadro uma estrutura básica e pede aos alunos para completarem ou corrigirem em voz alta.
+    *   Exemplo inicial: `if x > 0:` vs `if x == 0:`
+    *   Explicar a necessidade da **indentação** (espaçamento) no Python, que é a regra de formatação que diferencia essa linguagem de outras como C ou Java.
+*   Apresentar o fluxo lógico de múltiplas condições usando `elif` (se não) e `else` (senão).
+    *   Desenhar um "fluxograma" simples no quadro mostrando as ramificações possíveis.
+
+**Fase C: Desafio Rápido na Sala (5 min)**
+*   Pedir para os alunos modificarem rapidamente o código do professor no editor de código, trocando a condição para verificar se o número é par ou ímpar, sem usar `else`. O objetivo é gerar dúvidas iniciais que serão sanadas no próximo passo.
+
+### 3.2. Resolução de Exercícios em Duplas (30 minutos)
+
+**Organização:** Os alunos formam duplas e recebem um enunciado estruturado na tela ou impresso.
+
+**Enunciado do Problema:**
+> **Classeificador Numérico**
+> Desenvolva um programa Python que solicite ao usuário a entrada de um número inteiro. O programa deve classificar esse número em uma das três categorias: "positivo", "negativo" ou "zero".
+> *   Se o número for maior que zero, exibir "positivo".
+> *   Se o número for igual a zero, exibir "zero".
+> *   Se o número for menor que zero, exibir "negativo".
+
+**Passos de Execução (Monitorado pelo Professor):**
+
+1.  **Leitura de Entrada:** Implementar a leitura do dado (`input()`), garantindo que seja convertido para inteiro (`int()`).
+2.  **Estrutura Lógica:** Criar o bloco `if` principal e as condicionais subsequentes com `elif` e `else`.
+3.  **Saída de Dados:** Utilizar `print()` para exibir a mensagem correspondente.
+4.  **Teste Prático (Crucial):**
+    *   Cada dupla deve rodar o código manualmente três vezes:
+        1.  Digitando um número **positivo** (ex: 5).
+        2.  Digitando um número **negativo** (ex: -3).
+        3.  Digitando **zero** (ex: 0).
+    *   Verificar se a saída correspondente está correta para cada caso.
+
+**Intervenção do Professor:**
+*   Circular pelas duplas, verificando a indentação e o uso correto dos operadores de comparação (`>`, `<`, `==`).
+*   Auxiliar na identificação de erros lógicos (ex: esquecer o `else` ou usar apenas `if` múltiplo).
+
+### 3.3. Fechamento e Avaliação (10 minutos)
+
+**Revisão Coletiva:**
+*   Pedir para duas duplas diferentes projetarem seus códigos no quadro (ou lerem em voz alta).
+*   Comparar as soluções: Existem variações válidas? (Ex: usar apenas `if` com múltiplas linhas, embora menos eficiente que `elif`). Discutir a legibilidade e a performance básica.
+
+**Avaliação Prática:**
+*   **Entrega:** Cada estudante deve salvar seu código em um arquivo `.py` no computador (nome do arquivo: `classificador_nome_estudante.py`).
+*   **Demonstração Oral:** O professor solicita aleatoriamente três estudantes para apresentarem suas soluções na frente da turma.
+    *   *Requisito 1:* Mostrar a execução com um número positivo e confirmar o texto de saída.
+    *   *Requisito 2:* Mostrar a execução com um número negativo e confirmar o texto de saída.
+    *   *Requisito 3:* Mostrar a execução com zero e confirmar o texto de saída.
+*   O professor anota quais estudantes tiveram seus códigos corretamente implantados e testados nos três cenários antes da encerramento da aula.
+
+---
+
+## 4. Critérios de Avaliação
+
+A avaliação será baseada na **entrega do código** e na **capacidade de demonstração viva**:
+
+1.  **Correção Sintática (30%):** O código compila sem erros de sintaxe, indentação ou importação no Python 3.
+2.  **Correção Lógica (40%):** A estrutura `if/elif/else` está correta e a condição de comparação retorna o valor esperado para os três casos (positivo, negativo, zero).
+3.  **Interatividade (20%):** O estudante consegue explicar rapidamente como o código funciona e demonstra a execução com sucesso nos três cenários solicitados.
+
+*Nota: Estudantes que não conseguirem demonstrar a execução de pelo menos um dos três casos (zero, positivo ou negativo) não receberão nota máxima.*

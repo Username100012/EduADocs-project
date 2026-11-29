@@ -1,0 +1,73 @@
+# Plano de Aula: Seleção e Filtro em SQL (SELECT e WHERE)
+
+**Instituição:** [Nome da Instituição de Ensino]  
+**Curso:** Graduação em Computação  
+**Disciplina:** Banco de Dados / Sistemas de Informação  
+**Tópico:** Cláusulas `SELECT` e `WHERE` no SQL  
+**Duração:** 50 minutos  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Compreender a sintaxe básica para especificar colunas desejadas usando a cláusula `SELECT`.
+*   Aplicar condições lógicas para filtrar registros relevantes utilizando a cláusula `WHERE`.
+*   Escrever uma consulta SQL funcional que retorne dados específicos baseados em critérios definidos.
+
+---
+
+## 2. Estrutura da Aula (50 minutos)
+
+### A. Introdução e Exposição Dialogada (10 minutos)
+*   **Contextualização:** O professor inicia explicando que o SQL é a linguagem padrão para interagir com bancos de dados relacionais. Menciona que, em uma consulta completa (`SELECT *`), todos os campos são listados, mas muitas vezes precisamos de apenas informações específicas.
+*   **Explicação Dialogada:**
+    *   **Cláusula `SELECT`:** Explica que define *o que* queremos ver (qualidades). Destaca o uso do asterisco (`*`) versus a lista explícita de colunas.
+    *   **Cláusula `FROM`:** Breve menção ao local da origem dos dados (tabela), assumindo que será visto em aulas posteriores, mas essencial para a sintaxe.
+    *   **Cláusula `WHERE`:** Explica que define *quais* registros queremos ver baseado em regras. Introduce o conceito de filtro e comparação (`>`, `<`, `=`, etc.).
+*   **Exemplo Visual no Quadro:** O professor escreve um exemplo simples ao lado do banco de dados virtualizado para ilustrar a diferença entre "ver tudo" e "ver apenas algo".
+
+### B. Contextualização Prática (5 minutos)
+*   Apresentação do ambiente: Computadores com SQLite instalado e aberto.
+*   Descrição da Tabela de Exemplo (`produtos`):
+    *   Colunas: `id`, `nome`, `categoria`, `preco`.
+    *   Dados de exemplo incluídos na tela (alguns produtos baratos, alguns caros, nomes variados).
+    *   Objetivo do exercício: Filtrar apenas os itens de alto valor (`preco > 100`) e mostrar apenas seus nomes e preços.
+
+### C. Resolução de Exercícios em Duplas (25 minutos)
+*   **Formação:** Os alunos se organizam em pares. Um é "escritor", o outro é "testador/analista".
+*   **Desafio:**
+    1.  Cada dupla deve abrir a interface do SQLite e executar o comando `SELECT * FROM produtos;` para ver todos os dados disponíveis inicialmente.
+    2.  O grupo deve discutir mentalmente quais colunas precisam ser retornadas (`nome`, `preco`) e qual a condição de filtro (`preco > 100`).
+    3.  Escrita da consulta: Os alunos devem digitar o código SQL na janela do SQLite.
+    4.  Execução e Verificação: Após rodar o comando, eles devem observar a tabela resultante (resultado da `SELECT`) e identificar visualmente quais registros foram incluídos e quais foram excluídos pelo filtro.
+*   **Circulação:** O professor circula pela sala, auxiliando em dúvidas de sintaxe ou lógica sem fornecer a resposta pronta.
+
+### D. Avaliação e Fechamento (10 minutos)
+*   **Entrega Individual:** Enquanto o professor observa, cada aluno deve digitar sua própria consulta SQL no próprio computador para ser entregue posteriormente como tarefa (ou impressa se houver projetor compartilhado).
+*   **Análise Coletiva:** O professor pede que duas duplas compartilhem suas consultas com a turma.
+    *   *Questão de reflexão:* "Olhem o resultado da dupla A e da dupla B. O que é diferente? Como o filtro alterou o conjunto de dados?"
+*   **Explicação do Filtro:** Os alunos devem verbalmente explicar: *"Esta consulta seleciona apenas as colunas X e Y, e exclui qualquer linha onde a coluna Z não seja maior que 100."*
+*   **Encerramento:** Resumo dos pontos-chave da aula e anúncio de uma próxima atividade envolvendo o comando `JOIN` (opcional/avançado) ou `ORDER BY`.
+
+---
+
+## 3. Materiais Necessários
+*   Projetor multimídia para exibição do banco de dados virtualizado.
+*   Computadores com SQLite instalado para cada aluno ou estação fixa.
+*   Quadro branco/pintura digital para rascunho de sintaxe durante a exposição.
+*   Tabela de dados de exemplo pré-carregada na tabela `produtos` (colunas: `id`, `nome`, `categoria`, `preco`).
+
+---
+
+## 4. Critérios de Avaliação
+
+A avaliação será baseada no produto final entregue por cada aluno, composto por três elementos:
+
+1.  **Correção da Consulta SQL:** O código deve conter a estrutura correta (`SELECT nome, preco FROM produtos WHERE preco > 100;`).
+2.  **Tabela Resultante:** Uma representação visual (tabela ou print) do resultado da execução, contendo apenas os produtos com preço acima de 100 e as colunas solicitadas.
+3.  **Explicação Verbal/Escrevita:** O aluno deve demonstrar compreensão ao explicar:
+    *   Quais registros foram **excluídos** (aqueles com preço $\le$ 100).
+    *   Como a cláusula `WHERE` atuou no conjunto de dados inicial.
+    *   A diferença entre o resultado de `SELECT *` e a consulta filtrada.
+
+*Nota: Erros de sintaxe que impedem a execução da consulta resultam em nota zero. Respostas conceituais corretas são exigidas para aprovação.*

@@ -1,0 +1,111 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá construir um diagrama entidade-relacionamento que represente entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Descrição de um sistema de empréstimos de biblioteca, papel, lápis e quadro  
+**Avaliação:** Entrega do diagrama e justificação de duas cardinalidades com base nas regras do sistema apresentado
+
+---
+
+### **1. Introdução (5 minutos)**
+
+- **Contextualização:**  
+  Iniciar a aula com uma pergunta provocativa:  
+  *"Imagine que você é responsável por desenvolver um sistema para gerenciar os empréstimos de uma biblioteca. Como você representaria as informações de forma clara e organizada para os desenvolvedores?"*  
+
+- **Objetivo da Aula:**  
+  Explicar o objetivo da aula: construir um diagrama de entidade-relacionamento (DER) para um sistema de empréstimos de biblioteca.  
+  - Introduzir o conceito de modelagem de dados e sua importância na Engenharia de Software.  
+  - Apresentar brevemente os elementos do DER: entidades, atributos, relacionamentos e cardinalidades.  
+
+---
+
+### **2. Conteúdo Teórico (10 minutos)**
+
+- **Definições básicas:**  
+  - **Entidade:** Representa objetos ou conceitos do sistema (ex: Livro, Usuário, Empréstimo).  
+  - **Atributo:** Características de uma entidade (ex: ISBN do livro, nome do usuário).  
+  - **Relacionamento:** Conexão entre entidades (ex: um Usuário empresta um Livro).  
+  - **Cardinalidade:** Define a quantidade de entidades envolvidas em um relacionamento (ex: 1:1, 1:N, N:M).  
+
+- **Exemplo de Representação:**  
+  - Usar o quadro para ilustrar com um exemplo simples:  
+    - Usuário (1) pode emprestar (N) Livros.  
+    - Livro (1) pode ser emprestado por (N) Usuários.  
+
+- **Cardinalidades comuns:**  
+  - 1 para 1 (1:1): um usuário pode ter apenas um livro emprestado.  
+  - 1 para N (1:N): um usuário pode emprestar vários livros.  
+  - N para M (N:M): um livro pode ser emprestado por vários usuários, mas também pode ser emprestado por um usuário várias vezes.  
+
+---
+
+### **3. Atividade Prática – Resolução em Duplas (25 minutos)**
+
+- **Descrição do Sistema:**  
+  Entregar aos estudantes uma **descrição textual do sistema de empréstimos de biblioteca**, contendo:  
+  - Listagem de entidades (ex: Usuário, Livro, Empréstimo, Bibliotecário).  
+  - Requisitos básicos (ex: um usuário pode emprestar um livro, um livro pode ser emprestado por vários usuários, um empréstimo deve ter data de empréstimo e data de devolução).  
+
+- **Instruções para as Duplas:**  
+  - Cada dupla deverá identificar as entidades, atributos e relacionamentos.  
+  - Construir um diagrama de entidade-relacionamento em papel.  
+  - Identificar e justificar **duas cardinalidades** com base nas regras do sistema.  
+
+- **Acompanhamento do Professor:**  
+  - Circular pela sala, orientar as duplas e ajudar com dúvidas.  
+  - Incentivar a discussão entre os estudantes sobre as relações e as cardinalidades.  
+
+---
+
+### **4. Conclusão e Avaliação (10 minutos)**
+
+- **Revisão:**  
+  - Relembrar os conceitos principais: entidades, atributos, relacionamentos e cardinalidades.  
+  - Destacar a importância do DER na comunicação entre analistas e desenvolvedores.  
+
+- **Entrega da Atividade:**  
+  - Solicitar que as duplas entreguem o diagrama de entidade-relacionamento e a justificação de **duas cardinalidades** com base nas regras do sistema.  
+  - Exemplificar como justificar uma cardinalidade: *"A relação entre Usuário e Livro é 1:N, pois um usuário pode emprestar vários livros, mas um livro só pode ser emprestado por um usuário por vez."*  
+
+- **Feedback Inicial:**  
+  - Comentar brevemente as entregas, destacando pontos positivos e sugerindo melhorias.  
+
+---
+
+### **5. Recursos Adicionais (opcional)**
+
+- **Ferramentas de Apoio:**  
+  - Se houver acesso a softwares de modelagem (como Lucidchart, Draw.io ou ER/Studio), pode-se sugerir que os estudantes utilizem essas ferramentas para a construção do diagrama.  
+  - Recursos online com exemplos de DER para sistemas de biblioteca.  
+
+---
+
+### **6. Referências Sugeridas**
+
+- **Livros:**  
+  - *Sistemas de Informação e Administração de Bancos de Dados* – Carlos Eduardo T. V. S. (exemplo de conteúdo teórico).  
+  - *Modelagem de Banco de Dados* – Carlos Eduardo T. V. S. (exemplo de aplicação prática).  
+
+- **Sites:**  
+  - [Draw.io](https://www.draw.io/) – Ferramenta online para modelagem de dados.  
+  - [Lucidchart](https://www.lucidchart.com/) – Outra ferramenta para diagramas.  
+
+---
+
+### **7. Anotações para o Professor**
+
+- **Dificuldades Potenciais:**  
+  - Alguns estudantes podem ter dificuldade em identificar quais entidades são necessárias.  
+  - A justificação das cardinalidades pode ser confusa.  
+
+- **Sugestão de Acompanhamento:**  
+  - Usar exemplos práticos e perguntas diretas para guiar o raciocínio.  
+  - Estimular a discussão em duplas para fortalecer o entendimento coletivo.  
+
+---
+
+**Fim da aula.**  
+*O objetivo é que os estudantes saiam da aula com a capacidade de modelar um sistema de empréstimos de biblioteca utilizando os conceitos de modelagem de dados.*

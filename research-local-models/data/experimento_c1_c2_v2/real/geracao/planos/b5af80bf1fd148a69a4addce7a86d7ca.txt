@@ -1,0 +1,87 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** SELECT e WHERE em SQL  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+
+---
+
+### **1. Objetivo de Aperfeiçoamento**  
+Ao final da aula, o estudante deverá escrever uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100, utilizando a estrutura `SELECT` e o operador `WHERE`.
+
+---
+
+### **2. Conteúdo da Aula**
+
+#### **2.1 Exposição (15 minutos)**  
+- Introdução ao tema: “Como filtrar dados em bancos de dados com SQL?”  
+- Revisão rápida do uso do `SELECT` para exibir colunas específicas.  
+- Explicação do operador `WHERE` como filtro para incluir ou excluir registros com base em condições.  
+- Exemplo:  
+  ```sql
+  SELECT nome, preco FROM produtos WHERE preco > 100;
+  ```  
+- Destaque para a lógica de filtro: “exclui registros com preço ≤ 100”.
+
+---
+
+#### **2.2 Atividade em Duplas (30 minutos)**  
+**Objetivo:** Prática colaborativa no uso de `SELECT` e `WHERE` com SQLite.  
+
+**Instruções:**  
+1. Os estudantes formam duplas.  
+2. Cada dupla recebe acesso ao computador com o banco SQLite pré-configurado.  
+3. Na tabela `produtos`, há 10 registros com nome e preço variados (alguns acima de 100, outros abaixo).  
+4. **Exercício:**  
+   - Escrever uma consulta que selecione apenas o nome e o preço dos produtos com preço **superior a 100**.  
+   - Executar a consulta e verificar os resultados.  
+
+**Exemplo de consulta esperada:**  
+```sql
+SELECT nome, preco FROM produtos WHERE preco > 100;
+```
+
+**Observação:**  
+- Ajustar o operador caso o estudante queira usar `<=` ou `>=`, mas o foco é `> 100`.  
+- Verificar se a tabela `produtos` está correta e que o campo seja `preco` (não `valor` ou `preço`).
+
+---
+
+#### **2.3 Revisão e Encerramento (5 minutos)**  
+- Perguntas frequentes:  
+  - Onde está o operador `WHERE`?  
+  - O que acontece se o preço for 100?  
+- Destaque para a importância do `WHERE` na filtragem de dados.  
+- Instrução: “Na entrega, traga a consulta SQL e a tabela resultante impressa no console.”
+
+---
+
+### **3. Materiais Necessários**  
+- Computador com SQLite instalado.  
+- Tabela `produtos` com dados de exemplo (ex:  
+  | nome       | preco |  
+  |------------|-------|  
+  | Camisa     | 50    |  
+  | Camiseta   | 200   |  
+  | Luvas      | 75    |  
+  | Capa      | 120   |  
+  | Cintos     | 90    |  
+  | Mochila    | 150   |  
+  | Fone      | 300   |  
+  | Capa       | 105   |  
+  | Caneta     | 8    |  
+  | Livro      | 100   |  
+  | Placa      | 250   |  
+
+---
+
+### **4. Avaliação**  
+- **Entrega:** Consulta SQL corretamente escrita e tabela resultante.  
+- **Critério de aprovação:**  
+  - Consulta com `SELECT nome, preco FROM produtos WHERE preco > 100;`.  
+  - Tabela resultante com apenas os produtos acima de 100.  
+  - Explicação clara dos registros excluídos (ex: produtos com preço ≤ 100 foram removidos).  
+
+---
+
+**Observação final:**  
+Esta aula promove o uso prático do SQL, essencial para a graduação em Computação, e desenvolve habilidades de análise de dados e escrita de consultas eficientes.

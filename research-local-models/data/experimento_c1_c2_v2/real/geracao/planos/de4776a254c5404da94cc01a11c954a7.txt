@@ -1,0 +1,111 @@
+# Plano de Aula: Agrupamento de Dados (GROUP BY) e Contagem (COUNT) em SQL
+
+**Disciplina:** Bases de Dados / Lógica de Programação  
+**Público-alvo:** Graduação em Computação  
+**Tópico:** Uso de `GROUP BY` combinado com `COUNT()` no SQL  
+**Duração:** 50 minutos  
+**Recursos necessários:** Quadro branco/prefeito, Projetor multimídia, Computadores com SQLite instalado (ou acesso remoto), Tabela de exemplo (`pedidos`).
+
+---
+
+## 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a necessidade do agregador `GROUP BY` para organizar registros por chaves comuns.
+*   Aplicar corretamente a função agregadora `COUNT()` para contar elementos dentro de grupos definidos.
+*   Construir consultas SQL que retornem estatísticas (número de pedidos) segmentadas por identificador de cliente.
+*   Interpretar os resultados da consulta para validar a lógica do agrupamento.
+
+---
+
+## 2. Estrutura da Aula (50 minutos)
+
+### Fase 1: Exposição Dialogada e Contextualização (10 min)
+**Ação:** O professor inicia com uma pergunta provocativa no quadro sobre um cenário real de negócios.
+
+*   **Situação-problema:** "Imaginem que somos a gerência da 'TechSolutions'. Temos milhares de pedidos na tabela `pedidos`. Como saber quantos pedidos cada cliente fez mês passado sem listar todos os pedidos individualmente?"
+*   **Diálogo sobre limitações do SELECT simples:**
+    *   Se fizermos apenas `SELECT * FROM pedidos`, o resultado é uma lista enorme. O foco muda de "quais são os dados" para "quantos itens existem por categoria/cliente".
+    *   Introduce-se a necessidade de **agrupamento**.
+*   **Conceito-chave:** Explicar que o `GROUP BY` cria "ilhas" ou grupos baseados em uma coluna (ex: `cliente_id`).
+*   **Introdução da sintaxe:** Mostrar na tela e no quadro a estrutura básica:
+    ```sql
+    SELECT <coluna_de_grupo>, <funcao_agregadora>
+    FROM <tabela>
+    GROUP BY <coluna_de_grupo>;
+    ```
+*   **Foco específico:** Destacar que `COUNT()` é uma das funções mais úteis para contar registros dentro desses grupos.
+
+### Fase 2: Demonstração Prática com SQLite (15 min)
+**Ação:** O professor utiliza o projetor para guiar a turma na execução de comandos em computadores pessoais.
+
+*   **Preparação do ambiente:**
+    *   Abertura do terminal SQLite (`sqlite3`).
+    *   Criação da tabela `pedidos` com dados fictícios (se ainda não existir):
+        ```sql
+        CREATE TABLE pedidos (
+            id INTEGER PRIMARY KEY,
+            cliente_id TEXT,  -- Ex: 'C01', 'C02', etc.
+            valor REAL,
+            data DATE
+        );
+        
+        -- Inserção de dados de exemplo (aprox. 15 registros)
+        INSERT INTO pedidos VALUES 
+        (1, 'C01', 100.00, '2023-01-01'),
+        (2, 'C01', 250.00, '2023-01-02'),
+        (3, 'C02', 50.00, '2023-01-01'),
+        (4, 'C03', 300.00, '2023-01-03'),
+        (5, 'C01', 75.00, '2023-01-04'),
+        (6, 'C02', 120.00, '2023-01-05'),
+        -- ... adicionar mais linhas para variar os clientes e pedidos
+        (12, 'C04', 99.00, '2023-01-06');
+        ```
+*   **Execução passo a passo no quadro:**
+    1.  Mostrar o resultado de `SELECT cliente_id FROM pedidos;` (Lista bruta).
+    2.  Tentar contar manualmente mentalmente ou em Excel (mostrar a ineficiência).
+    3.  Apresentar a solução SQL:
+        ```sql
+        SELECT cliente_id, COUNT(*) 
+        FROM pedidos 
+        GROUP BY cliente_id;
+        ```
+*   **Análise do resultado:** O professor projeta a tabela resultante e destaca como cada linha representa um grupo único de `cliente_id` com o número total de registros associados.
+
+### Fase 3: Exercício Guiado em Duplas (15 min)
+**Ação:** Os estudantes dividem-se em duplas e trabalham nos seus computadores.
+
+*   **Tarefa da dupla:**
+    1.  O estudante A escreve a consulta SQL corretamente no editor de banco de dados ou terminal.
+    2.  O estudante B executa a consulta, verifica se o resultado bate com o número físico de linhas na tabela original e faz uma breve nota de verificação no caderno.
+*   **Desafio (Opcional para grupos avançados):** Adicionar um filtro (`WHERE`) antes do `GROUP BY` para contar apenas os pedidos dos primeiros 2 clientes da lista alfabética, e explicar como isso afeta o agrupamento.
+    *   *Sugestão:* `SELECT cliente_id, COUNT(*) FROM pedidos WHERE cliente_id IN ('C01', 'C03') GROUP BY cliente_id;`
+*   **Papel do professor:** Circula pela sala, verificando se os alunos estão usando a sintaxe correta e auxiliando na resolução de dúvidas sobre a ordem dos comandos (o `WHERE` pode vir antes ou depois dependendo da versão do SQLite, mas é crucial que o `GROUP BY` esteja presente).
+
+### Fase 4: Avaliação e Encerramento (10 min)
+**Ação:** Entrega formal e recapitulação.
+
+*   **Entrega da tarefa:** Cada estudante deve entregar no caderno ou enviar por e-mail a seguinte entrega:
+    1.  O código SQL completo utilizado para gerar a tabela de contagens.
+    2.  Um print-screen ou cópia dos dados resultantes (a tabela de contagens).
+    3.  **Explicação oral ou escrita (breve):** Descrever como o registro foi formado em cada linha do resultado (ex: "A primeira linha agrupa todos os pedidos onde `cliente_id` é 'C01', e o COUNT soma três registros").
+*   **Feedback imediato:** O professor projeta um exemplo de resposta esperada no quadro para garantir que a lógica do agrupamento foi compreendida.
+    *   *Exemplo de feedback:* "Certifique-se de que a coluna selecionada (`cliente_id`) é exatamente a mesma usada no comando `GROUP BY`. Se houver uma discrepância, o SQL retornará erro ou resultados imprevistos."
+
+---
+
+## 3. Critérios de Avaliação
+
+A avaliação ocorre através da análise dos materiais entregues pelas duplas:
+
+1.  **Correção Sintática (40%):** A consulta segue a estrutura `SELECT ... FROM ... GROUP BY ...` e contém uma função agregadora válida (`COUNT`).
+2.  **Validade Semântica (30%):** O resultado da execução na tabela SQLite corresponde numericamente aos dados reais inseridos (ex: se há 5 registros de 'C01', o COUNT deve retornar 5).
+3.  **Raciocínio sobre Agrupamento (30%):** Capacidade do aluno de explicar como os registros individuais foram consolidados em linhas únicas baseadas na chave de agrupamento.
+
+---
+
+## 4. Recursos Didáticos Sugeridos
+
+*   **SQLite Shell:** Para execução direta e visualização imediata dos dados.
+*   **Dataset de exemplo:** Tabela `pedidos` com pelo menos 5 clientes diferentes e distribuição desigual de pedidos para facilitar a verificação visual.
+*   **Quadro branco:** Usado para desenhar esquemáticamente como os registros se "encontram" para formar um grupo antes da execução do SQL.

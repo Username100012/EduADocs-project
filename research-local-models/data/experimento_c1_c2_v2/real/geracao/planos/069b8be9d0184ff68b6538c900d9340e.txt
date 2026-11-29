@@ -1,0 +1,153 @@
+**Plano de Aula – Refatoração por Extração de Função em Python com Duplicação**
+
+---
+
+### **Disciplina:** Programação de Computadores  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Objetivo da Aula:**  
+Entender o conceito de refatoração por extração de função, identificar duplicação de código, aplicar a refatoração em um trecho de código Python e validar os resultados com testes de regressão.
+
+---
+
+## **1. Introdução (5 minutos)**
+
+**Professora:**  
+Bom dia, pessoal! Hoje vamos abordar um conceito muito importante na programação: a **refatoração**. A refatoração é o processo de melhorar a estrutura do código sem alterar seu comportamento. Um dos principais padrões de refatoração é a **extração de função**, que consiste em identificar trechos de código repetidos e transformá-los em funções, evitando a duplicação.
+
+**Pergunta para reflexão (dialogada):**  
+*Vocês já se depararam com código repetido em projetos? O que acham que pode acontecer se não refatorarmos esse código?*
+
+**Resposta esperada:**  
+- Dificuldade de manutenção  
+- Erros de lógica  
+- Dificuldade de compreensão do código  
+- Dificuldade de testes
+
+---
+
+## **2. Conceito de Refatoração (5 minutos)**
+
+**Professora:**  
+A refatoração é uma prática essencial em desenvolvimento de software. Ela visa melhorar a **legibilidade**, **manutenibilidade** e **reutilização** do código. Uma das técnicas mais comuns é a **extração de função**, que consiste em:
+
+- Identificar trechos de código repetidos  
+- Criar uma função que encapsule essa lógica  
+- Substituir os trechos duplicados pela chamada da nova função
+
+**Exemplo:**  
+```python
+# Código duplicado
+print("Resultado da operação 1:", resultado1)
+print("Resultado da operação 2:", resultado2)
+print("Resultado da operação 3:", resultado3)
+```
+
+**Refatorado:**
+```python
+def imprimir_resultado(nome_operacao, resultado):
+    print(f"Resultado da operação {nome_operacao}:", resultado)
+
+imprimir_resultado("1", resultado1)
+imprimir_resultado("2", resultado2)
+imprimir_resultado("3", resultado3)
+```
+
+---
+
+## **3. Atividade Prática em Duplas (30 minutos)**
+
+**Professora:**  
+Agora, vocês vão trabalhar em duplas. Vamos utilizar computadores com Python 3. Cada dupla receberá um código Python com duplicação e um conjunto de testes de regressão. O objetivo é identificar a duplicação, extrair uma função e preservar os resultados dos testes.
+
+### **Materiais necessários:**
+- Computador com Python 3 instalado  
+- Código com duplicação (exemplo abaixo)  
+- Testes de regressão fornecidos  
+
+### **Código com duplicação (exemplo):**
+```python
+def calcular_media_notas(nota1, nota2, nota3):
+    return (nota1 + nota2 + nota3) / 3
+
+def calcular_media_notas2(nota1, nota2, nota3):
+    return (nota1 + nota2 + nota3) / 3
+
+# Testes
+assert calcular_media_notas(8, 9, 7) == 8
+assert calcular_media_notas(6, 5, 7) == 6
+assert calcular_media_notas2(8, 9, 7) == 8
+assert calcular_media_notas2(6, 5, 7) == 6
+```
+
+### **Instruções para as duplas:**
+1. Identificar a duplicação no código.  
+2. Extraí-la em uma única função.  
+3. Reescrever o código para que a função seja chamada em ambos os casos.  
+4. Executar os testes para garantir que os resultados não mudaram.  
+5. Documentar o que foi feito.
+
+---
+
+## **4. Apresentação e Discussão (10 minutos)**
+
+**Professora:**  
+Agora, vamos ouvir algumas duplas para que compartilhem o que fizeram.
+
+**Pergunta para as duplas:**
+- Qual duplicação foi identificada?  
+- Como vocês resolveram o problema?  
+- Quais testes foram executados e quais resultados foram obtidos?  
+- O que mudou no código após a refatoração?
+
+**Resposta esperada:**  
+- A função `calcular_media_notas2` é uma cópia da `calcular_media_notas`.  
+- A refatoração foi feita criando uma função `calcular_media_notas` e chamando-a em ambas as funções.  
+- Os testes foram executados e os resultados foram preservados.
+
+---
+
+## **5. Avaliação (10 minutos)**
+
+**Professora:**  
+Agora, cada dupla deverá entregar o seguinte:
+
+1. **Código antes da refatoração.**  
+2. **Código após a refatoração.**  
+3. **Resultado dos testes.**  
+4. **Explicação de qual duplicação foi removida e por quê.**
+
+**Orientação:**  
+- O código deve estar bem comentado e organizado.  
+- A explicação deve ser clara e concisa.  
+- A entrega será feita via Google Classroom ou plataforma de ensino da instituição.
+
+---
+
+## **6. Conclusão (5 minutos)**
+
+**Professora:**  
+Hoje aprendemos sobre refatoração por extração de função. A refatoração é uma prática essencial para manter o código limpo, legível e fácil de manter. Identificar e eliminar duplicação é um passo importante para melhorar a qualidade do software. Lembrem-se: o objetivo da refatoração é preservar o comportamento do código, mas melhorar sua estrutura.
+
+**Pergunta final (dialogada):**  
+*Como vocês aplicariam essa técnica em um projeto real?*
+
+---
+
+## **Recursos Necessários:**
+- Computadores com Python 3  
+- Código com duplicação  
+- Testes de regressão  
+- Quadro branco para ilustrar o conceito
+
+---
+
+## **Avaliação de Aprendizagem:**
+- Compreensão do conceito de refatoração  
+- Identificação e resolução de duplicação  
+- Preservação dos testes de regressão  
+- Capacidade de explicar a refatoração realizada
+
+---
+
+**Fim da aula.**

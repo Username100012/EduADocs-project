@@ -1,0 +1,42 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**
+
+**Objetivo:** Ao final da aula, o estudante deverá escrever uma consulta que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+
+**Durante a Aula:**
+
+1. **Introdução (5 minutos)**
+ * Apresentação do tópico GROUP BY com COUNT em SQL
+ * Explicação de como o GROUP BY funciona
+ * Exemplo de consulta básica com GROUP BY
+2. **Exposição Dialogada (15 minutos)**
+ * Explicação detalhada do uso do GROUP BY com COUNT
+ * Exemplos de consultas com GROUP BY e COUNT
+ * Discussão sobre como o GROUP BY ajuda a reduzir a complexidade de consultas
+3. **Resolução de Exercícios em Duplas (20 minutos)**
+ * Distribuição de alunos em duplas
+ * Forneça um conjunto de dados em uma tabela de pedidos
+ * Peça que as duplas escrevam uma consulta SQL que agrupe os registros pelo identificador do cliente e conte os pedidos de cada grupo
+ * Circule pelas duplas para ajudar e orientar
+4. **Demonstração e Discussão (5 minutos)**
+ * Uma dupla apresente sua consulta e tabela de contagens por cliente
+ * Discussão sobre a consulta e como os registros formam cada grupo
+ * Apresentação de dúvidas e respostas
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabela de pedidos com dados de exemplo
+* Quadro para anotações
+
+**Avaliação:**
+
+* O estudante deverá entregar a consulta SQL e a tabela de contagens por cliente
+* A tabela de contagens por cliente deverá demonstrar como os registros formam cada grupo
+
+**Duração da Aula:** 50 minutos
+
+**Revisão do Plano:**
+
+* Certifique-se de que o plano seja claro e conciso
+* Ajuste o tempo de cada seção de acordo com a necessidade
+* Certifique-se de que as duplas tenham tempo suficiente para resolver os exercícios

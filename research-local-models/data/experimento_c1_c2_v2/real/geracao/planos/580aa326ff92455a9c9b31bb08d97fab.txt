@@ -1,0 +1,88 @@
+## Plano de Aula: Listas em Python
+
+**Curso:** Graduação em Computação
+
+**Disciplina:** Programação Orientada a Objetos / Estruturas de Dados (ou similar)
+
+**Tópico:** Listas em Python
+
+**Duração:** 50 minutos
+
+**Público-Alvo:** Estudantes de Graduação em Computação
+
+---
+
+### 1. Informações Gerais
+
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+**Pré-requisitos:** Conhecimento básico de sintaxe Python, variáveis, estruturas de controle (condicionais `if`/`else`) e iteração (`for`).
+
+**Metodologia:** Exposição Dialogada seguida de Resolução de Exercícios em Duplas (Aprendizagem Ativa).
+
+**Materiais Necessários:**
+* Computador com Python 3 instalado.
+* Editor de código (VS Code, PyCharm, etc.).
+* Lista de exemplos pré-definidos (no quadro ou projetor).
+* Quadro branco/Projetor para anotações e exemplos.
+
+---
+
+### 2. Desenvolvimento da Aula (Passo a Passo)
+
+| Tempo Estimado | Etapa | Atividades do Professor | Atividades dos Alunos | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **(0-10 min)** | **Introdução e Contextualização** | Apresentar o tópico: O que são listas em Python? (Definição, indexação, métodos básicos). Revisitar a estrutura de dados. | Participação na discussão inicial, lembrando conceitos prévios. | Quadro, Slides |
+| **(10-25 min)** | **Exposição Dialogada: Filtragem de Listas** | **Foco no Objetivo:** Explicar o conceito de *filtragem* de listas. Apresentar a lógica para selecionar elementos (uso de *loops* `for` e condicionais `if`). Demonstrar a solução para o objetivo de aprendizagem (filtrar pares). | Anotações, perguntas para esclarecer dúvidas sobre a lógica de iteração e condição. | Código de exemplo no editor, Quadro |
+| **(25-40 min)** | **Resolução de Exercícios em Duplas (Prática Guiada)** | Propor os exercícios de aplicação. Sugerir que os alunos trabalhem em duplas para codificar a solução. Circular pela sala, auxiliando na depuração (debugging) e orientando a sintaxe. | Trabalho em duplas. Codificação da solução para os cenários propostos. Discussão de estratégias de codificação. | Computadores, Editor de Código |
+| **(40-50 min)** | **Discussão, Verificação e Avaliação** | Solicitar que algumas duplas apresentem seus códigos. Apresentar os cenários de avaliação (lista vazia, sem pares, com repetições) e explicar como o código deve se comportar em cada caso. Coletar os códigos finais. | Apresentação dos resultados. Revisão final do código e entendimento das diferenças entre os casos de teste. | Quadro, Lista de Avaliação |
+
+---
+
+### 3. Detalhamento das Atividades Chave
+
+#### 3.1. Exposição Dialogada (Foco na Lógica)
+
+**Conceito Central:** Para filtrar uma lista, precisamos percorrer cada elemento e aplicar uma *condição*.
+
+**Exemplo Guia (Para o Objetivo de Aprendizagem):**
+
+1. **Inicialização:** Criar uma lista de inteiros de exemplo: `numeros = [1, 2, 3, 4, 5, 6, 7, 8]`
+2. **Inicialização da Lista de Saída:** Criar uma lista vazia para armazenar os pares: `pares = []`
+3. **Iteração:** Percorrer cada `numero` em `numeros`.
+4. **Condição:** Verificar se o número é par usando o operador módulo (`%`): `if numero % 2 == 0:`
+5. **Adição:** Se a condição for verdadeira, adicionar o número à lista de saída: `pares.append(numero)`
+6. **Resultado:** Mostrar `pares` (Esperado: `[2, 4, 6, 8]`)
+
+#### 3.2. Resolução de Exercícios em Duplas
+
+**Instrução para as Duplas:** Implementem a lógica acima para o objetivo principal. Em seguida, testem o código com os seguintes cenários e garantam que a ordem seja mantida.
+
+**Cenários de Teste (Para a Avaliação):**
+
+1. **Lista Vazia:** Dado `[]`, o resultado deve ser `[]`.
+2. **Lista Sem Números Pares:** Dado `[1, 3, 5, 7]`, o resultado deve ser `[]`.
+3. **Lista com Valores Repetidos:** Dado `[2, 1, 4, 3, 2, 6]`, o resultado deve ser `[2, 4, 2, 6]` (Preservando a ordem de aparição dos pares).
+
+---
+
+### 4. Avaliação
+
+A avaliação será **formativa** (observação durante a prática) e **somativa** (entrega do código).
+
+**Critérios de Avaliação:**
+
+1. **Correção Funcional:** O código deve gerar a lista correta para os três cenários de teste propostos.
+2. **Eficiência da Lógica:** Uso correto de *loops* e condicionais (`for` e `if`).
+3. **Preservação da Ordem:** Verificação se a ordem dos elementos pares na lista de saída corresponde à ordem em que apareceram na lista original.
+
+**Entrega Esperada:** O estudante deverá entregar o arquivo de código Python contendo a função ou script que resolve o problema, juntamente com a demonstração (output) dos três casos de teste.
+
+---
+
+### 5. Reflexão Pós-Aula (Para o Professor)
+
+* Quais foram as maiores dificuldades dos alunos ao lidar com o operador módulo (`%`)?
+* A metodologia de dupla funcionou bem para a implementação de lógica de filtragem?
+* O tempo de 50 minutos foi suficiente para a exposição e a prática?
+* Quais conceitos deveriam ser reforçados na próxima aula (ex: List Comprehensions, se o tempo permitir)?

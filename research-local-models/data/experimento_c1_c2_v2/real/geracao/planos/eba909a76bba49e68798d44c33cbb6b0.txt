@@ -1,0 +1,81 @@
+# Plano de Aula: Requisitos Funcionais e Não Funccionais em Sistemas de Informação
+
+**Curso:** Graduação em Ciência da Computação  
+**Tópico:** Engenharia de Software – Elaboração de Requisitos (Funcionais e Não Funcionais)  
+**Duração:** 50 minutos  
+**Materiais Necessários:** Quadro branco, marcadores, papel milimetrado, canetas, folhas A4.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1. Diferenciar conceitualmente os requisitos funcionais dos não funcionais.
+2. Identificar exemplos práticos em um domínio específico (Sistema de Biblioteca).
+3. Classificar corretamente requisitos e definir critérios mensuráveis (critérios de aceitação) para cada um.
+
+## 2. Estrutura da Aula
+
+### Fase 1: Introdução e Conceituação (10 minutos)
+*   **Abordagem:** Exposição dialogada.
+*   **Atividade:** O professor descreve brevemente o domínio: *"Imaginemos a 'Biblioteca Universitária Digital' (BU-Digital), um sistema que gerencia empréstimo, devolução e catálogo de livros para uma universidade grande."*
+*   **Desenvolvimento do Conceito:**
+    *   O professor projeta ou escreve no quadro o cenário.
+    *   A turma é estimulada a perguntar: *"O que este sistema deve fazer?"* vs. *"Como ele deve se comportar?"*.
+    *   **Definição Funcional:** "O sistema deve fazer X". (Ex: Calcular multa, buscar livro pelo código).
+    *   **Definição Não Funcional:** "O sistema deve ser Y quando faz X". Foca em restrições de qualidade (tempo, segurança, usabilidade).
+    *   *Analogia:* Comparar com uma corrida de Fórmula 1.
+        *   Funcional: O carro deve ir da linha de partida à linha de chegada.
+        *   Não Funcional: O carro deve completar a corrida em menos de 2 horas e ter freios que travem em até 5 segundos.
+
+### Fase 2: Modelo e Aplicação Prática (15 minutos)
+*   **Atividade:** Resolução guiada no quadro.
+*   **Passo 1:** O professor apresenta uma frase ambígua no quadro: *"O sistema deve ser rápido."*
+    *   Pergunta à turma: "Isso é funcional ou não funcional?".
+    *   Refinamento: "Rápido" é vago. Qual o critério? ("Menos de 2 segundos para carregar a página inicial").
+*   **Passo 2:** Apresentar a estrutura do documento de requisitos (Tabela Modelo):
+
+| ID | Tipo | Descrição do Requisito | Critério Verificável (Mensurável) |
+|:--:|:----:|:---|:---|
+| RF-01 | Funcional | O sistema deve [ação] para o usuário [condição]. | Quando executado, o sistema [resultado esperado] em [tempo/quantidade]. |
+| RNF-01 | Não Funcional | O sistema deve [propriedade de qualidade] durante a execução. | O sistema deve atender ao requisito sem exceder [limite temporal] ou consumir [limite de recursos]. |
+
+### Fase 3: Exercício em Duplas (20 minutos)
+*   **Organização:** Os estudantes formam duplas. Cada dupla recebe um cartão com o nome do sistema ("BU-Digital") e a tarefa.
+*   **Tarefa:** Redigir uma tabela contendo:
+    1. Um requisito funcional mensurável.
+    2. Dois requisitos não funcionais mensuráveis.
+*   **Critérios de Redação (Lembrete da turma):**
+    *   Evitar termos subjetivos ("rápido", "fácil", "seguro").
+    *   Usar verbos de ação para funcionais.
+    *   Definir limites numéricos claros para não funcionais.
+
+*   **Circulação:** O professor circula pela sala, corrigindo erros de redação e auxiliando na definição dos critérios mensuráveis. Exemplo de intervenção: *"Se você diz 'o sistema deve ser seguro', como vamos medir isso? Se 100% dos dados forem criptografados, isso é mensurável."*
+
+### Fase 4: Socialização e Avaliação (5 minutos)
+*   **Apresentação:** Duas duplas voluntárias apresentam suas tabelas no quadro.
+*   **Debate Rápido:** O professor questiona se os critérios são realmente verificáveis durante uma teste automatizado ou manual.
+*   **Entrega Final:**
+    *   Os estudantes devem imprimir ou copiar sua tabela final para entregar na sala de aula.
+    *   A avaliação é baseada estritamente no preenchimento da tabela: existência dos 4 requisitos, classificação correta e definição clara do critério verificável para cada um.
+
+---
+
+## 3. Exemplo Esperado de Resposta dos Estudantes
+
+Abaixo estão exemplos de como as duplas devem preencher a entrega final:
+
+| ID | Tipo | Descrição do Requisito | Critério Verificável |
+|:--:|:----:|:---|:---|
+| **RF-01** | **Funcional** | O sistema deve permitir que um usuário consulte o estado de um empréstimo inserindo o número do cartão e a data. | Ao inserir os dados corretos, o sistema exibirá o status (Ativo/Vencido) em até 3 segundos sem erro de conexão. |
+| **RF-02** | **Funcional** | O sistema deve gerar um alerta automático se um empréstimo for devoluto com atraso superior a 10 dias. | O sistema deve enviar notificação via e-mail ao aluno e ao bibliotecário exatos 24 horas antes do vencimento final da multa. |
+| **RNF-01** | **Não Funcional** | A performance de busca no catálogo deve ser alta para não frustrar o usuário. | O sistema deve retornar os resultados da pesquisa em até 2 segundos, considerando um banco de dados com 500.000 registros. |
+| **RNF-02** | **Não Funcional** | A integridade dos dados deve ser garantida para evitar perda de informações durante o empréstimo. | O sistema não pode perder nenhum registro de transação; todos os dados críticos devem estar replicados em pelo menos 3 servidores distintos. |
+| **RNF-03** | **Não Funcional** | A interface do usuário deve ser intuitiva para bibliotecários iniciantes. | Mais de 85% dos usuários com formação em gestão, mas sem conhecimento técnico em programação, devem conseguir realizar um empréstimo em menos de 2 tentativas. |
+
+---
+
+## 4. Critérios de Avaliação
+Para receber a nota máxima na avaliação prática:
+1.  **Correção da Classificação:** Identificar corretamente quais requisitos funcionais (o que o sistema faz) e quais não funcionais (qualidade do sistema).
+2.  **Mensurabilidade:** O critério deve ser quantificável ou binário (Sim/Não), evitando adjetivos subjetivos.
+3.  **Contextualização:** Os requisitos devem fazer sentido lógico para um Sistema de Biblioteca.

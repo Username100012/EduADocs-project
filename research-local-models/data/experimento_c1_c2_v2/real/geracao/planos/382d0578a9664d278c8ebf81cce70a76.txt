@@ -1,0 +1,142 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** Estruturas de repetição em Python  
+**Nível de Ensino:** Graduação em Computação  
+**Duração da Aula:** 50 minutos  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá implementar um laço `for` que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas.  
+**Materiais:** Computador com Python 3, editor de código, enunciado do problema e quadro.  
+**Avaliação:** Entrega do código e uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Relembrar a importância das estruturas de repetição no processamento de dados e introduzir o laço `for`.
+
+**Atividade:**
+- Iniciar com uma pergunta: *"Como podemos calcular a soma de números de 1 até 10 sem usar loops?"* (Resposta: usando fórmulas matemáticas).
+- Introduzir a necessidade de loops para lidar com situações que envolvem sequências de números.
+- Explicar a sintaxe do laço `for` em Python, com exemplos simples:
+  ```python
+  for i in range(1, 6):
+      print(i)
+  ```
+
+---
+
+### **2. Explicação do Tópico (10 minutos)**
+
+**Objetivo:** Compreender como usar o `for` para calcular a soma de números de 1 até um limite informado.
+
+**Conteúdo:**
+- Introduzir o conceito de acumulação de valores.
+- Explicar o uso da função `range()` para gerar uma sequência de números.
+- Apresentar o algoritmo:
+  1. Pedir ao usuário o limite.
+  2. Inicializar uma variável acumuladora com valor 0.
+  3. Usar um `for` para percorrer os números de 1 até o limite.
+  4. Adicionar cada número à variável acumuladora.
+  5. Imprimir o resultado final.
+
+**Exemplo de Código:**
+```python
+limite = int(input("Informe o limite: "))
+soma = 0
+for i in range(1, limite + 1):
+    soma += i
+print("A soma dos inteiros de 1 até", limite, "é:", soma)
+```
+
+**Demonstração no Quadro:**
+- Fazer o rastreamento manual da soma para limites 1 e 5, preenchendo uma tabela de rastreamento.
+
+---
+
+### **3. Resolução em Duplas (20 minutos)**
+
+**Objetivo:** Aplicar o conhecimento em prática, desenvolvendo o código e realizando o rastreamento manual.
+
+**Atividade:**
+- Dividir a turma em duplas.
+- Entregar um enunciado com o problema: *"Desenvolva um programa que leia um número inteiro positivo e calcule a soma dos números inteiros de 1 até esse número."*
+- Incentivar o uso do `for` para a implementação.
+- Solicitar que as duplas preencham uma tabela de rastreamento para os limites 1 e 5, mostrando o valor da soma acumulada em cada iteração.
+
+**Exemplo de Tabela de Rastreamento:**
+
+| Iteração | Valor de i | Soma Acumulada |
+|----------|------------|----------------|
+| 1        | 1          | 1              |
+| 2        | 2          | 3              |
+| 3        | 3          | 6              |
+| 4        | 4          | 10             |
+| 5        | 5          | 15             |
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Validar o entendimento e corrigir possíveis erros.
+
+**Atividade:**
+- Pedir que algumas duplas apresentem seus códigos e tabelas de rastreamento.
+- Discutir as soluções, destacando:
+  - A correta utilização do `for` e da função `range()`.
+  - A importância da acumulação correta.
+  - O tratamento da entrada do usuário.
+- Destacar as melhores práticas, como a validação da entrada (garantindo que o limite seja positivo).
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Objetivo:** Verificar se o aluno compreendeu o conteúdo e pode aplicá-lo.
+
+**Tarefa de Avaliação:**
+- Entregar o código desenvolvido.
+- Preencher a tabela de rastreamento para os limites 1 e 5.
+
+**Exemplo de Entrega:**
+
+**Código:**
+```python
+limite = int(input("Informe o limite: "))
+soma = 0
+for i in range(1, limite + 1):
+    soma += i
+print("A soma dos inteiros de 1 até", limite, "é:", soma)
+```
+
+**Tabela de Rastreamento (para limite = 5):**
+
+| Iteração | Valor de i | Soma Acumulada |
+|----------|------------|----------------|
+| 1        | 1          | 1              |
+| 2        | 2          | 3              |
+| 3        | 3          | 6              |
+| 4        | 4          | 10             |
+| 5        | 5          | 15             |
+
+---
+
+### **6. Encerramento (5 minutos)**
+
+**Objetivo:** Reforçar o conteúdo e motivar para a próxima aula.
+
+**Atividade:**
+- Resumir os principais pontos: estrutura `for`, acumulação de valores, uso da função `range()`.
+- Incentivar a prática de programação e a elaboração de testes.
+- Anunciar a próxima aula, que abordará estruturas de repetição com `while`.
+
+---
+
+**Observações:**
+- As duplas devem entregar as soluções em formato digital ou impresso, conforme orientação do professor.
+- É recomendado que o professor circule pela sala para auxiliar as duplas e corrigir dúvidas em tempo real.
+
+--- 
+
+**Preparação para a aula:**
+- Garantir que os computadores tenham Python 3 instalado.
+- Disponibilizar um editor de código (ex: VS Code, Thonny, Jupyter Notebook).
+- Imprimir os enunciados e tabelas para as duplas.

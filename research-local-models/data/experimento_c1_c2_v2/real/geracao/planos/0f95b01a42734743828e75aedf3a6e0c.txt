@@ -1,0 +1,132 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**  
+**Disciplina:** Banco de Dados  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Objetivo:** Entender o uso de `GROUP BY` e `COUNT` para agrupar e contar registros em consultas SQL.  
+**Recursos:** Computadores com SQLite, tabela de pedidos com dados de exemplo, quadro branco.  
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+Boa tarde, pessoal! Hoje vamos explorar um conceito fundamental da linguagem SQL: o uso de `GROUP BY` em conjunto com a função `COUNT()`. Esses comandos são essenciais para realizar análises de dados, como contar o número de pedidos por cliente, por exemplo.  
+
+**Pergunta inicial (dialogada):**  
+Vocês já imaginaram como seria possível saber quantos pedidos cada cliente realizou em uma loja? Como vocês fariam isso com SQL?  
+
+**Resposta esperada:**  
+Alguém pode dizer que seria necessário contar os registros por cliente.  
+**Professor:**  
+Exatamente! E para isso, usamos `GROUP BY` e `COUNT()`. Vamos entender melhor agora.
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Professor:**  
+Vamos relembrar a estrutura da cláusula `GROUP BY`. Quando usamos `GROUP BY`, estamos agrupando os registros da tabela com base em um ou mais campos. Isso permite que façamos cálculos agregados, como `COUNT`, `SUM`, `AVG`, etc., para cada grupo.  
+
+**Exemplo de sintaxe:**  
+```sql
+SELECT cliente_id, COUNT(*) AS total_pedidos
+FROM pedidos
+GROUP BY cliente_id;
+```
+
+**Explicação:**  
+- `cliente_id` é o campo pelo qual estamos agrupando os registros.  
+- `COUNT(*)` conta o número de registros em cada grupo.  
+- O resultado será uma lista de clientes com o número de pedidos que cada um fez.  
+
+**Professor:**  
+Vamos ver como essa consulta se aplica à nossa tabela de pedidos. Vamos supor que a tabela `pedidos` tenha os seguintes campos:  
+- `id_pedido` (chave primária)  
+- `cliente_id` (identificador do cliente)  
+- `data_pedido`  
+- `valor_pedido`  
+
+**Pergunta:**  
+Se eu quiser saber quantos pedidos cada cliente realizou, qual seria a consulta adequada?  
+
+**Resposta esperada:**  
+`SELECT cliente_id, COUNT(*) AS total_pedidos FROM pedidos GROUP BY cliente_id;`  
+
+**Professor:**  
+Perfeito! Vamos testar essa consulta agora no SQLite.  
+
+---
+
+### **3. Prática em Dupla (20 minutos)**
+
+**Professor:**  
+Agora, vocês vão trabalhar em duplas. Cada dupla vai receber uma cópia da tabela `pedidos` com dados de exemplo, e o objetivo é:  
+1. Escrever a consulta SQL para agrupar os pedidos por cliente e contar os registros de cada grupo.  
+2. Executar a consulta no SQLite e obter a tabela de contagens.  
+3. Anotar a consulta e a tabela resultante.  
+
+**Instruções para as duplas:**  
+- Abra o SQLite e carregue a tabela `pedidos`.  
+- Escreva a consulta que agrupe os pedidos por cliente e conte os registros.  
+- Execute a consulta e anote os resultados.  
+
+**Professor (monitorando):**  
+Vamos ver se as duplas estão conseguindo resolver o problema. Se precisarem de ajuda, podem me chamar.  
+
+---
+
+### **4. Resolução em Grupo (10 minutos)**
+
+**Professor:**  
+Vamos agora compartilhar os resultados das duplas. Vamos escolher uma dupla para apresentar sua consulta e a tabela de contagens.  
+
+**Exemplo de consulta:**  
+```sql
+SELECT cliente_id, COUNT(*) AS total_pedidos
+FROM pedidos
+GROUP BY cliente_id;
+```
+
+**Resultado esperado:**  
+| cliente_id | total_pedidos |
+|------------|----------------|
+| 1          | 3              |
+| 2          | 2              |
+| 3          | 5              |
+
+**Professor:**  
+Vamos analisar esse resultado. Cada linha representa um cliente e o número de pedidos que ele realizou. Isso nos permite entender o comportamento de compra dos clientes.  
+
+---
+
+### **5. Avaliação e Conclusão (5 minutos)**
+
+**Professor:**  
+Agora, cada um de vocês vai entregar:  
+- A consulta SQL que agrupou os pedidos por cliente e contou os registros.  
+- A tabela de contagens resultante.  
+- Uma breve explicação de como os registros formam cada grupo (ex: "O cliente 1 realizou 3 pedidos, o que significa que ele fez compras em 3 ocasiões").  
+
+**Professor:**  
+Resumindo, hoje aprendemos a usar `GROUP BY` com `COUNT()` para agrupar e contar registros. Esse conceito é fundamental para análise de dados e gera insights valiosos.  
+
+**Pergunta final:**  
+Qual seria o próximo passo se quiséssemos também saber o valor total de pedidos por cliente?  
+
+**Resposta esperada:**  
+Usar `SUM(valor_pedido)` em vez de `COUNT(*)`.  
+
+**Professor:**  
+Excelente! Vamos explorar isso na próxima aula.  
+
+--- 
+
+**Avaliação:**  
+- A consulta SQL correta.  
+- A tabela de contagens por cliente.  
+- Explicação clara de como os registros formam cada grupo.  
+
+**Recursos:**  
+- Computadores com SQLite.  
+- Tabela de pedidos com dados de exemplo.  
+- Quadro branco para exemplos e explicações.

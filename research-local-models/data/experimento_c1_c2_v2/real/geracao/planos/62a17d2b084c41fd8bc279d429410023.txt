@@ -1,0 +1,85 @@
+**PLANO DE AULA**  
+**Tema:** Testes unitários de uma função de cálculo de desconto em Python  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Computador com Python 3 e unittest, função de cálculo de desconto com contrato, quadro, computadores individuais  
+**Avaliação:** Entrega e execução dos testes, explicação dos valores esperados e resultados (caso regular e de fronteira)  
+
+---
+
+### **1. Introdução (10 minutos)**  
+**Objetivo:** Contextualizar a importância dos testes unitários e da verificação de contrato.  
+- **Exposição dialogada:**  
+  - Perguntar ao grupo: *“Por que é importante testar uma função de cálculo de desconto?”*  
+  - Respostas iniciais (anotar em quadro).  
+  - Explicar que, em sistemas financeiros, erros em cálculos (ex: desconto negativo ou acima do limite) podem gerar perdas.  
+  - Apresentar o contrato da função:  
+    ```python
+    def calcular_desconto(salario, periodo, limite_maximo=0.2):
+        """
+        Calcula o desconto com base no salário, o número de meses e um limite máximo de 20%.
+        Contrato: 
+        - Se o desconto exceder 20%, retorna 20%.
+        - Se o desconto for negativo, retorna 0%.
+        """
+        desconto = (salario * periodo) / 100
+        if desconto > limite_maximo:
+            return limite_maximo
+        if desconto < 0:
+            return 0
+        return desconto
+    ```
+  - Discutir: *“Como podemos garantir que a função respeita esse contrato?”*  
+
+---
+
+### **2. Exercício em Duplas (30 minutos)**  
+**Objetivo:** Implementar testes unitários para casos regulares e de fronteira.  
+- **Tarefa:**  
+  - Em duplas, os estudantes devem:  
+    1. Criar uma função de teste para um caso regular (ex: `salario=1000, periodo=2` → desconto = 20%).  
+    2. Criar uma função de teste para um caso de fronteira (ex: `salario=1000, periodo=2.5` → desconto = 20% [limite]).  
+    3. Usar `unittest` para validar os resultados.  
+  - **Exemplo de código parcial (fornecido no quadro):**  
+    ```python
+    import unittest
+
+    class TestarDesconto(unittest.TestCase):
+        def test_caso_regular(self):
+            self.assertEqual(calcular_desconto(1000, 2), 20)
+
+        def test_caso_fronteira(self):
+            self.assertEqual(calcular_desconto(1000, 2.5), 20)  # Limite
+            self.assertEqual(calcular_desconto(1000, 3), 0)      # Negativo
+    ```
+
+- **Dinâmica:**  
+  - As duplas compartilham código no quadro.  
+  - O professor verifica a correção dos testes (ex: `self.assertEqual` com valores esperados).  
+
+---
+
+### **3. Conclusão (10 minutos)**  
+**Objetivo:** Reforçar a importância dos testes e da verificação de contrato.  
+- **Discussão final:**  
+  - Perguntar: *“O que aprendemos sobre testes unitários?”*  
+  - Explicar que os testes garantem que a função não quebra o contrato (ex: limite de 20% e valores negativos).  
+  - Destaque: *“Testes não são só para corrigir erros, mas para prevenir eles.”*  
+
+---
+
+### **Avaliação**  
+- **Critérios:**  
+  1. Função de teste correta para caso regular e de fronteira.  
+  2. Uso adequado de `unittest` (ex: `assertEqual`).  
+  3. Explicação clara dos valores esperados e resultados.  
+- **Entrega:**  
+  - Código executado (com os testes passando).  
+  - Apresentação oral (2 minutos) do dupla, explicando os resultados.  
+
+---
+
+**Observações:**  
+- O professor monitorará o uso do computador e a colaboração nas duplas.  
+- Caso a função `calcular_desconto` não esteja correta, o professor pode corrigi-la no quadro para facilitar a compreensão.

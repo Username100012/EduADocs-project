@@ -1,0 +1,138 @@
+**Plano de Aula: Estruturas Condicionais em Python**  
+**Disciplina:** Fundamentos de Programação  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Objetivo:** Entender e implementar estruturas condicionais `if/elif/else` em Python para classificar um número inteiro.  
+**Recursos Necessários:**  
+- Computadores com Python 3 instalado  
+- Editor de código (ex: VS Code, PyCharm, ou IDLE)  
+- Enunciado do problema  
+- Quadro branco  
+- Sistemas de avaliação (avaliação formativa)  
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+Boa tarde, pessoal! Hoje vamos abordar um conceito fundamental em programação: **estruturas condicionais**. Elas nos permitem tomar decisões em nosso código com base em condições específicas. Vamos falar sobre a estrutura `if/elif/else` em Python.
+
+**Pergunta para o aluno:**  
+- *Você já utilizou alguma vez decisões em seus programas? Por exemplo, quando um programa precisa verificar se um valor é maior, menor ou igual a outro?*  
+
+**Resposta Esperada:**  
+Alguns alunos podem citar situações como validação de entrada, cálculo de notas, etc.
+
+**Professor:**  
+Muito bem! A ideia é que, com essas estruturas, o programa pode reagir de maneira diferente dependendo de condições que você define. Hoje, vamos escrever um programa que classifica um número inteiro como positivo, negativo ou zero.
+
+---
+
+### **2. Exposição Dialogada (10 minutos)**
+
+**Professor:**  
+Vamos falar sobre a estrutura `if/elif/else`.  
+- A estrutura `if` é usada para verificar uma condição.  
+- Se a condição for verdadeira, o bloco de código dentro do `if` é executado.  
+- Se não, a estrutura pode verificar condições adicionais com `elif`.  
+- Se nenhuma das condições for verdadeira, o bloco de código dentro do `else` é executado.
+
+**Exemplo no quadro:**
+
+```python
+num = int(input("Digite um número inteiro: "))
+
+if num > 0:
+    print("O número é positivo.")
+elif num < 0:
+    print("O número é negativo.")
+else:
+    print("O número é zero.")
+```
+
+**Professor:**  
+- A variável `num` recebe o número digitado.  
+- Primeiro, verificamos se `num` é maior que zero. Se sim, exibimos que é positivo.  
+- Se não, verificamos se é menor que zero. Se sim, exibimos que é negativo.  
+- Se nenhuma das condições anteriores for verdadeira, então é zero.
+
+**Pergunta para o aluno:**  
+- *Qual seria a ordem correta de verificação para classificar corretamente os números?*  
+- *Por que o `else` é importante nesse caso?*
+
+**Resposta Esperada:**  
+- A ordem é importante porque, se colocarmos `elif num == 0` antes, ele nunca será executado.  
+- O `else` captura o caso em que todas as condições anteriores foram falsas.
+
+---
+
+### **3. Exercício em Duplas (25 minutos)**
+
+**Professor:**  
+Agora, vamos trabalhar em duplas. Cada dupla receberá um enunciado e um computador com Python 3 instalado. Vamos implementar o programa que classifica um número inteiro.  
+
+**Enunciado do Problema:**  
+Escreva um programa que leia um número inteiro do usuário e classifique-o como **positivo**, **negativo** ou **zero** utilizando as estruturas `if/elif/else`.
+
+**Instruções para as duplas:**  
+1. Cada dupla deve escrever o código em um editor de código.  
+2. O programa deve:  
+   - Pedir ao usuário um número inteiro.  
+   - Classificá-lo como positivo, negativo ou zero.  
+   - Mostrar a classificação no console.  
+3. Após a implementação, cada dupla deve testar o programa com os seguintes valores:  
+   - Número positivo (ex: 5)  
+   - Número negativo (ex: -3)  
+   - Zero (ex: 0)  
+4. Após a validação, a dupla deve entregar o código e mostrar o resultado da execução para o professor.
+
+**Professor:**  
+Vamos monitorar o progresso das duplas e oferecer ajuda se necessário. Caso haja dúvidas, pergunte ao seu parceiro antes de pedir ajuda ao professor.
+
+---
+
+### **4. Apresentação e Avaliação (10 minutos)**
+
+**Professor:**  
+Agora, vamos escolher algumas duplas para apresentar suas soluções. Cada dupla deve:  
+1. Entregar o código.  
+2. Demonstrar a execução com os três valores: positivo, negativo e zero.  
+3. Explicar brevemente como o programa funciona.
+
+**Avaliação:**  
+- O código está correto e bem estruturado?  
+- As condições estão sendo verificadas na ordem correta?  
+- O programa é capaz de classificar corretamente os números?
+
+**Feedback:**  
+- O professor dará feedback imediato sobre a implementação e orientará as dúvidas.  
+- As duplas que não conseguirem concluir a atividade na sala podem entregar o código para correção posterior.
+
+---
+
+### **5. Conclusão (5 minutos)**
+
+**Professor:**  
+Hoje aprendemos sobre as estruturas condicionais `if/elif/else` em Python e como usá-las para classificar números. Essa é uma habilidade essencial para programação, pois permite que o programa tome decisões baseadas em entradas do usuário ou em condições específicas.  
+
+**Pergunta para reflexão:**  
+- *Você acha que esse tipo de estrutura pode ser usado em outros contextos? Dê um exemplo.*
+
+**Resposta Esperada:**  
+- Exemplos podem incluir validação de login, cálculo de descontos, verificação de senhas, etc.
+
+**Professor:**  
+Até a próxima aula! Estude e pratique bastante!
+
+---
+
+### **Material para Entrega:**
+
+- Código Python (arquivo `.py`)  
+- Print da execução com os três valores: positivo, negativo e zero  
+- Resposta à pergunta de reflexão
+
+---
+
+**Observação:**  
+O professor deve garantir que todos os alunos tenham acesso aos recursos necessários e que a atividade seja concluída dentro do tempo estipulado. Em caso de dificuldades, é importante promover a colaboração entre os alunos e oferecer suporte individualizado.

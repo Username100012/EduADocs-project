@@ -1,0 +1,112 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Especificação textual de casos de uso para reserva de salas  
+**Duração:** 50 minutos  
+**Objetivo:** Identificar e especificar um caso de uso para a reserva de salas, com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.  
+**Materiais:** Papel, lápis, quadro branco, projeção ou lousa, e exemplos de casos de uso.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+Boa tarde, pessoal! Hoje vamos aprender sobre a especificação textual de **casos de uso** para sistemas de **reserva de salas**.  
+Vamos começar com uma pergunta:  
+> *Você já utilizou algum sistema de reserva de salas em sua universidade ou em uma empresa? Como funciona?*
+
+**Estudantes:**  
+(Respostas variam, como: "É um site onde você escolhe data, horário e sala", "Você precisa logar, seleciona a sala e confirma", etc.)
+
+**Professor:**  
+Muito bom! Isso é um exemplo de **caso de uso**, que é uma forma de descrever a interação entre um **ator** e um **sistema**.  
+Hoje, vocês vão aprender a **escrever casos de uso textualmente**, com todos os elementos: **ator**, **pré-condição**, **fluxo principal** e **fluxo alternativo**.
+
+---
+
+### **2. Aula Expositiva (10 minutos)**
+
+**Professor:**  
+Vamos entender o que é um **caso de uso**.  
+Um caso de uso é um **sistema de ações** que um **ator** realiza para atingir um objetivo com o **sistema**.  
+Eles são usados em **modelagem de requisitos** e ajudam a descrever o que o sistema deve fazer.  
+
+**Elementos de um caso de uso:**
+- **Atores:** Pessoas ou sistemas que interagem com o caso de uso.
+- **Nome do caso de uso:** Descreve a ação principal.
+- ** Pré-condição:** O que precisa estar verdadeiro antes que o caso de uso comece.
+- ** Fluxo principal:** A sequência de ações que o ator executa para realizar o caso de uso.
+- ** Fluxo alternativo:** Situações que podem ocorrer durante o fluxo principal, como erros ou condições especiais.
+
+**Exemplo de caso de uso:**
+
+**Atores:** Usuário, Sistema de Reserva  
+**Nome do caso de uso:** Reservar uma sala  
+**Pré-condição:** O usuário está logado no sistema e a sala está disponível.  
+**Fluxo principal:**
+1. O usuário escolhe uma sala.
+2. O sistema exibe a disponibilidade da sala.
+3. O usuário seleciona a data e o horário.
+4. O sistema confirma a reserva e envia uma notificação.
+
+**Fluxo alternativo (indisponibilidade da sala):**
+1. O usuário escolhe uma sala.
+2. O sistema exibe que a sala não está disponível.
+3. O sistema sugere outras salas ou datas.
+4. O usuário seleciona uma opção alternativa ou cancela.
+
+**Professor:**  
+Agora, vamos praticar! Dividiremos a sala em duplas. Vamos escrever um caso de uso para **reserva de sala**, com todos os elementos que mencionei.
+
+---
+
+### **3. Prática em Duplas (25 minutos)**
+
+**Professor:**  
+Vamos formar duplas. Cada dupla vai desenvolver um caso de uso textual para a **reserva de sala**.  
+Vocês devem incluir:
+- Atores (ex.: Usuário, Sistema de Reserva)
+- Nome do caso de uso
+- Pré-condição
+- Fluxo principal
+- Fluxo alternativo para **indisponibilidade da sala**
+
+**Instruções:**
+- Use papel e lápis para escrever.
+- Pense em como o sistema reage quando a sala está indisponível.
+- Lembre-se de manter o texto claro e direto.
+
+**Professor:**  
+Estou aqui para ajudar se precisarem. Pode começar!
+
+---
+
+### **4. Apresentação e Avaliação (10 minutos)**
+
+**Professor:**  
+Agora, vamos fazer uma rápida apresentação das duplas. Cada dupla vai compartilhar seu caso de uso com a turma.  
+Vamos focar na parte do **fluxo alternativo** e como o sistema trata a **indisponibilidade da sala**.
+
+**Avaliação:**
+- Cada estudante deve **entregar** a especificação textual do caso de uso.
+- Durante a apresentação, o estudante deve **demonstrar** como o **fluxo alternativo** lida com a **indisponibilidade da sala**.
+
+**Professor:**  
+Revisem o que fizeram e estão prontos para entregar o caso de uso. Aproveitem a prática e bons estudos!
+
+---
+
+### **5. Encerramento (0 minutos)**
+
+**Professor:**  
+Agradecemos a participação de todos. Lembrem-se: os casos de uso são ferramentas essenciais para entender e modelar o que um sistema deve fazer.  
+Até a próxima aula!
+
+---
+
+**Material complementar (opcional):**  
+- Exemplos de casos de uso para referência.  
+- Guia de modelagem de casos de uso em texto.
+
+--- 
+
+**Observação:**  
+A avaliação será feita com base na entrega da especificação textual e na demonstração do fluxo alternativo, conforme orientado.

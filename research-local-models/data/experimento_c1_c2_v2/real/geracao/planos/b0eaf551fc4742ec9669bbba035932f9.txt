@@ -1,0 +1,106 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Refactoring por Extração de Função em Código Python com Duplicação  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+
+---
+
+### **Objetivo da Aula**  
+Ao final da aula, o estudante deverá:  
+1. Identificar uma duplicação de código em um trecho de código Python.  
+2. Extrair uma função para eliminar a duplicação, preservando o comportamento observado nos testes de regressão.  
+3. Apresentar o código antes e depois da refatoração, executar os testes e explicar qual duplicação foi removida.
+
+---
+
+### **Materiais Necessários**  
+- Computador com Python 3 instalado  
+- Código com duplicação (ex: cálculo repetido sem função)  
+- Testes de regressão (ex: `assert` ou `unittest`)  
+- Quadro branco ou projetor  
+- Projetor  
+- Folha de cálculo (para registro de testes)  
+
+---
+
+### **Estrutura da Aula (50 minutos)**  
+
+#### **1. Exposição Dialogada (15 minutos)**  
+- **Início (5 min):**  
+  O professor apresenta o objetivo da aula: **refatorar código Python por extração de função, eliminando duplicação**.  
+  Exemplo:  
+  ```python
+  def calcular_media(notas1, notas2):
+      media = (notas1 + notas2) / 2
+      return media
+
+  media = calcular_media(8, 10)
+  nota_final = media
+  media = calcular_media(notas1, notas2)
+  nota_final = media
+  ```  
+  → Duplicação clara em `media = calcular_media(...)`.  
+  → O professor destaca que a **duplicação** é um problema comum e prejudica a legibilidade e manutenção.
+
+- **Interação (10 min):**  
+  Perguntas guiadas:  
+  - "O que vocês acham de repetir o mesmo código? Por que isso é ruim?"  
+  - "Como podemos refatorar para evitar isso?"  
+  - "O que é refatoração?"  
+
+- **Explicação (5 min):**  
+  O professor usa o quadro para mostrar o código com duplicação, destaca a repetição e apresenta o objetivo da aula: **extrair uma função para eliminar essa duplicação**.
+
+---
+
+#### **2. Resolução de Exercícios em Duplas (25 minutos)**  
+- **Formação de duplas (5 min):**  
+  As duplas recebem uma cópia do código com duplicação e os testes de regressão.  
+  - **Tarefa:** Identificar a duplicação, criar uma função que calcule o resultado e restaurar o código original.  
+  - **Regra:** Cada dupla entrega **o código antes e depois da refatoração**, com explicação de qual duplicação foi removida.
+
+- **Atividade (20 min):**  
+  - As duplas leem o código com duplicação.  
+  - Identificam onde o mesmo cálculo é repetido.  
+  - Criam uma função para centralizar o cálculo.  
+  - Testam com os testes fornecidos.  
+  - O professor circula para orientar e verificar o uso dos testes.
+
+---
+
+#### **3. Encerramento e Avaliação (10 minutos)**  
+- **Apresentação (5 min):**  
+  Duplas apresentam brevemente:  
+  - Código antes da refatoração.  
+  - Função extraída.  
+  - Código refatorado.  
+  - Qual duplicação foi removida.  
+  → O professor avalia por participação e correção dos testes.
+
+- **Reflexão (5 min):**  
+  O professor pergunta:  
+  - "Por que a refatoração é importante na programação?"  
+  - "Como a extração de função melhora a qualidade do código?"  
+  → Destaque para a manutenção, legibilidade e redução de erros.
+
+---
+
+### **Avaliação**  
+| Critério | Peso |
+|--------|------|
+| Identificação da duplicação | 20% |
+| Criação da função correta | 30% |
+| Execução e correção dos testes | 30% |
+| Explicação clara da refatoração | 20% |
+
+---
+
+### **Observações**  
+- O professor deve fornecer um código com duplicação e testes de regressão (ex: `assert` com valores reais).  
+- O código deve ser reproduzível em Python 3.  
+- O quadro deve ser usado para registrar os testes e a função extraída.  
+
+--- 
+
+**Conclusão:**  
+A aula visa consolidar o conceito de refatoração por extração de função, com foco em eliminar duplicação no código Python, promovendo boas práticas de desenvolvimento.

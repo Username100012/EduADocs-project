@@ -1,0 +1,98 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**
+
+**Durante a Aula**
+
+**Tempo Total:** 50 minutos
+
+**Objetivos:**
+
+* Entender a definição e o uso de funções com parâmetros e retorno em Python.
+* Implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+
+**Exposição Dialogada (10 minutos)**
+
+1. **Introdução às Funções**: Apresente as funções em Python e explica o que são parâmetros e retorno.
+2. **Importância das Funções**: Explique a importância das funções em programação, como reutilização de código e organização de dados.
+3. **Definição de Funções**: Mostre como definir uma função em Python, incluindo parâmetros e retorno.
+
+**Exemplo de Função**
+
+```python
+def soma(a, b):
+    return a + b
+```
+
+**Exposição Interativa (10 minutos)**
+
+1. **Pergunta**: Quais são as diferenças entre parâmetros e retorno em uma função?
+2. **Discussão**: Faça uma discussão sobre a importância dos parâmetros e retorno em uma função.
+
+**Resolução de Exercícios em Duplas (15 minutos)**
+
+Divida os alunos em duplas e forneça os seguintes exercícios:
+
+**Exercício 1:** Defina uma função que receba dois números como parâmetros e retorne a soma deles.
+
+**Exercício 2:** Defina uma função que receba um número como parâmetro e retorne o quadrado dele.
+
+**Exercício 3:** Defina uma função que receba um número como parâmetro e retorne o cubo dele.
+
+**Quadro de Exercícios**
+
+| Exercício | Parâmetros | Retorno |
+| --- | --- | --- |
+| 1 | a, b | a + b |
+| 2 | x | x ** 2 |
+| 3 | y | y ** 3 |
+
+**Resolução dos Exercícios**
+
+* **Exercício 1:**
+```python
+def soma(a, b):
+    return a + b
+```
+* **Exercício 2:**
+```python
+def quadrado(x):
+    return x ** 2
+```
+* **Exercício 3:**
+```python
+def cubo(y):
+    return y ** 3
+```
+
+**Implementação de Função Média**
+
+* **Objetivo:** Defina uma função que receba três notas como parâmetros e retorne sua média aritmética.
+* **Exemplo:**
+```python
+def media(nota1, nota2, nota3):
+    return (nota1 + nota2 + nota3) / 3
+```
+
+**Demonstração**
+
+* Chame a função com valores de notas e imprima o resultado:
+```python
+print(media(80, 70, 90))
+```
+
+**Avaliação**
+
+* Peça que os alunos entreguem a função e demonstrem três chamadas com seus argumentos e respectivos valores de retorno.
+
+**Conclusão**
+
+* Revisite os objetivos da aula e peça que os alunos refletam sobre o que aprenderam.
+
+**Horário**
+
+| Tempo | Atividade |
+| --- | --- |
+| 0-5 | Exposição Dialogada |
+| 5-15 | Exposição Interativa |
+| 15-30 | Resolução de Exercícios em Duplas |
+| 30-40 | Implementação de Função Média |
+| 40-50 | Demonstração e Avaliação |

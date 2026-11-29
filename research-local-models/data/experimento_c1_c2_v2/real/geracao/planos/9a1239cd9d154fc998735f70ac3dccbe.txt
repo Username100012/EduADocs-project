@@ -1,0 +1,78 @@
+# Plano de Aula: Graduação em Computação
+
+**Disciplina:** Engenharia de Software / Modelagem de Sistemas  
+**Tópico:** Especificação Textual de Casos de Uso (Foco: Reserva de Salas)  
+**Público-alvo:** Estudantes de graduação em Ciência da Computação  
+**Duração:** 50 minutos  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Identificar atores relevantes para um sistema de reserva de salas.
+*   Estruturar uma especificação textual de caso de uso seguindo padrões reconhecidos (ex: UML Textual ou similar).
+*   Definir claramente pré-condições necessárias para a execução do fluxo principal.
+*   Elaborar fluxos principais e alternativos, com ênfase na lógica de tratamento para falhas específicas (indisponibilidade da sala).
+
+## 2. Estrutura Metodológica
+A aula será conduzida através da metodologia **Exposição Dialogada** seguida por **Resolução Prática em Duplas**.
+
+| Etapa | Tempo | Atividade | Descrição Detalhada |
+| :--- | :--- | :--- | : |
+| **1. Introdução e Contextualização** | 5 min | Exposição Dialogada | O professor apresenta o cenário do sistema (biblioteca ou sala de reunião) e define rapidamente o que é um Caso de Uso. Perguntas-chave para gerar engajamento: *"Quem pode reservar?"* e *"O que acontece se a sala já estiver cheia?"*. |
+| **2. Desenvolvimento Conceitual** | 10 min | Exposição Dialogada + Quadro | O professor detalha os elementos obrigatórios da especificação textual:<br>1. **Nome do Caso de Uso**.<br>2. **Atores** (Usuário, Administrador).<br>3. **Precondições** (Estado inicial do sistema).<br>4. **Fluxo Principal** (Passo a passo ideal).<br>5. **Fluxo Alternativo** (Tratamento de exceção - foco da aula: sala indisponível). |
+| **3. Exercício Prático em Duplas** | 25 min | Resolução de Exercícios | Os alunos, organizados em duplas, recebem um cenário específico ("Sistema de Reserva para Aula Magna"). Eles devem desenhar no papel ou no quadro a especificação completa.<br>• *Atividade:* Escrever o texto e justificar as pré-condições. <br>• *Desafio:* Desenhar o fluxo alternativo onde o usuário tenta reservar uma sala ocupada. |
+| **4. Feedback e Encerramento** | 10 min | Avaliação Formativa | Cada dupla projeta/escreve sua especificação no quadro principal. O professor corrige os erros comuns (ex: pré-condições vagas, fluxo alternativo incompleto) e explica o critério de correção antes da entrega formal solicitada na avaliação. |
+
+---
+
+## 3. Conteúdo da Exposição Dialogada (Rascunho para o Professor)
+
+*   **Definição:** Um caso de uso é uma descrição textual que detalha a interação entre um ator e o sistema para alcançar um objetivo específico.
+*   **Elementos Essenciais:**
+    *   *Exemplo:* "Reservar Sala" não basta; deve-se dizer "Usuário autenticado reserva uma sala para evento X".
+    *   *Pré-condição:* Não é apenas "Usuário logado". Deve ser mais específico: "O usuário possui saldo suficiente" ou "A data do evento está dentro da janela de agendamento permitida".
+    *   *Fluxo Principal (Happy Path):* Seleção de sala -> Verificação de disponibilidade -> Pagamento -> Confirmação.
+    *   *Fluxo Alternativo (Nó crítico):* O que acontece se a seleção de sala falhar? A sala está ocupada na data escolhida.
+
+---
+
+## 4. Materiais Didáticos
+
+*   **Quadro:** Para rascunho coletivo e correção em tempo real.
+*   **Folhas de Papel (A4) e Lápis/Borracha:** Para que cada dupla produza a especificação textual diretamente, evitando cópia passiva.
+*   **Slide de Apoio (Opcional):** Um diagrama de caso de uso visual simplificado para ilustrar os fluxos antes da escrita.
+
+---
+
+## 5. Roteiro da Resolução de Exercícios (Para o Professor)
+
+**Cenário proposto para as duplas:**
+> "Você é um funcionário da biblioteca universitária. O sistema permite reservar salas para estudos ou reuniões. Você quer reservar a 'Sala A' para amanhã às 14h."
+
+**Espera-se que as duplas especifiquem:**
+
+1.  **Nome:** Reservar Sala de Estudo.
+2.  **Atores:** Funcionário da Biblioteca, Usuário Estudante.
+3.  **Pré-condição:** O usuário possui conta ativa; A data desejada está dentro do período de agendamento (ex: até 2 dias antes).
+4.  **Fluxo Principal:**
+    *   1. O usuário seleciona a Sala A na lista disponível.
+    *   2. O sistema verifica a disponibilidade da Sala A para o horário desejado.
+    *   3. Se disponível, o sistema registra a reserva e exibe mensagem de confirmação.
+5.  **Fluxo Alternativo (Tentativa de indisponibilidade):**
+    *   *Ativa-se quando:* O usuário seleciona a Sala A para um horário que já está marcado em outro evento.
+    *   *Ação do sistema:* Bloqueia o agendamento e exibe mensagem: "Erro: A sala desejada já foi reservada por outro usuário para este horário."
+    *   *Condição de retorno ao fluxo principal:* O usuário deve escolher outra sala ou cancelar a tentativa.
+
+---
+
+## 6. Critérios de Avaliação
+
+A avaliação será **formativa e somativa** combinada, focada na entrega do produto final no início da próxima aula, mas com correção dialogada durante esta sessão:
+
+1.  **Clareza das Pré-condições:** As duplas receberão nota total se identificarem que a sala *não* precisa estar vazia antes de tentar reservar (é ela mesma que será verificada), mas outras pré-condições (como data válida) são necessárias.
+2.  **Completude do Fluxo Alternativo:** Será avaliado explicitamente se o texto descreve claramente a condição de "sala ocupada" e o comportamento exato do sistema (mensagem de erro + bloqueio da ação), e não apenas uma frase genérica como "O sistema falha".
+3.  **Formato Textual:** Uso de listas numeradas, linguagem imparativa ("O sistema verifica...", "O usuário seleciona...").
+
+**Entrega Final:**
+Ao término da aula (ou início da próxima), cada dupla deve entregar um documento escrito contendo a especificação completa do caso de uso, destacando visualmente o Fluxo Alternativo de indisponibilidade.

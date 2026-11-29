@@ -1,0 +1,116 @@
+# Plano de Aula – Graduação em Computação
+
+## Dados Gerais
+*   **Disciplina:** Fundamentos de Programação I (ou Linguagens de Programação)
+*   **Tópico:** Estruturas de Repetição (Laço `for` e Acumulação)
+*   **Nível de Ensino:** Graduação em Computação
+*   **Duração Total:** 50 minutos
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante deverá:
+1.  Compreender a sintaxe do laço `for` em Python e sua aplicação para iterar sobre sequências ou intervalos numéricos.
+2.  Identificar padrões de acumulação (soma) dentro de um bloco de repetição.
+3.  Implementar corretamente um algoritmo que calcule a soma dos inteiros de $1$ até um limite positivo informado pelo usuário.
+4.  Rastrear manualmente o estado da variável acumulada para verificar a lógica do algoritmo em casos específicos ($N=1$ e $N=5$).
+
+---
+
+## 2. Metodologia Pedagógica
+A aula será conduzida através de uma abordagem **Dialogada-Prática**, dividida em duas fases principais:
+1.  **Exposição Dialogada (30 min):** O docente apresenta o conceito, partindo do problema para a solução técnica, incentivando perguntas e debates sobre a lógica de atualização da variável.
+2.  **Resolução de Exercícios em Duplas (20 min):** Os estudantes aplicam o conhecimento prático, codificam a solução e realizam a verificação conforme os critérios de avaliação.
+
+---
+
+## 3. Recursos e Materiais
+*   Computadores com ambiente Python 3 instalado.
+*   Editor de código (ex: VS Code, PyCharm ou Thonny).
+*   Enunciado do problema impresso no quadro ou projetado na tela.
+*   Quadro branco para rascunho de lógica pseudocódica.
+
+---
+
+## 4. Desdobramento da Aula (50 minutos)
+
+### Fase 1: Exposição Dialogada (20 min)
+
+**A. Contextualização e O Problema (5 min)**
+*   **Proposta:** O professor projeta um problema simples no quadro: *"Como somar todos os números de 1 a N sem usar listas ou variáveis auxiliares?"*
+*   **Diálogo:** Perguntar aos alunos qual seria a abordagem em outras linguagens (como C ou Java) usando `while`. Comparar brevemente com Python. Introduzir o laço `for` como ferramenta nativa para iterar sobre um intervalo (`range`).
+
+**B. Conceituação do Laço For e Acumulação (10 min)**
+*   **Explicação:** Apresentar a sintaxe `for variavel in range(inicio, fim, passo)`.
+*   **Lógica de Acumulação:** Explicar o padrão de acumulação:
+    1.  Inicializar uma variável (`soma = 0`).
+    2.  Iterar sobre o intervalo `[inicio, fim)`.
+    3.  Atualizar a soma dentro do bloco (`soma += item`).
+*   **Análise Crítica:** Discutir os limites de entrada e saída. O que acontece se o usuário digitar `0`? Se digitar `-1`? Introduzir a validação básica de "inteiro positivo".
+
+**C. Estrutura do Código (5 min)**
+*   Escrever no quadro a estrutura base:
+    ```python
+    limite = int(input("Digite um inteiro positivo: "))
+    if limite <= 0:
+        print("Erro: Digite um número maior que zero.")
+    else:
+        soma = 0
+        for i in range(1, limite + 1):
+            soma += i
+        print(f"A soma é {soma}")
+    ```
+*   Destacar a necessidade de adicionar `+ 1` no `range` para incluir o próprio limite na soma.
+
+### Fase 2: Resolução de Exercícios em Duplas (30 min)
+
+**A. Atividade Prática (15 min)**
+*   Os alunos, organizados em duplas, devem escrever o código completo no seu editor.
+*   **Desafio:** O professor solicita que eles testem o código com diferentes valores de entrada (`1`, `5`, `10`) para garantir que a lógica funciona.
+
+**B. Avaliação e Tabela de Rastreamento (15 min)**
+*   Entrega do material: Alunos entregam dois arquivos/prints no computador da turma (ou via plataforma):
+    1.  **O Código:** O script Python resolvido.
+    2.  **Tabela de Rastreamento:** Uma tabela preenchida manualmente (no papel ou documento) que simula a execução passo-a-passo para os casos de teste solicitados ($N=1$ e $N=5$).
+
+*   **Critérios da Tabela:** A tabela deve conter as colunas: *Passo*, *Valor do Iterador ($i$)*, *Estado da Variável Soma antes do incremento*, *Soma após o incremento*.
+
+---
+
+## 5. Exemplo de Tabela de Rastreamento (Para o aluno)
+
+> **Exercício:** Rastreie a execução do código para os casos $N=1$ e $N=5$.
+
+| Passo | Valor do Iterador ($i$) na iteração atual | Estado da Variável `soma` antes da atualização | Operador (`+=`) | Estado da Variável `soma` após a atualização |
+| :---: | :---: | :---: | :---: | :---: |
+| 1 | ... | ... | ... | ... |
+| 2 | ... | ... | ... | ... |
+| ... | ... | ... | ... | ... |
+
+*(Os alunos devem preencher esta tabela para $N=1$ e repetir para $N=5$)*
+
+---
+
+## 6. Critérios de Avaliação
+
+Para obter a nota máxima na avaliação da aula, o estudante deve entregar:
+
+1.  **Código Funcional (30%):**
+    *   O código deve ler um inteiro positivo.
+    *   Deve calcular corretamente a soma dos inteiros de $1$ até o limite informado.
+    *   Dever ser compilado sem erros sintáticos na versão Python 3.
+
+2.  **Tabela de Rastreamento (40%):**
+    *   A tabela deve apresentar a sequência exata das iterações para $N=1$.
+        *   *Esperado:* Itera 1, soma vira 1. Resultado final: 1.
+    *   A tabela deve apresentar a sequência exata das iterações para $N=5$.
+        *   *Esperado:* Itera 1 (soma=1), 2 (soma=3), 3 (soma=6), 4 (soma=10), 5 (soma=15). Resultado final: 15.
+    *   A tabela deve demonstrar claramente o entendimento de como a variável acumula valores em cada passo.
+
+3.  **Lógica e Discussão (30%):**
+    *   O raciocínio apresentado durante a exposição dialogada e a escolha dos limites no `range` devem estar coerentes com os cálculos da tabela.
+
+---
+
+## 7. Recursos Complementares (Homework Opcional)
+Para a próxima aula, os alunos serão desafiados a modificar o código para calcular o **produto** dos números de $1$ até $N$, utilizando a mesma lógica de laço `for` e acumulação multiplicativa.

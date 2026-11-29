@@ -1,0 +1,146 @@
+**Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação**
+
+**Disciplina:** Computação  
+**Carga horária:** 50 minutos  
+**Tema da aula:** Refatoração por extração de função em código Python com duplicação  
+**Nível:** Graduação em Computação  
+**Metodologia:** Exposição dialogada + resolução de exercícios em duplas  
+**Objetivos de aprendizagem:**
+- Entender o conceito de duplicação de código e seus impactos na manutenibilidade.
+- Aprender a identificar fragmentos de código repetidos.
+- Aprender a extrair funções para reduzir a duplicação.
+- Preservar o comportamento do código após a refatoração.
+- Executar testes de regressão para garantir a corretude do código.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+- Boas vindas e apresentação do tema da aula.
+- Explique o que é *duplicação de código* e por que é problemático.
+- Introduza o conceito de *refatoração* e o papel da *extração de função* na melhoria de código.
+- Mostre o objetivo da aula: extrair uma função de um trecho de código duplicado, mantendo os mesmos resultados dos testes.
+
+**Duração:** 5 minutos  
+**Material necessário:**  
+- Computador com Python 3  
+- Código com duplicação  
+- Testes de regressão  
+- Quadro para anotações
+
+---
+
+### **2. Exposição Dialogada (10 minutos)**
+
+**Professor:**  
+- Mostre um exemplo de código com duplicação (exemplo: cálculo de área de um retângulo e um triângulo, com cálculo de área repetido).
+- Explique a duplicação: o mesmo cálculo aparece em duas partes do código.
+- Destaque os problemas que essa duplicação pode causar: dificuldade de manutenção, erros, falta de reutilização.
+- Introduza a ideia de extrair uma função para realizar o cálculo comum.
+
+**Exemplo de código com duplicação:**
+
+```python
+def calcular_area_retangulo(comprimento, largura):
+    return comprimento * largura
+
+def calcular_area_triangulo(base, altura):
+    return (base * altura) / 2
+
+# Testes
+assert calcular_area_retangulo(5, 3) == 15
+assert calcular_area_triangulo(4, 6) == 12
+```
+
+**Professor:**  
+- Pergunte aos alunos: "O que acontece se tivermos que alterar a fórmula do cálculo de área?"
+- Mostre a versão com duplicação de código (exemplo: o cálculo de área está repetido em duas funções).
+
+**Duração:** 10 minutos
+
+---
+
+### **3. Prática em Duplas (25 minutos)**
+
+**Professor:**  
+- Distribua para cada dupla um código com duplicação e testes de regressão.
+- Explique que o objetivo é:
+  1. Identificar a parte de código duplicada.
+  2. Extrair essa parte para uma função.
+  3. Manter os mesmos resultados dos testes.
+  4. Entregar o código antes e depois da refatoração.
+  5. Executar os testes de regressão.
+
+**Exemplo de código com duplicação:**
+
+```python
+def calcular_area_retangulo(comprimento, largura):
+    return comprimento * largura
+
+def calcular_area_triangulo(base, altura):
+    return (base * altura) / 2
+
+def calcular_area_circulo(raio):
+    return 3.14 * raio ** 2
+
+# Testes
+assert calcular_area_retangulo(5, 3) == 15
+assert calcular_area_triangulo(4, 6) == 12
+assert calcular_area_circulo(2) == 12.56
+```
+
+**Professor:**  
+- Indique que a duplicação está no cálculo do valor de π e do cálculo de área com base em fórmulas que podem ser reutilizadas.
+- Peça que os alunos identifiquem a parte de código que pode ser extraída.
+
+**Duração:** 25 minutos
+
+---
+
+### **4. Apresentação e Discussão (5 minutos)**
+
+**Professor:**  
+- Peça que as duplas apresentem seus resultados.
+- Verifique se o código foi refatorado corretamente.
+- Pergunte: "Qual duplicação foi removida?" e "Por que é importante extrair essa função?"
+
+**Professor:**  
+- Destaque a importância da refatoração para melhorar a legibilidade e manutenibilidade do código.
+- Explique o conceito de *reutilização de código* e como a extração de função ajuda a isso.
+
+**Duração:** 5 minutos
+
+---
+
+### **5. Encerramento (5 minutos)**
+
+**Professor:**  
+- Resuma os pontos principais da aula.
+- Destaque a importância de refatorar código para manter a qualidade do software.
+- Comentário final sobre a importância da prática em duplas e da execução de testes.
+- Atribuição de tarefa para casa: entregar o código antes e depois da refatoração, com explicações.
+
+**Duração:** 5 minutos
+
+---
+
+### **Avaliação:**
+
+- **Entrega do código antes e depois da refatoração.**
+- **Execução dos testes de regressão.**
+- **Explicação da duplicação removida e do motivo da refatoração.**
+
+---
+
+### **Materiais Utilizados:**
+
+- **Computador com Python 3**
+- **Código com duplicação**
+- **Testes de regressão**
+- **Quadro para anotações e explicação**
+- **Folhas de atividade para as duplas**
+
+---
+
+**Nota:** A aula foi elaborada com base em práticas de *refatoração*, com foco em práticas de código limpo e manutenibilidade, conforme exigido pelo nível de graduação em Computação.

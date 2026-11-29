@@ -1,0 +1,122 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** Listas em Python  
+**Nível de Ensino:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas.  
+**Materiais:** Computador com Python 3, editor de código, listas de exemplo, quadro.  
+**Avaliação:** Entrega de código e demonstração dos resultados para listas vazia, sem números pares e com valores repetidos.
+
+---
+
+### **1. Introdução (10 minutos)**
+
+**Objetivo:** Relembrar conceitos básicos de listas em Python e motivar o estudo do tema.
+
+**Atividade:**
+- Iniciar com uma pergunta: "Como vocês criariam uma lista de números pares a partir de uma lista de números inteiros?"
+- Discutir brevemente sobre listas, índices, iteração e operações com listas.
+- Apresentar o objetivo da aula: criar uma nova lista com apenas os números pares da lista original, preservando a ordem.
+
+**Recursos:**
+- Quadro para escrever exemplos.
+- Projeção de slides com exemplos de listas e operações.
+
+---
+
+### **2. Aprendizagem Guiada (15 minutos)**
+
+**Objetivo:** Explicar e demonstrar a lógica para filtrar números pares de uma lista.
+
+**Conteúdo:**
+
+- **Definição de lista:** Estrutura de dados que armazena elementos em ordem.
+- **Iteração sobre listas:** Usar `for` para percorrer cada elemento.
+- **Verificação de paridade:** Usar o operador `%` para verificar se um número é par (`n % 2 == 0`).
+- **Construção de uma nova lista:** Utilizar list comprehensions ou laços `for` para criar uma nova lista.
+
+**Exemplo:**
+```python
+lista = [1, 2, 3, 4, 5, 6]
+pares = [x for x in lista if x % 2 == 0]
+print(pares)  # Saída: [2, 4, 6]
+```
+
+**Discussão:**
+- Por que a ordem dos elementos é preservada?
+- O que aconteceria se a lista estivesse vazia?
+- O que aconteceria se não houvesse números pares?
+
+**Atividade:**
+- Demonstrar o exemplo no quadro e no computador.
+- Pedir que os estudantes completem alguns exercícios em duplas.
+
+---
+
+### **3. Resolução de Exercícios em Duplas (15 minutos)**
+
+**Objetivo:** Aplicar o conhecimento em um exercício prático.
+
+**Exercício:**
+- Dada uma lista de inteiros, construa uma nova lista com apenas os números pares, preservando a ordem original.
+- Testar com as seguintes listas:
+  1. `[]` (lista vazia)
+  2. `[1, 3, 5, 7]` (não há números pares)
+  3. `[2, 4, 6, 8, 10]` (todos pares)
+  4. `[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]` (valores repetidos e números pares e ímpares)
+
+**Instruções:**
+- Cada dupla deve resolver o exercício em um editor de código.
+- Após a resolução, cada dupla deve apresentar o código e os resultados obtidos.
+
+**Observação:**
+- O professor deve circular entre as duplas para orientar e corrigir eventuais erros.
+
+---
+
+### **4. Avaliação e Encerramento (10 minutos)**
+
+**Objetivo:** Verificar a compreensão e entregar o código.
+
+**Atividade:**
+- Cada dupla entrega o código desenvolvido e os resultados para as listas solicitadas.
+- O professor coleta as respostas e verifica se o código está correto e se os resultados foram demonstrados.
+
+**Discussão Final:**
+- Pedir que alguns estudantes compartilhem seus códigos e resultados.
+- Ressaltar a importância de preservar a ordem original e de lidar com diferentes casos (lista vazia, sem pares, com valores repetidos).
+- Encerrar com uma pergunta: "Como vocês achariam que poderia ser feito com listas de compreensão?"
+
+---
+
+### **5. Recursos Complementares**
+
+- **Listas de Exemplo:**
+  - `[]`
+  - `[1, 3, 5, 7]`
+  - `[2, 4, 6, 8, 10]`
+  - `[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]`
+
+- **Código Esperado:**
+  ```python
+  def filtrar_pares(lista):
+      return [x for x in lista if x % 2 == 0]
+
+  # Testes
+  print(filtrar_pares([]))  # []
+  print(filtrar_pares([1, 3, 5, 7]))  # []
+  print(filtrar_pares([2, 4, 6, 8, 10]))  # [2, 4, 6, 8, 10]
+  print(filtrar_pares([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]))  # [2, 4, 6, 8, 10]
+  ```
+
+---
+
+### **6. Referências e Estudos Complementares**
+
+- Documentação oficial do Python: https://docs.python.org/3/tutorial/datastructures.html
+- Exercícios de listas e compreensão em Python: https://www.w3schools.com/python/python_lists_comprehension.asp
+
+---
+
+**Observação Final:**  
+Este plano de aula busca promover a compreensão e aplicação prática de listas em Python, com foco em filtragem e preservação de ordem. A metodologia de trabalho em duplas estimula a colaboração e o aprendizado significativo.

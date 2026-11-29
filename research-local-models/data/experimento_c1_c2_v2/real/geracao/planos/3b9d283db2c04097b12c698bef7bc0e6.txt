@@ -1,0 +1,72 @@
+# Plano de Aula: Modelagem Entidade-Relacionamento (ER) para Sistemas de Empréstimo
+
+**Curso:** Graduação em Computação  
+**Tópico:** Modelagem Entidade-Relacionamento (ERD) – Sistema de Empréstimo de Biblioteca  
+**Duração:** 50 minutos  
+**Nível:** Graduação  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante deverá:
+*   Identificar as entidades fundamentais de um sistema de empréstimo de biblioteca.
+*   Definir atributos relevantes para cada entidade identificada.
+*   Mapear os relacionamentos entre entidades e estabelecer cardinalidades (1:N, M:N) com base nas regras de negócio do sistema.
+*   Desenhar um diagrama ERD completo representando o fluxo de empréstimo e devolução.
+
+### 2. Materiais Necessários
+*   Projetor/Whiteboard para exposição visual.
+*   Fichas descritivas (texto do cenário do sistema).
+*   Papel sulfite ou papel pardo para esboços.
+*   Lápis de cor, marcadores e canetas.
+*   Quadro branco e giz/lápis para a turma inteira.
+
+### 3. Estrutura da Aula (50 minutos)
+
+#### **Fase 1: Exposição Dialogada e Contextualização (10 min)**
+*   **Apresentação do Caso de Uso:** O professor apresenta um cenário textual detalhado sobre como funciona a biblioteca específica (ex: registo de cadastro, processo de empréstimo, vencimento, devolução automática).
+    *   *Exemplo:* "Uma pessoa se cadastra com documento único. Pode pegar até 3 livros ao mesmo tempo. Se não devolver em 15 dias, gera multa."
+*   **Diálogo Inicial:** O professor solicita à turma identificar quais são os atores principais e o que acontece no sistema.
+    *   *Pergunta-chave:* "Quem interage com o sistema? Quais coisas (dados) precisamos guardar para saber se alguém devolveu o livro?"
+*   **Revisão Teórica Rápida:** O professor resume brevemente os conceitos de Entidade, Atributo, Chave Primária e Relacionamentos sem aprofundar em detalhes, focando na aplicação prática.
+
+#### **Fase 2: Análise Guiada e Identificação de Entidades (10 min)**
+*   **Desconstrução do Cenário:** O professor lê o cenário novamente e pede que os alunos listem mentalmente as "coisas" únicas no sistema.
+    *   *Guia:* Diferencie entre a entidade da pessoa e a entidade dos livros. A multa é um dado ou uma entidade? (Debate rápido).
+*   **Definição de Atributos:** Os alunos devem listar os dados essenciais para cada entidade identificada.
+    *   *Foco:* Quais atributos são cruciais para resolver o problema do empréstimo? (Ex: data de devolução é vital para calcular multas).
+
+#### **Fase 3: Resolução de Exercícios em Duplas (20 min)**
+*   **Formação:** A turma é dividida em duplas.
+*   **Tarefa Prática:**
+    1.  Desenhar os retângulos das entidades identificadas.
+    2.  Listar os atributos dentro de cada retângulo.
+    3.  Desenhar as linhas que conectam as entidades (relacionamentos).
+    4.  Definir a cardinalidade (mínimo e máximo) para cada conexão baseada estritamente nas regras do cenário apresentado na Fase 1.
+*   **Circulação:** O professor circula pela sala, verificando o raciocínio das duplas e corrigindo equívocos comuns (ex: confundir entidade com atributo ou definir cardinalidade sem base no texto).
+
+#### **Fase 4: Socialização e Avaliação (10 min)**
+*   **Apresentação Rápida:** Cada dupla escolhe um representante para projetar ou descrever brevemente o diagrama criado.
+*   **Debate Crítico:** O professor seleciona duas cardinalidades distintas do quadro e pergunta à turma: "Por que você definiu isso como 1:N e não M:M?" Isso serve para validar a lógica aplicada.
+*   **Entrega Formal:** As duplas entregam o diagrama desenhado no papel (ou em digital se houver tablet disponível) ao professor.
+
+---
+
+### 4. Critérios de Avaliação
+
+A avaliação será formativa, focada na aplicação do conceito. O estudante receberá nota máxima se:
+
+1.  **Identificação Correta:** As entidades escolhidas reflitam fielmente os dados necessários para o sistema (ex: ter `Livro`, `Membro` e `Emprestimo`).
+2.  **Cardinalidade Justificada:** O estudante consegue explicar, oralmente ou escrito na nota, a lógica por trás de pelo menos duas cardinalidades escolhidas, citando regras do sistema (ex: "Defini empréstimo como 1:M porque um livro pode ser emprestado para vários membros simultaneamente").
+3.  **Uso de Atributos:** Inclusão de atributos essenciais que permitam rastrear o estado do empréstimo (data de entrada, data de saída, valor da multa).
+
+**Exemplo de Feedback Esperado:**
+> *"Muito bom identificar a entidade 'Empréstimo' como um relacionamento independente. Justifique por que o relacionamento entre Livro e Membro não é 1:1, mas sim M:N ou N:M?"*
+> *(Resposta esperada baseada no contexto: Porque um livro pode ser emprestado para vários pessoas e uma pessoa pode ter vários livros emprestados ao mesmo tempo).*
+
+---
+
+### 5. Observações para o Professor
+*   **Adaptação:** Se a turma tiver dificuldade em visualizar as linhas de relacionamento, utilize o quadro branco para desenhar um exemplo simples antes que os alunos comecem a trabalhar nas duplas.
+*   **Tempo:** A Fase 3 é crítica; se a dupla estiver travada na definição de cardinalidade, faça perguntas diretas sobre o cenário ("E se eu devolver esse livro hoje? Quantos livros posso pegar amanhã?").
+*   **Diferenciação:** Para alunos que avançaram rápido, peça para considerarem atributos adicionais como "estado do livro" (empréstimo/indisponível) dentro da entidade `Livro`.

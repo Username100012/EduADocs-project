@@ -1,0 +1,158 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** GROUP BY com COUNT em SQL  
+**Duração:** 50 minutos  
+**Objetivo:** O aluno será capaz de utilizar as cláusulas GROUP BY e COUNT para agrupar registros e contar o número de itens em cada grupo.  
+**Recursos:** Computador com SQLite, tabela de pedidos com dados de exemplo, quadro branco e lápis.  
+**Metodologia:** Exposição dialogada + resolução de exercícios em duplas.  
+**Avaliação:** Entrega da consulta SQL e da tabela de contagens por cliente.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+Boa tarde, pessoal! Hoje vamos explorar uma parte fundamental do SQL: a cláusula **GROUP BY** combinada com **COUNT**. Você já deve ter ouvido falar sobre agrupar dados, mas hoje vamos ver como isso pode ser feito de forma prática e eficiente.
+
+**Pergunta para reflexão:**  
+*Por que utilizamos o GROUP BY?*  
+*(Aguarde respostas dos alunos, e resuma-as.)*
+
+**Resposta do professor:**  
+O GROUP BY é usado para agrupar registros com valores semelhantes em uma coluna, permitindo que você execute operações agregadas, como contar, somar, média, etc. Combinado com COUNT, ele nos permite contar o número de registros em cada grupo.
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Professor:**  
+Vamos ver como funciona a sintaxe do GROUP BY com COUNT.
+
+**Sintaxe básica:**
+```sql
+SELECT coluna_a_grupar, COUNT(*) AS total
+FROM nome_da_tabela
+GROUP BY coluna_a_grupar;
+```
+
+**Exemplo:**  
+Suponha que tenhamos uma tabela chamada **pedidos** com as colunas:
+
+- `id_pedido`
+- `id_cliente`
+- `data_pedido`
+- `valor_pedido`
+
+Se queremos saber quantos pedidos cada cliente realizou, usamos:
+```sql
+SELECT id_cliente, COUNT(*) AS total_pedidos
+FROM pedidos
+GROUP BY id_cliente;
+```
+
+**Professor:**  
+Agora, vamos ver como essa consulta funciona com os dados da tabela de pedidos que temos no nosso SQLite.
+
+---
+
+### **3. Demonstração Prática (10 minutos)**
+
+**Professor:**  
+Vamos abrir o SQLite e ver a tabela de pedidos. Aqui está um exemplo de dados:
+
+| id_pedido | id_cliente | data_pedido     | valor_pedido |
+|-----------|------------|------------------|--------------|
+| 1         | 101        | 2024-03-01       | 250.00       |
+| 2         | 102        | 2024-03-01       | 150.00       |
+| 3         | 101        | 2024-03-02       | 300.00       |
+| 4         | 103        | 2024-03-03       | 400.00       |
+| 5         | 102        | 2024-03-04       | 200.00       |
+| 6         | 101        | 2024-03-05       | 100.00       |
+
+**Professor:**  
+Vamos executar a consulta:
+```sql
+SELECT id_cliente, COUNT(*) AS total_pedidos
+FROM pedidos
+GROUP BY id_cliente;
+```
+
+**Resultado esperado:**
+| id_cliente | total_pedidos |
+|------------|----------------|
+| 101        | 3              |
+| 102        | 2              |
+| 103        | 1              |
+
+**Professor:**  
+Agora, vamos analisar o resultado. Cada cliente tem um grupo de pedidos, e o COUNT(*) conta quantos registros estão em cada grupo.
+
+---
+
+### **4. Exercício em Duplas (15 minutos)**
+
+**Professor:**  
+Agora, vocês irão trabalhar em duplas. Cada dupla deve:
+
+1. Escrever uma consulta SQL que agrupe os pedidos pelo **id_cliente** e conte o número de pedidos de cada cliente.
+2. Executar a consulta no SQLite.
+3. Criar uma tabela de contagens com os resultados.
+
+**Dicas para as duplas:**
+- Use a cláusula GROUP BY com a coluna `id_cliente`.
+- Utilize COUNT(*) para contar os pedidos.
+- Verifique se os resultados são corretos com base nos dados da tabela.
+
+**Professor:**  
+Se precisarem de ajuda, me avisem. Vamos ver o que vocês conseguem!
+
+---
+
+### **5. Apresentação e Discussão (10 minutos)**
+
+**Professor:**  
+Agora, vamos escolher algumas duplas para apresentar suas consultas e resultados.
+
+**Pergunta para os alunos:**  
+*Por que o resultado da consulta está assim?*  
+*(Discutir a lógica do GROUP BY e do COUNT.)*
+
+**Professor:**  
+Muito bem! Vamos resumir o que aprendemos hoje:
+- A cláusula GROUP BY é usada para agrupar registros com valores iguais em uma coluna.
+- COUNT(*) conta o número de registros em cada grupo.
+- Juntas, elas nos permitem resumir grandes volumes de dados.
+
+---
+
+### **6. Avaliação (5 minutos)**
+
+**Professor:**  
+Como avaliação, vocês devem entregar:
+1. **A consulta SQL** que agrupa os pedidos pelo **id_cliente** e conta o número de pedidos.
+2. **A tabela de contagens por cliente**, mostrando o resultado da consulta.
+
+**Exemplo de entrega:**
+```sql
+SELECT id_cliente, COUNT(*) AS total_pedidos
+FROM pedidos
+GROUP BY id_cliente;
+```
+
+| id_cliente | total_pedidos |
+|------------|----------------|
+| 101        | 3              |
+| 102        | 2              |
+| 103        | 1              |
+
+**Professor:**  
+Espero que tenham entendido bem o conceito de GROUP BY com COUNT. Até a próxima aula!
+
+--- 
+
+### **Material Adicional (opcional)**
+- Exercícios adicionais com diferentes agrupamentos (ex: por data, por valor).
+- Exemplos de uso de COUNT com filtros (WHERE) e funções agregadas.
+
+--- 
+
+**Fim da aula.**

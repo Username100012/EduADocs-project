@@ -1,0 +1,45 @@
+**Plano de Aula: Testes Unitários de Função de Cálculo de Desconto**
+
+**Objetivos:**
+
+- O estudante será capaz de implementar testes unitários para uma função de cálculo de desconto em Python.
+- O estudante será capaz de entender e executar testes unitários para casos regulares e fronteiras de uma função de cálculo de desconto.
+- O estudante será capaz de entregar e executar os testes com explicações claras.
+
+**Duração da Aula:** 50 minutos
+
+**Materiais Necessários:**
+
+- Computador com Python 3 instalado.
+- Um ambiente de desenvolvimento Python.
+- Um editor de código.
+- Um programa de teste de desconto (que pode ser fornecido no local ou criado a partir do exemplo fornecido).
+
+** cronograma:**
+
+- **Minuto 1-5:** Introdução ao tópico e discussão sobre os conceitos básicos de cálculo de desconto.
+
+**Minuto 6-15:** Exposição dialogada sobre a função de cálculo de desconto e como implementá-la em Python.
+
+**Minuto 16-30:** Exposição dialogada sobre os testes unitários e como implementá-los no ambiente de desenvolvimento.
+
+**Minuto 31-35:** Exposição dialogada sobre como executar os testes unitários com os computadores.
+
+**Minuto 36-45:** Implementação dos testes unitários para casos regulares e fronteiras de uma função de cálculo de desconto em Python.
+
+**Minuto 46-50:** Discussão sobre como avaliar os testes unitários e como implementar uma estratégia de teste para garantir a qualidade dos testes.
+
+**Exercícios em Duplas:**
+
+- **Exercício 1:** Crie um programa que calcule o desconto de uma oferta de compra de um produto. Use a função de cálculo de desconto implementada no tempo do aula.
+
+- **Exercício 2:** Implemente os testes unitários para verificar se a função de cálculo de desconto é segura e eficaz em diferentes condições. Exemplos:
+
+    - Caso de fronteira: Calcule o desconto de uma oferta de compra de um produto com condições de fronteira.
+    - Caso de erro: Verifique se a função de cálculo de desconto não retorna valores errôneos em diferentes condições.
+    - Caso de inconsistência: Verifique se a função de cálculo de desconto é consistente em diferentes condições.
+
+**Avaliação:**
+
+- **Valores Esperados:** O estudante deverá fornecer os valores esperados para os testes unitários e explicar os resultados com justificativa.
+- **Resultados Obtenidos:** O estudante deverá fornecer os resultados obtidos em um caso regular e em um caso de fronteira.

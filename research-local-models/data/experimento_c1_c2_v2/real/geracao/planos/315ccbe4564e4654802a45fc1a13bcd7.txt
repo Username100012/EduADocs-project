@@ -1,0 +1,114 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Funções com parâmetros e retorno em Python  
+**Duração:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Objetivo de aprendizagem:** Ao final da aula, o estudante deverá implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Estabelecer o contexto da aula e motivar os alunos para a abordagem do tema.
+
+- Apresentar o conceito de **funções** em Python.
+- Explicar a importância de **parâmetros** e **retorno de valor** em funções.
+- Compartilhar o objetivo da aula: criar uma função que calcula a média de três notas.
+
+**Atividade:**  
+- Mostrar um exemplo simples de função com parâmetros e retorno.
+- Perguntar aos alunos: "Como você calcularia a média de três notas em Python?"  
+- Estimular a discussão sobre a estrutura de uma função.
+
+---
+
+### **2. Explicação da Função (10 minutos)**
+
+**Objetivo:** Profundizar o entendimento teórico da função com parâmetros e retorno.
+
+- Explicar a estrutura de uma função em Python:
+  ```python
+  def nome_funcao(parametro1, parametro2, ...):
+      # corpo da função
+      return valor
+  ```
+
+- Explicar como calcular a média aritmética de três números:
+  - Soma dos valores dividida por 3.
+  - Exemplo: `(n1 + n2 + n3) / 3`
+
+- Mostrar uma função que recebe três notas e retorna a média:
+  ```python
+  def media_notas(n1, n2, n3):
+      return (n1 + n2 + n3) / 3
+  ```
+
+- Compartilhar alguns exemplos de valores de entrada e saída:
+  - Exemplo 1: notas = 7, 8, 9 → média = 8.0
+  - Exemplo 2: notas = 5, 6, 7 → média = 6.0
+  - Exemplo 3: notas = 10, 10, 10 → média = 10.0
+
+**Atividade:**  
+- Fazer uma apresentação visual no quadro com os exemplos.
+- Perguntar aos alunos: "O que aconteceria se os valores fossem decimais?"  
+- Estimular o pensamento sobre a precisão das operações.
+
+---
+
+### **3. Prática em Duplas (25 minutos)**
+
+**Objetivo:** Os alunos aplicam o conceito em prática, desenvolvendo a função e testando-a com diferentes valores.
+
+**Instruções para as duplas:**
+
+- Cada dupla deve:
+  1. Criar uma função chamada `media_notas` que recebe três parâmetros (n1, n2, n3).
+  2. Implementar a lógica para calcular a média aritmética.
+  3. Criar três chamadas à função com diferentes valores de entrada.
+  4. Exibir os resultados de cada chamada.
+  5. Entregar a função e os resultados em formato de código.
+
+**Exemplo de código para referência:**
+
+```python
+def media_notas(n1, n2, n3):
+    return (n1 + n2 + n3) / 3
+
+print(media_notas(7, 8, 9))  # 8.0
+print(media_notas(5, 6, 7))  # 6.0
+print(media_notas(10, 10, 10))  # 10.0
+```
+
+**Avaliação por parte do professor:**  
+- Verificar se a função está correta.
+- Verificar se as chamadas estão corretas.
+- Verificar se os resultados estão alinhados com a lógica.
+
+---
+
+### **4. Conclusão e Avaliação (10 minutos)**
+
+**Objetivo:** Revisar o conteúdo e avaliar o desempenho dos alunos.
+
+- Revisar a função criada pelos alunos.
+- Apresentar os exemplos de chamada e resultados.
+- Discutir eventuais dúvidas.
+- Entregar os códigos dos alunos para análise.
+- Avaliar a função e as chamadas com base nos critérios estabelecidos.
+
+**Avaliação:**  
+- Os alunos deverão entregar a função e as três chamadas com seus respectivos valores de retorno.
+
+---
+
+### **Materiais Utilizados:**
+
+- Computador com Python 3 instalado.
+- Editor de código (ex.: VS Code, PyCharm, ou editor de texto).
+- Quadro para anotações.
+- Notas de exemplo para os alunos.
+- Pizzaria (opcional, para motivar os alunos a comer após a aula! 😊)
+
+---
+
+**Duração total da aula:** 50 minutos  
+**Resultado esperado:** Os alunos deverão implementar e testar uma função que calcula a média aritmética de três notas.

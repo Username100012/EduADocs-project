@@ -1,0 +1,49 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**
+
+**Título:** Agrupar Registros por Cliente com COUNT em SQL
+
+**Objetivo:** Ao final da aula, o estudante poderá escrever uma consulta SQL que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Introdução** (5 minutos)
+ * Apresentar o tópico de aula: GROUP BY com COUNT em SQL
+ * Explicar a importância da manipulação de dados em SQL
+2. **Exposição Dialogada** (15 minutos)
+ * Mostrar um exemplo de tabela de pedidos com dados de exemplo
+ * Discutir como os registros podem ser agrupados por cliente
+ * Introduzir a função COUNT e como usá-la em SQL
+ * Exibir um exemplo de consulta SQL que agrupa os registros por cliente e conta os pedidos
+3. **Resolução de Exercícios** (20 minutos)
+ * Dividir os alunos em duplas
+ * Distribuir uma tabela de pedidos com dados de exemplo
+ * Pedir que as duplas resolvam a seguinte questão:
+ + Quais são os pedidos de cada grupo de clientes?
+ * Acompanhar as duplas e fornecer feedback
+4. **Discussão e Recapitulação** (10 minutos)
+ * Reunir todos os alunos e discutir os resultados das duplas
+ * Recapitular a importância da manipulação de dados em SQL
+ * Discutir como a função COUNT pode ser usada para contar os pedidos de cada grupo de clientes
+5. **Avaliação** (10 minutos)
+ * Requerer que os alunos entreguem a consulta SQL e a tabela de contagens por cliente
+ * Fornecer feedback e avaliação
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabela de pedidos com dados de exemplo
+* Quadro para discutir e resolver exercícios
+
+**Avaliação:**
+
+* Consulta SQL
+* Tabela de contagens por cliente
+
+**Dicas para a Aula:**
+
+* Use exemplos reais de tabela de pedidos para tornar a aula mais interessante
+* Acompanhe as duplas e forneça feedback
+* Certifique-se de que os alunos entendam a importância da manipulação de dados em SQL
+* Forneça tempo suficiente para que os alunos resolvam os exercícios

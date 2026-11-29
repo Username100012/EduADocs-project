@@ -1,0 +1,79 @@
+## Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas
+
+**Curso:** Graduação em Computação
+
+**Tópico:** Especificação Textual de Casos de Uso para Reserva de Salas
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante deverá ser capaz de:
+
+* **Compreender** a importância e a estrutura de um Caso de Uso (Use Case) no desenvolvimento de sistemas.
+* **Especificar textualmente** um Caso de Uso completo para a funcionalidade de reserva de salas.
+* **Elaborar** corretamente os componentes essenciais de um Caso de Uso: Ator, Pré-condição, Fluxo Principal e Fluxos Alternativos.
+* **Demonstrar** a capacidade de tratar cenários de erro (fluxos alternativos) em um contexto de sistema.
+
+### 2. Conteúdo Programático
+
+1. Introdução aos Casos de Uso (O que são e por que são importantes).
+2. Componentes essenciais de um Caso de Uso (Ator, Pré-condição, Fluxo Principal, Fluxos Alternativos).
+3. Estudo de Caso: Reserva de Salas.
+
+### 3. Metodologia
+
+A aula será estruturada em três fases principais, utilizando uma abordagem **Exposição Dialogada** seguida de **Resolução de Exercícios em Duplas**.
+
+**Fases:**
+
+1. **Exposição Dialogada (20 minutos):** Apresentação teórica dos conceitos e modelagem do caso de uso.
+2. **Análise e Modelagem (15 minutos):** Discussão guiada e aplicação dos conceitos ao cenário prático.
+3. **Resolução de Exercícios em Duplas (15 minutos):** Prática individualizada e feedback imediato.
+
+### 4. Materiais Necessários
+
+* **Descrição do Sistema:** Documento ou slide com a descrição funcional do sistema de reserva de salas (ex: Funcionalidades básicas, regras de negócio).
+* **Modelo Textual de Caso de Uso:** Exemplo de um Caso de Uso bem estruturado (para referência).
+* **Quadro Branco/Projetor:** Para anotações e visualização da estrutura do Caso de Uso.
+* **Papel e Lápis:** Para a elaboração dos exercícios.
+
+---
+
+### 5. Desenvolvimento da Aula (Cronograma Detalhado)
+
+| Tempo | Fase | Atividade do Professor | Atividade do Aluno | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0 - 5 min** | **Introdução** | Apresentação do tema, revisão dos objetivos de aprendizagem e contextualização da importância da especificação de requisitos (foco no negócio). | Escuta ativa e preparação mental. | Slides |
+| **5 - 15 min** | **Exposição Dialogada (Teoria)** | **Conceitos:** Explicação detalhada sobre Casos de Uso. **Estrutura:** Detalhamento de cada elemento (Ator, Pré-condição, Fluxo Principal, Fluxos Alternativos), usando o exemplo da reserva de sala como fio condutor. | Participação na discussão, anotações e formulação de dúvidas conceituais. | Quadro, Slides |
+| **15 - 25 min** | **Estudo de Caso Guiado** | Apresentação do **Modelo Textual de Caso de Uso** (exemplo). Discussão guiada sobre como transformar a descrição do sistema em um Caso de Uso formal, focando na identificação dos fluxos. | Análise do modelo, questionamentos sobre a clareza da especificação. | Modelo Textual |
+| **25 - 40 min** | **Resolução de Exercícios em Duplas** | Distribuição do cenário de exercício (Reserva de Sala). Orientação para que os alunos trabalhem em duplas para criar a especificação completa. Circulação pela sala para tirar dúvidas específicas. | Trabalho em dupla: Elaboração da especificação textual completa do Caso de Uso. | Papel, Lápis, Cenário de Exercício |
+| **40 - 47 min** | **Socialização e Feedback** | Solicitar a apresentação de 1 ou 2 duplas. Foco na verificação da correta especificação do **Fluxo Alternativo** (indisponibilidade da sala). | Apresentação dos resultados e escuta do feedback do professor e dos colegas. | Quadro |
+| **47 - 50 min** | **Conclusão e Avaliação** | Síntese dos pontos chave. Reforço da importância da clareza na documentação. Orientações finais sobre a entrega da atividade avaliativa. | Dúvidas finais e entendimento dos critérios de avaliação. | - |
+
+---
+
+### 6. Avaliação
+
+A avaliação será **formativa** durante a discussão e **somativa** através da entrega da atividade prática.
+
+**Critérios de Avaliação (Para a entrega do exercício em dupla):**
+
+1. **Identificação Correta do Ator:** (Quem interage com o sistema?)
+2. **Definição Clara da Pré-condição:** (Quais condições devem ser verdadeiras antes de iniciar o uso?)
+3. **Fluxo Principal Detalhado:** (Sequência lógica e correta para a reserva bem-sucedida.)
+4. **Fluxo Alternativo Crítico:** (Capacidade de modelar corretamente o cenário de **indisponibilidade da sala**, demonstrando a resposta adequada do sistema.)
+5. **Clareza e Linguagem:** (Uso da terminologia apropriada e clareza na descrição textual.)
+
+**Demonstração Específica:** Será dada ênfase na qualidade da descrição do **Fluxo Alternativo** para a indisponibilidade da sala, verificando se o estudante consegue mapear a lógica de tratamento de erro (ex: mensagem de erro, sugestão de horário alternativo, etc.).
+
+---
+
+### 7. Reflexões do Professor (Para uso posterior)
+
+* [Espaço para o professor anotar se o tempo foi adequado, se a dificuldade dos alunos foi alta em qual etapa, e se o objetivo de aprendizagem foi plenamente alcançado.]
+* [Sugestões para a próxima aula: Aprofundar em Casos de Uso com múltiplas entradas/saídas ou introduzir a modelagem UML de Casos de Uso.]

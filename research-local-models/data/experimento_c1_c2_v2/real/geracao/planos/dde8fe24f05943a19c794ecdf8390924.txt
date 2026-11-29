@@ -1,0 +1,70 @@
+**PLANO DE AULA**  
+**Disciplina:** Computação (Graduação)  
+**Tema:** Testes Unitários de uma Função de Cálculo de Desconto em Python  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+
+---
+
+### **Objetivos da Aula**
+
+1. Compreender a importância e o propósito dos testes unitários na programação.  
+2. Interpretar e implementar um contrato de uma função de cálculo de desconto.  
+3. Criar e rodar testes unitários utilizando o módulo `unittest` do Python.  
+4. Identificar casos regulares e de fronteira (boundary conditions) de uma função.  
+5. Executar e analisar os resultados dos testes, explicando valores esperados e obtidos.
+
+---
+
+### **Materiais Necessários**
+
+- Computadores com Python 3 instalado  
+- IDE (ex: PyCharm, VS Code, ou Jupyter Notebook)  
+- Módulo `unittest` (bastante incluso no Python 3)  
+- Função `calcular_desconto` com contrato definido  
+- Quadro branco ou projeção para exposição  
+
+---
+
+### **Estrutura da Aula (50 minutos)**
+
+| Tempo | Atividade | Descrição |
+|-------|-----------|----------|
+| **0–10 min** | **Exposição dialogada** | Professor explica: <br> - O que são testes unitários? <br> - Por que são importantes na programação? <br> - O que é um *contrato* de função? <br> Apresenta o contrato da função `calcular_desconto`: <br> ```python<br> def calcular_desconto(valor, desconto):<br>     """<br>     Calcula o valor com desconto.<br>     Contrato: <br>     - Se desconto > 100% → retorna 0 (desconto não pode exceder 100%).<br>     - Se valor <= 0 ou desconto < 0 → retorna 0 (valores inválidos).<br>     - Caso contrário, retorna valor * (1 - desconto/100).<br>     """<br> ``` |
+| **10–20 min** | **Exposição dialogada** | Perguntas guiadas: <br> - O que acontece se desconto = 100%? <br> - O que acontece se desconto = -5%? <br> - Por que a função devolve 0 em ambos os casos? <br> - O que são casos regulares e de fronteira? <br> O professor apresenta um quadro com os casos a serem testados: <br> | Caso regular: <br> - Valor = 100, desconto = 10 → desconto = 90<br> | Caso de fronteira: <br> - Desconto = 0 → desconto = 100<br> - Desconto = 100 → desconto = 0<br> - Desconto = 101 → desconto = 0<br> - Valor = 0 → desconto = 0<br> |
+| **20–35 min** | **Resolução de exercícios em duplas** | Dividir os alunos em duplas. Cada dupla recebe: <br> - O código da função `calcular_desconto` com contrato <br> - O framework `unittest` <br> - Um template de teste <br> **Tarefa:** Implementar testes unitários que cobrem: <br> 1. Um caso regular (ex: valor 100, desconto 10) <br> 2. Dois casos de fronteira (ex: desconto 0, desconto 100, desconto 101, valor 0) <br> As duplas devem rodar os testes e garantir que passem. |
+| **35–45 min** | **Rodada de apresentação (duplas)** | Cada dupla apresenta: <br> - O que implementou nos testes <br> - Os casos testados <br> - Os resultados obtidos (passados/faltam) <br> O professor corrige em tempo real, destacando boas práticas e erros comuns. |
+| **45–50 min** | **Encerramento** | Resumo: <br> - Todos os testes devem passar <br> - A função deve respeitar seu contrato <br> **Tarefa final:** Entregar e executar os testes, explicando os valores esperados e os resultados em um caso regular e em um caso de fronteira. |
+
+---
+
+### **Critérios de Avaliação**
+
+A nota será baseada na entrega e execução dos testes, com explicação clara dos resultados. Critérios:
+
+1. **Implementação dos testes** – 40%  
+   - Cobertura dos casos regulares e de fronteira  
+   - Uso correto do `unittest`  
+   - Boas práticas (ex: nomes claros, comentários)
+
+2. **Explicação dos resultados** – 40%  
+   - Valor esperado e obtido em um caso regular (ex: 100 × 0,9 = 90)  
+   - Valor esperado e obtido em um caso de fronteira (ex: desconto 101 → 0)  
+   - Justificativa do porquê do resultado
+
+3. **Correção e colaboração** – 20%  
+   - Participação ativa nas duplas  
+   - Correção dos testes de colegas  
+
+---
+
+### **Observações Finais**
+
+- A aula é **interativa** e **prática**, com foco na colaboração e na aplicação do conhecimento.  
+- O uso do `unittest` é o foco principal, com ênfase em **cobertura de bordas**.  
+- A entrega dos testes deve ser feita em um repositório ou pasta com a função, os testes e um script para rodar.  
+- O professor pode usar o quadro para registrar os casos e os resultados em tempo real.
+
+--- 
+
+**Fim do plano.**

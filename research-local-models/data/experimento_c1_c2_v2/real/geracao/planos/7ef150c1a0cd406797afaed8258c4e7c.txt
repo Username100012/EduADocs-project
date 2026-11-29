@@ -1,0 +1,119 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+**Curso:** Graduação em Computação  
+**Unidade Curricular:** Introdução à Programação  
+**Tema:** Estruturas Condicionais em Python  
+**Duração da aula:** 50 minutos  
+**Objetivo Geral:** Compreender e aplicar estruturas condicionais (if, elif, else) em Python para classificar números inteiros como positivos, negativos ou zero.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+"Olá, alunos. Hoje vamos falar sobre estruturas condicionais em Python. Elas são fundamentais para tomar decisões em nossos programas. Vamos começar com um exemplo simples: classificar um número como positivo, negativo ou zero."
+
+**Pergunta para os alunos:**  
+"Você já pensou em como determinar se um número é positivo, negativo ou zero com uma estrutura condicional?"
+
+**Resposta esperada:**  
+"Usando if, elif e else."
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Professor:**  
+"Vamos revisar a sintaxe básica das estruturas condicionais em Python. A estrutura if/elif/else é usada para verificar múltiplas condições."
+
+**Exemplo de código:**  
+```python
+numero = int(input("Digite um número: "))
+
+if numero > 0:
+    print("O número é positivo.")
+elif numero < 0:
+    print("O número é negativo.")
+else:
+    print("O número é zero.")
+```
+
+**Professor:**  
+"Vamos entender cada parte desse código. O if verifica se o número é maior que zero. O elif verifica se é menor que zero. O else é executado quando nenhuma das condições anteriores for verdadeira."
+
+**Pergunta para os alunos:**  
+"Como você acha que o código funcionaria se o número for zero?"
+
+**Resposta esperada:**  
+"O else seria executado, pois não é maior que zero nem menor que zero."
+
+---
+
+### **3. Exercício em Duplas (20 minutos)**
+
+**Professor:**  
+"Vamos trabalhar em duplas. Cada um de vocês vai receber um problema: escrever um programa que classifique um número inteiro como positivo, negativo ou zero. Cada dupla deverá implementar o código e testar com três valores: um positivo, um negativo e um zero."
+
+**Distribuição de materiais:**
+- **Computador com Python 3 instalado**
+- **Editor de código (ex: PyCharm, VS Code ou IDLE)**
+- **Enunciado do problema (anexo)**
+- **Quadro para anotações**
+
+**Instruções para os alunos:**
+1. Abra o editor de código.
+2. Crie uma variável `numero` com valor inteiro.
+3. Use estruturas condicionais para classificar o número.
+4. Teste o código com três valores diferentes (ex: 5, -3, 0).
+5. Documente o código e prepare uma demonstração.
+
+**Professor:**  
+"Durante o tempo, estou aqui para ajudar. Se tiverem dúvidas, é só pedir."
+
+---
+
+### **4. Apresentação e Demonstração (10 minutos)**
+
+**Professor:**  
+"Vamos reunir as duplas. Cada grupo deverá apresentar o código que implementou e demonstrar sua execução com os três valores (positivo, negativo, zero)."
+
+**Critérios de avaliação:**
+- **Código correto e bem estruturado** (uso correto de if, elif e else).
+- **Demonstração clara** com os três valores.
+- **Entendimento do funcionamento** das estruturas condicionais.
+
+**Professor:**  
+"Quem conseguiu implementar corretamente a estrutura condicional e demonstrar a execução com os três valores ganhará pontos adicionais."
+
+---
+
+### **5. Conclusão e Perguntas (5 minutos)**
+
+**Professor:**  
+"Hoje aprendemos a usar estruturas condicionais em Python para classificar números. O código é simples, mas é fundamental para a lógica de nossos programas. Fiquem atentos para os próximos tópicos, que abordarão loops e funções."
+
+**Pergunta final para os alunos:**  
+"Como você acha que as estruturas condicionais podem ser usadas em um jogo de adivinhação?"
+
+**Resposta esperada:**  
+"Para verificar se o número inserido pelo jogador é maior, menor ou igual ao número secreto."
+
+---
+
+### **Materiais Necessários:**
+- Computadores com Python 3 instalado
+- Editor de código
+- Enunciado do problema (anexo)
+- Quadro para anotações
+
+---
+
+### **Avaliação:**
+- **Código implementado com estruturas condicionais corretas**
+- **Demonstração de execução com três valores (positivo, negativo, zero)**
+
+---
+
+**Plano finalizado.**  
+**Professor:**  
+"Obrigado por participar. Aprendemos a usar estruturas condicionais em Python. Até a próxima aula!"

@@ -1,0 +1,83 @@
+**Plano de Aula – Estruturas de Repetição em Python**  
+**Turma:** Graduação em Computação  
+**Tópico:** Estruturas de repetição em Python  
+**Duração:** 50 minutos  
+**Objetivo de aprendizagem:** Ao final da aula, o estudante deverá implementar um laço `for` que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.  
+
+---
+
+### **1. Introdução (5 minutos)**  
+- **Apresentação do professor:**  
+  "Hoje, vamos explorar as **estruturas de repetição em Python**, uma das bases da programação. Em particular, focaremos no laço `for`, que nos permite iterar sobre uma sequência de valores. Vamos ver como ele pode ser usado para realizar cálculos repetidos, como a soma de uma sequência de números."  
+- **Objetivo da aula:**  
+  "Ao final da aula, você será capaz de escrever um programa que, dada uma entrada (um número positivo), calcule a soma dos inteiros de 1 até esse número."  
+- **Exemplo rápido no quadro:**  
+  "Exemplo: Soma de 1 até 5 = 1 + 2 + 3 + 4 + 5 = 15."
+
+---
+
+### **2. Exposição (10 minutos)**  
+- **Teoria explicada no quadro e com exemplos no computador:**  
+  - O laço `for` é usado para repetir uma ação um número determinado de vezes.  
+  - Sintaxe: `for variável in sequência:`  
+  - Exemplo:  
+    ```python
+    soma = 0
+    for i in range(1, 6):
+        soma += i
+    print(soma)
+    ```  
+  - Explicação:  
+    - `range(1, 6)` gera os valores 1, 2, 3, 4, 5.  
+    - `soma += i` acumula a soma.  
+- **Exercício guiado:**  
+  - O professor escreve o código na tela e o exibe em sequência, mostrando como o valor de `soma` muda em cada iteração.  
+  - **Pergunta ao grupo:**  
+    "O que acontece se usarmos `range(1, n+1)`? Por que +1 é necessário?"  
+    *Resposta esperada:* "Porque `range` é exclusivo no final, então para incluir `n`, precisamos de `n+1`."
+
+---
+
+### **3. Resolução de exercícios (30 minutos)**  
+- **Atividade em duplas:**  
+  - Cada dupla recebe um **enunciado de problema** (ex.: "Implemente um laço `for` que calcule a soma de 1 até um número positivo informado pelo usuário.").  
+  - **Tarefas:**  
+    1. Escrever o código no editor de Python.  
+    2. Criar uma **tabela de rastreamento** com:  
+       - Iteração (i)  
+       - Valor de `i`  
+       - Valor de `soma` após a iteração.  
+  - **Exemplo de tabela para limite 5:**  
+    | Iteração (i) | Valor de `i` | Valor de `soma` |  
+    |--------------|--------------|-----------------|  
+    | 1            | 1            | 1               |  
+    | 2            | 2            | 3               |  
+    | 3            | 3            | 6               |  
+    | 4            | 4            | 10              |  
+    | 5            | 5            | 15              |  
+
+- **Monitoramento:**  
+  - O professor circula entre as duplas, verificando a correção do código e a tabela.  
+  - Exemplo de erro comum: usar `range(1, n)` (ex.: `range(1, 5)` → não inclui 5).  
+
+---
+
+### **4. Encerramento (5 minutos)**  
+- **Revisão rápida no quadro:**  
+  - "O laço `for` é usado para repetir uma ação. A soma de 1 até 5 é 15. A tabela mostra como o valor acumulado cresce."  
+- **Entrega final:**  
+  - Cada dupla entrega:  
+    1. O código no editor.  
+    2. A tabela de rastreamento (para limite 5).  
+- **Desafio para o próximo dia:**  
+  "Tentem calcular a soma de 1 até 10 e 20. O que muda na tabela?"  
+
+---
+
+### **Resumo**  
+- **Objetivo alcançado:** Implementar o laço `for` para calcular a soma de 1 até um número positivo.  
+- **Avaliação:** Código correto + tabela de rastreamento para limite 5.  
+- **Materiais utilizados:** Computador com Python, editor, quadro, enunciado.  
+
+**Professor:** [Seu nome]  
+**Turma:** [Nome da turma]

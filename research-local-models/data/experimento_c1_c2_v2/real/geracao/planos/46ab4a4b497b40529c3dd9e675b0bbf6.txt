@@ -1,0 +1,33 @@
+**Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas**
+
+**Objetivo:**
+
+- O estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+
+**Duração:** 50 minutos
+
+**Materiais Necessários:**
+
+- Papel
+- Lápis
+- Quadro
+- Imprimeiros materiais para a reserva de sala (como cartões de reserva, cartões de reserva com ator, etc.)
+
+**Exposição Dialogada (15 minutos):**
+
+- Introdução: Apresente a importância da especificação textual de casos de uso e o contexto de reserva de salas.
+- Definição de caso de uso: Explicar que um caso de uso é um cenário específico que visa ilustrar como um sistema deve lidar com uma situação ou problema em um contexto geral.
+- Explicação do sistema de reserva de salas: Descreva o sistema de reserva de salas, incluindo as funcionalidades básicas, como a entrada de dados, a verificação de disponibilidade, a geração de histórico, etc.
+- Revisão de princípios: Discuta os princípios que se aplicam ao desenvolvimento de sistemas de reserva de salas, como a segurança, a eficiência e a escalabilidade.
+- Atualização do sistema: Discuta a atualização do sistema de reserva de salas para lidar com novas necessidades ou mudanças em requisitos.
+
+**Resolução de Exercícios em Duplas (20 minutos):**
+
+- Divida os alunos em duplas e distribua os materiais necessários.
+- Crie um cenário de reserva de sala (por exemplo, um evento em uma sala escolar) e peça que as duplas trabalhem juntas para especificar um caso de uso de reserva de sala.
+- Os participantes devem especificar:
+  - Ator (qualquer elemento que represente a pessoa ou pessoa coletiva que solicita a reserva de sala).
+  - Pré-condição (qualquer condição necessária para que a reserva de sala seja aceita).
+  - Fluxo principal (como o fluxo principal é gerado e o que ele contém).
+  - Fluxo alternativo (quais são os passos alternativos que podem ser tomados para lidar com a indisponibilidade da sala).
+- As duplas devem trabalhar juntas para criar um caso de uso de reserva de sala e apenas um dos participantes deve apresentar seu caso de uso.

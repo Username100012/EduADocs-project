@@ -1,0 +1,138 @@
+# Plano de Aula: Testes Unitários para Função de Cálculo de Desconto
+
+**Disciplina:** Engenharia de Software / Qualidade de Código  
+**Público-alvo:** Graduação em Computação (Semestres 5º ou 6º)  
+**Duração:** 50 minutos  
+**Tema:** Implementação de testes unitários (`unittest`) para uma função de cálculo de desconto.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a importância dos **casos de fronteira** em conjunto com casos regulares.
+*   Implementar testes unitários utilizando o framework padrão `unittest` do Python.
+*   Validar se uma função respeita seu contrato (premissas e garantias).
+*   Explicar racionalmente os resultados esperados versus obtidos, identificando erros de lógica ou arredondamento.
+
+## 2. Recursos Necessários
+*   Computadores equipados com Python 3 instalado.
+*   Módulo `unittest` (já incluso no padrão do Python).
+*   Quadro branco/pincel ou projetor.
+*   Acesso a um repositório Git (opcional, mas recomendado para boas práticas) ou pasta local compartilhada.
+*   Arquivo fonte: `desconto.py` (contendo a função com contrato documentado).
+
+---
+
+## 3. Conteúdo Programático e Dinâmica da Aula (50 min)
+
+### Fase 1: Introdução e Contrato do Sistema (10 minutos)
+**Metodologia:** Exposição Dialogada + Quadro
+
+1.  **Contextualização (5 min):**
+    *   O professor apresenta o problema de negócio: Calcular o valor final de um produto aplicando um desconto baseado na quantidade comprada.
+    *   **Leitura do Contrato no Quadro:** Escrever a especificação formal da função `calcular_desconto(preco_unitario, quantidade)`.
+        *   *Entradas:* `preco_unitario` (float > 0), `quantidade` (int >= 1).
+        *   *Lógica:* Desconto de 10% para Q>=5; 20% para Q>=10; 30% para Q>=20.
+        *   *Saída:* Valor final (float).
+        *   *Exceções:* Deve lançar `ValueError` se `preco_unitario <= 0` ou `quantidade < 1`.
+
+2.  **Discussão sobre Testabilidade (5 min):**
+    *   Pergunta à turma: *"Se eu mudar a regra de desconto de 10% para 15%, quantos testes quebrariam?"*
+    *   Introdução do conceito de **Casos de Fronteira**: Testar exatamente na linha da mudança (ex: Q=4, Q=5, Q=9, Q=10) e imediatamente antes/depois (Q=3, Q=6).
+    *   Importância de testar valores negativos e zero no contrato.
+
+### Fase 2: Implementação dos Testes em Duplas (30 minutos)
+**Metodologia:** Resolução de Exercícios em Duplas + Circulação do Professor
+
+1.  **Configuração do Ambiente (5 min):**
+    *   Os alunos formam duplas.
+    *   Cada dupla recebe um arquivo `desconto.py` (com a implementação da função, mas sem testes) e deve criar o arquivo `test_desconto.py`.
+    *   Instrução: "Não escrevam código de teste até entenderem a assinatura da função no contrato".
+
+2.  **Desenvolvimento do Código (15 min):**
+    *   Os alunos devem implementar a classe `TesteDesconto` herdando de `unittest.TestCase`.
+    *   **Requisitos obrigatórios:**
+        *   Teste de valor regular (ex: Q=10, preço=100).
+        *   Teste de fronteira inferior (ex: Q=4 vs Q=5).
+        *   Teste de fronteira superior (ex: Q=9 vs Q=10).
+        *   Teste de entrada inválida (preço negativo, quantidade zero) que deve falhar intencionalmente (`assertRaises`).
+    *   O professor circula pela sala, tirando dúvidas sobre sintaxe (`self.assertEqual`, `self.assertAlmostEqual`, `self.assertRaises`) e lógica de negócio.
+
+3.  **Execução e Validação (10 min):**
+    *   As duplas executam `python -m unittest test_desconto.py`.
+    *   Todas as suites devem passar inicialmente.
+    *   **Desafio opcional:** O professor modifica rapidamente o arquivo `desconto.py` no quadro ou em um compartilhado para alterar uma regra (ex: desconto de 20% passa a ser apenas para Q>=15). As duplas que perceberem que os testes estão falhando agora demonstram a eficácia do teste.
+
+### Fase 3: Encerramento e Avaliação Oral (10 minutos)
+**Metodologia:** Apresentação Rápida e Feedback
+
+1.  **Avaliação Prática:**
+    *   Duas duplas voluntárias são convidadas a projetar seu código ou descrever mentalmente o teste de fronteira mais crítico que implementaram.
+    *   **Pergunta chave:** "Por que você escolheu testar exatamente no valor `quantidade = 5` e não em `quantidade = 6`?" (Resposta esperada: porque é a fronteira onde a lógica muda).
+
+2.  **Recapitulação:**
+    *   Revisão rápida dos conceitos de contrato, casos de fronteira e assertivas.
+    *   Entrega do código (salvar localmente ou no repositório compartilhado) para revisão em casa.
+
+---
+
+## 4. Critérios de Avaliação da Aula
+A avaliação não é baseada em uma nota escrita tradicional, mas na **demonstração prática** durante a aula:
+
+1.  **Execução dos Testes:** O código deve rodar sem erros de sintaxe e os testes devem passar (ou falhar corretamente se o contrato for violado).
+2.  **Explicação da Lógica:** O aluno deve conseguir explicar verbalmente:
+    *   Qual é o valor esperado para um caso regular.
+    *   Por que aquele caso específico representa uma "fronteira".
+    *   Como o `assertRaises` garante que o contrato de exceção está sendo respeitado.
+3.  **Qualidade do Código:** Uso correto de nomes de variáveis, estrutura da classe de teste e mensagens claras nos `assert`.
+
+---
+
+## 5. Exemplo de Estrutura do Código Esperado (Para Referência do Professor)
+
+```python
+# test_desconto.py
+import unittest
+from desconto import calcular_desconto
+
+class TesteDesconto(unittest.TestCase):
+
+    def test_caso_regular(self):
+        # Preço 100, Q=10 -> Desconto 20% -> Valor final 80
+        preco = 100.0
+        qtd = 10
+        esperado = 80.0
+        resultado = calcular_desconto(preco, qtd)
+        self.assertEqual(resultado, esperado)
+
+    def test_fronteira_inferior_qtd(self):
+        # Q=4 deve ter desconto menor que Q=5
+        # Se a regra é 10% para >=5, então Q=4 não tem o benefício do bloco de 10%
+        preco = 100.0
+        qtd = 4
+        # Supondo lógica: sem desconto ou desconto menor
+        resultado = calcular_desconto(preco, qtd)
+        self.assertLess(resultado, 90.0) # Ajustar conforme lógica real
+
+    def test_fronteira_superior_qtd(self):
+        # Q=10 deve ativar o próximo nível de desconto se houver
+        preco = 100.0
+        qtd = 10
+        resultado = calcular_desconto(preco, qtd)
+        self.assertEqual(resultado, 80.0) # Exemplo: 20% de desconto
+
+    def test_entrada_invalida_preco(self):
+        preco = -50.0
+        qtd = 5
+        with self.assertRaises(ValueError):
+            calcular_desconto(preco, qtd)
+
+    def test_entrada_invalida_qtd(self):
+        preco = 100.0
+        qtd = 0
+        with self.assertRaises(ValueError):
+            calcular_desconto(preco, qtd)
+
+if __name__ == '__main__':
+    unittest.main()
+```

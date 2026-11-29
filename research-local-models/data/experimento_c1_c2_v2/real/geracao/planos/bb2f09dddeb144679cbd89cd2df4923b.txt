@@ -1,0 +1,91 @@
+**PLANO DE AULA EM PORTUGUÊS**  
+**Nível:** Graduação em Computação  
+**Tema:** Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca  
+**Duração:** 50 minutos  
+**Formato:** Exposição dialogada + Resolução de exercícios em duplas  
+**Materiais:** Quadro, lápis, papel, caneta, caneta de cor (opcional)  
+
+---
+
+### **I. OBJETIVOS DA AULA**  
+Ao final da aula, o estudante deverá:  
+1. Construir um diagrama entidade-relacionamento (DER) que represente um sistema de empréstimos de biblioteca.  
+2. Identificar e justificar duas cardinalidades com base nas regras do sistema.  
+3. Entender a diferença entre cardinalidade 1:1, 1:N e N:N.  
+
+---
+
+### **II. CONTEÚDOS**  
+**1. Sistema de empréstimos de biblioteca**  
+- Livros podem ser emprestados.  
+- Cada livro tem um identificador único (ISBN).  
+- Cada empréstimo tem uma data de empréstimo e devolução.  
+- Um livro pode ser emprestado por vários alunos, mas um aluno pode emprestar vários livros.  
+
+**2. Entidades e atributos**  
+- **Entidade 1: Livro**  
+  - Atributos: `isbn` (chave primária), `titulo`, `autor`, `data_publicacao`  
+- **Entidade 2: Aluno**  
+  - Atributos: `cpf` (chave primária), `nome`, `telefone`  
+- **Entidade 3: Empréstimo**  
+  - Atributos: `data_emprestimo`, `data_devolucao`, `data_retorno_esperada`  
+  - Chave estrangeira: `isbn` (ligado ao Livro) e `cpf` (ligado ao Aluno)  
+
+**3. Relacionamentos**  
+- **Livro ⇄ Empréstimo (1:N)**  
+  - Um livro pode ter múltiplos empréstimos.  
+  - Cada empréstimo está associado a um único livro.  
+- **Aluno ⇄ Empréstimo (1:N)**  
+  - Um aluno pode emprestar múltiplos livros.  
+  - Cada empréstimo está associado a um único aluno.  
+
+---
+
+### **III. ESTRUTURA DA AULA (50 MINUTOS)**  
+
+**1. Exposição dialogada (15 minutos)**  
+- O professor:  
+  - Explica o sistema de empréstimos de biblioteca com exemplos simples.  
+  - Pergunta: "Quem empresta livros? Quais informações são necessárias para um empréstimo?"  
+  - Desenha no quadro:  
+    - Entidades: **Livro**, **Aluno**, **Empréstimo**.  
+    - Atributos: `isbn`, `cpf`, `data_emprestimo`, etc.  
+    - Relacionamentos:  
+      - Livro → Empréstimo (1:N)  
+      - Aluno → Empréstimo (1:N)  
+  - Pergunta: "Quantos empréstimos pode haver por livro? Por aluno?"  
+
+**2. Resolução de exercícios em duplas (30 minutos)**  
+- Dividir os alunos em duplas.  
+- Distribuir o exercício:  
+  *"Construa um diagrama entidade-ramientos (DER) com base no sistema de empréstimos. Identifique as entidades, atributos, relacionamentos e cardinalidades. Justifique duas cardinalidades."*  
+- Materiais: Papel para desenhar o DER (com caixas e setas), lápis.  
+- O professor circula, auxilia e pergunta:  
+  - "Por que o relacionamento Livro-Empréstimo é 1:N?"  
+  - "Como você justifica que um aluno pode emprestar vários livros?"  
+
+**3. Encerramento (5 minutos)**  
+- Reunião rápida:  
+  - "Qual cardinalidade você justificou com base no sistema?"  
+  - "O que é um erro comum ao desenhar DERs?"  
+- Entrega do material: O estudante deve levar o DER desenhado e escrever justificativas de duas cardinalidades em um papel.  
+
+---
+
+### **IV. EVALUAÇÃO**  
+- **Prática:** Diagrama entidade-ramientos (DER) entregue pelo aluno.  
+- **Julgativa:** Justificativa de **duas cardinalidades** com base nas regras do sistema (ex: 1:N entre Livro e Empréstimo; 1:N entre Aluno e Empréstimo).  
+- **Critérios de avaliação:**  
+  - Correção do DER (entidades, atributos, relacionamentos, cardinalidades).  
+  - Justificativa clara e alinhada com o sistema (ex: "O relacionamento Livro-Empréstimo é 1:N porque um livro pode ser emprestado por vários alunos, mas cada empréstimo pertence a um único livro.").  
+
+---
+
+### **V. REFORÇO**  
+- Aula conecta teoria (modelagem DER) à prática (sistema real de biblioteca).  
+- Uso de diálogo e resolução em duplas estimula a colaboração.  
+- Ajuste para o nível de graduação: foco em conceitos fundamentais de DER.  
+
+---  
+**Assinatura do professor:** ___________________  
+**Data:** ___________________

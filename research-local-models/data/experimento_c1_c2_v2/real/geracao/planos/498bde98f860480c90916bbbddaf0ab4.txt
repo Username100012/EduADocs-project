@@ -1,0 +1,46 @@
+**Plano de Aula: Listas em Python**
+
+**Objetivos:**
+
+* Conhecer a estrutura básica de listas em Python;
+* Entender como criar e manipular listas em Python;
+* Construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+**Materiais:**
+
+* Computador com Python 3 instalado;
+* Editor de código (ex: PyCharm, VSCode, etc.);
+* Listas de exemplo;
+* Quadro para anotações.
+
+**Tempo estimado:** 50 minutos
+
+**Aula:**
+
+**Etapas 1 e 2: Exposição e Discussão (10 minutos)**
+
+1. **Introdução às listas em Python**: Comece explicando o conceito de lista em Python e como criar e manipulá-las. Mostre exemplos básicos de como criar listas vazias e preenchê-las com elementos.
+2. **Discussão sobre listas**: Peça aos alunos para compartilhar suas experiências anteriores com listas em Python. Faça perguntas para estimular a reflexão e a discussão sobre como criar e manipular listas.
+
+**Etapas 3 e 4: Exposição e Prática (20 minutos)**
+
+1. **Construção de uma lista com números pares**: Mostre como criar uma lista e criar uma nova lista que contenha apenas os números pares da lista original, preservando a ordem original. Use exemplos para ilustrar.
+2. **Prática em duplas**: Distribua as listas de exemplo e peça que os alunos, em duplas, escrevam um código para resolver o problema de criar uma lista com apenas os números pares. Encoraje-os a compartilhar seus códigos e ajudar uns aos outros.
+
+**Etapas 5 e 6: Avaliação e Discussão (20 minutos)**
+
+1. **Avaliação dos códigos**: Peça que os alunos entreguem seus códigos e demonstrem os resultados para as seguintes situações:
+ * Uma lista vazia;
+ * Uma lista sem números pares;
+ * Uma lista com valores repetidos.
+2. **Discussão dos resultados**: Faça perguntas sobre os códigos e os resultados. Encoraje os alunos a discutir e aprender com os resultados.
+
+**Avaliação:**
+
+* O estudante deve entregar o código que constrói uma lista com apenas os números pares de uma lista de inteiros, preservando a ordem original.
+* O estudante deve demonstrar os resultados para as situações mencionadas acima.
+
+**Conclusão:**
+
+* O objetivo é que os alunos dominem a construção de listas e a manipulação de listas em Python, especialmente a criação de novas listas com apenas os números pares de uma lista original.
+* O exercício em duplas permite que os alunos compartilhem conhecimentos e aprendam uns com os outros.

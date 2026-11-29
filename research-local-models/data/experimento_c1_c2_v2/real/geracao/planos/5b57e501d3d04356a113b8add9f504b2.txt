@@ -1,0 +1,86 @@
+**PLANO DE AULA EM PORTUGUÊS**  
+**Tópico:** Listas em Python  
+**Nível de Ensino:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Computador com Python 3, editor de código, listas de exemplo, quadro  
+**Avaliação:** Entrega do código e demonstração dos resultados para três casos de teste  
+
+---
+
+### **1. Conteúdo da Aula (50 minutos)**
+
+#### **Objetivo de Aprendizagem:**  
+Ao final da aula, o estudante deverá construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+---
+
+### **2. Metodologia e Estrutura da Aula**
+
+**a) Exposição Dialogada (10 minutos)**  
+- O professor apresenta o conceito de **listas em Python**, destacando a estrutura `[]` e como acessar elementos por índice.  
+- É explicado o conceito de **condicionais** (`if`) e a **compreensão de listas** (`[x for x in lista if condição]`).  
+- O professor pergunta:  
+  - "Como filtrar elementos de uma lista com base em uma condição?"  
+  - "Como manter a ordem original ao filtrar?"  
+- A resposta é: "Usar compreensão de listas com `if`."  
+- O professor demonstra com um exemplo rápido:  
+  ```python
+  lista = [1, 2, 3, 4, 5, 6]
+  pares = [x for x in lista if x % 2 == 0]
+  print(pares)  # Saída: [2, 4, 6]
+  ```
+
+**b) Resolução de Exercícios em Duplas (30 minutos)**  
+- Os estudantes são divididos em duplas e entregam uma lista de inteiros (ex: `[3, 8, 1, 4, 9, 2, 7]`).  
+- Cada dupla deve:  
+  1. Criar uma lista de apenas os números pares da lista original.  
+  2. Preservar a ordem.  
+  3. Testar com três casos:  
+     - Lista vazia: `[]`  
+     - Lista sem números pares: `[1, 3, 5, 7]`  
+     - Lista com valores repetidos: `[2, 4, 6, 2, 4]`  
+- O professor circula, ajuda, e verifica se os resultados estão corretos.
+
+**c) Encerramento e Apresentação dos Resultados (10 minutos)**  
+- Cada dupla apresenta seu código e resultados.  
+- O professor confirma se a lista preservou a ordem e se os casos de teste foram testados.  
+- Reforço do conceito: "Compreensão de listas é a forma mais eficiente de filtrar elementos mantendo a ordem."
+
+---
+
+### **3. Material didático e recursos**
+
+- **Computador com Python 3** (exemplo: IDLE ou VS Code)  
+- **Editor de código** (ex: VS Code, PyCharm)  
+- **Quadro branco** para demonstrações  
+- **Listas de exemplo** impressas ou projetadas:  
+  - Lista com números pares: `[2, 4, 6, 8, 10]`  
+  - Lista vazia: `[]`  
+  - Lista sem pares: `[1, 3, 5, 7]`  
+  - Lista com repetição: `[2, 4, 6, 2, 4]`
+
+---
+
+### **4. Avaliação**
+
+- **Entrega do código** (em duplas)  
+- **Demonstração dos resultados** para os três casos de teste  
+- **Critérios de avaliação:**  
+  - Código correto e executado  
+  - Preservação da ordem  
+  - Tratamento adequado dos casos de teste (vazia, sem pares, repetidos)  
+  - Explicação clara dos resultados
+
+---
+
+### **5. Dicas para o professor**
+
+- Incentive os estudantes a testarem o código com listas variadas.  
+- Evite soluções com loops `for` explícitos, pois o foco é a compreensão de listas.  
+- Use o quadro para mostrar o processo passo a passo.  
+- Revise os casos de teste para garantir que o aluno entenda a importância da ordem e da condição.
+
+---
+
+**FIM DO PLANO DE AULA**

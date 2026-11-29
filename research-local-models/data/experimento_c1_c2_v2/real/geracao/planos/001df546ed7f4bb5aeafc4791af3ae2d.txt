@@ -1,0 +1,130 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** GROUP BY com COUNT em SQL  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá escrever uma consulta que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Introduzir o conceito de GROUP BY e COUNT em SQL, e sua aplicação na análise de dados.
+
+- Apresentar a necessidade de agrupar dados para obtenção de estatísticas.
+- Explicar brevemente o funcionamento do GROUP BY e do COUNT.
+- Mostrar a estrutura básica de uma consulta com GROUP BY e COUNT.
+
+**Apoio:** Slides ou quadro com exemplos de consultas simples com GROUP BY e COUNT.
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Conteúdo:**
+
+- **GROUP BY:** Serve para agrupar registros com valores iguais em uma coluna.
+- **COUNT(**): Função que conta o número de registros em um grupo.
+- Exemplo de consulta:
+  ```sql
+  SELECT cliente_id, COUNT(*) AS quantidade_pedidos
+  FROM pedidos
+  GROUP BY cliente_id;
+  ```
+
+**Explicação:**
+- `cliente_id` é a coluna pela qual os registros serão agrupados.
+- `COUNT(*)` conta o número de registros em cada grupo.
+- Resultado: uma tabela com os identificadores de clientes e a quantidade de pedidos associados a cada um.
+
+**Apoio:** Exemplo com dados de exemplo e explicação visual no quadro.
+
+---
+
+### **3. Exercício em Duplas (20 minutos)**
+
+**Objetivo:** Os alunos deverão escrever uma consulta SQL para agrupar os registros da tabela `pedidos` pelo `cliente_id` e contar os pedidos de cada cliente.
+
+**Passos:**
+1. Os alunos recebem a tabela `pedidos` com dados de exemplo.
+2. Os alunos devem escrever a consulta SQL com `GROUP BY` e `COUNT` para agrupar os pedidos por cliente.
+3. Cada dupla deve apresentar sua consulta e mostrar a tabela de contagens por cliente.
+4. O professor corrige e fornece feedback.
+
+**Apoio:** 
+- Tabela de pedidos com dados de exemplo (exemplo abaixo).
+- Quadro para escrita das consultas.
+
+---
+
+### **4. Resolução de Exercício (10 minutos)**
+
+**Exemplo de Dados (tabela `pedidos`):**
+
+| id_pedido | cliente_id | data_pedido |
+|-----------|------------|-------------|
+| 1         | 101        | 2023-04-01  |
+| 2         | 102        | 2023-04-02  |
+| 3         | 101        | 2023-04-03  |
+| 4         | 103        | 2023-:
+| 5         | 102        | 2023-04-04  |
+| 6         | 101        | 2023-04-05  |
+
+**Consulta esperada:**
+```sql
+SELECT cliente_id, COUNT(*) AS quantidade_pedidos
+FROM pedidos
+GROUP BY cliente_id;
+```
+
+**Resultado Esperado:**
+
+| cliente_id | quantidade_pedidos |
+|------------|--------------------|
+| 101        | 3                  |
+| 102        | 2                  |
+| 103        | 1                  |
+
+**Apoio:** Professor orienta as duplas e corrige as consultas.
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Objetivo:** Avaliar a capacidade do aluno de escrever uma consulta SQL com GROUP BY e COUNT.
+
+- **Critérios de avaliação:**
+  - A consulta SQL está correta.
+  - A tabela de contagens está correta.
+  - O aluno demonstra entendimento do agrupamento e contagem.
+
+**Apoio:** Ficha de avaliação com a consulta e a tabela de resultados.
+
+---
+
+### **6. Conclusão (5 minutos)**
+
+**Resumo da aula:**
+- GROUP BY é usado para agrupar registros com base em uma coluna.
+- COUNT é usado para contar o número de registros em cada grupo.
+- A consulta SQL com GROUP BY e COUNT permite obter estatísticas de dados agrupados.
+
+**Perguntas de revisão:**
+- Qual a função do GROUP BY?
+- Como o COUNT funciona em uma consulta com GROUP BY?
+- Por que usar GROUP BY com COUNT?
+
+**Apoio:** Slides de revisão e resumo da aula.
+
+---
+
+### **Materiais Necessários:**
+
+- Computador com SQLite (ou outro banco de dados).
+- Tabela `pedidos` com dados de exemplo.
+- Quadro para escrita.
+- Ficha de avaliação.
+- Perguntas de revisão.
+
+---
+
+**Nota:** A aula é conduzida com metodologia de ensino ativo, incentivando a colaboração e a aplicação prática do conhecimento.

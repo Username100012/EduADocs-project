@@ -1,0 +1,180 @@
+**Plano de Aula – Refatoração por Extração de Função em Python com Duplicação**
+
+---
+
+### **Disciplina:** Programação de Computadores  
+**Nível:** Graduação em Computação  
+**Duração da Aula:** 50 minutos  
+**Objetivo da Aula:**  
+- Entender o conceito de refatoração por extração de função  
+- Identificar e remover duplicação de código  
+- Preservar a funcionalidade e os resultados dos testes  
+- Aplicar a refatoração em um trecho de código Python com testes de regressão  
+
+---
+
+## **1. Introdução (10 minutos)**
+
+**Objetivo:** Introduzir o conceito de refatoração e a necessidade de remover duplicação de código.
+
+**Atividade: Exposição Dialogada**
+
+**Professor:**  
+"Boa tarde, pessoal! Hoje vamos falar sobre refatoração, um dos pilares da programação limpa. A refatoração consiste em melhorar a estrutura do código sem mudar seu comportamento. Mas por que isso é importante?"
+
+**Estudante 1:**  
+"Porque o código fica mais legível, mais fácil de manter e reduz erros."
+
+**Professor:**  
+"Exato! E uma das formas de refatoração é a **extração de função**. A ideia é identificar trechos repetidos de código e transformá-los em funções. Isso reduz a duplicação e aumenta a reutilização do código."
+
+**Professor:**  
+"Vamos ver um exemplo de código com duplicação. O que vocês acham que pode ser melhorado nesse trecho?"
+
+**Exibe o código com duplicação (exemplo abaixo):**
+
+```python
+# Código com duplicação
+def processar_pedido(pedido):
+    if pedido['tipo'] == 'compra':
+        print("Processando compra...")
+        return calcular_total(pedido)
+    elif pedido['tipo'] == 'venda':
+        print("Processando venda...")
+        return calcular_total(pedido)
+```
+
+**Professor:**  
+"Veja que o trecho `calcular_total(pedido)` aparece duas vezes. Isso é redundante. Como poderíamos refatorar esse código para eliminar essa duplicação?"
+
+**Estudante 2:**  
+"Podemos extrair a parte comum em uma função nova, e chamar essa função em ambas as condições."
+
+**Professor:**  
+"Perfeito! Vamos refatorar esse código juntos."
+
+---
+
+## **2. Refatoração: Extração de Função (15 minutos)**
+
+**Objetivo:** Demonstrar como extrair uma função para remover duplicação.
+
+**Professor:**  
+"Vamos refatorar o trecho acima. O que precisamos extrair?"
+
+**Estudante 3:**  
+"O trecho `calcular_total(pedido)` pode ser extraído como uma função."
+
+**Professor:**  
+"Certamente. Vamos criar uma nova função chamada `calcular_total`, e chamá-la nas duas condições. Mas, antes de refatorar, o que precisamos verificar?"
+
+**Estudante 4:**  
+"Que os testes de regressão não sejam quebrados."
+
+**Professor:**  
+"Exatamente. A refatoração deve preservar o comportamento do código. Vamos refatorar e verificar os testes após a mudança."
+
+**Refatoração:**
+
+```python
+def calcular_total(pedido):
+    return sum(item['preco'] * item['quantidade'] for item in pedido['itens'])
+
+def processar_pedido(pedido):
+    if pedido['tipo'] == 'compra':
+        print("Processando compra...")
+        return calcular_total(pedido)
+    elif pedido['tipo'] == 'venda':
+        print("Processando venda...")
+        return calcular_total(pedido)
+```
+
+**Professor:**  
+"O que mudamos? A linha `calcular_total(pedido)` foi extraída como uma função. Agora, o código é mais claro e reutilizável."
+
+---
+
+## **3. Atividade em Duplas (15 minutos)**
+
+**Objetivo:** Aplicar a refatoração em um código com duplicação e preservar os testes.
+
+**Instruções:**
+- Cada dupla receberá um código com duplicação e um conjunto de testes.
+- Eles devem identificar a duplicação, extrair a função e preservar os resultados dos testes.
+- Após a refatoração, eles devem entregar o código original e o refatorado, executar os testes e explicar qual duplicação foi removida.
+
+**Código com duplicação (exemplo):**
+
+```python
+def gerar_relatorio_vendas(vendas):
+    print("Gerando relatório de vendas...")
+    total = 0
+    for venda in vendas:
+        total += venda['valor']
+    return total
+
+def gerar_relatorio_compras(compras):
+    print("Gerando relatório de compras...")
+    total = 0
+    for compra in compras:
+        total += compra['valor']
+    return total
+```
+
+**Testes de regressão (exemplo):**
+
+```python
+def test_gerar_relatorio_vendas():
+    assert gerar_relatorio_vendas([{'valor': 100}, {'valor': 200}]) == 300
+
+def test_gerar_relatorio_compras():
+    assert gerar_relatorio_compras([{'valor': 150}, {'valor': 250}]) == 400
+```
+
+**Professor:**  
+"Vamos organizar as duplas. Cada dupla deve resolver essa atividade e entregar o código antes e depois da refatoração, executar os testes e explicar qual duplicação foi removida."
+
+---
+
+## **4. Avaliação e Conclusão (10 minutos)**
+
+**Objetivo:** Verificar a compreensão dos conceitos e a aplicação da refatoração.
+
+**Professor:**  
+"Vamos revisar o que aprendemos hoje. A refatoração por extração de função é uma técnica fundamental para melhorar a qualidade do código. Identificar duplicação, extrair funções e preservar os testes é essencial para manter a consistência do sistema."
+
+**Perguntas para reflexão:**
+- "Por que é importante remover a duplicação de código?"
+- "Como você identificaria uma duplicação em seu código?"
+- "Qual é o impacto da refatoração no código e nos testes?"
+
+**Professor:**  
+"Vamos verificar as entregas das duplas. Cada grupo deve entregar o código original e o refatorado, os resultados dos testes e uma explicação sobre qual duplicação foi removida."
+
+---
+
+## **Materiais Necessários:**
+- Computadores com Python 3 instalado
+- Código com duplicação
+- Testes de regressão
+- Quadro para discussão e exemplos
+
+---
+
+## **Avaliação:**
+- Entrega do código antes e depois da refatoração
+- Execução dos testes de regressão
+- Explicação da duplicação removida
+- Participação nas discussões
+
+---
+
+## **Resumo da Aula:**
+- Introdução aos conceitos de refatoração
+- Demonstração da extração de função para remover duplicação
+- Atividade em duplas com código e testes
+- Avaliação com entrega e explicação
+
+---
+
+**Fim da aula.** 🚀

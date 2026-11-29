@@ -1,0 +1,106 @@
+# Plano de Aula: Seleção e Filtragem em SQL (SELECT e WHERE)
+
+**Disciplina:** Banco de Dados / Fundamentos de Programação
+**Público-alvo:** Graduação em Computação
+**Tempo Total:** 50 minutos
+**Recursos Necessários:** Computadores com instalação do SQLite, Quadro branco/marcador, Projetor (opcional para exibição da tabela).
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a sintaxe básica das cláusulas `SELECT` e `WHERE`.
+*   Construir consultas SQL que selecionem colunas específicas (`nome`, `preço`) com base em uma condição numérica.
+*   Interpretar logicamente quais registros são filtrados (excluídos) pela cláusula `WHERE`.
+*   Executar a consulta no ambiente SQLite e validar o resultado visualmente.
+
+## 2. Estrutura da Aula (Cronograma de 50 min)
+
+| Tempo | Atividade | Descrição Detalhada |
+| :--- | :--- | :--- |
+| **00-10 min** | Introdução e Contextualização | Explicação dialogada sobre a importância do filtro de dados. Apresentação da tabela modelo. |
+| **10-35 min** | Construção da Solução | Exposição guiada: o professor propõe, os alunos sugerem a sintaxe. Resolução passo-a-passo no quadro e terminal. |
+| **35-45 min** | Exercícios em Duplas | Os alunos testam variações do problema em seus próprios computadores. |
+| **45-50 min** | Encerramento e Avaliação | Coleta da tarefa final (consulta + explicação) e feedback rápido. |
+
+---
+
+## 3. Desenvolvimento da Aula
+
+### Fase 1: Introdução e Contextualização (10 minutos)
+
+*   **Ação do Professor:** Inicia a aula dialogando com os alunos sobre como buscamos informações no dia a dia.
+    *   *Pergunta disparadora:* "Se você quisesse ver apenas os carros de um estacionamento que custam mais de R$ 50.000, como faria numa planilha Excel? E no banco de dados?"
+*   **Conceito Chave:** Explicar que o comando `SELECT` traz dados e o `WHERE` faz a "triagem" (filtro) antes de apresentar o resultado.
+*   **Apresentação do Ambiente:**
+    *   Conectar-se ao SQLite via terminal ou interface gráfica.
+    *   Criar/Carregar a tabela de exemplo no quadro ou projetor:
+
+    ```sql
+    CREATE TABLE Produtos (
+        id INTEGER PRIMARY KEY,
+        nome TEXT NOT NULL,
+        preco REAL NOT NULL
+    );
+
+    -- Inserção de dados de exemplo (a ser feita pelo professor)
+    INSERT INTO Produtos VALUES (1, 'Notebook Gamer', 2500.00);
+    INSERT INTO Produtos VALUES (2, 'Mouse Sem Fio', 45.90);
+    INSERT INTO Produtos VALUES (3, 'Monitor Curvo', 899.00);
+    INSERT INTO Produtos VALUES (4, 'Teclado Mecânico', 150.00);
+    INSERT INTO Produtos VALUES (5, 'Smart TV 55"', 1200.50);
+    INSERT INTO Produtos VALUES (6, 'Cabo HDMI', 12.00);
+    ```
+
+*   **Discussão:** Mostrar no quadro a lista completa de produtos e perguntar: "Qual é o preço mínimo que queremos ver?" (Resposta esperada: > 100).
+
+### Fase 2: Construção da Solução (25 minutos)
+
+*   **Ação do Professor:** Escreve no quadro a estrutura genérica da consulta.
+    ```sql
+    SELECT colunas_especificas
+    FROM tabela
+    WHERE condicao;
+    ```
+*   **Diálogo Guiado:**
+    *   *Professor:* "Quais colunas queremos? O nome e o preço." -> Alunos: `"nome, preco"`.
+    *   *Professor:* "De onde vem? Tabela Produtos." -> Alunos: `FROM produtos`.
+    *   *Professor:* "Qual a regra? Preço maior que 100." -> Alunos: `WHERE preco > 100`.
+*   **Sintetização:** Formar a consulta completa no quadro e no terminal do computador. Explicar o operador lógico `>` (maior que).
+    ```sql
+    SELECT nome, preco
+    FROM produtos
+    WHERE preco > 100;
+    ```
+*   **Execução ao Vivo:** O professor roda a query no SQLite.
+    *   Mostra o resultado esperado: Apenas Notebook Gamer, Monitor Curvo, Smart TV e Teclado Mecânico aparecem.
+    *   **Momento Crítico de Reflexão:** Perguntar aos alunos: "Por que o Mouse Sem Fio e o Cabo HDMI sumiram?" (Resposta: Porque seu preço é menor ou igual a 100, violando a condição).
+
+### Fase 3: Exercícios em Duplas (10 minutos)
+
+*   **Dinâmica:** Os estudantes formam duplas. Cada dupla recebe um computador com o SQLite rodando e a tabela de exemplo.
+*   **Desafio Proposto:**
+    1.  Modificar a condição para `preco >= 200` (maior ou igual).
+    2.  Rodar a nova consulta.
+    3.  Comparar o resultado com o anterior e listar quais produtos mudaram de estado (entraram ou saíram da lista).
+*   **Circulação:** O professor circula pela sala, auxiliando as duplas que travam na sintaxe e verificando se entendem o conceito de filtragem.
+
+### Fase 4: Encerramento e Avaliação (5 minutos)
+
+*   **Entrega da Tarefa:** Antes de encerrar, cada aluno deve salvar em um arquivo de texto (.txt ou .sql) no seu computador a seguinte documentação:
+    1.  A consulta SQL original (`SELECT nome, preco FROM produtos WHERE preco > 100`).
+    2.  O resultado (lista dos produtos selecionados).
+    3.  Uma breve explicação escrita respondendo: *"Quais registros foram excluídos pelo filtro e qual era o motivo da exclusão para cada um?"* (Exemplo: "Foram excluídos o Mouse, Cabo HDMI, etc., pois seus preços eram respectivamente 45.90 e 12.00, que são menores que 100").
+*   **Considerações Finais:** Reforçar que a sintaxe `WHERE` é a base para filtros complexos (AND, OR, IN) vistos em aulas futuras.
+
+---
+
+## 4. Critérios de Avaliação
+
+A avaliação será formativa e ocorrerá durante os últimos 5 minutos da aula. O estudante deve entregar o seguinte pacote:
+
+1.  **Código Fonte:** A query SQL correta executada no SQLite.
+2.  **Saída de Dados:** A tabela/result set gerado pela consulta.
+3.  **Raciocínio Lógico:** Um texto curto identificando explicitamente os registros não selecionados e justificando a exclusão baseada nos valores da coluna `preco`.
+
+**Nota:** Não é necessário enviar o arquivo físico; basta salvar no computador local e o professor verificará posteriormente ou durante a próxima aula. O foco da nota é a capacidade de explicar *por que* o filtro funcionou, não apenas digitar a sintaxe correta.

@@ -1,0 +1,134 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** GROUP BY com COUNT em SQL  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Metodologia:** Exposição dialogada + resolução de exercícios em duplas  
+**Materiais:** Computador com SQLite, tabela de pedidos com dados de exemplo, quadro de anotações  
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Estabelecer o contexto da aula e motivar os alunos para o estudo do comando GROUP BY e COUNT.
+
+- **Contextualização:**  
+  - A tabela de pedidos contém registros de pedidos feitos por clientes.  
+  - O objetivo é agrupar os registros por cliente e contar quantos pedidos cada cliente fez.  
+  - Isso é útil para análise de dados, como identificar clientes mais ativos.
+
+- **Definição de termos:**  
+  - **GROUP BY:** Comando SQL para agrupar registros com base em valores de uma ou mais colunas.  
+  - **COUNT:** Função para contar o número de registros em um grupo.
+
+- **Perguntas de motivação:**  
+  - Como podemos saber quantos pedidos cada cliente fez?  
+  - O que acontece se tivermos muitos registros de pedidos?
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Objetivo:** Explicar o funcionamento do GROUP BY e COUNT, com exemplos.
+
+- **Exemplo de consulta:**  
+  ```sql
+  SELECT cliente_id, COUNT(*) AS quantidade_pedidos
+  FROM pedidos
+  GROUP BY cliente_id;
+  ```
+
+- **Explicação passo a passo:**  
+  1. **SELECT cliente_id, COUNT(*) AS quantidade_pedidos:**  
+     - Selecciona o identificador do cliente e a quantidade de pedidos.  
+  2. **FROM pedidos:**  
+     - Indica a tabela de onde os dados serão obtidos.  
+  3. **GROUP BY cliente_id:**  
+     - Agrupa os registros com o mesmo valor de cliente_id.  
+
+- **Demonstração no quadro:**  
+  - Mostrar a tabela de pedidos com alguns dados de exemplo.  
+  - Mostrar a consulta acima no SQLite e a tabela de saída.  
+
+- **Resposta à pergunta:**  
+  - Cada linha da tabela representa um cliente, e a coluna quantidade_pedidos mostra quantos pedidos ele fez.
+
+---
+
+### **3. Resolução de Exercícios em Duplas (25 minutos)**
+
+**Objetivo:** Os alunos aplicam o conhecimento aprendido no contexto prático.
+
+- **Instruções para os alunos:**  
+  - Cada dupla deve obter a tabela de pedidos (já preparada no SQLite).  
+  - Cada dupla deve escrever uma consulta SQL que agrupe os pedidos pelo cliente_id e conte os pedidos de cada cliente.  
+  - Os alunos devem também apresentar a tabela de contagens por cliente.  
+
+- **Exemplo de consulta que pode ser usado:**  
+  ```sql
+  SELECT cliente_id, COUNT(*) AS quantidade_pedidos
+  FROM pedidos
+  GROUP BY cliente_id;
+  ```
+
+- **Apoio do professor:**  
+  - Acompanhar a resolução das duplas.  
+  - Fornecer ajuda quando necessário.  
+  - Verificar se as consultas estão corretas.  
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Os alunos apresentam suas respostas e discutem as soluções.
+
+- **Perguntas para a turma:**  
+  - Como vocês identificaram os clientes?  
+  - O que aconteceria se usássemos uma coluna diferente do cliente_id?  
+  - Por que o COUNT(*) é usado aqui?
+
+- **Discussão:**  
+  - Comparar as respostas das duplas.  
+  - Destacar pontos fortes e fracos nas respostas.  
+  - Revisar a sintaxe correta de GROUP BY e COUNT.
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Objetivo:** Verificar o domínio do conteúdo pela entrega de uma consulta SQL e a tabela de contagens por cliente.
+
+- **Critérios de avaliação:**  
+  - A consulta SQL está correta?  
+  - A tabela de contagens está de acordo com a consulta?  
+  - O aluno explica o que está fazendo na consulta?  
+
+- **Avaliação:**  
+  - Os alunos devem entregar a consulta SQL e a tabela de resultados.  
+  - O professor verifica a resposta e anota as observações.
+
+---
+
+### **6. Encerramento (5 minutos)**
+
+**Objetivo:** Reforçar o conteúdo e preparar os alunos para a próxima aula.
+
+- **Resumo da aula:**  
+  - GROUP BY e COUNT são ferramentas essenciais para agrupar e contar registros.  
+  - A consulta deve ser escrita com cuidado para obter resultados corretos.  
+
+- **Próxima aula:**  
+  - Introdução a JOINs e operações de filtragem com WHERE.  
+
+- **Perguntas finais:**  
+  - Como vocês aplicariam isso em um sistema de venda?  
+  - O que aconteceria se tivermos dados duplicados?
+
+---
+
+**Aulas de apoio:**  
+- Tabela de pedidos com dados de exemplo (exemplo de 10 registros com cliente_id e data).  
+- Ambiente SQLite com acesso ao banco de dados.
+
+--- 
+
+**Nota:** Este plano de aula pode ser adaptado conforme o nível de conhecimento dos alunos e o tempo disponível para aulas práticas.

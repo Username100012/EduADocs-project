@@ -1,0 +1,133 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Estruturas de Repetição em Python – Laço `for`  
+**Duração:** 50 minutos  
+**Objetivo:** Entender e implementar estruturas de repetição `for` para calcular a soma dos inteiros de 1 até um limite informado.  
+**Metodologia:** Exposição dialogada + resolução de exercícios em duplas.  
+**Recursos:** Computadores com Python 3, editor de código (ex: VS Code, Thonny), enunciado do problema e quadro.
+
+---
+
+## **1. Introdução (5 minutos)**
+
+**Professor:**  
+Vamos falar sobre estruturas de repetição em Python. Já vimos o `while`, mas hoje vamos explorar o `for`.  
+O `for` é usado quando sabemos o número de iterações antecipadamente, como em listas, intervalos ou sequências numéricas.  
+
+**Pergunta para o aluno:**  
+Em quais situações o `for` é mais adequado do que o `while`?  
+
+**(Espera respostas, explique com exemplos. Ex: contar de 1 a 10, percorrer uma lista.)**
+
+---
+
+## **2. Aula Teórica (10 minutos)**
+
+**Professor:**  
+Vamos ver como o `for` pode ser usado para calcular a soma dos números de 1 até um limite.  
+
+### **Sintaxe do `for` com intervalo numérico:**
+```python
+for i in range(inicio, fim + 1):
+    # bloco de código
+```
+
+**Exemplo:**  
+```python
+soma = 0
+for i in range(1, 6):
+    soma += i
+print(soma)
+```
+**Saída:** 15
+
+**Professor:**  
+Agora, vamos entender como o `range()` funciona. O `range(início, fim)` vai do `início` até `fim - 1`. Para incluir o `fim`, devemos adicionar `+1`.  
+
+**Pergunta:**  
+Qual seria o resultado da linha `range(1, 6)`?  
+
+**(Resposta: 1, 2, 3, 4, 5)**
+
+---
+
+## **3. Resolução de Exercício em Duplas (20 minutos)**
+
+**Professor:**  
+Vamos resolver em duplas um problema. Cada dupla receberá um enunciado e um quadro para rastrear o cálculo.  
+
+### **Enunciado do Problema:**
+Escreva um programa que leia um número inteiro positivo `n` e calcule a soma dos números inteiros de 1 até `n` usando um `for`.  
+Ao final, imprima o valor da soma.
+
+### **Passos para Resolver:**
+1. Solicitar o valor de `n`.
+2. Inicializar uma variável `soma = 0`.
+3. Usar um `for` de `1` até `n` (inclusive).
+4. Somar cada número à variável `soma`.
+5. Imprimir o resultado.
+
+### **Exemplo de Tabela de Rastreamento (para n = 5):**
+| Iteração | i | soma |
+|----------|---|------|
+| 1        | 1 | 1    |
+| 2        | 2 | 3    |
+| 3        | 3 | 6    |
+| 4        | 4 | 10   |
+| 5        | 5 | 15   |
+
+**Professor:**  
+Vamos garantir que cada dupla tenha o enunciado, o quadro de rastreamento e o editor de código aberto.  
+
+---
+
+## **4. Apresentação e Avaliação (10 minutos)**
+
+**Professor:**  
+Agora, cada dupla apresentará o código e a tabela de rastreamento para os limites 1 e 5.  
+
+### **Critérios de Avaliação:**
+- **Código:** Implementação correta do `for` e da soma.
+- **Tabela de Rastreamento:** Correto para os limites 1 e 5.
+- **Entrega:** Código e tabela de rastreamento em formato digital ou impresso.
+
+**Professor:**  
+Revisamos os códigos e as tabelas. Vamos verificar se a lógica está correta e se o código funciona como esperado.  
+
+---
+
+## **5. Conclusão (5 minutos)**
+
+**Professor:**  
+Hoje aprendemos a usar o laço `for` para calcular a soma de números em um intervalo. A estrutura `for` é muito útil quando sabemos antecipadamente o número de iterações.  
+
+**Pergunta para reflexão:**  
+Você sabe como o `for` pode ser usado para percorrer listas ou strings? Vamos explorar isso em aulas futuras.  
+
+---
+
+## **Material para Entrega:**
+- **Código Python:** Calcula a soma dos números de 1 até `n`.
+- **Tabela de Rastreamento:** Para `n = 1` e `n = 5`.
+
+---
+
+## **Anexo: Exemplo de Código**
+
+```python
+n = int(input("Digite um número inteiro positivo: "))
+soma = 0
+for i in range(1, n + 1):
+    soma += i
+print("A soma dos números de 1 até", n, "é:", soma)
+```
+
+---
+
+## **Observações:**
+- A atividade pode ser adaptada para diferentes níveis de dificuldade.
+- Recomenda-se revisar o conceito de `range()` antes de introduzir a estrutura `for`.
+- A dupla pode ter um aluno com mais conhecimento para orientar o outro.
+
+---
+
+**Fim da aula.**

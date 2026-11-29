@@ -1,0 +1,104 @@
+# Plano de Aula: Funções com Parâmetros e Retorno em Python
+
+**Disciplina:** Programação Estruturada / Introdução à Computação  
+**Nível:** Graduação em Computação  
+**Tópico:** Funções com parâmetros e retorno de valores (Python)  
+**Duração Total:** 50 minutos  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Definir uma função em Python utilizando a sintaxe correta (`def`).
+*   Utilizar parâmetros de entrada para receber dados (três notas).
+*   Implementar lógica interna para realizar cálculos matemáticos.
+*   Usar o comando `return` para enviar um valor calculado (a média) de volta ao ponto de chamada da função.
+*   Chamar a função corretamente e interpretar o resultado retornado.
+
+### 2. Metodologia Didática
+A aula seguirá a abordagem **Exposição Dialogada** seguida de **Resolução Prática em Duplas**:
+1.  **Introdução Teórica Dialogada:** O professor apresenta conceitos fundamentais, questionando a necessidade de funções e explicando o fluxo de dados (entrada $\to$ processamento $\to$ saída).
+2.  **Exercício Guiado:** Os alunos aplicam o conhecimento em tempo real com suporte imediato.
+3.  **Avaliação Formativa:** Verificação da compreensão através da execução do código.
+
+### 3. Materiais Necessários
+*   Computadores para cada dupla com ambiente Python 3 instalado (Jupyter, IDLE ou VS Code).
+*   Editor de código configurado.
+*   Conjunto impresso ou projetor de exemplos de notas de alunos fictícios.
+*   Quadro branco e marcadores para anotações rápidas.
+
+---
+
+### 4. Roteiro da Aula (50 minutos)
+
+#### Fase 1: Introdução Dialogada e Conceitos Fundamentais (10 min)
+*   **Ativação:** O professor escreve no quadro três notas aleatórias (ex: `8, 9, 7`) e pergunta: *"Como calcularíamos a média sem usar uma função? Como evitamos repetir o cálculo se precisarmos de mais notas?"*.
+*   **Explicação Conceitual:**
+    *   Diferença entre variável local e global.
+    *   O conceito de **Encapsulamento**: separar a lógica do cálculo da execução.
+    *   Sintaxe básica: `def nome_funcao(parâmetro1, parâmetro2): ... return resultado`.
+*   **Exemplo Visual no Quadro:** Desenhar o fluxo de dados: Parâmetros $\xrightarrow{\text{função}}$ Processamento $\xrightarrow{\text{return}}$ Retorno.
+
+#### Fase 2: Resolução de Exercício Guiado (15 min)
+*   **Contexto:** Os estudantes estão em duplas. O professor disponibiliza o código inicial incompleto no editor.
+*   **Desafio:** Implementar a função `calcular_media` que recebe três notas e retorna a média aritmética.
+*   **Passos para os alunos:**
+    1.  Definir a função `calcula_media(nota1, nota2, nota3)`.
+    2.  Calcular a soma das notas dentro da função.
+    3.  Dividir pela quantidade de notas (3).
+    4.  Usar `return` para enviar o resultado.
+*   **Intervenção:** O professor circula pelas duplas, fazendo perguntas dialogadas: *"Por que não podemos fazer o cálculo direto no código principal agora?"*, *"Como a função sabe quantas notas recebe?"*.
+
+#### Fase 3: Exercício Prático e Chamada da Função (15 min)
+*   **Desafio Expandido:** Agora que a função está definida, os alunos devem criar um bloco de código principal para testar a função com dados reais.
+*   **Tarefa:**
+    1.  Criar três variáveis (`n1`, `n2`, `n3`) com valores diferentes para cada dupla.
+    2.  Chamar a função: `media = calcula_media(n1, n2, n3)`.
+    3.  Imprimir o resultado no terminal.
+*   **Validação:** O professor verifica se os alunos estão imprimindo o retorno da função e não apenas escrevendo a variável manualmente.
+
+#### Fase 4: Avaliação Formativa (10 min)
+*   **Entrega:** Cada dupla deve entregar (salvar ou copiar para um arquivo de texto) o código completo contendo:
+    1.  A definição da função.
+    2.  Três chamadas distintas da função com argumentos diferentes.
+    3.  O valor retornado exibido para cada chamada.
+*   **Critérios de Avaliação:**
+    *   Correta sintaxe (`def`, `return`).
+    *   Lógica matemática acurada (Soma / 3).
+    *   Demonstração clara das três chamadas e seus respectivos retornos no terminal.
+
+---
+
+### 5. Exemplo Esperado de Código dos Alunos
+
+```python
+# Definição da função com parâmetros e retorno
+def calcular_media(n1, n2, n3):
+    soma = n1 + n2 + n3
+    media = soma / 3
+    return media
+
+# Chamada 1
+nota_a = 8.5
+nota_b = 9.0
+nota_c = 7.0
+media_1 = calcular_media(nota_a, nota_b, nota_c)
+print(f"Média das notas {nota_a}, {nota_b} e {nota_c}: {media_1}")
+
+# Chamada 2
+nota_d = 10
+nota_e = 5
+nota_f = 6
+media_2 = calcular_media(nota_d, nota_e, nota_f)
+print(f"Média das notas {nota_d}, {nota_e} e {nota_f}: {media_2}")
+
+# Chamada 3
+nota_g = 4.5
+nota_h = 8.0
+nota_i = 9.5
+media_3 = calcular_media(nota_g, nota_h, nota_i)
+print(f"Média das notas {nota_g}, {nota_h} e {nota_i}: {media_3}")
+```
+
+### 6. Considerações Finais
+No encerramento, o professor deve destacar como essa estrutura de função é a base para módulos e bibliotecas complexas na engenharia de software, reforçando que "reutilizar código" é uma das maiores práticas da computação profissional.

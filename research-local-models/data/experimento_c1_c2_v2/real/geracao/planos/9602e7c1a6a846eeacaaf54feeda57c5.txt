@@ -1,0 +1,54 @@
+**Plano de Aula: Listas em Python**
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração:** 50 minutos
+
+**Objetivo de Aprendizagem:**
+
+* Conhecer a estrutura de dados lista em Python e suas operações básicas.
+* Saber como criar e manipular listas em Python.
+* Entender como selecionar elementos específicos de uma lista e preservar a ordem original.
+* Aprender a utilizar a função filter() para criar novas listas com base em critérios específicos.
+
+**Metodologia:**
+
+1. **Introdução** (5 minutos)
+	* Apresentar a estrutura de dados lista em Python e suas características.
+	* Fazer perguntas para verificar se os estudantes já conhecem a estrutura de dados lista.
+2. **Exposição Dialogada** (15 minutos)
+	* Apresentar as operações básicas de listas em Python (criação, manipulação, indexação, etc.).
+	* Fazer perguntas e discutir exemplos para garantir que os estudantes entendam as operações básicas.
+3. **Resolução de Exercícios em Duplas** (15 minutos)
+	* Distribuir exercícios em duplas para os estudantes:
+		+ Criar uma lista de inteiros e selecionar apenas os números pares.
+		+ Criar uma lista de strings e remover espaços em branco.
+		+ Criar uma lista de números e calcular a média.
+	* Encorajar os estudantes a discutir e resolver os exercícios em duplas.
+4. **Resolução de Exercícios em Grupo** (10 minutos)
+	* Peça a cada dupla para apresentar os resultados dos exercícios.
+	* Discutir os resultados e responder a perguntas.
+5. **Atividade de Avaliação** (5 minutos)
+	* Distribuir a atividade de avaliação:
+		+ Crie uma lista de inteiros e construa uma nova lista contendo apenas os números pares.
+		+ Demonstre os resultados para as seguintes listas vazia, sem números pares e com valores repetidos.
+
+**Materiais:**
+
+* Computador com Python 3
+* Editor de código
+* Listas de exemplo
+* Quadro
+
+**Avaliação:**
+
+* O estudante deverá entregar o código e demonstrar os resultados para as seguintes listas:
+	+ Vazia
+	+ Sem números pares
+	+ Com valores repetidos
+
+**Observações:**
+
+* Lembre-se de distribuir os exercícios e a atividade de avaliação com tempo suficiente para os estudantes completá-los.
+* Encoraje os estudantes a perguntar se tiverem dúvidas durante a aula.
+* Certifique-se de que os estudantes entendam as operações básicas de listas em Python antes de passar para a atividade de avaliação.

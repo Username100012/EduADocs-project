@@ -1,0 +1,64 @@
+# Plano de Aula: Modelagem Entidade-Relacionamento (ER) para Sistemas de Empréstimos
+
+**Disciplina:** Engenharia de Software / Banco de Dados  
+**Público-alvo:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Tópico:** Modelagem Entidade-Relacionamento (ER) – Caso: Sistema de Empréstimos de Biblioteca  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Identificar as entidades principais e seus atributos em um sistema de empréstimos.
+*   Definir os relacionamentos entre essas entidades e determinar suas cardinalidades (um-para-muitos, muitos-para-muitos).
+*   Construir um diagrama ER lógico correto utilizando papel e lápis.
+*   Justificar as escolhas de cardinalidade com base nas regras de negócio do sistema.
+
+### 2. Materiais Necessários
+*   Descrição funcional simplificada de um sistema de biblioteca (distribuída previamente ou lida no quadro).
+*   Papel, canetas/lápis e borracha para cada aluno.
+*   Quadro branco e marcadores (para o professor demonstrar).
+
+### 3. Estrutura da Aula (Cronograma de 50 min)
+
+#### Introdução e Contextualização (10 minutos)
+*   **Exposição Dialogada:** O professor inicia apresentando a necessidade de organizar dados em sistemas informatizados, introduzindo brevemente o Modelo Entidade-Relacionamento (MER/ER).
+*   **Leitura do Caso:** Leitura rápida da "Carta de Dados" (regras do sistema) projetada no quadro ou distribuída.
+    *   *Regras do Sistema:*
+        1.  A biblioteca possui livros, que possuem título, autor e ISBN.
+        2.  Existem associados que podem pedir empréstimos.
+        3.  Um associado pode pegar vários livros, mas um livro específico só pode ser emprestado para um único associado por vez (exclusividade do empréstimo).
+        4.  O sistema deve registrar a data de empréstimo e previsão de devolução.
+*   **Discussão Guiada:** Perguntas rápidas ao turma: "Quem são os atores principais?", "O que acontece quando alguém pega um livro?".
+
+#### Desenvolvimento da Modelagem (25 minutos)
+*   **Identificação de Entidades:** O professor escreve no quadro as entidades identificadas (Livro, Associado) e convida os alunos a sugerirem outras ou atributos adicionais.
+    *   *Atividade Prática:* Os alunos devem listar no papel as entidades e atributos propostos no caso.
+*   **Definição de Relacionamentos e Cardinalidades:**
+    *   O professor explica como conectar "Livro" e "Associado".
+    *   Debate sobre a cardinalidade: Um livro pode ter muitos empréstimos ao longo do tempo? Sim. Um associado pode pegar muitos livros? Sim. Mas, no momento presente, um livro está com quem? (Foco na cardinalidade do relacionamento de posse).
+    *   Distinção entre Entidade forte e relação fraca (O "Empréstimo" é uma entidade derivada ou apenas uma relação?). *Nota para professor:* Para simplificar em 50 min, modelaremos o empréstimo como uma relação ternária ou associando diretamente, mas destacando a necessidade de registrar a data.
+*   **Esboço no Quadro:** O professor desenha um esboço rápido da solução ideal, explicando a notação escolhida (ex: Crow's Foot ou UML simplificada), focando na representação visual das cardinalidades (1:N).
+
+#### Atividade em Duplas (10 minutos)
+*   **Resolução de Exercícios:** Os alunos formam duplas.
+    *   **Tarefa:** Desenhar o diagrama ER completo no papel, incluindo:
+        1.  Entidades e atributos (ovals ou retângulos).
+        2.  Relacionamentos (linhas com nomes).
+        3.  Cardinalidades anotadas corretamente nas extremidades das linhas.
+    *   **Desafio:** As duplas devem decidir qual entidade adicional incluir para controlar o histórico de empréstimos (criando uma tabela intermediária) ou justificar se a relação direta é suficiente para o modelo conceitual.
+
+#### Encerramento e Avaliação (5 minutos)
+*   **Apresentação Rápida:** Duas duplas voluntárias mostram seus diagramas no quadro (projetado ou colado).
+*   **Feedback Imediato:** O professor corrige erros comuns de cardinalidade (ex: marcar 1:1 quando deveria ser 1:N) e normaliza a nomenclatura.
+*   **Instruções para Tarefa de Casa/Formal:** Explicação de que o desenho feito no papel será escaneado/entregue na próxima aula como parte da avaliação formal, onde deverão anexar uma justificativa escrita das duas cardinalidades mais complexas escolhidas (ex: por que o livro não pode ser emprestado para dois associados simultaneamente).
+
+---
+
+### 4. Critérios de Avaliação
+A avaliação será composta por:
+1.  **Produto:** O diagrama ER desenhado em papel durante a aula.
+2.  **Justificativa:** Texto curto (aprox. 10 linhas) anexado ao diagrama, explicando logicamente as escolhas das cardinalidades (ex: "A cardinalidade é M:N porque um livro pode ser emprestado para múltiplos associados em momentos diferentes, e um associado pode pegar múltiplos livros").
+
+### 5. Recursos Didáticos Adicionais
+*   No caso de falta de material físico, o professor pode utilizar o quadro branco como suporte principal durante a etapa de duplas, enquanto os alunos desenham no caderno ou em tablets (se disponível), copiando a lógica apresentada no quadro.

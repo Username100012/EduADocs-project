@@ -1,0 +1,54 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Objetivos:**
+
+* Conceituar a cláusula SELECT e WHERE em SQL;
+* Aplicar a cláusula WHERE para filtrar registros em uma tabela;
+* Utilizar a cláusula SELECT para selecionar campos específicos de uma tabela.
+
+**Duração:** 50 minutos
+
+**Materiais:**
+
+* Computador com SQLite e biblioteca de exemplo de produtos;
+* Quadro para anotações;
+* Papel e caneta para notas.
+
+**Aula:**
+
+**Exposição (15 minutos)**
+
+* Inicie a aula perguntando se os estudantes já conhecem a cláusula SELECT e WHERE em SQL.
+* Explique que a cláusula SELECT é utilizada para selecionar campos específicos de uma tabela, enquanto a cláusula WHERE é utilizada para filtrar os registros de uma tabela com base em condições específicas.
+* Use o quadro para exemplificar a sintaxe básica das cláusulas SELECT e WHERE.
+* Mostre um exemplo de consulta que selecione todos os campos de uma tabela e outro exemplo que selecione apenas o nome e preço dos produtos.
+
+**Resolução de Exercícios em Duplas (20 minutos)**
+
+* Distribua os estudantes em duplas e forneça a seguinte consulta como exemplo:
+```sql
+SELECT nome, preco FROM produtos;
+```
+* Peça que as duplas execute a consulta e mostre o resultado na tabela de produtos.
+* Em seguida, peça que as duplas modifiquem a consulta para selecionar apenas os produtos com preço superior a 100, usando a cláusula WHERE:
+```sql
+SELECT nome, preco FROM produtos WHERE preco > 100;
+```
+* Peça que as duplas execute a consulta modificada e mostre o resultado na tabela de produtos.
+
+**Atividade (10 minutos)**
+
+* Peça que os estudantes escrevam uma consulta que selecione o nome e o preço dos produtos com preço superior a 100, utilizando a cláusula WHERE.
+* Peça que os estudantes execute a consulta e mostre a tabela resultante.
+* Peça que os estudantes expliquem quais registros foram excluídos pelo filtro.
+
+**Avaliação (5 minutos)**
+
+* Peça que os estudantes entreguem a consulta SQL e a tabela resultante.
+* Avalie a consulta SQL e a tabela resultante para verificar se os estudantes entenderam corretamente a cláusula SELECT e WHERE.
+* Verifique se os estudantes explicaram corretamente quais registros foram excluídos pelo filtro.
+
+**Conclusão**
+
+* Conclua a aula reforçando a importância da cláusula SELECT e WHERE em SQL e como elas podem ser utilizadas para selecionar e filtrar registros em uma tabela.
+* Peça que os estudantes façam perguntas se tiverem alguma dúvida.

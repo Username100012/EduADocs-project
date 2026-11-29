@@ -1,0 +1,74 @@
+**Plano de Aula: Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+* Compreender a modelagem entidade-relacionamento e sua importância em sistemas de informação;
+* Construir um diagrama entidade-relacionamento para um sistema de empréstimos de biblioteca;
+* Justificar duas cardinalidades com base nas regras do sistema apresentado.
+
+**Materiais:**
+
+* Papel
+* Lápis
+* Quadro
+* Diagramas entidade-relacionamento
+* Exemplos de sistemas de empréstimos de biblioteca (opcional)
+
+**Preparação:**
+
+* Antes da aula, prepare um exemplo de sistema de empréstimos de biblioteca, incluindo as entidades, atributos e relacionamentos.
+* Coloque o exemplo na parede para que os alunos o possam ver.
+
+**Aula:**
+
+**Parte 1: Introdução (5 minutos)**
+
+* Apresente a modelagem entidade-relacionamento e sua importância em sistemas de informação.
+* Explique que a modelagem entidade-relacionamento é uma técnica para representar a estrutura de um sistema de informação.
+* Peça aos alunos se já conhecem a técnica de modelagem entidade-relacionamento.
+
+**Parte 2: Descrição do Sistema (10 minutos)**
+
+* Descreva o sistema de empréstimos de biblioteca apresentado, incluindo as entidades, atributos e relacionamentos.
+* Peça aos alunos para identificar as entidades, atributos e relacionamentos do sistema.
+
+**Parte 3: Construção do Diagrama (15 minutos)**
+
+* Distribua papel e lápis para os alunos.
+* Peça aos alunos para criar um diagrama entidade-relacionamento para o sistema de empréstimos de biblioteca.
+* Instruções:
+ + Identifique as entidades do sistema (ex: livros, emprestadores, empréstimos, etc.).
+ + Atributos: identifique os atributos de cada entidade (ex: título do livro, nome do emprestador, etc.).
+ + Relacionamentos: identifique os relacionamentos entre as entidades (ex: um livro pode ser emprestado por um emprestador, etc.).
+ + Cardinalidades: identifique as cardinalidades dos relacionamentos (ex: um livro pode ter vários emprestadores, etc.).
+* Peça aos alunos para trabalhar em duplas e construir o diagrama.
+
+**Parte 4: Resolução de Exercícios (15 minutos)**
+
+* Distribua os exercícios para os alunos resolverem em duplas.
+* Exercícios:
+ + Justifique duas cardinalidades com base nas regras do sistema apresentado.
+ + Explique como as cardinalidades afetam a capacidade de armazenamento e processamento do sistema.
+* Peça aos alunos para apresentar suas soluções e justificações.
+
+**Parte 5: Avaliação (5 minutos)**
+
+* Peça aos alunos para entregar o diagrama e justificativa das cardinalidades.
+* Avalie a qualidade do diagrama e a justificação das cardinalidades.
+
+**Conclusão:**
+
+* Conclua a aula destacando a importância da modelagem entidade-relacionamento em sistemas de informação.
+* Peça aos alunos para refletir sobre o que aprenderam e como podem aplicar essa técnica em futuras tarefas.
+
+**Avaliação:**
+
+* A avaliação será feita com base no diagrama entidade-relacionamento e justificação das cardinalidades.
+* O diagrama deve ser claro, completo e coerente.
+* A justificação das cardinalidades deve ser clara e precisa.
+
+**Duração total:** 50 minutos
+
+**Nota:** O plano de aula pode ser adaptado de acordo com as necessidades e objetivos específicos da turma.

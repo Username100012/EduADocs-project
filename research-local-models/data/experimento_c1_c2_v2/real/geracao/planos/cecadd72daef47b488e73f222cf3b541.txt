@@ -1,0 +1,163 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** SELECT e WHERE em SQL  
+**Duração:** 50 minutos  
+**Objetivo:** Compreender e aplicar os comandos SELECT e WHERE para filtrar dados em consultas SQL.  
+**Competência:** Utilizar operadores lógicos e condições para extração de dados em bancos de dados relacional.  
+**Recursos:** Computador com SQLite, tabela de produtos com dados de exemplo, quadro branco, folha de atividade.  
+**Metodologia:** Exposição dialogada, resolução de exercícios em duplas, avaliação com entrega de consulta SQL e análise da tabela resultante.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+Boa tarde, pessoal! Hoje vamos aprender sobre dois comandos fundamentais da linguagem SQL: **SELECT** e **WHERE**.  
+Vamos ver como podemos extrair dados específicos de uma tabela, usando condições de filtragem.  
+Esses comandos são essenciais para consultas no banco de dados, especialmente quando precisamos selecionar registros que atendam a determinados critérios.
+
+**Estudante:**  
+*Respostas esperadas:*  
+- "SELECT é para escolher colunas e tabelas."  
+- "WHERE é para definir condições."
+
+**Professor:**  
+Muito bem! Vamos então explorar como funcionam esses comandos juntos.
+
+---
+
+### **2. Aula Teórica (15 minutos)**
+
+**Professor:**  
+Vamos iniciar com a estrutura básica da consulta SQL:
+
+```sql
+SELECT coluna1, coluna2
+FROM tabela
+WHERE condição;
+```
+
+**Explicação:**
+
+- `SELECT`: Escolhe as colunas que queremos exibir.
+- `FROM`: Indica de qual tabela vamos buscar os dados.
+- `WHERE`: Define uma condição para filtrar os registros.
+
+**Exemplo:**
+```sql
+SELECT nome, preco
+FROM produtos
+WHERE preco > 100;
+```
+
+**Professor:**  
+Vamos entender cada parte da consulta acima.  
+O `WHERE` é usado para filtrar dados.  
+Podemos usar operadores como `>`, `<`, `=`, `!=`, `BETWEEN`, `IN`, `LIKE`, etc.
+
+**Estudante:**  
+*Respostas esperadas:*  
+- "WHERE filtra os registros que atendem a uma condição."
+- "Podemos usar > para selecionar valores maiores que um número."
+
+**Professor:**  
+Muito bem! Vamos ver agora como essa consulta se comporta na prática.
+
+---
+
+### **3. Exercício Prático em Duplas (20 minutos)**
+
+**Professor:**  
+Agora, vamos usar o SQLite para praticar.  
+Cada dupla receberá um computador com uma tabela de produtos predefinida com os seguintes dados:
+
+| ID | nome       | preco |
+|----|------------|--------|
+| 1  | Caneta     | 5.00   |
+| 2  | Notebook   | 2000.00|
+| 3  | Mouse      | 80.00  |
+| 4  | Monitor    | 150.00 |
+| 5  | Teclado    | 120.00 |
+| 6  | Notebook   | 1800.00|
+
+**Instruções para as duplas:**
+1. Abra o SQLite e crie a tabela `produtos` com os dados acima.
+2. Escreva uma consulta que selecione o **nome** e o **preço** dos produtos com **preço superior a 100**.
+3. Execute a consulta e anote os resultados.
+4. Explique quais registros foram **excluídos** pelo filtro (i.e., quais produtos não atendem à condição).
+
+**Professor:**  
+Vamos fazer uma rápida revisão do que precisamos fazer.  
+Queremos selecionar nome e preço, da tabela produtos, onde o preço é maior que 100.  
+Então, a consulta correta seria:
+
+```sql
+SELECT nome, preco
+FROM produtos
+WHERE preco > 100;
+```
+
+**Estudante:**  
+*Respostas esperadas:*  
+- "A consulta vai mostrar os produtos cujo preço é maior que 100."
+- "Os produtos com preço 5, 80 e 150 não serão mostrados."
+
+---
+
+### **4. Avaliação e Entrega (10 minutos)**
+
+**Professor:**  
+Agora, vamos concluir a aula.  
+Cada estudante deve entregar:
+
+1. **A consulta SQL** que seleciona nome e preço dos produtos com preço superior a 100.
+2. **A tabela resultante** da consulta.
+3. **Explicação** de quais registros foram **excluídos** pelo filtro.
+
+**Exemplo de resposta esperada:**
+
+- **Consulta SQL:**
+  ```sql
+  SELECT nome, preco
+  FROM produtos
+  WHERE preco > 100;
+  ```
+
+- **Tabela resultante:**
+  | nome       | preco  |
+  |------------|--------|
+  | Notebook   | 2000.00|
+  | Notebook   | 1800.00|
+  | Teclado    | 120.00 |
+  | Monitor    | 150.00 |
+
+- **Explicação:**
+  Os registros excluídos foram:
+  - Caneta (R$5,00)
+  - Mouse (R$80,00)
+  Porque seu preço é inferior a R$100.
+
+---
+
+### **5. Encerramento (5 minutos)**
+
+**Professor:**  
+Hoje aprendemos a usar os comandos `SELECT` e `WHERE` para extrair dados específicos de uma tabela.  
+Esses comandos são fundamentais para consultas em SQL e ajudam a filtrar informações com base em condições.  
+Agora, é hora de fazer o trabalho de casa e entregar a consulta SQL, a tabela resultante e a explicação dos registros excluídos.
+
+**Estudante:**  
+*Respostas esperadas:*  
+- "Entendi como usar WHERE para filtrar dados."
+- "Vou fazer a consulta e entregar conforme solicitado."
+
+---
+
+### **6. Recursos Complementares (Opcional)**
+
+- Material de apoio com exemplos de consultas SQL.
+- Vídeo sobre operadores lógicos em SQL.
+- Tabelas com mais dados para prática adicional.
+
+---
+
+**Fim da aula.** 🚀

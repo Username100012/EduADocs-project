@@ -1,0 +1,114 @@
+**Plano de Aula – Refatoração por Extração de Função em Código Python com Duplicação**
+
+---
+
+**Disciplina:** Computação  
+**Tema:** Refatoração por extração de função em código Python com duplicação  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá extrair uma função de um trecho de código duplicado, preservando os resultados observados nos testes fornecidos.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+- **Objetivo da aula:** Introduzir o conceito de refatoração, com foco na extração de funções para reduzir a duplicação de código.
+- **Importância:** Refatoração é uma prática essencial para manter código limpo, fácil de manter e reutilizável.
+- **Definição de duplicação de código:** Código que realiza a mesma tarefa em mais de um lugar no programa.
+- **Benefícios da extração de função:** Melhor legibilidade, manutenibilidade, reutilização e redução de bugs.
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+- **Refatoração:** Processo de reestruturar código sem alterar seu comportamento.
+- **Extração de função:** Criar uma função que encapsule um trecho de código repetido.
+- **Exemplo prático:** Mostrar um trecho de código com duplicação e como transformá-lo em uma função.
+- **Preservação de resultados:** A função deve produzir os mesmos resultados que o código original.
+- **Testes de regressão:** Testes que verificam se a alteração não quebra a funcionalidade do programa.
+
+---
+
+### **3. Apresentação do Código com Duplicação (10 minutos)**
+
+- **Código inicial (antes da refatoração):**
+  ```python
+  def calcular_area_retangulo(comprimento, largura):
+      return comprimento * largura
+
+  def calcular_area_quadrado(lado):
+      return calcular_area_retangulo(lado, lado)
+
+  # Testes
+  print(calcular_area_quadrado(5))
+  print(calcular_area_retangulo(4, 6))
+  ```
+
+- **Observação:** A função `calcular_area_retangulo` está sendo usada duas vezes, uma vez como uma função geral e outra como uma função específica para quadrados.
+- **Questão de reflexão:** Por que esse código está duplicado? Como podemos melhorar isso?
+
+---
+
+### **4. Exercício em Duplas (20 minutos)**
+
+- **Instruções:** Cada dupla deve:
+  1. Analisar o código apresentado e identificar o trecho duplicado.
+  2. Extrair esse trecho em uma função.
+  3. Remover a duplicação.
+  4. Testar o código com os testes fornecidos.
+  5. Entregar o código antes e depois da refatoração.
+  6. Explicar qual duplicação foi removida e como isso melhora o código.
+
+- **Código fornecido para refatoração:**
+  ```python
+  def calcular_area_retangulo(comprimento, largura):
+      return comprimento * largura
+
+  def calcular_area_quadrado(lado):
+      return calcular_area_retangulo(lado, lado)
+
+  def calcular_area_triangulo(base, altura):
+      return (base * altura) / 2
+
+  # Testes
+  print(calcular_area_quadrado(5))
+  print(calcular_area_retangulo(4, 6))
+  print(calcular_area_triangulo(10, 4))
+  ```
+
+- **Testes de regressão fornecidos:**
+  - `calcular_area_quadrado(5)` → Deve retornar 25
+  - `calcular_area_retangulo(4, 6)` → Deve retornar 24
+  - `calcular_area_triangulo(10, 4)` → Deve retornar 20
+
+---
+
+### **5. Discussão e Avaliação (5 minutos)**
+
+- **Avaliação:** Cada dupla apresentará o código antes e depois da refatoração.
+- **Critérios de avaliação:**
+  - Código refatorado com extração de função.
+  - Preservação dos resultados nos testes.
+  - Explicação clara da duplicação removida.
+  - Código limpo e bem estruturado.
+
+---
+
+### **6. Conclusão (5 minutos)**
+
+- **Resumo da aula:** Refatoração é uma prática essencial para manter código limpo e reutilizável.
+- **Importância da extração de função:** Reduz duplicação, melhora a legibilidade e facilita a manutenção.
+- **Reforço:** Refatoração não altera o comportamento do programa, apenas melhora sua estrutura.
+
+---
+
+### **Materiais Necessários:**
+
+- Computador com Python 3 instalado.
+- Código com duplicação.
+- Testes de regressão.
+- Quadro para anotações e explicações.
+
+---
+
+**Nota:** Este plano de aula pode ser adaptado conforme a necessidade da turma e o nível de conhecimento dos estudantes.

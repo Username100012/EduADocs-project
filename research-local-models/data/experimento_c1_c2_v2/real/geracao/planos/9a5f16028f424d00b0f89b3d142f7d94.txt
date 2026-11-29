@@ -1,0 +1,62 @@
+**Plano de Aula**
+
+**Objetivos**
+
+- Entender a estrutura de funções em Python com parâmetros e retorno.
+- Implementar uma função que calcula e retorna a média aritmética de três notas.
+- Aprender a trabalhar em equipe, partindo de um exemplo de problema com um par de argumentos e retornando um valor com um valor de entrada.
+
+**Preparativos**
+
+- Preparar os materiais necessários:
+  - Computador com Python 3 instalado.
+  - Editor de código (PyCharm, VSCode, etc.).
+  - Conjuntos de notas de exemplo (3-5 notas).
+  - Quadro para a apresentação.
+
+**Metodologia**
+
+1. **Introdução (5 minutos)**:
+   - Presentar o tema da aula: Funções com parâmetros e retorno em Python.
+   - Explicar a importância desses conceitos na programação.
+
+2. **Exposição Dialogada (10 minutos)**:
+   - Exibir exemplos simples de funções com parâmetros e retorno em Python.
+   - Explicar como as funções recebem e retornam valores.
+   - Utilizar um conjunto de notas de exemplo para ilustrar o funcionamento.
+
+3. **Desenvolvimento de Exercícios em Duplas (20 minutos)**:
+   - Dividir os alunos em duplas.
+   - Foram fornecidos conjuntos de notas de exemplo e quadrado para a apresentação.
+   - Os alunos devem desenvolver uma função que receba três notas como parâmetros e retorne sua média aritmética.
+   - Os alunos devem trabalhar em equipe para resolver o problema.
+   - Os professores devem monitorar a atenção e a colaboração.
+
+4. **Resolução de Exercícios (10 minutos)**:
+   - Os alunos devem apresentar suas funções, explicando o código e o processo de desenvolvimento.
+   - Os professores devem avaliar a apresentação e a implementação da função.
+
+**Alcance**
+
+- Aulas de 50 minutos.
+- 5 minutos de introdução.
+- 10 minutos de exposição dialogada.
+- 20 minutos de desenvolvimento de exercícios em duplas.
+- 10 minutos de resolução de exercícios.
+
+**Requisitos**
+
+- Python 3 instalado no computador.
+- Editor de código (PyCharm, VSCode, etc.).
+- Conjuntos de notas de exemplo.
+- Quadro para a apresentação.
+
+**Assinatura de Responsáveis**
+
+- Nome: [Nome do Professor]
+- Data: [Data da Aula]
+
+**Observação**
+
+- Os alunos devem respeitar o ambiente de aprendizagem e manter a privacidade dos colegas.
+- Os alunos devem trabalhar em equipe e compartilhar resultados em sala de aula.

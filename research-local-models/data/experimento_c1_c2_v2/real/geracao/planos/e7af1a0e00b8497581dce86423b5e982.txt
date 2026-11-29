@@ -1,0 +1,83 @@
+# Plano de Aula – Graduação em Computação
+
+## 1. Dados Gerais
+*   **Tópico:** Fundamentos de Banco de Dados: Cláusula `SELECT` e Filtro `WHERE`.
+*   **Disciplina:** Introdução aos Sistemas de Informação ou Banco de Dados.
+*   **Público-alvo:** Estudantes de graduação em Computação.
+*   **Duração:** 50 minutos.
+
+## 2. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+1.  Identificar a sintaxe básica para extrair colunas específicas de uma tabela usando `SELECT`.
+2.  Aplicar a cláusula `WHERE` para filtrar registros baseados em condições lógicas (valores numéricos).
+3.  Escrever uma consulta SQL completa que selecione o nome e o preço de produtos com custo superior a um valor específico.
+
+## 3. Metodologia Didática
+A aula seguirá uma abordagem ativa, dividida em duas etapas principais:
+*   **Exposição Dialogada (20 min):** O professor apresenta os conceitos fundamentais, corrigindo equívocos comuns e incentivando perguntas dos alunos sobre a lógica de execução do SQL.
+*   **Resolução de Exercícios em Duplas (30 min):** Os alunos trabalham em pares utilizando o SQLite para praticar a escrita da consulta e análise dos resultados, com supervisão docente.
+
+## 4. Materiais Necessários
+*   Projetor multimídia ou Quadro branco (para exposição).
+*   Computadores acessíveis por todos os alunos.
+*   Ambiente de execução SQL configurado com **SQLite**.
+*   Tabela de exemplo (`produtos`) pré-carregada com dados variados (preços abaixo e acima de 100).
+
+---
+
+## 5. Roteiro da Aula (Cronograma)
+
+### A. Introdução e Exposição Dialogada (20 minutos)
+
+**1. Contextualização (5 min)**
+*   O professor inicia revisando rapidamente o que foi visto sobre criação de tabelas e inserção de dados (`CREATE TABLE`, `INSERT`).
+*   **Diálogo:** "Quem já tentou buscar um arquivo específico em uma pasta usando apenas o nome? Como seria diferente se quíssemos filtrar por tamanho ou data?"
+*   Apresentação do objetivo: "Hoje vamos aprender a fazer exatamente isso no banco de dados usando duas palavras-chave: `SELECT` e `WHERE`."
+
+**2. Conceito de SELECT (5 min)**
+*   Explicação da sintaxe: `SELECT coluna1, coluna2 ...`.
+*   Diferença crucial: Selecionar `*` (todas as colunas) vs. selecionar apenas algumas.
+*   *Exemplo na tela:* Mostrar que ao usar `*`, o banco devolve toda a informação; ao listar nomes, só devolve o nome.
+
+**3. Conceito de WHERE (10 min)**
+*   Explicação da função de filtragem: A cláusula `WHERE` é o "guardião" que decide quais linhas chegarão à saída.
+*   Sintaxe básica de comparação: `coluna operador valor` (ex: `preço > 100`).
+*   **Ponto de atenção:** Discutir a ordem de execução (o banco lê tudo antes, mas apenas mostra o que bate na condição) e a importância dos dados exatos.
+
+### B. Prática Guiada em Duplas (30 minutos)
+
+**1. Preparação do Ambiente (2 min)**
+*   O professor projeta o script para criar uma tabela `produtos` com 10 registros fictícios (alguns com preço < 100, outros > 100).
+*   Exemplo de dados: *Laptop (R$ 5.000), Caneta (R$ 5,00), Mouse (R$ 80,00), Monitor (R$ 1.200).*
+
+**2. Exercício Prático em Duas (25 min)**
+*   **Tarefa:** Os alunos devem escrever e executar a seguinte consulta no SQLite:
+    > `SELECT nome, preco FROM produtos WHERE preco > 100;`
+*   **Dinâmica:**
+    *   Os alunos trocam de lugar ou dividem o trabalho (um escreve, o outro executa e verifica).
+    *   O professor circula pela sala, verificando se os filtros estão corretos.
+    *   Caso haja erros comuns (como esquecer a virgula entre as colunas ou usar `>=` ao invés de `>`), o professor faz perguntas diretas para que os alunos corrigam sozinhos ("Será que o monitor de R$ 100,00 aparece nesta lista? Por quê?").
+
+**3. Fechar a Prática (2 min)**
+*   Curto feedback geral sobre as dificuldades encontradas durante a execução e correção rápida de dúvidas recorrentes no quadro.
+
+---
+
+## 6. Avaliação e Encerramento
+
+### Critérios de Avaliação
+A avaliação ocorre durante e após o momento da prática em duplas. O estudante deve entregar:
+1.  **O código SQL escrito.**
+2.  **A tabela resultante** (prints ou exportação do SQLite).
+3.  **Uma explicação textual** respondendo à seguinte questão: *"Explique quais registros foram excluídos pelo filtro e por que o registro com preço igual a 100 não apareceu."*
+
+### Expectativa de Resultado
+O aluno demonstra sucesso se:
+*   A sintaxe da consulta está correta.
+*   O resultado exibe apenas produtos com preço estritamente superior a 100.
+*   A explicação identifica corretamente que os itens com preço igual ou inferior a 100 foram excluídos devido à condição de comparação `>`.
+
+### Encerramento (2 min)
+*   Retomar o objetivo da aula.
+*   Avisar sobre o próximo tema: Introdução a comandos de manipulação (`UPDATE` e `DELETE`).
+*   Instruir os alunos para salvar suas consultas no arquivo de exercícios da disciplina.

@@ -1,0 +1,81 @@
+## Plano de Aula: Testes Unitários de uma Função de Cálculo de Desconto em Python
+
+**Curso:** Graduação em Ciência da Computação
+**Disciplina:** Programação Orientada a Objetos / Testes de Software / Fundamentos de Desenvolvimento
+**Tópico:** Testes Unitários com `unittest` em Python
+**Duração:** 50 minutos
+**Público-Alvo:** Estudantes de Graduação em Computação
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:** Capacitar o estudante a escrever testes unitários eficazes para uma função de cálculo de desconto, garantindo a correção do comportamento da função sob diferentes condições.
+
+**Objetivos Específicos:**
+1. Compreender a importância dos testes unitários no ciclo de desenvolvimento de software.
+2. Entender a estrutura básica da biblioteca `unittest` do Python.
+3. Implementar testes que validem casos de uso regulares da função de desconto.
+4. Implementar testes que validem valores de fronteira (limites) da função de desconto.
+5. Desenvolver a habilidade de documentar e interpretar resultados de testes.
+
+### 2. Pré-requisitos
+
+* Conhecimento básico de Python (estruturas de dados, funções, classes).
+* Familiaridade com o conceito de funções e contratos de software.
+
+### 3. Recursos Necessários
+
+* **Hardware:** Computadores com acesso à internet.
+* **Software:** Python 3 instalado.
+* **Bibliotecas:** `unittest` (nativo do Python).
+* **Material de Apoio:** Quadro branco/Projetor, código de exemplo (função de desconto), exercícios impressos ou digitais.
+
+### 4. Estrutura da Aula (50 Minutos)
+
+| Tempo (min) | Etapa | Atividade do Professor | Atividade do Aluno | Método |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-10** | **Introdução e Contextualização** | Apresentar a importância dos testes unitários. Definir o contrato da função de desconto (entrada/saída esperada). Introduzir o módulo `unittest`. | Discussão sobre a necessidade de testes. Anotação dos conceitos chave. | Exposição Dialogada |
+| **10-20** | **Exposição Teórica (Setup)** | Demonstração da estrutura básica de um teste unitário (`TestCase`, métodos `test_*`, `assertEqual`). Apresentar a função de cálculo de desconto a ser testada. | Observação atenta do código de exemplo. Perguntas sobre a sintaxe do `unittest`. | Exposição Dialogada/Demonstração |
+| **20-35** | **Resolução de Exercícios em Duplas** | Distribuir o cenário (função e requisitos). Orientar as duplas a criarem testes para: 1. Caso Regular. 2. Caso de Fronteira (ex: desconto 0% ou valor máximo/mínimo). | Trabalho em dupla para escrever o código dos testes unitários. Discussão sobre a lógica dos casos de fronteira. | Resolução de Exercícios em Duplas |
+| **35-45** | **Socialização e Revisão** | Solicitar que algumas duplas apresentem seus testes. Focar na explicação dos valores esperados e dos resultados obtidos. Correção de dúvidas conceituais. | Apresentação dos códigos. Comparação dos resultados obtidos com o esperado. | Discussão Guiada |
+| **45-50** | **Conclusão e Tarefa** | Resumo dos pontos chave (Setup, Casos de Teste). Definir a entrega final (implementação completa e relatório). Esclarecer dúvidas finais. | Dúvidas finais. Entendimento da tarefa de casa. | Exposição Dialogada |
+
+### 5. Conteúdo Detalhado
+
+#### A. Função de Cálculo de Desconto (Exemplo para o Contrato)
+
+**Contrato da Função:**
+* **Nome:** `calcular_desconto(valor, taxa)`
+* **Descrição:** Calcula o valor final após a aplicação de um desconto percentual sobre um valor inicial.
+* **Entrada:** `valor` (float/int), `taxa` (float, 0.0 a 1.0).
+* **Saída:** O valor final com o desconto aplicado.
+* **Regra de Negócio:** Se a taxa for 0.0, o valor final deve ser igual ao valor inicial.
+
+#### B. Estrutura de Teste (Modelo)
+
+O professor demonstrará como estruturar o arquivo de teste, utilizando `self.assertEqual()`.
+
+#### C. Casos de Teste a Serem Implementados
+
+1. **Caso Regular:** Um valor positivo e uma taxa intermediária (Ex: Valor = 100, Taxa = 0.10).
+2. **Caso de Fronteira 1 (Limite Inferior):** Taxa igual a 0.0 (Desconto nulo).
+3. **Caso de Fronteira 2 (Limite Superior/Extremo):** Taxa igual a 1.0 (Desconto total).
+
+### 6. Avaliação (Critérios de Sucesso)
+
+A avaliação será baseada na entrega e execução do trabalho prático em dupla, conforme solicitado:
+
+1. **Implementação:** Código Python completo contendo a função de desconto e a classe de testes unitários (`unittest`).
+2. **Execução:** Demonstração de que os testes foram executados com sucesso.
+3. **Relatório (Entrega Escrita):** O estudante deverá entregar um pequeno relatório (ou incluir no código) que contenha:
+    * **Caso Regular:** Valor de entrada, taxa aplicada, **Valor Esperado**, e **Resultado Obtido**.
+    * **Caso de Fronteira:** Valor de entrada, taxa aplicada, **Valor Esperado**, e **Resultado Obtido**.
+
+---
+
+### Observações para o Professor
+
+* **Gestão do Tempo:** Os 50 minutos são apertados. Mantenha a exposição teórica concisa e dedique a maior parte do tempo à prática em duplas.
+* **Diferenciação:** Para alunos com mais dificuldade, forneça um *template* (esqueleto) de teste mais detalhado. Para alunos avançados, sugira a inclusão de testes para exceções (embora não seja o foco principal desta aula).
+* **Foco no Conceito:** Reforce que o objetivo não é apenas fazer o código rodar, mas sim entender *o que* o código deveria fazer sob diferentes condições (o contrato).

@@ -1,0 +1,75 @@
+**Plano de Aula em Python para Graduação em Computação**
+
+**Tópico:** Construir Listas em Python com Exemplos
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+* Conhecer a estrutura básica de listas em Python
+* Entender como criar listas com exemplos
+* Construir uma lista contendo apenas os números pares de uma lista
+* Obter resultados e demonstrar os resultados na avaliação
+
+**Planejamento:**
+
+**Minuto 1: Introdução e Exemplo Básico**
+
+* Introdução ao tema de listas em Python
+* Exemplo básico de criar uma lista com exemplos (ex: listas de números, strings, etc.)
+* Observe como os elementos da lista são armazenados e acessados
+
+**Minuto 2: Listas de Exemplos**
+
+* Exemplo de criar uma lista com números aleatórios
+* Exemplo de criar uma lista com strings e caractere
+* Observe como os elementos são armazenados e acessados
+
+**Minuto 3: Construir uma Lista Contendo Pares**
+
+* Exemplo de criar uma lista com números pares (por exemplo, [2, 4, 6, 8, 10])
+* Observe como o código é escrita e como os elementos são armazenados e acessados
+* Discutir como os números pares são identificados
+
+**Minuto 4: Demonstração de Resultados**
+
+* Demonstrar os resultados da lista com números pares para uma lista vazia
+* Demonstrar os resultados da lista com números pares para uma lista sem números pares
+* Observe como os resultados são exibidos no quadro
+
+**Minuto 5: Avaliação e Discussão**
+
+* Avaliar o que foi aprendido pela classe
+* Discutir sobre os desafios e limitações da lista com números pares
+* Observe como os estudantes podem usar a lista com números pares em seus projetos
+
+**Exemplo de Código**
+
+```python
+# Exemplo básico de criar uma lista com exemplos
+frase = "Olá, mundo!"
+lista = frase.split()
+
+# Exemplo de criar uma lista com números aleatórios
+números_aleatórios = list(range(1, 11))
+print(números_aleatórios)
+
+# Exemplo de criar uma lista com números pares
+números_pares = list(range(2, 11, 2))
+print(números_pares)
+```
+
+**Quadro de Exibição:**
+
+| Título | Exemplo Básico | Exemplo de Criar Números Aleatórios | Exemplo de Criar Números Pares | Exemplo de Demonstrar Resultados |
+| --- | --- | --- | --- | --- |
+| Lista Básica | - | - | - | - |
+| Lista de Números Aleatórios | [1, 2, 3, 4, 5] | [1, 3, 5, 7, 9] | [2, 4, 6, 8, 10] | - |
+| Lista de Números Pares | [2, 4, 6, 8, 10] | - | - | - |
+
+**Conclusão:**
+
+* O estudo da estrutura básica de listas em Python e a criação de listas com exemplos foi realizada na aula.
+* O estudante aprendeu a construir uma lista contendo apenas os números pares de uma lista.
+* A lista com números pares foi demonstrada para uma lista vazia e uma lista sem números pares.
+* A avaliação e discussão foram realizadas na aula, e os estudantes foram incentivados a pensar sobre os desafios e limitações da lista com números pares.

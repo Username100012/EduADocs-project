@@ -1,0 +1,132 @@
+# Plano de Aula: Funções com Parâmetros e Retorno em Python
+
+**Disciplina:** Fundamentos de Programação  
+**Nível:** Graduação em Computação  
+**Tópico:** Estrutura de funções (Parâmetros, Argumentos e Retorno de Valor)  
+**Duração:** 50 minutos  
+**Linguagem:** Python 3  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Definir uma função com parâmetros explícitos.
+*   Utilizar a instrução `return` para enviar um valor calculado ao ponto de chamada.
+*   Diferenciar entre argumentos e retorno de valor.
+*   Implementar uma solução prática para o cálculo da média aritmética.
+
+## 2. Recursos Necessários
+*   Computadores com ambiente Python 3 instalado (VS Code, PyCharm ou Jupyter Notebook).
+*   Quadro branco/papel e marcadores.
+*   Conjunto de notas de exemplo impressas ou projetadas no quadro.
+
+---
+
+## 3. Desdobramento da Aula (50 minutos)
+
+### Fase 1: Contextualização e Problema Real (10 min)
+**Atividade:** Exposição Dialogada com Quadro.
+
+1.  **Problema Situacional:** O professor projeta no quadro três notas de exemplo (`7`, `8`, `9`).
+    *   *Pergunta:* "Como calcularíamos a média dessas notas sem escrever o código agora?"
+    *   *Resposta dos alunos:* Somar e dividir.
+2.  **Introdução do Conceito:** O professor explica que, em programação, queremos evitar repetir esse cálculo ou erros de digitação ao usar as mesmas notas diversas vezes. Por isso, criamos um "bloco reutilizável": a **Função**.
+3.  **Análise dos Componentes:**
+    *   **Parâmetros:** São os dados que entram na função (as notas). Analogia: São como os ingredientes em uma receita.
+    *   **Retorno (`return`):** É o resultado que sai da função para fora dela. Analogia: O prato final pronto.
+4.  **Discussão Rápida:**
+    *   Por que não basta imprimir o resultado dentro da função? (Para reutilização do valor em outras variáveis).
+    *   Qual a diferença entre chamar uma função e executá-la como um bloco de código vazio?
+
+### Fase 2: Exploração Guiada e Código Mínimo Viable (15 min)
+**Atividade:** Resolução Prática no Editor (Compartilhada na tela ou individual).
+
+O professor guia os alunos na criação do código mínimo para a lógica proposta.
+
+**Roteiro de escrita no editor:**
+
+```python
+# 1. Definição da função
+# Sintaxe: def nome_parame_etro = valor_parame_etro: passagem_retorno
+def calcular_media(notas):
+    # Variáveis locais
+    soma = 0
+    for n in notas:
+        soma += n
+    media = soma / len(notas)
+    
+    # Instrução de retorno
+    return media
+
+# 2. Chamada da função e teste imediato
+notas_exemplo = [7, 8, 9]
+media_final = calcular_media(notas_exemplo)
+
+print(f"A média é: {media_final}")
+```
+
+**Atividade dos alunos:**
+*   Os alunos replicam o código no seu computador.
+*   O professor circula pela sala, verificando a sintaxe (`:` ao final da definição, `return` correto).
+*   **Pergunta de verificação:** "O que acontece se chamarmos a função e não usarmos o valor que ela retorna em outra variável?" (Resposta: O valor é calculado internamente, mas desconhecemos o resultado fora da função).
+
+### Fase 3: Resolução de Exercícios em Duplas (20 min)
+**Atividade:** Implementação do Desafio Principal.
+
+**Instrução para as duplas:**
+> "Vocês devem refatorar a lógica anterior para uma versão mais limpa e eficiente, atendendo ao critério final da avaliação."
+
+**Desafio Específico:**
+Implementar uma função chamada `media_notas` que:
+1.  Receba **três parâmetros** (ex: `n1`, `n2`, `n3`) diretamente na definição (não precisa de uma lista).
+2.  Calcule a média aritmética.
+3.  Retorne o resultado usando `return`.
+
+**Roteiro Esperado pelas Duplas:**
+```python
+def media_notas(n1, n2, n3):
+    # Lógica de cálculo
+    soma = n1 + n2 + n3
+    media = soma / 3
+    
+    # Retorno obrigatório
+    return media
+
+# Teste das chamadas (Deverá ser feito aqui)
+res1 = media_notas(5, 7, 9)
+res2 = media_notas(10, 10, 10)
+res3 = media_notas(0, 2, 6)
+
+print(res1)
+print(res2)
+print(res3)
+```
+
+**Monitoramento:**
+*   Os alunos devem testar as chamadas imediatamente para ver se o valor retornado está correto.
+*   Caso algum aluno esqueça o `return` ou coloque uma função vazia, o professor intervirá com a pergunta: "Como fazemos o valor da soma chegar ao `print`?"
+
+### Fase 4: Avaliação e Encerramento (5 min)
+**Atividade:** Entrega Formal de Prova.
+
+1.  **Preparação para a Nota:** O estudante deve estar pronto para entregar um arquivo `.py` com o código completo e um terminal onde foram feitas as chamadas.
+2.  **Critérios de Aceitação:**
+    *   A função `media_notas` está definida corretamente com 3 parâmetros.
+    *   Existe uma instrução `return`.
+    *   Há pelo menos **três chamadas** da função distintas, exibindo no terminal o valor de retorno calculado para cada uma delas.
+3.  **Feedback Imediato:** O professor verifica a sintaxe e a lógica rapidamente antes que os alunos saiam da sala.
+
+---
+
+## 4. Critérios de Avaliação (Para o Estagiário/Turma)
+
+A nota será atribuída com base na entrega final:
+*   **[2.0 pts]** Código corretamente estruturado com definição de função, parâmetros e instrução `return`.
+*   **[1.5 pts]** Presença de três chamadas distintas da função.
+*   **[1.0 pt]** Correção dos valores de retorno calculados (ex: `(1+2+3)/3 = 2.0`, etc.).
+*   **Total:** 4.5 pontos (ou nota final conforme escala da instituição).
+
+## 5. Dicas para o Professor (Observação)
+*   Diferencie claramente `pass` (que serve apenas como marcador de bloco vazio) de `return` (que devolve valor).
+*   Incentive os alunos a usarem variáveis locais dentro da função para somar as notas, em vez de tentar fazer tudo em uma linha complexa, para facilitar o entendimento do fluxo de dados.
+*   Se houver dúvidas sobre divisão inteira vs ponto flutuante, deixe claro que Python 3 retorna float por padrão ao dividir inteiros (`/`), diferentemente de linguagens como C ou Java onde seria necessário cast `(n1+n2+n3)/3.0`).

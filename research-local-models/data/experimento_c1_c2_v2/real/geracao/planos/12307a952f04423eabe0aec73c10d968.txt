@@ -1,0 +1,80 @@
+**Plano de Aula: Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+**Objetivo da Aula:**
+
+* Entender a importância dos testes unitários em software
+* Implementar testes unitários para uma função de cálculo de desconto em Python
+* Aprender a utilizar a biblioteca unittest para criar e executar testes unitários
+
+**Duração da Aula:** 50 minutos
+
+**Conteúdo:**
+
+I. Introdução aos Testes Unitários (5 minutos)
+
+* Discussão sobre a importância dos testes unitários em software
+* Exemplo de como os testes unitários podem ajudar a detectar erros e melhorar a qualidade do código
+
+II. Implementação da Função de Cálculo de Desconto (10 minutos)
+
+* Exibição da função de cálculo de desconto em Python
+* Exemplo de como a função pode ser utilizada em um contrato e quadro
+
+III. Implementação dos Testes Unitários (20 minutos)
+
+* Discussão sobre como criar testes unitários para a função de cálculo de desconto
+* Exemplo de como utilizar a biblioteca unittest para criar e executar testes unitários
+* Exibição de como implementar testes unitários para casos regulares e valores de fronteira
+
+IV. Resolução de Exercícios em Duplas (10 minutos)
+
+* Divisão do grupo em duplas
+* Cada dupla recebe um exercício de testes unitários para a função de cálculo de desconto
+* As duplas trabalham em equipe para resolver o exercício e explicar os resultados
+
+V. Avaliação e Discussão (5 minutos)
+
+* Avaliação dos testes unitários implementados pelas duplas
+* Discussão sobre os resultados e como melhorar a qualidade dos testes unitários
+
+**Exemplo de Função de Cálculo de Desconto:**
+
+```python
+def calculo_desconto(preco, desconto):
+    return preco - (preco * desconto / 100)
+```
+
+**Exemplo de Contrato e Quadro:**
+
+```python
+# Contrato de compra
+preco_total = 1000
+desconto = 20
+
+# Quadro de descontos
+descontos = {
+    '10%': 10,
+    '15%': 15,
+    '20%': 20
+}
+
+# Calculo do desconto
+preco_desconto = calculo_desconto(preco_total, descontos['20%'])
+```
+
+**Exercícios em Duplas:**
+
+1. Implemente testes unitários para a função de cálculo de desconto, verificando casos regulares e valores de fronteira.
+2. Utilize a biblioteca unittest para criar e executar testes unitários.
+3. Explique os resultados e como melhorar a qualidade dos testes unitários.
+
+**Avaliação:**
+
+* Entrega e execução dos testes unitários
+* Explicação dos valores esperados e os resultados obtidos em um caso regular e em um caso de fronteira.
+
+**Dicas:**
+
+* Utilize a biblioteca unittest para criar e executar testes unitários.
+* Implemente testes unitários para casos regulares e valores de fronteira.
+* Asegure-se de explicar os resultados e como melhorar a qualidade dos testes unitários.

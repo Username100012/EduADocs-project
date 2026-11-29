@@ -1,0 +1,52 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**
+
+**Objetivo de Aprendizagem:**
+
+* Implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+
+**Duração:**
+
+* 50 minutos
+
+**Metodologia:**
+
+* Exposição dialogada (20 minutos)
+* Resolução de exercícios em duplas (30 minutos)
+
+**Materiais:**
+
+* Computador com Python 3
+* Editor de código (ex: PyCharm, VSCode, Sublime Text)
+* Conjunto de notas de exemplo
+* Quadro
+
+**Aula:**
+
+1. **Introdução (5 minutos)**
+	* Revisar conceitos básicos de funções em Python (def, parâmetros, retorno)
+	* Motivar a importância de funções em programação
+2. **Definição de Funções (15 minutos)**
+	* Explicar a sintaxe básica de definição de funções em Python (def nome_da_funcao(parâmetros):)
+	* Exemplificar a definição de uma função simples que receba e retorne valores
+	* Discussão: como a definição de funções pode facilitar a reutilização de código
+3. **Funções com Parâmetros (15 minutos)**
+	* Explicar como definir funções que recebam parâmetros (nome_da_funcao(parâmetro1, parâmetro2))
+	* Exemplificar a definição de uma função que receba três notas como parâmetros
+	* Discussão: como a utilização de parâmetros pode tornar as funções mais flexíveis e reutilizáveis
+4. **Funções com Retorno (10 minutos)**
+	* Explicar como definir funções que retorne valores (nome_da_funcao(parâmetros): valor_de_retorno)
+	* Exemplificar a definição de uma função que retorne a média aritmética de três notas
+	* Discussão: como o retorno de valores pode ser útil para a programação
+5. **Resolução de Exercícios (30 minutos)**
+	* Distribuir um conjunto de exercícios que envolvam a implementação de funções com parâmetros e retorno
+	* Avisar que os estudantes trabalharão em duplas e que a avaliação será baseada na entrega da função implementada e na demonstração de três chamadas com seus argumentos e respectivos valores de retorno
+
+**Avaliação:**
+
+* O estudante entregará a função implementada e demonstrará três chamadas com seus argumentos e respectivos valores de retorno
+* A avaliação será baseada na correção da função e na clareza da demonstração
+
+**Conclusão:**
+
+* A aula foi bem-sucedida se o estudante puder implementar uma função que receba três notas como parâmetros e retorne sua média aritmética
+* A discussão e a resolução de exercícios em duplas contribuíram para a compreensão dos conceitos e para a aplicação prática dos mesmos.

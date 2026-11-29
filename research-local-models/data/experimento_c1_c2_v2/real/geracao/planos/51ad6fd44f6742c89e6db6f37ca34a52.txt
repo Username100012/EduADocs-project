@@ -1,0 +1,113 @@
+# Plano de Aula: Funções com Parâmetros e Retorno em Python
+
+**Disciplina:** Fundamentos de Programação I  
+**Nível:** Graduação em Computação  
+**Tópico:** Funções (Definição, Parâmetros e Retorno)  
+**Duração:** 50 minutos  
+**Recursos Necessários:** Computadores com Python 3 instalado/editor (Jupyter Notebook ou VS Code), Quadro branco/pincel, Projetor.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1.  Compreender a sintaxe básica para definir funções que aceitam múltiplos parâmetros e retornam valores em Python.
+2.  Diferenciar entre *parâmetros* (variáveis na definição) e *argumentos* (valores passados na chamada).
+3.  Implementar uma função específica que calcule a média aritmética de três notas.
+4.  Utilizar a função criada para resolver novos casos, demonstrando o uso de argumentos reais e o processamento do retorno.
+
+---
+
+## 2. Metodologia da Aula (50 minutos)
+A aula seguirá um roteiro dinâmico focado na interação:
+*   **Exposição Dialogada (20 min):** O professor apresenta conceitos-chave enquanto os estudantes participam, questionando e propondo exemplos no quadro.
+*   **Resolução de Exercícios em Duplas (25 min):** Os alunos trabalham com o computador, implementando a solução solicitada e testando casos de uso.
+*   **Encerramento e Avaliação (5 min):** Entrega rápida do código via chat da sala ou envio por email, seguida de uma verificação oral rápida das chamadas.
+
+---
+
+## 3. Desenvolvimento da Aula
+
+### Fase 1: Introdução e Conceitos (00:00 - 20:00)
+*Atividade: Exposição Dialogada no Quadro + Discussão.*
+
+1.  **Revisão Rápida (5 min):**
+    *   Pergunta ao grupo: "Como chamamos uma função simples em Python?" (`print("Olá")`).
+    *   Escrever no quadro a definição básica de uma função sem parâmetros.
+    *   Discutir o conceito de **Encapsulamento**: Por que agrupar código em blocos?
+
+2.  **Novos Conceitos: Parâmetros e Retorno (10 min):**
+    *   **Parâmetros:** Explicar que são "placeholders" na definição da função (`def media(nota1, nota2, ...)`). Usar a analogia de uma máquina industrial onde as entradas são definidas no desenho da máquina.
+    *   **Argumentos:** Contrastar com os valores reais passados quando chamamos a função (`media(7, 8, 9)`).
+    *   **Retorno:** Introduzir o comando `return`. Explicar que a função "para" de executar e devolve um valor para o programa principal. Mostrar exemplos no quadro onde esquecemos o `return` versus quando ele está presente.
+
+3.  **Exemplo Interativo (5 min):**
+    *   Escrever juntos no quadro uma estrutura vazia:
+        ```python
+        def calcular_media(nota1, nota2, nota3):
+            # O que escrever aqui?
+        ```
+    *   Pedir a um aluno para preencher a lógica da soma e divisão. Discutir se deve retornar `None` ou o valor calculado.
+
+### Fase 2: Prática Guiada (20:00 - 45:00)
+*Atividade: Resolução de Exercícios em Duplas.*
+
+1.  **Organização (1 min):** Os alunos formam duplas e pegam seus computadores abertos no editor de código ou Jupyter Notebook.
+
+2.  **Desafio da Aula (23 min):**
+    *   **Instrução:** "Crie uma função chamada `media_tripla` que receba três parâmetros (`n1`, `n2`, `n3`) e retorne a média aritmética."
+    *   **Restrições:**
+        *   A soma deve ser feita dentro da função.
+        *   O resultado deve ser retornado usando `return`.
+        *   Não usar bibliotecas externas (apenas operações básicas).
+
+    *   *Circulação do Professor:* Enquanto os alunos codificam, o professor circula pelas bancadas para tirar dúvidas pontuais sobre tipos de dados ou sintaxe.
+
+3.  **Teste e Validação (1 min):**
+    *   Os duplas devem testar a função com os dados fornecidos no "Conjunto de Notas de Exemplo" projetado na tela:
+        *   Caso A: `[8, 9, 8]` -> Esperado: `8.33...`
+        *   Caso B: `[0, 10, 5]` -> Esperado: `5.0`
+        *   Caso C: `[10, 10, 10]` -> Esperado: `10.0`
+
+### Fase 3: Encerramento e Avaliação (45:00 - 50:00)
+*Atividade: Apresentação de Resultados.*
+
+1.  **Entrega Técnica:** Os estudantes devem enviar o código da função via chat da sala ou ferramenta LMS antes de sair.
+
+2.  **Demonstração Oral:**
+    *   O professor solicita que duas duplas voluntárias (ou uma aleatória) projetem sua tela (ou enviem o snippet no chat).
+    *   Eles devem verbalizar:
+        1.  A definição da função.
+        2.  Três chamadas diferentes com argumentos reais e os valores retornados previstos.
+
+3.  **Feedback Final:** O professor valida a solução, aponta se foi necessário arredondar o resultado (discussão breve sobre precisão de ponto flutuante) e encerra a aula reforçando a importância da função `return`.
+
+---
+
+## 4. Material de Apoio para o Professor (Conteúdo do Quadro/Slide)
+
+**Exemplo de código esperado no computador dos alunos:**
+```python
+def media_tripla(nota1, nota2, nota3):
+    return (nota1 + nota2 + nota3) / 3
+
+# Chamadas de teste para demonstração:
+print(media_tripla(8, 9, 8))      # Saída esperada: 8.333333333333334
+print(media_tripla(0, 10, 5))     # Saída esperada: 5.0
+print(media_tripla(10, 10, 10))   # Saída esperada: 10.0
+```
+
+**Conjunto de Notas de Exemplo (para projeção):**
+*   Grupo A: `[7.5, 8.0, 9.2]`
+*   Grupo B: `[3.0, 4.5, 6.0]`
+*   Grupo C: `[10.0, 10.0, 10.0]`
+
+---
+
+## 5. Critérios de Avaliação
+A avaliação será formativa e ocorre no momento final da aula:
+1.  **Código Funcional:** A função deve rodar sem erros de sintaxe (SyntaxError) ou de execução (NameError).
+2.  **Lógica Correta:** O cálculo `(n1+n2+n3)/3` deve ser implementado corretamente.
+3.  **Demonstração:** O estudante consegue identificar verbalmente que, ao chamar `media_tripla(5, 5, 5)`, o retorno será `5.0`.
+4.  **Uso de Retorno:** A presença obrigatória da palavra-chave `return` no código.
+
+*Observação:* Em caso de erro comum (como esquecer o parênteses na chamada ou usar `print` em vez de `return`), o professor deve orientar a correção imediata durante os últimos 2 minutos da aula.

@@ -1,0 +1,71 @@
+**Plano de Aula: Listas em Python**
+
+**Objetivo:** Construir uma lista com apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Materiais:**
+
+* Computador com Python 3
+* Editor de código
+* Listas de exemplo
+* Quadro
+
+**Exposição Dialogada (10 minutos)**
+
+1. **Introdução**
+ * Apresente-se e apresente o tópico da aula: listas em Python.
+ * Pergunte se os alunos já conhecem listas em Python e se têm alguma experiência com elas.
+2. **O que são listas?**
+ * Explique que uma lista é uma coleção de valores de forma linear.
+ * Mostre exemplos de listas em Python.
+3. **Como criar uma lista em Python**
+ * Mostre como criar uma lista em Python usando a função `[]`.
+ * Explique que os elementos da lista são separados por vírgulas e entre colchetas.
+4. **Exemplos de listas em Python**
+ * Mostre exemplos de listas com diferentes tipos de dados (inteiros, floats, strings).
+5. **Como acessar os elementos de uma lista**
+ * Mostre como acessar os elementos de uma lista usando o índice `[ ]`.
+ * Explique que o índice começa em 0.
+
+**Resolução de Exercícios em Duplas (20 minutos)**
+
+1. **Exercício 1:** Construa uma lista com os números de 1 a 10.
+ * Divida os alunos em duplas e distribua a tarefa de construir a lista.
+ * Circule pela sala para ajudar e responder a perguntas.
+2. **Exercício 2:** Construa uma lista com os números pares de uma lista de inteiros.
+ * Mostre como usar um loop para construir a lista.
+ * Anote os resultados no quadro.
+3. **Exercício 3:** Construa uma lista com os números pares de uma lista de inteiros, preservando a ordem original.
+ * Mostre como usar o índice `[ ]` para acessar os elementos da lista.
+ * Anote os resultados no quadro.
+
+**Demonstração e Avaliação (20 minutos)**
+
+1. **Demonstração:** Mostre como construir uma lista com os números pares de uma lista de inteiros, preservando a ordem original.
+ * Utilize o código de exemplo que foi construído durante a aula.
+2. **Avaliação:** Avalie os resultados dos exercícios em duplas e discuta as respostas.
+ * Pergunte se os alunos tiveram alguma dificuldade durante a aula.
+ * Discuta as dúvidas e fornecer respostas.
+
+**Quadro:**
+
+| Exercício | Resultado |
+| --- | --- |
+| Lista com números de 1 a 10 | [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] |
+| Lista com números pares de uma lista de inteiros | [2, 4, 6, 8, 10] |
+| Lista com números pares de uma lista de inteiros, preservando a ordem original | [2, 4, 6, 8, 10] |
+
+**Avaliação:**
+
+* Entrega do código: 1 ponto por linha de código correta.
+* Demonstração de resultados: 1 ponto por cada lista demonstrada corretamente.
+* Avaliação dos exercícios em duplas: 2 pontos por cada exercício resolvido corretamente.
+
+**Conclusão:**
+
+* Conclude a aula destacando os principais pontos da aula.
+* Pergunte se os alunos tiveram alguma dúvida ou precisam de mais ajuda.
+* Discuta as próximas aulas e os tópicos a serem abordados.

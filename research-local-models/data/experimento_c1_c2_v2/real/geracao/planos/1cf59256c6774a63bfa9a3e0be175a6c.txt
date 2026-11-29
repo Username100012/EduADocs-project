@@ -1,0 +1,55 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+**Duración:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Tópico:** Estruturas Condicionais em Python
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá implementar uma estrutura if/elif/else que classifique um número inteiro como positivo, negativo ou zero.
+
+**Metodologia:**
+
+*   Exposição Dialogada: Introdução às estruturas condicionais em Python, explicando o que são e como elas funcionam.
+*   Resolução de Exercícios em Duplas: Os alunos trabalharão em duplas para resolver problemas práticos que envolvam estruturas condicionais.
+
+**Materiais:**
+
+*   Computador com Python 3
+*   Editor de código
+*   Enunciado do problema
+*   Quadro para anotações
+
+**Avaliação:**
+
+*   Estudante deverá entregar o código implementado.
+*   Demonstrar a execução do código com um número positivo, um negativo e zero.
+
+**Plano de Aula Detalhado:**
+
+**1. Introdução às Estruturas Condicionais em Python (5 minutos)**
+
+*   Apresentar a estrutura if/elif/else e explicar seu funcionamento.
+*   Exemplo de uso simples: `x = 5; if x > 10: print("x é maior que 10")`
+
+**2. Exercício em Dupla (15 minutos)**
+
+*   Distribuir os alunos em duplas.
+*   Fornecer um problema prático que envolva estruturas condicionais, por exemplo: "Classifique um número inteiro como positivo, negativo ou zero usando if/elif/else."
+
+**3. Resolução do Exercício (20 minutos)**
+
+*   Os alunos trabalharão em duplas para resolver o problema.
+*   Circular pela sala para ajudar e orientar os alunos, se necessário.
+
+**4. Compartilhamento de Soluções (10 minutos)**
+
+*   Os alunos compartilharão suas soluções com a turma.
+*   Discutir os resultados e identificar melhorias.
+
+**5. Avaliação (10 minutos)**
+
+*   Os alunos apresentarão seus códigos e demonstrarão a execução com um número positivo, um negativo e zero.
+*   Avaliar o código e fornecer feedback construtivo.

@@ -1,0 +1,53 @@
+**Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas**
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+* Compreender a importância da especificação textual de casos de uso para sistemas de reserva de salas;
+* Identificar e descrever os elementos essenciais de um caso de uso de reserva de sala;
+* Desenvolver habilidades para especificar casos de uso de forma clara e concisa.
+
+**Materiais:**
+
+* Exposição dialogada: papel, lápis e quadro
+* Modelo textual de caso de uso: distribuído em papel ou disponível digitalmente
+* Sistema de reserva de salas: exemplo ou caso de estudo
+
+**Estrutura da Aula:**
+
+**Tempo de Aula (0-10 minutos): Introdução e Contextualização**
+
+1. Apresentação do tema e justificativa para a especificação textual de casos de uso;
+2. Descrição do sistema de reserva de salas: funcionalidades, fluxos e requisitos;
+3. Explique a importância de especificar casos de uso para garantir que o sistema atenda às necessidades dos usuários.
+
+**Tempo de Aula (10-30 minutos): Exposição Dialogada e Desenvolvimento de Caso de Uso**
+
+1. Defina ator, pré-condição, fluxo principal e fluxo alternativo para reserva de sala. Pergunte ao público se eles entendem bem esses conceitos;
+2. Utilize o quadro para desenhar um caso de uso e explicite o que é cada elemento:
+   - Ator: o usuário que executa a ação de reserva da sala;
+   - Pré-condição: o que precisa estar acontecendo antes da ação de reserva da sala;
+   - Fluxo principal: o que acontece quando a ação de reserva da sala é bem-sucedida;
+   - Fluxo alternativo: o que acontece quando a reserva da sala não é bem-sucedida (por exemplo, a sala está indisponível);
+3. Em seguida, peça a um estudante que leve o papel e o lápis para elaborar o caso de uso de reserva de sala com base no modelo textual de caso de uso distribuído;
+
+**Tempo de Aula (30-45 minutos): Resolução de Exercícios em Duplas**
+
+1. Distribua o caso de uso de reserva de sala para cada par de estudantes;
+2. Peça a cada par que desenvolva a especificação textual do caso de uso;
+3. Encoraje a discussão e resolução de dúvidas entre os pares.
+
+**Tempo de Aula (45-50 minutos): Avaliação e Feedback**
+
+1. Peça a cada estudante para entregar a especificação textual do caso de uso de reserva de sala;
+2. Avalie a especificação textual, procurando por clareza, concisão e abordagem correta dos elementos de caso de uso;
+3. Peça a cada estudante para demonstrar como o fluxo alternativo trata uma tentativa de reserva de sala indisponível, explicando o que acontece e por que isso é importante para o sistema.
+
+**Observações:**
+
+* Durante a exposição dialogada, mantenha-se atento às perguntas e discussões dos estudantes, ajustando a exposição para atender às necessidades do grupo;
+* Durante a resolução de exercícios em duplas, circule para ajudar os pares que precisarem e incentivar a discussão entre os estudantes.
+* No final da aula, verifique se os estudantes entendem os elementos do caso de uso e como aplicá-los em um sistema de reserva de salas.

@@ -1,0 +1,86 @@
+## Plano de Aula: Agrupamento e Contagem em SQL com `GROUP BY` e `COUNT`
+
+**Disciplina:** Banco de Dados / SQL Avançado
+**Tópico:** `GROUP BY` com `COUNT` em SQL
+**Público-Alvo:** Graduação em Computação
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral:** Capacitar o estudante a manipular dados em bancos de dados relacionais utilizando funções de agregação e a cláusula `GROUP BY` em SQL.
+
+**Objetivo Específico (Ao final da aula):** Ao final da aula, o estudante deverá escrever uma consulta que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte o número de pedidos realizados por cada cliente.
+
+### 2. Metodologia
+
+A aula será conduzida através de uma **Exposição Dialogada** (aproximadamente 25 minutos) para introduzir o conceito e a sintaxe, seguida pela **Resolução de Exercícios em Duplas** (aproximadamente 20 minutos) para aplicação prática e consolidação do aprendizado.
+
+### 3. Recursos e Materiais
+
+* **Hardware:** Computadores com acesso ao ambiente de desenvolvimento/terminal.
+* **Software:** SQLite (ou outro SGBD compatível com a sintaxe).
+* **Dados de Exemplo:** Uma tabela de pedidos (`pedidos`) pré-carregada com dados simulados.
+    * *Estrutura Sugerida:* `pedidos` (id_pedido, id_cliente, data_pedido, valor)
+* **Apoio Didático:** Quadro branco/Projetor para demonstração de código e exemplos.
+
+---
+
+### 4. Cronograma Detalhado (50 Minutos)
+
+| Tempo (Min.) | Atividade | Metodologia | Detalhes e Foco |
+| :----------: | :--- | :--- | :--- |
+| **0 - 5** | **Introdução e Revisão** | Exposição Dialogada (Pergunta/Resposta) | Revisão rápida: O que são Funções de Agregação (`SUM`, `AVG`, `MIN`, `MAX`)? Quando elas são usadas? Introdução ao problema: "Como saber quantos pedidos cada cliente fez?" |
+| **5 - 15** | **Conceituação de `GROUP BY`** | Exposição Dialogada (Demonstração) | **Explicação:** A necessidade de agrupar linhas antes de aplicar a função de agregação. Demonstração da sintaxe: `SELECT coluna_grupo, COUNT(coluna) FROM tabela GROUP BY coluna_grupo;`. Demonstração no quadro com um exemplo simples. |
+| **15 - 25** | **Aplicação Prática (Foco)** | Exposição Dialogada (Codificação) | Apresentação do cenário: Contar pedidos por cliente (`id_cliente`). Codificação guiada da consulta: `SELECT id_cliente, COUNT(id_pedido) FROM pedidos GROUP BY id_cliente;`. Discussão sobre o resultado esperado. |
+| **25 - 30** | **Transição e Instruções** | Instrução Direta | Divisão dos alunos em duplas. Distribuição do exercício prático. Reforço do objetivo: "Vocês devem produzir o SQL e a tabela de resultados esperados." |
+| **30 - 48** | **Resolução de Exercícios** | Trabalho em Duplas (Monitoria) | Os alunos trabalham nos computadores. O professor circula, auxiliando, corrigindo erros conceituais e técnicos (sintaxe SQL). |
+| **48 - 50** | **Conclusão e Avaliação** | Feedback Rápido | Recolhimento dos resultados. Breve resumo dos pontos chave. Instrução sobre a entrega formal da avaliação. |
+
+---
+
+### 5. Detalhamento das Etapas
+
+#### A. Exposição Dialogada (Foco: Teoria e Sintaxe)
+
+1. **Ponto de Partida (Problema):** Começar perguntando: "Se eu quiser saber o valor total de todos os pedidos, uso `SUM()`. Mas e se eu quiser saber o valor total *por cliente*?" (Isso leva naturalmente à necessidade de agrupar).
+2. **O Papel do `GROUP BY`:** Explicar que o `GROUP BY` diz ao banco de dados: "Antes de você somar, conte todos os registros que têm o mesmo valor na coluna X (neste caso, `id_cliente`) e trate-os como um único grupo."
+3. **A Combinação Mágica:** Reforçar que `COUNT()` (e outras funções de agregação) só fazem sentido quando aplicadas a um grupo definido pelo `GROUP BY`.
+
+#### B. Resolução de Exercícios em Duplas (Foco: Prática)
+
+**Exercício Proposto:**
+
+1. **Tarefa (SQL):** Escreva a consulta SQL necessária para listar cada `id_cliente` e, ao lado, o total de pedidos que ele realizou na tabela `pedidos`.
+2. **Tarefa (Resultado):** Execute a consulta no SQLite e anote o resultado gerado. Crie uma tabela simples (em papel ou no editor de SQL) que represente a saída exata da sua consulta.
+
+**Exemplo de Cenário de Dados (Para a Demonstração Inicial):**
+
+| id_pedido | id_cliente | data_pedido | valor |
+| :---: | :---: | :---: | :---: |
+| 1 | 101 | 2023-01-10 | 50.00 |
+| 2 | 102 | 2023-01-11 | 120.00 |
+| 3 | 101 | 2023-01-15 | 75.00 |
+| 4 | 103 | 2023-02-01 | 30.00 |
+| 5 | 102 | 2023-02-05 | 90.00 |
+
+**Resultado Esperado (Para comparação):**
+
+| id_cliente | Contagem_Pedidos |
+| :---: | :---: |
+| 101 | 2 |
+| 102 | 2 |
+| 103 | 1 |
+
+### 6. Avaliação
+
+**Forma de Avaliação:** Entrega de um relatório simples (digital ou impresso) após a aula.
+
+**Critérios de Avaliação:**
+
+1. **Consulta SQL Correta:** Apresentação da sintaxe SQL correta que utiliza `COUNT()` e `GROUP BY` para atingir o objetivo. (Demonstra entendimento conceitual).
+2. **Tabela de Contagens:** Apresentação da tabela resultante, demonstrando que os registros foram corretamente agrupados e contados. (Demonstra aplicação prática).
+
+---
+**Observação ao Professor:** Durante a exposição dialogada, incentive os alunos a questionar o porquê de cada cláusula. Ao observar os erros nas duplas, foque em diferenciar o que é uma *agregação* (o que o `COUNT` faz) e o que é o *divisor* (o que o `GROUP BY` define).

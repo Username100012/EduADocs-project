@@ -1,0 +1,96 @@
+# Plano de Aula: Estruturas Condicionais em Python
+
+**Disciplina:** Fundamentos de Programação  
+**Nível:** Graduação em Computação  
+**Tópico:** Estruturas condicionais (`if`, `elif`, `else`)  
+**Duração Total:** 50 minutos  
+**Metodologia:** Exposição dialogada seguida de resolução prática em duplas.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a lógica de decisão em programação através da sintaxe `if/elif/else`.
+*   Implementar uma função ou bloco de código que classifique um número inteiro como **positivo**, **negativo** ou **zero**.
+*   Executar e depurar o código para validar diferentes cenários de entrada.
+
+---
+
+## 2. Recursos Necessários
+*   Computadores equipados com Python 3 instalado (ou ambiente virtual/Jupyter Notebook).
+*   Editor de código (VS Code, PyCharm ou similar).
+*   Projetor/Smartboard para exibição do código e explicações.
+*   Quadro branco/marcador para rascunhos lógicos.
+
+---
+
+## 3. Desenvolvimento da Aula (Cronograma)
+
+### A. Introdução e Exposição Dialogada (15 minutos)
+
+**Passo 1: Contextualização (5 min)**
+*   **Atividade:** O professor projeta um cenário do mundo real (ex: "Um sistema de alerta meteorológico precisa decidir se exibe 'Sol', 'Chuva' ou 'Neve' com base na temperatura").
+*   **Diálogo:** Perguntar à turma como o computador toma essa decisão. Introduzir o conceito de que, assim como nós escolhemos caminhos diferentes baseados em condições, o código usa estruturas condicionais.
+
+**Passo 2: Teoria Concisa (5 min)**
+*   O professor explica brevemente a sintaxe no quadro ou na tela:
+    ```python
+    if condição1:
+        # bloco executado se condição1 for True
+    elif condição2:
+        # bloco executado se condição1 for False E condição2 for True
+    else:
+        # bloco executado se todas as anteriores forem False
+    ```
+*   **Ponto crucial:** Enfatizar que, após o `if` ou um `elif` ser verdadeiro, o resto do bloqueio condicional é ignorado (curto-circuito).
+
+**Passo 3: O Desafio da Aula (5 min)**
+*   Apresentar o problema formal: *"Escreva um script que leia um número inteiro do usuário e imprima a classificação correta."*
+    *   Se $n > 0$: "Positivo"
+    *   Se $n < 0$: "Negativo"
+    *   Se $n == 0$: "Zero"
+
+### B. Demonstração Guiada (5 minutos)
+
+*   O professor abre o IDE e escreve uma versão inicial do código, comentando passo a passo:
+    1.  Captura da entrada (`input()`).
+    2.  Conversão para inteiro (`int()`).
+    3.  Implementação da lógica `if/elif/else`.
+*   Executar o código com um exemplo simples (ex: `-5`) mostrando a saída correta.
+
+### C. Prática em Duplas (20 minutos)
+
+**Instruções para os estudantes:**
+1.  Formar duplas.
+2.  Criar um arquivo novo (ex: `classificador_numeros.py`).
+3.  Implementar a solução solicitada no objetivo de aprendizagem.
+4.  **Requisito Extra de Pensamento Computacional:** Solicitar que considerem o caso onde o usuário insira texto inválido (opcional, mas recomendado para alunos mais avançados) ou apenas foquem estritamente na classificação numérica conforme o enunciado.
+5.  Testar internamente com os valores: `10`, `-3` e `0`.
+
+*O professor circula pela sala, observando as duplas, ajudando em dúvidas de sintaxe (indentação, colchetes) e incentivando a discussão sobre como estruturar melhor o código.*
+
+### D. Fechamento e Avaliação (10 minutos)
+
+**Apresentação Rápida (5 min):**
+*   Pedir a duas ou três duplas voluntárias para projetarem seus códigos.
+*   Executar os códigos no computador do professor (ou dos alunos voluntários) com:
+    *   Um número positivo.
+    *   Um número negativo.
+    *   O zero.
+*   Verificar se a saída está correta em todos os casos.
+
+**Encerramento e Lições Aprendidas (5 min):**
+*   Relembrar a importância da ordem das verificações (ex: verificar `== 0` antes de `> 0` também funciona, mas é bom discutir a lógica).
+*   Avisar sobre a entrega final: O código deve ser salvo e enviado até o próximo período/avaliação formal.
+
+---
+
+## 4. Critérios de Avaliação
+
+A avaliação será qualitativa e prática, baseada na execução ao vivo:
+
+1.  **Correção Lógica:** O código deve imprimir "Positivo", "Negativo" ou "Zero" corretamente para cada caso testado.
+2.  **Sintaxe:** Uso correto da indentação do Python e estrutura `if/elif/else`.
+3.  **Robustez (Opcional/Bônus):** Tratamento básico de erro se o usuário digitar algo que não seja um número inteiro (ex: usando `try/except` ou validando a string antes de converter).
+
+**Entregável:** Arquivo de código `.py` submetido via plataforma da disciplina.

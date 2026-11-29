@@ -1,0 +1,81 @@
+# Plano de Aula – Graduação em Computação
+
+## 1. Dados Gerais
+*   **Curso:** Licenciatura/Bacharelado em Ciência da Computação.
+*   **Tópico:** Funções com Parâmetros e Retorno em Python (Conceitos Fundamentais de Programação).
+*   **Objetivo de Aprendizagem:** Ao final da aula, o estudante será capaz de implementar uma função que receba três notas como parâmetros e retorne sua média aritmética, aplicando conceitos de estruturação de dados e controle de fluxo.
+*   **Duração Total:** 50 minutos.
+*   **Metodologia:** Exposição dialogada (teórico-prático) seguida de resolução colaborativa em duplas.
+*   **Materiais Necessários:** Computadores com Python 3 instalado, editor de código (VS Code, PyCharm ou Thonny), projetor/quadro para exibição do quadro e material impresso ou digital com conjuntos de dados de exemplo.
+
+---
+
+## 2. Estrutura da Aula (50 minutos)
+
+### Fase 1: Exposição Dialogada e Contextualização (15 min)
+**Objetivo:** Introduzir a sintaxe das funções (`def`), distinção entre parâmetros e argumentos, e lógica de retorno.
+
+*   **Atividade do Professor (0-5 min):**
+    *   Apresentação do problema: "Como calculamos a média manualmente na vida real?" (Soma + Divisão).
+    *   Transição para o código: Explicar que repetimos essa lógica muitas vezes, por isso criamos **Funções**.
+    *   Definição visual no quadro: Mostrar sintaxe básica `def nome_funcao(parametro):`.
+    *   *Dúvida Antecipada:* Explicar a diferença entre Parâmetro (o "espaço vazio" na definição) e Argumento (o valor real passado ao chamar).
+
+*   **Atividade dos Estudantes (5-10 min):**
+    *   Participação no diálogo: Questionar sobre o uso da palavra-chave `return` vs. apenas imprimir (`print`).
+    *   Discussão rápida: Por que devolver a média é melhor do que exibi-la imediatamente? (Reutilização de código).
+
+*   **Atividade do Professor (10-15 min):**
+    *   Demonstração prática no computador projetado.
+    *   Criação da função `calcular_media_três`:
+      ```python
+      def calcular_media_três(nota1, nota2, nota3):
+          soma = nota1 + nota2 + nota3
+          media = soma / 3
+          return media # A chave do retorno
+      ```
+    *   Chama da função com argumentos de exemplo: `resultado = calcular_media_três(5.0, 7.0, 8.0)`.
+
+### Fase 2: Resolução de Exercícios em Duplas (25 min)
+**Objetivo:** Aplicar o conceito aprendido, corrigir erros comuns e consolidar o aprendizado através da colaboração.
+
+*   **Organização:** Os alunos se organizam em duplas. Cada dupla recebe um conjunto de dados de exemplo no quadro ou na tela.
+*   **Desafio (10 min):**
+    1.  Escrever a definição da função `calcular_media_três` corretamente.
+    2.  Implementar **três chamadas distintas** à função, variando os tipos de argumentos (números inteiros e float) para testar o retorno.
+*   **Intervenção do Professor (15-20 min):**
+    *   Circulação pelas duplas.
+    *   Verificação de:
+        *   Uso correto dos parâmetros na assinatura da função.
+        *   Ordem das operações (soma antes da divisão).
+        *   Uso do operador `return` para enviar o valor de volta ao local da chamada.
+        *   Tratamento de possíveis erros (opcional, mas sugerido: verificar se as notas são números).
+    *   Correção pontual de dúvidas específicas geradas no código.
+
+*   **Consolidação Final das Duplas (20-25 min):**
+    *   Cada dupla projeta ou exibe no quadro seu código final e os resultados das três chamadas.
+    *   Breve explicação oral: "Para a chamada com notas 10, 10, 10, o retorno é X; para 5, 6, 7, o retorno é Y".
+    *   Discussão rápida sobre erros comuns encontrados (ex: esquecer de declarar os parâmetros na função `def` ou usar `print` em vez de `return`).
+
+### Fase 3: Avaliação e Encerramento (10 min)
+**Objetivo:** Verificar a individualização do conhecimento e formalizar o aprendizado.
+
+*   **Atividade de Avaliação:**
+    *   O professor solicita que cada aluno abra um novo arquivo de código no seu computador.
+    *   **Tarefa:** Implementar a função solicitada (mesma lógica da aula) e criar um bloco com três chamadas usando seus próprios dados.
+    *   **Requisito de Entrega:** O aluno deve entregar o arquivo contendo:
+        1.  A definição da função.
+        2.  As três chamadas.
+        3.  Os valores de retorno impressos ou exibidos claramente após as chamadas.
+*   **Feedback Imediato:**
+    *   O professor revisa os arquivos rapidamente, verificando se todos os componentes (definição, parâmetros, retorno) estão presentes e corretos.
+    *   Encerramento da aula com resumo dos pontos-chave: Parâmetros definem a entrada, Argumentos fornecem a entrada real, e `return` é o mecanismo de saída de dados para reutilização.
+
+---
+
+## 3. Critérios de Avaliação
+Para que o aluno seja considerado bem-sucedido na atividade, sua entrega deve conter:
+1.  **Sintaxe Correta:** A função deve seguir a estrutura `def nome(parametros)`.
+2.  **Lógica Implementada:** O cálculo da média (soma dos parâmetros / 3) está presente.
+3.  **Retorno de Dados:** A palavra-chave `return` foi utilizada para devolver o valor, não apenas para imprimir no console durante a execução.
+4.  **Testes Validados:** Existem exatamente três chamadas distintas da função com argumentos claros e os respectivos valores de retorno demonstrados.

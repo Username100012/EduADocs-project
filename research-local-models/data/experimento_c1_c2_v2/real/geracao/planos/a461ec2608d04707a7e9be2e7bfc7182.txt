@@ -1,0 +1,124 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**
+
+---
+
+### **Disciplina:** Computação  
+**Tema da aula:** GROUP BY com COUNT em SQL  
+**Nível de ensino:** Graduação em Computação  
+**Duração da aula:** 50 minutos  
+**Metodologia:** Exposição dialogada + resolução de exercícios em duplas  
+**Materiais:** Computador com SQLite, tabela de pedidos com dados de exemplo, quadro de giz
+
+---
+
+## **Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá escrever uma consulta que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+
+---
+
+## **Conteúdo Programático:**
+
+1. **Introdução a GROUP BY**
+   - O que é o GROUP BY
+   - Utilidade do GROUP BY em consultas SQL
+   - Exemplo prático: agrupar registros por cliente
+
+2. **Função COUNT()**
+   - O que é a função COUNT()
+   - Como usar COUNT() com GROUP BY
+   - Contagem de registros por grupo
+
+3. **Exemplo prático: Contagem de pedidos por cliente**
+   - Estrutura da consulta
+   - Exibição dos resultados
+   - Interpretação dos dados
+
+---
+
+## **Estrutura da Aula:**
+
+### **1. Introdução (10 minutos)**
+
+- **Apresentação do tema:** Explique o que é o GROUP BY e por que ele é útil em consultas SQL.
+- **Exemplo comum:** Mostre uma tabela de pedidos com colunas como: `id_pedido`, `id_cliente`, `data`, `valor`.
+- **Objetivo da aula:** O aluno deverá escrever uma consulta que, dado esse tipo de tabela, conte quantos pedidos cada cliente realizou.
+
+### **2. Explicação do conceito (15 minutos)**
+
+- **Explicação do GROUP BY:**
+  - Mostrar como agrupar registros com base em um campo (ex: `id_cliente`).
+  - Mostrar como usar `GROUP BY id_cliente`.
+
+- **Explicação da função COUNT():**
+  - Mostrar como usar `COUNT(*)` ou `COUNT(id_pedido)` para contar os registros em cada grupo.
+  - Destacar a necessidade de usar `GROUP BY` juntamente com `COUNT()`.
+
+- **Exemplo de consulta:**
+  ```sql
+  SELECT id_cliente, COUNT(*) AS quantidade_pedidos
+  FROM pedidos
+  GROUP BY id_cliente;
+  ```
+
+- **Explicação do resultado:** Mostrar como a consulta agrupa os registros e conta os pedidos por cliente.
+
+### **3. Resolução de exercícios em duplas (20 minutos)**
+
+- **Passo 1:** Distribuir a tabela de pedidos com dados de exemplo para as duplas.
+- **Passo 2:** As duplas devem escrever a consulta SQL para contar os pedidos por cliente.
+- **Passo 3:** As duplas devem executar a consulta no SQLite e anotar os resultados.
+- **Passo 4:** Compartilhamento de resultados em duplas e discussão de dúvidas.
+
+### **4. Discussão e correção (5 minutos)**
+
+- **Revisar as consultas das duplas.**
+- **Corrigir eventuais erros.**
+- **Destacar a importância de usar GROUP BY junto com COUNT() para agrupamento e contagem.**
+
+---
+
+## **Avaliação:**
+
+- **Entrega de consulta SQL:** O aluno deve entregar a consulta SQL que agrupa os registros de pedidos pelo identificador do cliente e conta os pedidos de cada grupo.
+- **Tabela de contagens por cliente:** O aluno deve apresentar a tabela resultante da consulta, demonstrando como os registros formam cada grupo.
+
+---
+
+## **Apoio:**
+
+- **Tabela de pedidos de exemplo:**
+
+| id_pedido | id_cliente | data         | valor  |
+|-----------|------------|--------------|--------|
+| 1         | 101        | 2023-04-01   | 150.00 |
+| 2         | 102        | 2023-04-02   | 200.00 |
+| 3         | 101        | 2023-04-03   | 120.00 |
+| 4         | 103        | 2023-04-04   | 180.00 |
+| 5         | 102        | 2023-04-05   | 250.00 |
+
+- **Resultado esperado:**
+
+| id_cliente | quantidade_pedidos |
+|------------|--------------------|
+| 101        | 2                  |
+| 102        | 2                  |
+| 103        | 1                  |
+
+---
+
+## **Recursos Utilizados:**
+
+- **Software:** SQLite (pode ser utilizado em ambiente local ou em um ambiente online como DB Fiddle).
+- **Tabela de dados:** Criada a partir de um banco de dados de exemplo.
+- **Quadro de giz:** Para anotar e explicar os conceitos.
+
+---
+
+## **Educação:**
+
+- O objetivo dessa aula é consolidar o entendimento do uso de GROUP BY e COUNT() em SQL, permitindo que os alunos realizem análises de dados básicas com base em tabelas de pedidos, algo comum em sistemas de gestão e análise de dados.
+
+--- 
+
+**Fim do plano de aula.**

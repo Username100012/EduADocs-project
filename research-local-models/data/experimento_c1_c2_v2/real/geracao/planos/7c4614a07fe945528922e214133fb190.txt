@@ -1,0 +1,54 @@
+**Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+**Objetivo de Aprendizagem:**
+
+* Identificar e classificar requisitos funcionais e não funcionais de um sistema de biblioteca.
+* Redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+
+**Duração:**
+
+* 50 minutos
+
+**Metodologia:**
+
+* Exposição dialogada (15 minutos)
+* Resolução de exercícios em duplas (25 minutos)
+* Discussão final (10 minutos)
+
+**Materiais:**
+
+* Descrição de um sistema de biblioteca
+* Modelo de tabela de requisitos
+* Papel
+* Lápis
+* Quadro
+
+**Conteúdo:**
+
+1. Introdução aos requisitos funcionais e não funcionais
+	* Definição e exemplos de requisitos funcionais e não funcionais
+	* Importância dos requisitos no desenvolvimento de sistemas
+2. Exemplos de requisitos funcionais e não funcionais em um sistema de biblioteca
+	* Requisitos funcionais: exemplificar como consultar livros, realizar empréstimos, consultar horários de funcionamento.
+	* Requisitos não funcionais: exemplificar sobre desempenho, escalabilidade, facilidade de uso, custo.
+3. Classificação e verificabilidade dos requisitos
+	* Discussão sobre como classificar os requisitos como funcionais ou não funcionais
+	* Exemplo de como verificar se um requisito foi atendido
+4. Atividade prática: identificar e classificar requisitos funcionais e não funcionais
+	* Distribuir a descrição de um sistema de biblioteca
+	* Pedir que os estudantes identifiquem e classifiquem dois requisitos funcionais e dois requisitos não funcionais mensuráveis
+
+**Avaliação:**
+
+* Requisito: Entregar uma tabela com os quatro requisitos, sua classificação e um critério verificável de atendimento para cada requisito.
+* Critérios de avaliação:
+ + Classificação correta dos requisitos
+ + Clareza e legibilidade da tabela
+ + Correção e completude dos critérios de verificabilidade
+
+**Considerações Finais:**
+
+* Acompanhar a atividade prática com a ajuda necessária para garantir que todos os estudantes entendam o conceito de requisitos funcionais e não funcionais.
+* Considerar a necessidade de ajustar o tempo da atividade prática de acordo com o tempo necessário para os estudantes completarem a tarefa.
+
+Essa é uma sugestão de como organizar a aula de acordo com os objetivos e requisitos propostos. Lembre-se de adaptá-la às suas necessidades e do seu público-alvo. Boa sorte na sua aula!

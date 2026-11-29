@@ -1,0 +1,202 @@
+**Plano de Aula: Refatoração por Extração de Função em Python com Duplicação**
+
+---
+
+### **Disciplina:** Introdução à Programação / Engenharia de Software  
+**Nível:** Graduação em Computação  
+**Duração da Aula:** 50 minutos  
+**Objetivo da Aula:**  
+- Identificar e compreender a duplicação de código em um trecho de Python.  
+- Aplicar a refatoração por extração de função para remover a duplicação.  
+- Preservar os resultados dos testes de regressão após a refatoração.  
+- Desenvolver habilidades de leitura de código, análise de qualidade e refatoração.
+
+---
+
+## **1. Introdução (5 minutos)**
+
+**Professor:**  
+Boa tarde, pessoal! Hoje vamos falar sobre um conceito fundamental de programação: **refatoração**. Especialmente, vamos focar em uma técnica específica: **extração de função**, aplicada a um trecho de código com duplicação.
+
+**Pergunta para o aluno:**  
+- *Você já viu código com partes repetidas?*  
+- *Você já refatorou código para eliminar duplicações?*  
+
+**Professor (resposta):**  
+Vamos simular um cenário em que há código duplicado. Vamos refatorar esse código com a extração de função, mantendo os resultados dos testes.  
+Nossa tarefa é:  
+- Identificar a duplicação.  
+- Extrair uma função.  
+- Preservar os resultados dos testes.  
+- Entregar o código antes e depois da refatoração.
+
+---
+
+## **2. Exposição Dialogada (10 minutos)**
+
+**Professor:**  
+Vamos analisar um trecho de código Python com duplicação. O código está em um arquivo chamado `duplicacao.py`, e temos uma coleção de testes em `test_duplicacao.py`.
+
+**Código com duplicação (duplicacao.py):**
+
+```python
+def calcular_soma(a, b):
+    return a + b
+
+def calcular_media(a, b):
+    return (a + b) / 2
+
+def calcular_resultado(a, b):
+    return a + b, (a + b) / 2
+
+def main():
+    resultado = calcular_resultado(10, 20)
+    print("Resultado da soma:", resultado[0])
+    print("Média:", resultado[1])
+
+main()
+```
+
+**Professor:**  
+Vamos analisar este código. Vamos ver o que está sendo feito em cada função.  
+
+**Pergunta para os alunos:**  
+- *Qual parte do código está repetida?*  
+- *Qual parte pode ser extrada em uma nova função?*  
+
+**Aluno (resposta):**  
+A soma `a + b` aparece em `calcular_soma`, `calcular_media` e `calcular_resultado`.  
+
+**Professor:**  
+Perfeito! Vamos extrair a soma em uma função chamada `soma(a, b)`. Vamos reescrever o código com essa refatoração.
+
+**Pergunta para os alunos:**  
+- *O que devemos preservar após a refatoração?*  
+- *Como garantimos que os testes continuem corretos?*  
+
+**Aluno (resposta):**  
+Devemos preservar os valores de saída. Os testes de regressão devem ser executados antes e depois da refatoração.
+
+---
+
+## **3. Resolução em Duplas (20 minutos)**
+
+**Professor:**  
+Agora, vamos trabalhar em duplas. Cada dupla receberá:  
+- O código com duplicação (`duplicacao.py`).  
+- Um conjunto de testes (`test_duplicacao.py`).  
+- Um computador com Python 3 instalado.  
+- Um quadro para anotações.
+
+**Tarefas da dupla:**  
+1. Executar os testes de regressão com o código original.  
+2. Identificar a duplicação.  
+3. Extrair a função `soma(a, b)`.  
+4. Reescrever o código com a nova função.  
+5. Executar os testes novamente e verificar se os resultados são os mesmos.  
+6. Entregar o código antes e depois da refatoração.  
+7. Explicar qual duplicação foi removida.
+
+**Exemplo de Testes (test_duplicacao.py):**
+
+```python
+import unittest
+from duplicacao import calcular_soma, calcular_media, calcular_resultado
+
+class TestDuplicacao(unittest.TestCase):
+    def test_soma(self):
+        self.assertEqual(calcular_soma(10, 20), 30)
+        self.assertEqual(calcular_soma(5, 5), 10)
+
+    def test_media(self):
+        self.assertEqual(calcular_media(10, 20), 15)
+        self.assertEqual(calcular_media(5, 5), 5)
+
+    def test_resultado(self):
+        resultado = calcular_resultado(10, 20)
+        self.assertEqual(resultado[0], 30)
+        self.assertEqual(resultado[1], 15)
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+**Professor (orientação):**  
+- A refatoração deve manter os resultados dos testes.  
+- Certifique-se de que o código continue funcionando após a refatoração.  
+- Comunique-se com sua dupla e compartilhe suas ideias.
+
+---
+
+## **4. Apresentação e Discussão (10 minutos)**
+
+**Professor:**  
+Agora, vamos ouvir algumas duplas. Cada dupla apresentará:  
+- O código antes e depois da refatoração.  
+- O que foi feito.  
+- Como os testes foram preservados.  
+- Qual duplicação foi removida.
+
+**Exemplo de código refatorado (`duplicacao_refatorado.py`):**
+
+```python
+def soma(a, b):
+    return a + b
+
+def calcular_media(a, b):
+    return (a + b) / 2
+
+def calcular_resultado(a, b):
+    return soma(a, b), (a + b) / 2
+
+def main():
+    resultado = calcular_resultado(10, 20)
+    print("Resultado da soma:", resultado[0])
+    print("Média:", resultado[1])
+
+main()
+```
+
+**Professor (comentário):**  
+Muito bem! Vocês identificaram a duplicação da soma e a extrairam em uma função. Isso aumenta a legibilidade, reutilização e manutenibilidade do código.
+
+---
+
+## **5. Conclusão e Avaliação (5 minutos)**
+
+**Professor:**  
+Hoje aprendemos a refatorar código por extração de função, removendo duplicações e preservando os resultados dos testes. Isso é fundamental para manter o código limpo, legível e eficiente.
+
+**Avaliação:**  
+- Entrega do código antes e depois da refatoração.  
+- Execução dos testes e confirmação de resultados.  
+- Explicação da duplicação removida.  
+- Participação ativa na resolução em duplas e discussão.
+
+**Dúvida final para os alunos:**  
+- *Por que remover duplicação é importante na programação?*  
+
+**Resposta esperada:**  
+Porque código duplicado é difícil de manter, aumenta o risco de erros e reduz a legibilidade.
+
+---
+
+## **Materiais Necessários:**
+
+- Computadores com Python 3 instalado.  
+- Código com duplicação (`duplicacao.py`).  
+- Testes de regressão (`test_duplicacao.py`).  
+- Quadro branco ou lousa para anotações.  
+- Ficha de atividade para cada dupla.
+
+---
+
+## **Referências:**
+
+- *Refactoring: Improving the Design of Existing Code* – Martin Fowler.  
+- *Python: A Practical Introduction to Programming* – Brett Slatkin.  
+- *Test-Driven Development: By Example* – Kent Beck.
+
+---
+
+**Fim da aula.**

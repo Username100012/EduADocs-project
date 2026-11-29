@@ -1,0 +1,119 @@
+# Plano de Aula: Funções com Parâmetros e Retorno em Python
+
+**Disciplina:** Fundamentos de Programação / Introdução à Computação  
+**Público-alvo:** Graduação em Ciência da Computação  
+**Tópico:** Funções com parâmetros e retorno (Passagem de valores, Cálculo de média)  
+**Duração:** 50 minutos  
+**Ferramentas:** Python 3, Editor de Código (VS Code ou IDLE), Quadro branco/Projetor  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1. Diferenciar claramente entre parâmetros de entrada e variáveis locais em funções.
+2. Compreender a sintaxe da declaração de função (`def`) e o uso da palavra-chave `return`.
+3. Implementar uma solução lógica para calcular a média aritmética de três notas.
+4. Demonstrar a execução da função através de chamadas múltiplas, interpretando os valores de retorno.
+
+---
+
+## 2. Estrutura da Aula (50 minutos)
+
+### Fase 1: Exposição Dialogada e Conceituação (15 min)
+**Local:** Quadro branco + Projetor (Code Editor aberto no aluno).
+
+*   **Contextualização (5 min):**
+    *   O professor inicia com uma pergunta provocativa ao quadro: *"Como podemos calcular a média de três notas sem repetir o código do cálculo toda vez?"*
+    *   Breve revisão rápida da estrutura básica de função já vista em aulas anteriores, destacando que antes a função era apenas um bloco de código (executado e ignorado), agora queremos que ela nos "devolva" um resultado.
+
+*   **Diálogo sobre Parâmetros e Retorno (10 min):**
+    *   **O Professor:** "Imaginem uma caixa preta. Você joga algo dentro, processa internamente e tira algo da outra ponta. O que entra é o *parâmetro*, o que sai é o *retorno*."
+    *   **Os Alunos (interrompendo para questionar):** "E se eu passar a nota errada?" ou "A variável `resultado` no código principal ainda existe depois da chamada?".
+    *   **O Professor:** "Excelente observação. O parâmetro recebe um valor específico daquela execução, mas dentro da função cria-se uma *variável local* que é descartada assim que a função termina. Isso é crucial para não haver interferência entre chamadas diferentes."
+    *   **Exemplo no Quadro:**
+        ```python
+        # Antes (sem retorno) -> imprime e desenha na tela
+        def somar(a, b):
+            res = a + b
+            print(res) 
+
+        # Depois (com retorno) -> calcula e devolve para o código principal
+        def calcular_media(n1, n2, n3):
+            return (n1 + n2 + n3) / 3
+
+        media = calcular_media(7.0, 8.0, 9.0)
+        print(f"A média foi: {media}") # Aqui usamos o valor retornado
+        ```
+    *   **Ponto de Atenção:** Destacar que o parâmetro `n1` é apenas uma referência ao valor passado na chamada inicial; dentro da função, ele age como uma variável local.
+
+### Fase 2: Resolução de Exercícios em Duplas (25 min)
+**Local:** Computadores individuais + Editor de Código.
+**Organização:** Alunos formados em duplas. O professor circula observando e corrigindo erros comuns.
+
+*   **Desafio Prático:**
+    *   Cada dupla recebe um arquivo `.py` com o esqueleto da função vazio.
+    *   **Tarefa:** Implementar a função `calcular_media_notas` que aceite três parâmetros (`nota1`, `nota2`, `nota3`) e retorne a média aritmética.
+    *   Adicionar testes (chamadas) no mesmo arquivo para validar o funcionamento.
+
+*   **Passo a passo sugerido pelo Professor:**
+    1.  Definir a função: `def calcular_media_notas(n1, n2, n3):`
+    2.  Calcular a soma e dividir por 3.
+    3.  Usar `return` para enviar o valor de volta.
+    4.  Criar três chamadas distintas com valores diferentes (ex: inteiros, decimais, caso de erro - *opcional para o nível graduação, focar em sintaxe e lógica*).
+    5.  Imprimir ou armazenar os retornos para verificação.
+
+*   **Exemplo de Código Esperado pelas Duplas:**
+    ```python
+    def calcular_media_notas(n1, n2, n3):
+        """Calcula a média aritmética de três notas."""
+        return (n1 + n2 + n3) / 3
+
+    # Chamada 1: Notas inteiras
+    m1 = calcular_media_notas(8.5, 9.0, 7.0)
+
+    # Chamada 2: Notas com decimal
+    m2 = calcular_media_notas(6.5, 5.0, 8.0)
+
+    # Chamada 3: Valores iguais (caso especial)
+    m3 = calcular_media_notas(7.0, 7.0, 7.0)
+
+    print(f"Média 1: {m1}")
+    print(f"Média 2: {m2}")
+    print(f"Média 3: {m3}")
+    ```
+
+*   **Intervenção do Professor:** Se as duplas tiverem dificuldades com a sintaxe de `return`, o professor auxilia visualmente no código, mas não resolve por elas. O foco é garantir que eles entendam que o valor "sai" da função para ser usado depois.
+
+### Fase 3: Avaliação e Encerramento (10 min)
+**Local:** Computadores ou Quadro (para projeção).
+
+*   **Entrega da Solução:**
+    *   Cada estudante deve ter seu código pronto no editor.
+    *   Submissão formal: O arquivo contendo a função definida + as 3 chamadas com argumentos distintos e suas respectivas saídas impressas.
+
+*   **Demonstração em Tempo Real (Opcional mas recomendado):**
+    *   Dois representantes das duplas projetam seus códigos.
+    *   O professor verifica se:
+        1. A função tem exatamente 3 parâmetros na assinatura.
+        2. Há a palavra-chave `return`.
+        3. As impressões mostram os valores corretos calculados após as chamadas.
+
+*   **Feedback e Discussão Final:**
+    *   O professor elogia a identificação do problema de reutilização de código que motivou o uso de funções.
+    *   Retoma o conceito de "escopo": *"Lembrem-se, os parâmetros `n1`, `n2` e `n3` dentro da função não afetam as variáveis com o mesmo nome fora dela."*
+    *   Tarefa para a próxima aula: Criar uma função que retorne True ou False dependendo se a média está acima de 7.0 (aplicação lógica).
+
+---
+
+## 3. Recursos Necessários
+*   **Hardware:** Computadores com acesso à internet e ambiente Python 3 instalado (via `pip install python` ou IDE pré-configurado como VS Code/PyCharm).
+*   **Software:** Editor de Código, Terminal/Jupyter Notebook (opcional para visualização rápida).
+*   **Material Didático:** Quadro branco, marcadores coloridos para destacar a diferença entre `print()` e `return()`, folhas com o esqueleto da função.
+
+## 4. Critérios de Avaliação
+A avaliação será baseada na entrega do código funcional que atenda aos seguintes critérios:
+1.  **Correção Sintática:** Código sem erros de execução (`SyntaxError` ou `NameError`).
+2.  **Lógica da Função:** Presença correta dos parâmetros e uso adequado do operador aritmético.
+3.  **Uso de Retorno:** Existência da instrução `return`.
+4.  **Documentação (Opcional mas recomendada):** Inclusão de docstring ou comentário explicando o objetivo da função.
+5.  **Validade dos Resultados:** As três chamadas apresentadas geram os valores matemáticos esperados baseados nos argumentos fornecidos.

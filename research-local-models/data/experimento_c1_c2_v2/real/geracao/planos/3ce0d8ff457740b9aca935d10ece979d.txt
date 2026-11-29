@@ -1,0 +1,109 @@
+# Plano de Aula: Listas em Python (Filtragem e Ordenação)
+
+**Disciplina:** Fundamentos de Programação / Estruturas de Dados  
+**Público-alvo:** Graduação em Computação  
+**Tópico:** Manipulação de listas, iteração e filtros lógicos.  
+**Duração:** 50 minutos  
+**Ferramentas:** Computadores com Python 3 instalado (via terminal ou IDE), editor de código (VS Code, PyCharm, Thonny), quadro branco/projetor.
+
+---
+
+## 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a estrutura de uma lista e a diferença entre listas vazias e listas com elementos.
+*   Utilizar loops (`for`) ou métodos de list comprehension para iterar sobre sequências.
+*   Aplicar condições lógicas (if/else) para filtrar elementos baseados em critérios específicos (números pares).
+*   Manter a ordem original dos elementos durante o processo de filtragem.
+*   Analisar cenários de borda: listas vazias, listas sem elementos que atendem ao critério e listas com duplicatas.
+
+## 2. Estrutura da Aula
+
+| Tempo | Etapa | Atividade | Descrição Detalhado |
+| :--- | :--- | :--- | : |
+| **00-10 min** | **Introdução Dialogada** | Levantamento de dúvidas e conceitos prévios. | O professor inicia com perguntas ao quadro: "Como armazenamos múltiplos dados?", "Qual a diferença entre um array e uma lista em Python?". Revisão rápida da sintaxe básica de listas (`[]`) e acesso por índice. |
+| **10-25 min** | **Exposição Dialogada** | Desenvolvimento do problema no quadro e na tela. | O professor apresenta o caso: "Dada uma lista, como extrair apenas os pares mantendo a ordem?".<br>1. Exemplo prático escrito no quadro: `numeros = [10, 23, 4, 8, 9, 16]`.<br>2. Discussão sobre dois abordagens:<br>   a) Loop tradicional com append (adiciona elemento à nova lista).<br>   b) List comprehension (mais conciso e "Pythonic").<br>O professor projeta o código no computador de um aluno voluntário para correção em tempo real. |
+| **25-40 min** | **Resolução em Duplas** | Prática guiada com casos específicos. | Os alunos formam duplas e abrem seus editores.<br>**Tarefa:** Criar uma função `filtrar_pares(lista)` que retorne uma nova lista.<br>O professor circula pelo ambiente, observando erros comuns (como modificar a lista original por engano ou esquecer o `if`).<br>**Desafio no quadro:** Mostrar um código falho onde a ordem é perdida ou a lógica está invertida para correção coletiva. |
+| **40-50 min** | **Avaliação e Fechar** | Entrega de resultados e demonstração. | Cada dupla escolhe um representante que roda o código na frente da turma, projetando os terminais.<br>Os casos obrigatórios devem ser testados:<br>1. Lista vazia: `[]`<br>2. Lista sem pares: `[1, 3, 5]`<br>3. Lista com repetidos: `[2, 4, 4, 6, 8]` (Nota: A ordem e as repetições devem ser preservadas). |
+
+---
+
+## 3. Conteúdo Programático Detalhado
+
+### 3.1 Conceitos Fundamentais
+*   **Tipagem Dinâmica:** Python não exige declaração de tipo (`int`).
+*   **Iteração:** Uso do comando `for item in lista:` vs. `for i in range(len(lista))`.
+*   **Condição Lógica:** O operador `elif item % 2 == 0:` (módulo para verificar paridade).
+
+### 3.2 Abordagens de Filtragem
+
+#### Abordagem A: Loop Tradicional (Método Sequencial)
+Ideal para iniciantes, permite lógica complexa dentro do loop.
+```python
+def filtrar_pares_v1(lista_original):
+    nova_lista = [] # Lista vazia inicial
+    for elemento in lista_original:
+        if elemento % 2 == 0: # Verifica se é par
+            nova_lista.append(elemento) # Adiciona à lista de destino
+    return nova_lista
+
+# Teste
+exemplo1 = [1, 3, 5, 7]
+resultado1 = filtrar_pares_v1(exemplo1)
+print(resultado1) # Deve retornar []
+```
+
+#### Abordagem B: List Comprehension (Recomendada para Graduação)
+Mais concisa e expressiva.
+```python
+def filtrar_pares_v2(lista_original):
+    return [elemento for elemento in lista_original if elemento % 2 == 0]
+
+# Teste
+exemplo2 = [1, 3, 5, 7]
+resultado2 = filtrar_pares_v2(exemplo2)
+print(resultado2) # Deve retornar []
+```
+
+---
+
+## 4. Roteiro da Avaliação (Exercícios Práticos)
+
+Para a etapa final da aula, cada dupla deve preparar e rodar o código no terminal. O professor verificará os resultados projetados para os três cenários abaixo:
+
+### Cenário 1: Lista Vazia
+*   **Entrada:** `lista = []`
+*   **Comportamento Esperado:** A função retornará imediatamente uma lista vazia sem executar o loop.
+*   **Verificação Visual:** `[]` (nenhuma saída impressa se a função apenas retorna, ou `[]` na console).
+
+### Cenário 2: Lista Sem Números Pares
+*   **Entrada:** `lista = [1, 3, 5, 9]`
+*   **Comportamento Esperado:** O loop roda quatro vezes, mas a condição nunca é verdadeira. A lista de saída permanece vazia.
+*   **Verificação Visual:** `[]`
+
+### Cenário 3: Lista com Valores Repetidos (Preservação de Ordem e Duplicatas)
+*   **Entrada:** `lista = [2, 4, 8, 6, 10, 4]`
+    *   *Nota Pedagógica:* É crucial enfatizar que **não** se deve usar `set()` para eliminar duplicatas, pois isso quebraria a ordem original e removeria repetições indesejadas.
+*   **Comportamento Esperado:** A saída deve conter todos os pares na mesma sequência, mantendo as duplas de 4.
+*   **Verificação Visual:** `[2, 4, 8, 6, 10, 4]`
+
+---
+
+## 5. Recursos Didáticos e Materiais
+
+*   **Slides (Projetor):** Slides curtos com sintaxe de lista, exemplo do loop `for` e o comando `%`.
+*   **Quadro Branco:** Anotações manuais para ilustrar a lógica passo-a-passo do Cenário 3.
+*   **Ambiente Computacional:** Acesso remoto ou laboratório de computadores com Python 3 configurado.
+
+## 6. Critérios de Avaliação (Para o Professor)
+
+Durante a resolução e a demonstração final, o professor observará:
+1.  **Sintaxe:** Uso correto de colchetes `[]` para criar listas.
+2.  **Lógica Condicional:** Capacidade de escrever `if x % 2 == 0`.
+3.  **Gestão de Estados:** Entendimento de que o loop deve iterar sobre a lista original, não sobre a lista sendo construída (para evitar erros de índice em abordagens menos robustas).
+4.  **Teste de Casos Extremos:** Habilidade em prever e lidar com listas vazias sem gerar erros de execução (`IndexError` ou `TypeError`).
+5.  **Preservação de Dados:** Reconhecimento de que o número 4 aparece duas vezes na entrada e deve aparecer duas vezes na saída.
+
+## 7. Considerações Finais para o Professor
+
+Ao encerrar a aula, retome brevemente: *"A chave aqui não é apenas saber escrever um código que funcione para `[2, 4]`, mas entender como o Python processa sequências vazias e como nossas instruções afetam a estrutura de dados original. Isso será fundamental quando lidarmos com algoritmos de ordenação e busca em próximas aulas."*

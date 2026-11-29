@@ -1,0 +1,76 @@
+**PLANO DE AULA EM PORTUGUÊS – GRADUAÇÃO EM COMPUTAÇÃO**  
+**Tema:** Estruturas Condicionais em Python  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+**Método:** Exposição dialogada + Resolução de exercícios em duplas  
+**Tecnologia:** Computador com Python 3, editor de código, quadro branco  
+
+---
+
+### **1. Introdução (5 min)**  
+**Professor:** "Hoje vamos aprofundar as estruturas condicionais em Python, especialmente o uso do bloco *if-elif-else*. Essas estruturas nos permitem tomar decisões no programa com base em condições. Hoje, vamos aprender a classificar um número inteiro como **positivo**, **negativo** ou **zero**. Vamos pensar juntos: como fazer isso?"  
+
+---
+
+### **2. Exposição Dialogada (15 min)**  
+**Professor:** "Vamos discutir como funciona um *if-elif-else*. Primeiro, uma *if* verifica se a condição é verdadeira. Se sim, executa o bloco. Se não, verifica a próxima *elif*, e assim por diante. Se nenhuma condição for verdadeira, o bloco *else* é executado."  
+
+**Professor (com perguntas interativas):**  
+- "Se eu digitar o número 5, qual condição será satisfeita?"  
+- "Se eu digitar -3, qual será a saída?"  
+- "E se o número for 0?"  
+
+**Professor:** "Vamos usar o código:  
+```python  
+n = int(input('Digite um número inteiro: '))  
+if n > 0:  
+    print('Positivo')  
+elif n < 0:  
+    print('Negativo')  
+else:  
+    print('Zero')  
+```  
+Essa estrutura é essencial para programação condicional. Vamos testar com alguns valores."  
+
+---
+
+### **3. Atividade em Duplas (20 min)**  
+**Tarefa:** "Em duplas, você deve escrever o código acima e testá-lo com **três números**: um positivo (ex: 7), um negativo (ex: -4) e zero (ex: 0). Use o editor de código do Python 3. Cada dupla apresenta seu código e os resultados."  
+
+**Passos:**  
+1. A duplas recebem um enunciado do problema (impresso no quadro).  
+2. Escrevem o código em duplas.  
+3. Testam com os três valores.  
+4. Apresentam o código e os resultados no quadro.  
+
+**Enunciado no quadro:**  
+> "Classifique um número inteiro como positivo, negativo ou zero usando uma estrutura if-elif-else."  
+
+---
+
+### **4. Conclusão e Avaliação (10 min)**  
+**Professor:** "O que aprendemos hoje? Usamos *if-elif-else* para tomar decisões com base em condições. Agora, como avaliação, você entregará:  
+1. O código completo (em duplas).  
+2. A execução com os três números (positivo, negativo, zero).  
+
+Seu código deve imprimir:  
+- 'Positivo' para 7  
+- 'Negativo' para -4  
+- 'Zero' para 0  
+
+Pronto? Vamos começar!"  
+
+---
+
+### **Recursos Necessários**  
+- Quadro branco  
+- Computador com Python 3 e editor (ex: IDLE ou VS Code)  
+- Enunciado do problema impresso  
+
+### **Avaliação**  
+- **Entrega do código** (com estrutura if-elif-else).  
+- **Execução com os três valores** (exibição correta dos resultados).  
+
+--- 
+
+**Professor:** "Excelente trabalho! Agora, vamos escrever o código e testar. Boa aula!"

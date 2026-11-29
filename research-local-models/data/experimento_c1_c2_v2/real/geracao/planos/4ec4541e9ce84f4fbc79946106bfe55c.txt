@@ -1,0 +1,37 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+*   Entender a estrutura condicional if/elif/else em Python;
+*   Conhecer a sintaxe e o uso correto da estrutura if/elif/else;
+*   Desenvolver habilidades em resolução de problemas utilizando estruturas condicionais.
+
+**Conteúdo:**
+
+1.  Introdução às estruturas condicionais em Python (5 minutos)
+2.  Sintaxe e uso da estrutura if/elif/else (15 minutos)
+3.  Exemplos práticos utilizando números inteiros (15 minutos)
+4.  Resolução de exercícios em duplas (10 minutos)
+5.  Avaliação (5 minutos)
+
+**Atividades:**
+
+1.  **Introdução e revisão prévia**: Antes da aula, distribua um enunciado com um exemplo de estrutura condicional em Python, pedindo aos alunos que leiam e tentem entender o que está acontecendo.
+2.  **Estrutura condicional if/elif/else**: No quadro, escreva a sintaxe da estrutura condicional if/elif/else e explique como ela funciona. Use exemplos simples para ilustrar cada parte da estrutura.
+3.  **Exemplos práticos com números inteiros**: Peça aos alunos que implementem uma estrutura if/elif/else em Python que classifique um número inteiro como positivo, negativo ou zero. Explique como utilizar a variável para testar a condição e como lidar com as diferentes situações (positiva, negativa e zero).
+4.  **Resolução de exercícios em duplas**: Distribua exercícios que envolvam estruturas condicionais e peça aos alunos para trabalhar em duplas para resolvê-los. Isso ajudará a garantir que todos entendam a estrutura e possam aplicá-la corretamente.
+5.  **Avaliação**: Peça aos alunos para entregar o código implementado e demonstrar sua execução com um número positivo, um negativo e zero. Isso ajudará a avaliar sua compreensão da estrutura condicional if/elif/else e sua habilidade em resolver problemas.
+
+**Materiais necessários:**
+
+*   Computador com Python 3
+*   Editor de código
+*   Enunciado do problema
+*   Quadro para anotações
+*   Exemplos práticos e exercícios
+
+**Conclusão:**
+
+Ao final da aula, os alunos deverão ter uma compreensão clara de como utilizar estruturas condicionais em Python, especialmente a estrutura if/elif/else. Além disso, eles deverão estar cientes de como aplicar essa habilidade para resolver problemas práticos.

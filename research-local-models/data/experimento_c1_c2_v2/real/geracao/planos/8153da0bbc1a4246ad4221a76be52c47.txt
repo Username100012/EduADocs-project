@@ -1,0 +1,100 @@
+## Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Curso:** Graduação em Computação
+**Disciplina:** Programação / Estruturas de Controle
+**Tópico:** Estruturas de Repetição em Python: O Laço `for`
+**Duração:** 50 minutos
+**Público-Alvo:** Estudantes de Graduação em Computação
+
+---
+
+### 1. Informações Gerais
+
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá implementar um laço `for` que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+
+**Pré-requisitos:** Conhecimento básico de sintaxe Python (variáveis, tipos de dados, entrada/saída básica).
+
+**Materiais Necessários:**
+* Computador com Python 3 instalado.
+* Editor de código (VS Code, PyCharm, ou similar).
+* Quadro branco/Projetor.
+* Enunciado do problema impresso ou projetado.
+
+---
+
+### 2. Estrutura da Aula (50 Minutos)
+
+| Fase | Tempo Estimado | Atividade do Professor | Atividade do Aluno | Metodologia | Recursos |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Introdução e Contextualização** | 10 min | Apresentar o problema (calcular a soma de 1 até N). Revisar brevemente o conceito de repetição (por que precisamos de laços?). Introduzir a sintaxe básica do `for` em Python. | Anotações, perguntas sobre o conceito de iteração. | Exposição Dialogada | Quadro, Projetor |
+| **Desenvolvimento Teórico** | 15 min | Demonstração prática do laço `for`. Explicar a estrutura `for i in range(limite):` e como usar uma variável acumuladora (soma). Focar na lógica de inicialização e atualização da soma dentro do laço. | Observação atenta da demonstração. Tentativas iniciais de entender a estrutura. | Exposição Dialogada | Computador (Execução do código) |
+| **Prática Guiada (Resolução em Dupla)** | 15 min | Propor o enunciado formal. Orientar os alunos a implementarem a solução em duplas, incentivando a discussão sobre a estrutura do código. Circular pela sala para tirar dúvidas conceituais. | Trabalho em duplas. Codificação do primeiro rascunho do laço `for` para calcular a soma. | Resolução de Exercícios em Duplas | Computador, Enunciado do Problema |
+| **Avaliação e Fechamento** | 10 min | Solicitar que as duplas apresentem seus códigos (ou monitore a entrega). Solicitar a entrega da tabela de rastreamento. Revisão rápida dos conceitos chave (iteração, acumulador). | Submissão do código e da tabela de rastreamento (para limites 1 e 5). Dúvidas finais. | Avaliação Formativa | Entrega do trabalho |
+
+---
+
+### 3. Detalhamento das Etapas
+
+#### **Fase 1: Introdução e Contextualização (10 min)**
+
+1. **Motivação:** Inicie perguntando: "Se precisarmos somar todos os números de 1 a 100, escreveríamos 100 linhas de código? Existe uma forma mais eficiente?"
+2. **Conceito:** Introduza a necessidade de estruturas de repetição (laços) para automatizar tarefas repetitivas.
+3. **Apresentação do Objetivo:** Formalize o objetivo: Implementar um laço `for` para somar inteiros de 1 até um limite $N$.
+
+#### **Fase 2: Desenvolvimento Teórico (15 min)**
+
+1. **Exposição do `for`:** Apresente a sintaxe fundamental:
+   ```python
+   soma = 0  # Variável acumuladora
+   limite = 5 # Exemplo
+   for i in range(1, limite + 1):
+       soma = soma + i
+   print(f"A soma até {limite} é: {soma}")
+   ```
+2. **Análise do Código:** Explique cada parte:
+    * `soma = 0`: A inicialização do acumulador.
+    * `range(1, limite + 1)`: Como o `range` gera a sequência de números a serem iterados (importante explicar o `+ 1`).
+    * `soma = soma + i`: A operação de acumulação.
+
+#### **Fase 3: Prática Guiada (15 min)**
+
+1. **Distribuição:** Entregue o enunciado do problema.
+2. **Trabalho em Dupla:** Peça que as duplas implementem a solução.
+3. **Foco da Orientação:** Reforce que eles devem não apenas obter o resultado final, mas também entender como o laço está sendo construído e como a variável `soma` está sendo atualizada a cada iteração.
+
+#### **Fase 4: Avaliação e Fechamento (10 min)**
+
+1. **Entrega:** Peça que as duplas apresentem o código final no editor de código e entreguem a tabela de rastreamento (veja seção de Avaliação).
+2. **Revisão Rápida:** Peça a uma dupla para rodar o código com um limite pequeno (ex: 5) e verbalizar o passo a passo do que o loop está fazendo.
+3. **Feedback:** Faça um breve feedback sobre os códigos apresentados, corrigindo erros conceituais comuns (ex: esquecer de inicializar a soma).
+
+---
+
+### 4. Avaliação
+
+A avaliação será **formativa** durante a atividade prática e **somativa** pela entrega do material final.
+
+**Critérios de Avaliação:**
+
+1. **Implementação Correta (Peso Maior):** O código deve utilizar corretamente a estrutura `for` e calcular a soma dos inteiros de 1 até o limite fornecido.
+2. **Rastreamento (Verificação de Entendimento):** O estudante deve preencher a tabela de rastreamento conforme solicitado.
+
+**Tabela de Rastreamento (Exemplo de Entrega):**
+
+| Iteração (i) | Valor de i | Soma Acumulada |
+| :---: | :---: | :---: |
+| 1 | 1 | 1 |
+| 2 | 2 | 3 |
+| 3 | 3 | 6 |
+| 4 | 4 | 10 |
+| 5 | 5 | 15 |
+
+*(Esta tabela deve ser preenchida para os limites $N=1$ e $N=5$, conforme o enunciado.)*
+
+---
+
+### 5. Reflexão e Sugestões para o Professor
+
+* **Diferenciação:** Para alunos com dificuldades, forneça um *template* de código com os *placeholders* (`soma = 0`, `for...`) e peça apenas para preencher a lógica interna do laço.
+* **Extensão:** Se o tempo permitir, sugira como o mesmo conceito poderia ser adaptado para calcular o produto ou aplicar uma condição (`if`) dentro do laço.
+* **Próxima Aula:** A próxima aula pode focar em como usar *loops* aninhados (nested loops) para problemas mais complexos, como matrizes ou padrões.

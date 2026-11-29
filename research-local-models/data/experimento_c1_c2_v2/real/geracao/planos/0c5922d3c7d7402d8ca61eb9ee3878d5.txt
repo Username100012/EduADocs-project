@@ -1,0 +1,51 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+**Nível de Ensenho:** Graduação em Computação
+
+**Tópico:** Estruturas Condicionais em Python
+
+**Objetivo de Aprendizagem:**
+
+* Entender a importância das estruturas condicionais em Python.
+* Implementar uma estrutura if/elif/else para classificar um número inteiro como positivo, negativo ou zero.
+* Aprender a usar operadores e condições em Python.
+
+**Duração da Aula:** 50 minutos
+
+**Metodologia:**
+
+* **Exposição Dialogada (15 minutos):**
+ + Introduzir o tópico das estruturas condicionais em Python e explicar sua importância.
+ + Discutir como as estruturas condicionais são usadas em programação para tomar decisões baseadas em condições.
+ + Exibir exemplos de uso de if/elif/else em Python.
+* **Resolução de Exercícios em Duplas (20 minutos):**
+ + Dividir os alunos em duplas e fornecer um enunciado do problema: "Escreva uma estrutura if/elif/else que classifique um número inteiro como positivo, negativo ou zero".
+ + Fornecer computadores com Python 3 e editor de código para que as duplas possam trabalhar no exercício.
+ + Circular pela sala para ajudar e responder a dúvidas.
+* **Demonstração e Avaliação (10 minutos):**
+ + Pedir que cada dupla demonstre sua solução com um número positivo, negativo e zero.
+ + Avaliar a solução e fornecer feedback.
+
+**Materiais:**
+
+* Computadores com Python 3
+* Editor de código (por exemplo, PyCharm, VSCode)
+* Enunciado do problema
+* Quadro para anotações
+
+**Avaliação:**
+
+* Os alunos devem entregar o código implementado.
+* A demonstração da solução com números positivos, negativos e zero deve ser feita oralmente.
+* A avaliação será baseada na clareza, eficiência e correção do código.
+
+**Avaliação Pormenorizada:**
+
+* Clareza e eficiência do código (20 pontos)
+* Correção do código (30 pontos)
+* Demonstração oral da solução com números positivos, negativos e zero (30 pontos)
+* Participação ativa e colaboração (20 pontos)
+
+**Conclusão:**
+
+A estrutura if/elif/else é uma ferramenta fundamental em programação para tomar decisões baseadas em condições. Nesta aula, os alunos aprenderam a implementar essa estrutura em Python e demonstraram sua solução com números positivos, negativos e zero. Ao final da aula, os alunos devem ter uma melhor compreensão das estruturas condicionais em Python e poderão aplicá-las em problemas de programação futuros.

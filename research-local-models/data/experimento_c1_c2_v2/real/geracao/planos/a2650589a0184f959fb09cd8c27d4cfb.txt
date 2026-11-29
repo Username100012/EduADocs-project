@@ -1,0 +1,75 @@
+**Plano de Aula: Specificação Textual de Casos de Uso para Reserva de Salas**
+
+**Durada:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo:** O estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+
+**Metodologia:**
+
+1. **Exposição Dialogada:** 5 minutos
+ * Introdução ao tópico: especificação textual de casos de uso para reserva de salas
+ * Discussão sobre a importância da especificação textual e da análise de casos de uso
+ * Exemplo de um caso de uso de reserva de sala, apresentado por um professor
+2. **Resolução de Exercícios em Duplas:** 20 minutos
+ * Divisão da aula em duplas
+ * Cada dupla irá trabalhar em equipe para resolver um caso de uso de reserva de sala
+ * Exercícios podem incluir a criação de um diagrama de fluxo e a análise de casos de uso
+3. **Avaliação:** 15 minutos
+ * Exame da especificação textual e da análise de casos de uso feita pelas duplas
+ * Avaliação da habilidade do estudante para especificar um caso de uso de reserva de sala
+ * Dúvidas e respostas podem ser abordadas durante a aula
+
+**Sistema de Reserva de Salas:**
+
+* O sistema de reserva de salas pode ser um modelo textual de caso de uso, onde cada ator representa um tipo de sala e cada pré-condição representa uma condição que pode influenciar a disponibilidade da sala.
+
+**Modelo Textual de Caso de Uso:**
+
+* Ator: Sala
+* Pré-condição: Disponibilidade da sala
+* Fluxo Principal:
+ + Acesso ao sistema de reserva de salas
+ + Seleção da sala desejada
+ + Verificação de disponibilidade da sala
+ + Preparação da reserva de sala (geralmente envolvendo uma solicitação de reserva e um código de reserva)
+ + Confirmação da reserva de sala
+* Fluxo Alternativo:
+ + Falha no acesso ao sistema de reserva de salas
+ + Falta de disponibilidade da sala
+ + Solicitação de uma sala indisponível
+
+**Exercícios:**
+
+* Crie um diagrama de fluxo para um caso de uso de reserva de sala com ator, pré-condição e fluxo principal.
+* Descreva o caso de uso de reserva de sala para indisponibilidade da sala, utilizando o modelo textual de caso de uso.
+
+**Exemplos:**
+
+* Ator: Sala
+* Pré-condição: Disponibilidade da sala
+* Fluxo Principal:
+ + Acesso ao sistema de reserva de salas (pre-condição)
+ + Seleção da sala desejada (ator)
+ + Verificação de disponibilidade da sala (ator)
+ + Preparação da reserva de sala (ator)
+ + Confirmação da reserva de sala (ator)
+* Fluxo Alternativo:
+ + Falta de disponibilidade da sala (ator)
+ + Solicitação de uma sala indisponível (ator)
+
+**Papel e Lápis:**
+
+* Papel: será usado para criar o diagrama de fluxo e a especificação textual.
+* Lápis: será usado para anotar e corrigir a especificação textual e a análise de casos de uso.
+
+**Quadro:**
+
+* O quadro será usado para visualizar o fluxo principal e o fluxo alternativo.
+
+**Avaliação:**
+
+* Exame da especificação textual e da análise de casos de uso feita pelas duplas.
+* Avaliação da habilidade do estudante para especificar um caso de uso de reserva de sala.
+* Dúvidas e respostas podem ser abordadas durante a aula.

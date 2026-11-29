@@ -1,0 +1,87 @@
+# Plano de Aula: Requisitos Funcionais e Não Funcionais em Engenharia de Software
+
+**Instituição:** [Nome da Universidade] – Curso de Ciência da Computação  
+**Tópico:** Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca  
+**Nível:** Graduação (4º ou 5º Semestre)  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada / Resolução de exercícios em duplas  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+1.  Diferenciar claramente entre requisitos funcionais e não funcionais no contexto de desenvolvimento de sistemas.
+2.  Identificar exemplos práticos desses requisitos aplicados a um domínio específico (Sistema de Biblioteca).
+3.  Redigir requisitos técnicos corretamente, incluindo critérios mensuráveis para validação.
+
+## 2. Materiais Necessários
+*   Quadro e marcadores coloridos.
+*   Projetor ou slides com o modelo do sistema e tabela de requisitos.
+*   Folha de papel A4 (para cada dupla).
+*   Lápis, canetas e borracha.
+*   Modelos impressos da "Tabela de Requisitos" (opcional, para facilitar a cópia).
+
+---
+
+## 3. Roteiro da Aula (50 minutos)
+
+### Fase 1: Introdução e Contextualização (00:00 – 08:00)
+**Atividade:** Exposição dialogada com o professor.
+
+*   **Abertura (5 min):** O professor inicia apresentando um cenário hipotético: *"Imaginem que estamos projetando o 'Sistema BiblioTech', uma aplicação onde usuários podem consultar livros, fazer reservas e devolver obras."* Pergunta ao aluno: *"O que é essencial para que este sistema funcione?"*
+*   **Conceitos Fundamentais (3 min):** O professor define brevemente:
+    *   **Requisito Funcional:** Uma característica específica do sistema, algo que o sistema deve *fazer*. Responde à pergunta: "O que ele faz?"
+    *   **Requisito Não Funcional:** As propriedades do sistema que definem como ele se comporta ou a qualidade do seu funcionamento. Responde às perguntas: "Como ele faz?", "Quão rápido é?", "Com que confiabilidade?".
+*   **Exemplo Rápido no Quadro:** O professor escreve dois exemplos genéricos (ex: "O sistema deve imprimir uma nota fiscal" vs. "A impressão deve ocorrer em menos de 2 segundos") e solicita aos alunos para destacarem a diferença no quadro.
+
+### Fase 2: Modelagem do Domínio (08:00 – 15:00)
+**Atividade:** Exposição dialogada focada no caso de uso.
+
+*   **Análise do Caso (7 min):** O professor descreve detalhadamente as funcionalidades do *BiblioTech*: Cadastro de usuário, busca por ISBN, reserva de livros, registro de devolução e cálculo de multas.
+*   **Discussão Guiada:** O professor pergunta: *"Se eu quero que o sistema me avise quando um livro acabar a estoque, isso é uma função que ele faz ou uma característica do alerta?"*.
+    *   *Esclarecimento:* A ação de "avisar" é funcional. A velocidade da notificação ou a acurácia do alerta são não funcionais.
+*   **Introdução ao Modelo:** O professor apresenta o formato padrão da tabela de requisitos (ID, Descrição, Tipo, Critério de Validação).
+
+### Fase 3: Exercício Prático em Duplas (15:00 – 42:00)
+**Atividade:** Resolução de exercícios em duplas.
+
+*   **Instruções:** Os alunos formam duplas e recebem uma folha com o título "Projeto BiblioTech". Eles devem redigir quatro requisitos baseados na descrição do sistema apresentada anteriormente.
+*   **Esquema da Tarefa (Modelo de Tabela):**
+    Cada dupla deve preencher a tabela abaixo:
+
+| ID | Tipo (Funcional/Não Funcional) | Descrição do Requisito | Critério Verificável / Mensurável |
+| :--- | :--- | :--- | :--- |
+| **FR-01** | Funcional | [Redigir requisito funcional] | [Como se verificaria que funciona?] |
+| **NFR-01** | Não Funcional | [Redigir requisito não funcional] | [Qual a medida/métrica?] |
+| **FR-02** | Funcional | [Redigir requisito funcional] | [Como se verificaria que funciona?] |
+| **NFR-02** | Não Funcional | [Redigir requisito não funcional] | [Qual a medida/métrica?] |
+
+*   **Dicas para os alunos:**
+    *   Para **Funcionais**: Foque em ações específicas (ex: "O sistema deve permitir o cadastro de livros com mais de 50 títulos").
+    *   Para **Não Funcionais**: Foque em restrições de tempo, volume, usabilidade ou segurança (ex: "O sistema deve suportar até 1.000 usuários simultâneos", "A busca por título deve retornar resultados em menos de 3 segundos").
+    *   O critério deve ser **mensurável** (ex: número de segundos, quantidade de transações, taxa de sucesso %).
+
+*   **Circulação e Monitoramento:** Os alunos trabalham pelos 15-18 minutos. O professor circula pela sala, fazendo perguntas orientadoras como: *"Se eu colocar 'O sistema deve ser bonito', é funcional ou não funcional? Como medimos a beleza?"*. Isso ajuda a refinar os requisitos antes da entrega final.
+
+### Fase 4: Socialização e Encerramento (42:00 – 50:00)
+**Atividade:** Feedback coletivo e avaliação formal.
+
+*   **Apresentação Rápida (5 min):** Duas duplas distintas leem seus requisitos classificados para a turma, focando na descrição do critério verificável.
+    *   O professor valida se o critério é realmente mensurável. Exemplo de erro comum: *"O sistema deve ser rápido"* (Errado) vs. *"A resposta da API deve ter tempo de execução inferior a 500ms"* (Correto).
+*   **Debriefing (5 min):** O professor resume os pontos principais, destacando a importância dos requisitos não funcionais para a performance e usabilidade, que muitas vezes são esquecidos por estudantes iniciantes.
+*   **Entrega Formal (5 min):** Os alunos entregam seus modelos preenchidos à mão ou digitalmente conforme o sistema de avaliação da disciplina. A nota será baseada na precisão da classificação e na clareza do critério mensurável.
+
+---
+
+## 4. Critérios de Avaliação
+
+A entrega do estudante será avaliada com base nos seguintes itens:
+1.  **Classificação Correta:** Identificar corretamente se o requisito é funcional ou não funcional (25 pontos).
+2.  **Redação Clara:** A descrição do requisito deve ser unívoca e técnica, sem ambiguidades (25 pontos).
+3.  **Mensurabilidade:** O critério de validação proposto deve permitir uma verificação objetiva (ex: "deve funcionar", "deve ter menos de 10 segundos"). Requisitos subjetivos serão marcados como incorretos ou receberão penalidade (25 pontos).
+4.  **Cobertura:** Presença dos dois tipos de requisitos, cada um com pelo menos uma descrição e critério adequado (15 pontos).
+
+**Bateria de Correção Rápida para o Professor:**
+*   *FR Exemplo Bom:* "O sistema deve gerar um relatório automático a cada semana." -> Critério: Relatório gerado automaticamente no dia 09:00 da segunda-feira, sem intervenção humana.
+*   *NFR Exemplo Bom:* "O sistema deve processar o cadastro de usuários em tempo real." -> Critério: Tempo de resposta do backend < 2 segundos para 100 solicitações concorrentes.
+*   *Erro Comum:* "O sistema deve ser seguro." -> Erro (subjetivo). Correção esperada: "O sistema deve criptografar dados sensíveis em repouso usando AES-256-bit."

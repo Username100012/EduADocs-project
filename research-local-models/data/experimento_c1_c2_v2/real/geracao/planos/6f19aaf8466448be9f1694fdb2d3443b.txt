@@ -1,0 +1,129 @@
+# Plano de Aula: Testes Unitários em Python
+
+**Disciplina:** Engenharia de Software / Qualidade de Software  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada + Resolução prática em duplas  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Compreender a importância dos testes unitários para garantir a conformidade com o contrato da função (input/output).
+*   Identificar e implementar casos de teste para **casos regulares** (uso normal) e **valores de fronteira** (limites do domínio).
+*   Utilizar o framework `unittest` do Python para estruturar testes automatizados.
+*   Explicar a lógica por trás dos valores esperados em cenários específicos.
+
+---
+
+## 2. Conteúdo Programático e Desenvolvimento da Aula (50 min)
+
+### Parte 1: Introdução e Contextualização (10 minutos)
+**Atividade:** Exposição dialogada com o quadro e demonstração no computador.
+
+*   **Conceito Central:** Apresentar a função de cálculo de desconto como um exemplo prático.
+    *   *Definição do Contrato:* A função recebe `valor_original` (float/int) e `porcentagem_desconto` (int entre 0 e 100). Retorna o valor final com 2 casas decimais.
+    *   *Regras de Negócio:*
+        1. Se `porcentagem_desconto` for negativa ou maior que 100, deve levantar erro ou retornar valor original (definir contrato para: lançar `ValueError`).
+        2. O resultado não pode ser negativo.
+*   **O Problema:** Discutir por que apenas testar o meio do caminho (ex: desconto de 10% em R$ 100,00) é insuficiente. Introduzir a necessidade de verificar **fronteiras** (0%, 100%) e **condições de erro**.
+*   **Ferramenta:** Breve revisão da estrutura `unittest` (`TestCase`, `assertEqual`, `assertRaises`).
+
+> **Interação:** Perguntar à turma: *"O que acontece se eu passar um desconto de -5%?"*. Discutir a resposta esperada baseada no contrato.
+
+### Parte 2: Resolução de Exercícios em Duplas (30 minutos)
+**Atividade:** Prática guiada nos computadores.
+
+*   **Configuração:** Os alunos formam duplas. Uma escreve/corre, a outra observa/propõe testes, depois trocam.
+*   **Cenário no Computador:**
+    *   Fornecer uma implementação básica da função `calcular_desconto(valor, percentual)` com validação simples de entrada.
+    *   Instrução: Criar uma classe `TesteDesconto` que herde de `unittest.TestCase`.
+*   **Tarefa 1 – Casos Regulares:**
+    *   Escrever um teste para: Valor R$ 100,00 com desconto 20%.
+    *   *Verificação:* O resultado deve ser R$ 80,00. Usar `self.assertAlmostEqual` ou `assertEqual`.
+*   **Tarefa 2 – Casos de Fronteira:**
+    *   Teste A: Desconto de 0% (deve retornar o valor original).
+    *   Teste B: Desconto de 100% (deve retornar 0,00).
+    *   Teste C: Entrada nula ou negativa para o valor do produto.
+*   **Tarefa 3 – Tratamento de Erros (Edge Cases):**
+    *   Tentar executar `calcular_desconto(100, -10)`.
+    *   Implementar `self.assertRaises(ValueError)` para garantir que a função rejeita entradas inválidas conforme o contrato.
+
+> **Papel do Professor:** Circulando pela sala, auxiliando nas dúvidas de sintaxe (`setUp`, `tearDown` se necessário) e garantindo que os alunos estejam focados nos *motivos* dos testes (por que testar essa fronteira?).
+
+### Parte 3: Encerramento e Avaliação Rápida (10 minutos)
+**Atividade:** Execução e apresentação.
+
+*   **Execução Coletiva:** As duplas executam seus scripts (`python nome_do_teste.py`). O console deve mostrar todas as provas verdes (tests passed).
+*   **Avaliação Oral (Oral Assessment):**
+    *   Escolher 2 ou 3 duplas para projetarem o código no quadro.
+    *   **Pergunta-chave:** *"Expliquem por que vocês escolheram testar exatamente 0% e 100% como fronteiras, e qual seria o comportamento esperado se a função falhasse nesses pontos?"*
+    *   O aluno deve explicar: "Testamos 0% para garantir que não haja subtração indevida. Testamos 100% para garantir que o valor caia exatamente em zero sem gerar erro de divisão por zero ou lógica negativa."
+
+---
+
+## 3. Recursos Necessários
+*   Computadores com ambiente Python 3 instalado (virtual environments recomendados).
+*   Módulos padrão: `unittest`.
+*   Quadro branco e marcadores para anotar o pseudocódigo do contrato da função durante a explicação.
+*   Código-fonte da função `calcular_desconto.py` fornecido previamente ou gerado na hora.
+
+---
+
+## 4. Critérios de Avaliação
+A avaliação ocorre no momento da execução dos testes e na resposta oral:
+
+1.  **Implementação Técnica:** O script roda sem erros de sintaxe e todos os testes definidos passam.
+2.  **Cobertura de Casos:** O código contém, obrigatoriamente:
+    *   Pelo menos um caso regular (ex: desconto médio).
+    *   Pelo menos dois casos de fronteira (0% e 100%).
+    *   Pelo menos um teste para entrada inválida (uso de `assertRaises`).
+3.  **Compreensão Conceitual:** O aluno consegue verbalizar claramente o que o contrato da função exige para cada caso testado e por que aquele caso é considerado uma "fronteira" ou "condição de erro".
+
+---
+
+## 5. Exemplo de Código para Distribuição (Sugestão)
+
+```python
+# func_desconto.py (Fornecido ao aluno)
+def calcular_desconto(valor_original, porcentagem):
+    if porcentagem < 0 or porcentagem > 100:
+        raise ValueError("Porcentagem de desconto deve estar entre 0 e 100.")
+    
+    valor_final = valor_original * (1 - porcentagem / 100)
+    return round(valor_final, 2)
+
+# teste_desconto.py (A ser preenchido pelos alunos)
+import unittest
+from func_desconto import calcular_desconto
+
+class TesteDesconto(unittest.TestCase):
+    
+    def test_caso_regular(self):
+        # Casos Regulares
+        valor_esperado = 80.0
+        resultado = calcular_desconto(100.0, 20)
+        self.assertEqual(resultado, valor_esperado)
+
+    def test_fronteira_zero(self):
+        # Fronteiras: 0%
+        resultado = calcular_desconto(100.0, 0)
+        self.assertEqual(resultado, 100.0)
+
+    def test_fronteira_maximo(self):
+        # Fronteiras: 100%
+        resultado = calcular_desconto(100.0, 100)
+        self.assertEqual(resultado, 0.0)
+
+    def test_invalida_negativa(self):
+        # Casos de Erro
+        with self.assertRaises(ValueError):
+            calcular_desconto(100.0, -10)
+            
+    def test_invalida_maior_100(self):
+        with self.assertRaises(ValueError):
+            calcular_desconto(100.0, 150)
+
+if __name__ == '__main__':
+    unittest.main()
+```

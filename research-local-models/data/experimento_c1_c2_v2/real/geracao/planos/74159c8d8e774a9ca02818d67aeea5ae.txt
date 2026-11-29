@@ -1,0 +1,81 @@
+## Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Curso:** Graduação em Computação
+**Tópico:** Estruturas de Repetição em Python (Foco no Laço `for`)
+**Nível de Ensino:** Graduação
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral da Aula:** Introduzir e consolidar o uso do laço `for` em Python para a execução de tarefas repetitivas controladas.
+
+**Objetivo Específico (Ao final da aula):** Ao final da aula, o estudante deverá implementar um laço `for` que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado pelo usuário.
+
+### 2. Metodologia e Estrutura Temporal
+
+**Metodologia:** Exposição Dialogada (Teoria) $\rightarrow$ Resolução de Exercícios em Duplas (Prática Guiada).
+
+| Tempo Estimado | Atividade | Detalhes da Execução |
+| :---: | :--- | :--- |
+| **0 - 10 min** | **Introdução e Revisão Conceitual** (Exposição Dialogada) | Apresentar o conceito de iteração e a necessidade de estruturas de repetição. Revisar brevemente listas/sequências. Apresentar a sintaxe do `for` em Python (`for item in sequencia:`). |
+| **10 - 25 min** | **Desenvolvimento do Conceito (Exemplo Guiado)** (Exposição Dialogada/Demonstração) | Apresentar o problema alvo: "Calcular a soma de 1 até $N$". Demonstrar como usar `range(1, N+1)` para gerar a sequência de números. Implementar o código passo a passo no quadro/projetor, focando na variável acumuladora. |
+| **25 - 45 min** | **Prática em Duplas** (Resolução de Exercícios) | Distribuir o enunciado do problema. Os estudantes trabalham em duplas para implementar a solução. O professor circula pela sala, oferecendo suporte pontual e corrigindo desvios conceituais. |
+| **45 - 50 min** | **Conclusão e Avaliação** (Fechamento) | Breve discussão sobre as melhores práticas. Solicitar que cada dupla finalize e prepare a entrega (código + tabela de rastreamento). |
+
+### 3. Recursos e Materiais
+
+* **Hardware:** Computadores com Python 3 instalado.
+* **Software:** Editor de código (VS Code, PyCharm ou ambiente online).
+* **Didáticos:** Quadro branco/Projetor, Canetas/Giz.
+* **Material de Apoio:** Enunciado do Problema impresso ou digital.
+
+### 4. Detalhamento do Conteúdo (Roteiro do Professor)
+
+#### A. Introdução (0-10 min)
+* **Diálogo:** "Quando precisamos repetir uma ação muitas vezes, como em contar de 1 a 100, ou somar todos os elementos de uma lista, usamos estruturas de repetição."
+* **Conceito:** Diferença entre *while* (repetição baseada em condição) e *for* (repetição baseada em sequência/iteração).
+* **Foco em `for`:** Mostrar que `for` é ideal quando sabemos quantos passos queremos dar (ou temos uma coleção para percorrer).
+* **Sintaxe:** $\text{for } \text{variável} \text{ in } \text{sequência}: \text{ bloco de código}$
+
+#### B. Exemplo Guiado: Soma de 1 a N (10-25 min)
+* **Desafio:** Implementar a soma de $1 + 2 + 3 + \dots + N$.
+* **A ferramenta chave:** A função `range(start, stop)`. Explicar que `range(1, N+1)` gera os inteiros $\{1, 2, \dots, N\}$.
+* **Acumulador:** Introduzir a variável `soma = 0` como o ponto de partida e como o local onde o valor iterado será adicionado ($\text{soma} = \text{soma} + \text{valor}$).
+* **Implementação no Quadro:**
+    ```python
+    limite = int(input("Digite um número positivo: "))
+    soma_total = 0
+    for i in range(1, limite + 1):
+        soma_total = soma_total + i
+    print(f"A soma é: {soma_total}")
+    ```
+
+#### C. Prática em Duplas (25-45 min)
+* **Distribuição:** Entregar o enunciado: "Implemente o código para calcular a soma dos inteiros de 1 até um limite positivo informado pelo usuário, utilizando um laço `for`."
+* **Monitoramento:** Circular, verificando se as duplas estão utilizando o `range` corretamente e se o conceito de acumulador está sendo aplicado de forma correta.
+
+### 5. Avaliação (Para ser realizada após o término da aula)
+
+A avaliação será **formativa e somativa** (baseada na entrega do trabalho).
+
+**Produto a ser entregue:**
+1. **Código Fonte:** O script Python funcional que calcula a soma.
+2. **Tabela de Rastreamento:** Uma tabela simples demonstrando o estado da variável acumuladora (`soma_total`) para dois cenários específicos:
+    * **Limite = 1:** (Mostrar o estado da soma após a iteração)
+    * **Limite = 5:** (Mostrar o estado da soma após cada iteração $i=1, 2, 3, 4, 5$)
+
+**Exemplo de Tabela Esperada (Limite = 5):**
+
+| Iteração ($i$) | Soma Anterior | Operação | Soma Acumulada |
+| :---: | :---: | :---: | :---: |
+| Inicial | 0 | - | 0 |
+| 1 | 0 | $0 + 1$ | 1 |
+| 2 | 1 | $1 + 2$ | 3 |
+| 3 | 3 | $3 + 3$ | 6 |
+| 4 | 6 | $6 + 4$ | 10 |
+| 5 | 10 | $10 + 5$ | 15 |
+
+---
+**Observações do Professor:** Este plano garante que o tempo seja bem distribuído entre a compreensão teórica (necessária para a graduação) e a aplicação prática imediata, alinhando a metodologia à complexidade do objetivo de aprendizagem. O rastreamento força o aluno a entender o fluxo de controle da iteração.

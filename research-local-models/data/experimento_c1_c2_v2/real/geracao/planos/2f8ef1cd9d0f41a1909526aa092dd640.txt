@@ -1,0 +1,134 @@
+## Plano de Aula: Agrupamento de Dados em SQL com `GROUP BY` e `COUNT()`
+
+**Disciplina:** Banco de Dados / Sistemas de Gerenciamento de Banco de Dados (SGBD)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Agrupamento de Dados em SQL com `GROUP BY` e `COUNT()`
+**Duração:** 50 minutos
+**Objetivo Geral:** Capacitar os estudantes a utilizar as cláusulas `GROUP BY` e funções de agregação como `COUNT()` para resumir e analisar dados em conjuntos maiores.
+
+---
+
+### 1. Objetivos de Aprendizagem Específicos (Ao final da aula, o aluno deverá ser capaz de):
+
+1. **Compreender** a necessidade de agregar dados em bancos de dados relacionais.
+2. **Escrever** uma consulta SQL que agrupe registros de uma tabela específica pelo identificador do cliente.
+3. **Implementar** a função `COUNT()` dentro de uma consulta agrupada para contar o número de ocorrências em cada grupo.
+4. **Demonstrar** a correta aplicação de `GROUP BY` e funções de agregação em um ambiente prático (SQLite).
+
+### 2. Recursos Necessários:
+
+* **Hardware:** Computadores com acesso à internet e software SQLite instalado.
+* **Software:** SQLite Browser (ou terminal SQLite).
+* **Material Didático:** Projetor/Quadro Branco.
+* **Dados de Exemplo:** Tabela `Pedidos` pré-carregada no banco de dados (ver modelo abaixo).
+
+### 3. Estrutura da Aula (50 Minutos)
+
+| Etapa | Atividade | Metodologia | Tempo Estimado | Objetivos Abordados |
+| :---: | :--- | :--- | :---: | :---: |
+| **I** | Introdução e Contextualização | Exposição Dialogada | 10 min | 1 |
+| **II** | Explicação Conceitual (`GROUP BY` e `COUNT`) | Exposição Dialogada + Demonstração | 15 min | 1, 2, 3 |
+| **III** | Resolução de Exercício (Prática em Duplas) | Trabalho Colaborativo | 20 min | 2, 3, 4 |
+| **IV** | Conclusão e Feedback | Discussão Guiada | 5 min | Avaliação |
+
+---
+
+### 4. Detalhamento das Atividades
+
+#### **Pré-requisitos (Para o Professor):**
+
+1. **Criação da Tabela de Exemplo (SQLite):**
+   ```sql
+   CREATE TABLE Pedidos (
+       pedido_id INTEGER PRIMARY KEY,
+       cliente_id INTEGER,
+       data_pedido TEXT,
+       valor REAL
+   );
+   ```
+2. **Inserção de Dados de Exemplo:**
+   ```sql
+   INSERT INTO Pedidos (pedido_id, cliente_id, data_pedido, valor) VALUES
+   (1, 101, '2023-10-01', 50.00),
+   (2, 102, '2023-10-01', 120.50),
+   (3, 101, '2023-10-05', 30.00),
+   (4, 103, '2023-10-10', 200.00),
+   (5, 102, '2023-10-15', 75.25),
+   (6, 101, '2023-10-20', 15.00),
+   (7, 103, '2023-11-01', 45.00);
+   ```
+
+---
+
+#### **I. Introdução e Contextualização (10 minutos)**
+
+**Abertura (2 min):**
+* *Professor:* "Bom dia. Em sistemas reais, raramente queremos ver cada linha de um banco de dados. Geralmente, precisamos de *resumos*. Se eu tenho 1 milhão de pedidos, como eu sei quantos pedidos cada cliente fez sem listar todos eles?"
+* **Diálogo:** Explorar a necessidade de sumarização (médias, totais, contagens).
+
+**Conexão com Agregação (8 min):**
+* **Revisão Rápida:** Mencionar funções de agregação já conhecidas (`SUM()`, `AVG()`, `MAX()`, `MIN()`).
+* **Problema:** Mostrar que, sem instrução, `SUM(valor)` retorna o total geral, não o total por cliente.
+* **Introdução ao Conceito:** Apresentar a necessidade de **"dividir o conjunto de dados em grupos"**.
+
+#### **II. Explicação Conceitual (`GROUP BY` e `COUNT`) (15 minutos)**
+
+**Exposição Dialogada (10 min):**
+1. **O Papel do `GROUP BY`:** Explicar que `GROUP BY` instrui o SQL a pegar todas as linhas que possuem o mesmo valor na coluna especificada e tratá-las como um único "grupo" lógico.
+    * *Analogia:* Se a tabela é uma pilha de cartas, o `GROUP BY cliente_id` é o ato de separar todas as cartas do Cliente A em um monte, todas as do Cliente B em outro, e assim por diante.
+2. **A Função `COUNT()`:** Explicar que `COUNT()` conta quantas linhas existem dentro de cada grupo definido pelo `GROUP BY`.
+3. **A Sintaxe Mágica:** Apresentar a estrutura:
+    ```sql
+    SELECT coluna_de_agrupamento, COUNT(*)
+    FROM NomeTabela
+    GROUP BY coluna_de_agrupamento;
+    ```
+4. **Demonstração Prática (No Quadro/Projetor):** Executar um teste simples no SQLite com os dados de exemplo:
+    * **Consulta de Teste:** `SELECT cliente_id, COUNT(*) FROM Pedidos GROUP BY cliente_id;`
+    * **Análise:** Discutir o resultado: Cliente 101 tem 3 pedidos, Cliente 102 tem 2, Cliente 103 tem 2.
+
+**Reforço Conceitual (5 min):**
+* **Alerta de Regra:** Reforçar a regra fundamental: **Qualquer coluna que apareça no `SELECT` e não seja uma função de agregação (como `COUNT`, `SUM`), DEVE aparecer no `GROUP BY`.**
+
+#### **III. Resolução de Exercício (Prática em Duplas) (20 minutos)**
+
+**Instrução (3 min):**
+* Dividir a turma em duplas.
+* **Tarefa:** "Utilizando o SQLite e a tabela `Pedidos`, escrevam uma consulta SQL que agrupe os registros de pedidos pelo `cliente_id` e, em seguida, conte quantos pedidos cada cliente realizou."
+* **Instrução de Entrega:** "Ao final do tempo, vocês devem entregar duas coisas: 1) O código SQL completo. 2) A tabela de resultados gerada pelo SQL, demonstrando claramente os grupos."
+
+**Monitoramento (17 min):**
+* O professor circula pela sala, auxiliando as duplas.
+* **Intervenção Dirigida:** Se uma dupla estiver travada, direcionar: "Lembrem-se, queremos saber 'quantos' para cada 'quem'. Qual cláusula garante que o SQL separe por 'quem'?"
+
+#### **IV. Conclusão e Feedback (5 minutos)**
+
+**Coleta e Discussão (3 min):**
+* Pedir a uma ou duas duplas para apresentarem suas soluções no quadro/projetor.
+* Corrigir e validar a solução esperada:
+    ```sql
+    SELECT cliente_id, COUNT(pedido_id) AS total_pedidos
+    FROM Pedidos
+    GROUP BY cliente_id;
+    ```
+* Apresentar a tabela de saída correta.
+
+**Fechamento (2 min):**
+* **Síntese:** Reforçar que `GROUP BY` organiza, e as funções de agregação (`COUNT`, `SUM`, etc.) calculam sobre essas organizações.
+* **Próximos Passos:** Mencionar brevemente que, na próxima aula, combinaremos `GROUP BY` com `HAVING` (filtragem de grupos).
+
+---
+
+### 5. Avaliação
+
+**Forma de Avaliação:** Entrega de Tarefa Prática (Individual ou em Dupla, conforme definido no exercício).
+
+**Critérios de Sucesso (O que deve ser entregue):**
+
+1. **Consulta SQL Correta:** O código que utiliza `GROUP BY cliente_id` e `COUNT(*)`.
+2. **Tabela de Resultados:** A saída exata do SQLite, mostrando, por exemplo:
+    | cliente\_id | total\_pedidos |
+    | :---: | :---: |
+    | 101 | 3 |
+    | 102 | 2 |
+    | 103 | 2 |

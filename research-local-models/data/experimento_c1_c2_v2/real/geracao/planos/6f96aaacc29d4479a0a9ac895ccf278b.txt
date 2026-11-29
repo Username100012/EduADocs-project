@@ -1,0 +1,142 @@
+**Plano de Aula – Refatoração por Extração de Função em Python com Duplicação**
+
+---
+
+### **1. Dados da Aula**
+
+- **Disciplina:** Programação de Computadores  
+- **Curso:** Graduação em Computação  
+- **Tópico:** Refatoração por Extração de Função em código Python com duplicação  
+- **Duração:** 50 minutos  
+- **Nível de Ensino:** Graduação  
+- **Metodologia:** Exposição dialogada + resolução de exercícios em duplas  
+- **Materiais:** Computadores com Python 3 instalado, código com duplicação, testes de regressão, quadro branco  
+- **Avaliação:** Entrega de código antes e depois da refatoração, execução dos testes e explicação da duplicação removida
+
+---
+
+### **2. Objetivos de Aprendizagem**
+
+Ao final da aula, o estudante deverá:
+
+- Identificar trechos de código duplicados em um programa.  
+- Aplicar a técnica de **extração de função** para refatorar o código.  
+- Preservar o comportamento dos testes fornecidos após a refatoração.  
+- Explicar o que foi refatorado e por que a mudança foi necessária.  
+
+---
+
+### **3. Conteúdo Programático**
+
+#### **3.1. Introdução (5 minutos)**
+
+- **Contexto:** Refatoração é um processo essencial na manutenção de software.  
+- **Objetivo da refatoração:** Melhorar a legibilidade, manutenibilidade e reutilização do código sem alterar o comportamento.  
+- **Foco da aula:** Extração de função em código com duplicação.  
+
+#### **3.2. Exposição Dialogada (10 minutos)**
+
+- **Definição de duplicação de código:** Trechos que aparecem em mais de um lugar no código.  
+- **Consequências da duplicação:**
+  - Dificuldade de manutenção.  
+  - Risco de erros.  
+  - Redundância de lógica.  
+- **Técnica de refatoração – Extração de função:**
+  - Identificar o trecho duplicado.  
+  - Criar uma nova função com o trecho.  
+  - Substituir o trecho duplicado por uma chamada à nova função.  
+- **Importância dos testes de regressão:** Garantir que a refatoração não quebre a funcionalidade.  
+
+#### **3.3. Exercício Prático em Duplas (25 minutos)**
+
+- **Cenário:** Cada dupla recebe um arquivo de código Python com duplicação.  
+- **Instruções:**
+  - Identificar o trecho duplicado.  
+  - Criar uma função com o conteúdo do trecho.  
+  - Substituir a duplicação pela chamada à nova função.  
+  - Executar os testes fornecidos para garantir que a refatoração não afete a funcionalidade.  
+- **Acompanhamento do professor:**  
+  - Circula entre as duplas, orienta quando necessário.  
+  - Verifica a compreensão e a aplicação da técnica.  
+
+#### **3.4. Apresentação e Discussão (10 minutos)**
+
+- **Cada dupla apresenta:**
+  - O código antes da refatoração.  
+  - O código após a refatoração.  
+  - Os testes executados.  
+  - A explicação sobre a duplicação removida.  
+- **Discussão em grupo:**
+  - Quais foram os desafios?  
+  - Quais foram as vantagens da refatoração?  
+  - Como os testes contribuíram para a confiança na refatoração?  
+
+---
+
+### **4. Avaliação**
+
+- **Critérios de avaliação:**
+  - Entrega do código antes e depois da refatoração.  
+  - Execução dos testes e comprovação de que os resultados são os mesmos.  
+  - Explicação clara e precisa da duplicação removida.  
+- **Formato da entrega:**  
+  - Cada dupla entrega um relatório com os dois códigos e a justificativa da refatoração.  
+- **Avaliação contínua:**  
+  - Participação ativa no exercício.  
+  - Compreensão da técnica de extração de função.
+
+---
+
+### **5. Recursos e Materiais Necessários**
+
+- **Computadores com Python 3 instalado.**  
+- **Arquivo de código Python com duplicação.**  
+- **Testes de regressão fornecidos.**  
+- **Quadro branco e marcadores para discussão.**
+
+---
+
+### **6. Considerações Finais**
+
+- A refatoração é uma prática essencial em desenvolvimento de software.  
+- A extração de função é uma das técnicas mais comuns e eficazes.  
+- A prática em duplas estimula a colaboração e o aprendizado coletivo.  
+- A validação com testes é fundamental para garantir a integridade do sistema.
+
+---
+
+### **7. Anexos (Opcional)**
+
+- Exemplo de código com duplicação:  
+```python
+def calcular_total_compra1(pedido):
+    total = 0
+    for item in pedido:
+        total += item['quantidade'] * item['preco']
+    return total
+
+def calcular_total_compra2(pedido):
+    total = 0
+    for item in pedido:
+        total += item['quantidade'] * item['preco']
+    return total
+```
+
+- Exemplo de testes:
+```python
+def test_calcula_total():
+    pedido = [{'quantidade': 2, 'preco': 10}, {'quantidade': 1, 'preco': 5}]
+    assert calcular_total_compra1(pedido) == 25
+    assert calcular_total_compra2(pedido) == 25
+```
+
+---
+
+**Preparação para a aula:**  
+- Organizar os arquivos de código e testes.  
+- Definir um ambiente de trabalho com Python 3 instalado.  
+- Estabelecer um roteiro para orientação durante o exercício em duplas.
+
+--- 
+
+Se desejar, posso adaptar esse plano para aulas com diferentes durações ou formatos (online ou presencial).

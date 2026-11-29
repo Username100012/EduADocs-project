@@ -1,0 +1,87 @@
+## Plano de Aula: GROUP BY com COUNT em SQL
+
+**Curso:** Graduação em Computação
+**Disciplina:** Banco de Dados / SQL
+**Tópico:** Agrupamento de Dados com `GROUP BY` e Contagem com `COUNT()`
+**Duração:** 50 minutos
+**Público-Alvo:** Estudantes de Graduação em Computação
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar os alunos a utilizar as cláusulas `GROUP BY` e `COUNT()` em SQL para realizar agregações e contagens de dados de forma eficiente.
+
+**Objetivos Específicos:**
+1. Compreender o propósito e a sintaxe das cláusulas `GROUP BY` e `COUNT()`.
+2. Entender como o `GROUP BY` funciona para segmentar dados em grupos lógicos.
+3. Habilitar os alunos a escrever consultas SQL que agrupam registros por um campo específico e contam o número de ocorrências em cada grupo.
+4. Desenvolver a habilidade de aplicar conceitos teóricos à prática com um sistema de banco de dados (SQLite).
+
+### 2. Recursos Necessários
+
+* **Hardware:** Computador com acesso a um ambiente de desenvolvimento (ex: VS Code, ou interface de linha de comando).
+* **Software:** SQLite (instalado e configurado).
+* **Material de Apoio:** Quadro branco/projetor, canetas/projetor, slides de apresentação (opcional, mas recomendado).
+* **Dados de Exemplo:** Um script SQL pré-definido para criar e popular uma tabela de pedidos.
+
+### 3. Estrutura da Aula (50 Minutos)
+
+| Tempo (Minutos) | Etapa da Aula | Atividade do Professor | Atividade do Aluno | Método |
+| :-------------: | :------------ | :----------------------- | :----------------- | :----- |
+| 0-5 min | **Introdução e Contextualização** | Apresentar o tema, revisar o que é agregação de dados e por que precisamos de `GROUP BY`. | Participação na discussão inicial. | Exposição Dialogada |
+| 5-15 min | **Exposição Teórica** | Explicação detalhada da sintaxe: `SELECT`, `COUNT()`, e `GROUP BY`. Demonstração da lógica de agrupamento. | Anotações e compreensão dos conceitos. | Exposição Dialogada |
+| 15-25 min | **Demonstração Prática (Setup)** | Criação da tabela de exemplo (`Pedidos`) no SQLite e inserção dos dados de teste. Execução da consulta modelo. | Observação da criação do ambiente e execução da consulta demonstrada. | Demonstração (Live Coding) |
+| 25-40 min | **Resolução de Exercícios (Duplas)** | Propor o exercício final: "Agrupar os pedidos pelo ID do cliente e contar quantos pedidos cada cliente fez." Orientar as duplas. | Trabalho em duplas para desenvolver a consulta SQL. Discussão de dúvidas entre os membros. | Resolução de Exercícios em Duplas |
+| 40-50 min | **Apresentação e Feedback** | Solicitar que algumas duplas apresentem suas consultas. Correção e reforço dos conceitos chave. Entrega da tarefa final. | Apresentação das soluções. Revisão dos pontos críticos da solução. | Feedback e Avaliação Formativa |
+
+### 4. Conteúdo Programático Detalhado
+
+#### A. Introdução (5 min)
+* O que são dados relacionais?
+* A necessidade de resumir dados (agregação).
+* Apresentação do objetivo: Contar eventos (pedidos) por entidade (cliente).
+
+#### B. Exposição Teórica (10 min)
+* **Função `COUNT()`:** Como contar o número de linhas em um conjunto.
+* **Função `GROUP BY`:** O que ele faz? (Divide o conjunto de dados em grupos com base nos valores das colunas especificadas).
+* **Sintaxe Fundamental:**
+    ```sql
+    SELECT coluna_de_agrupamento, COUNT(coluna_qualquer)
+    FROM nome_da_tabela
+    GROUP BY coluna_de_agrupamento;
+    ```
+
+#### C. Demonstração Prática (10 min)
+* **Criação da Tabela:** Demonstração do `CREATE TABLE` e `INSERT` com dados de exemplo (ex: ID_Cliente, ID_Pedido, Valor).
+* **Consulta Modelo:** Execução da consulta que resolve o problema proposto (ex: `SELECT ID_Cliente, COUNT(*) FROM Pedidos GROUP BY ID_Cliente;`).
+
+#### D. Resolução de Exercícios (15 min)
+* **Tarefa:** Escrever a consulta SQL para agrupar os registros da tabela `Pedidos` pelo identificador do cliente e contar quantos pedidos cada cliente realizou.
+* **Orientação:** Incentivar a criação da tabela de contagens final, mostrando como o resultado do `GROUP BY` se transforma em uma nova visualização.
+
+#### E. Conclusão e Avaliação (10 min)
+* Revisão dos conceitos principais (`GROUP BY` + `COUNT`).
+* Coleta das soluções das duplas.
+* **Entrega Final (Avaliação):** Cada dupla deve entregar:
+    1. A consulta SQL final.
+    2. A tabela de contagens resultante (simulando o resultado final).
+
+### 5. Avaliação
+
+**Forma de Avaliação:** Avaliação Formativa e Sumativa (Entrega de Tarefa).
+
+**Critérios de Avaliação:**
+1. **Correção da Sintaxe:** Uso correto das cláusulas `SELECT`, `COUNT()`, e `GROUP BY`.
+2. **Lógica de Agrupamento:** Capacidade de identificar corretamente a coluna pelo qual o agrupamento deve ser feito (ID do Cliente).
+3. **Resultado Esperado:** A consulta deve produzir uma saída que mostre claramente o ID do cliente e a contagem correta de seus pedidos.
+4. **Entrega:** Entrega correta da consulta SQL e da representação visual (tabela de contagens).
+
+### 6. Reflexões e Próximos Passos
+
+* **Para o Professor:** Observar quais alunos tiveram dificuldade na distinção entre `WHERE` (filtragem) e `GROUP BY` (agregação).
+* **Para os Alunos:** Reforçar que `GROUP BY` só funciona em conjunto com funções de agregação (`COUNT`, `SUM`, `AVG`, etc.). Sugerir a próxima etapa: explorar a ordenação dos resultados (`ORDER BY`).
+
+---
+**Nota do Professor:** Este plano é otimizado para um ritmo rápido. Em uma turma com alunos muito avançados, a seção de exercícios pode ser aprofundada com exemplos de subconsultas ou funções de agregação condicional.

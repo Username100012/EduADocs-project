@@ -1,0 +1,50 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**
+
+**Duração:** 50 minutos
+
+**Objetivo de Aprendizagem:**
+
+* Escrever uma consulta SQL que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabela de pedidos com dados de exemplo
+* Quadro para anotações
+
+**Passos da Aula:**
+
+**Passo 1: Introdução (5 minutos)**
+
+* Apresentar o conceito de GROUP BY e COUNT em SQL
+* Explicar a importância de agrupar dados em bases de dados
+* Fazer uma pergunta para motivar a aula: "Como você faria para saber quantos pedidos cada cliente fez em uma loja online?"
+
+**Passo 2: Exposição Dialogada (15 minutos)**
+
+* Explicar como funciona o GROUP BY: "Agrupar" os registros pela coluna desejada (no caso, o identificador do cliente)
+* Explicar como funciona o COUNT: "Contar" o número de registros em cada grupo
+* Fazer exemplos de SQL básicos e gradualmente introduzir o GROUP BY e COUNT
+* Fazer perguntas e discutir com os estudantes para garantir que entendam o conceito
+
+**Passo 3: Resolução de Exercícios em Duplas (15 minutos)**
+
+* Distribuir uma tabela de pedidos com dados de exemplo e um problema de exemplo: "Escreva uma consulta SQL para saber quantos pedidos cada cliente fez em uma loja online"
+* Os estudantes trabalharão em duplas para resolver o problema
+* Cada dupla apresentará sua solução para o grupo
+
+**Passo 4: Avaliação (10 minutos)**
+
+* Peçer aos estudantes para entregar a consulta SQL e a tabela de contagens por cliente, demonstrando como os registros formam cada grupo
+* Avaliar as entregas para verificar se o objetivo de aprendizagem foi alcançado
+
+**Passo 5: Conclusão (5 minutos)**
+
+* Fazer um resumo da aula e destacar os principais conceitos aprendidos
+* Encorajar os estudantes a continuar praticando e explorando novos conceitos em SQL
+
+**Nota:**
+
+* Durante a aula, é importante manter um clima de interação e participação dos estudantes.
+* O uso de exemplos e problemas práticos ajudará a tornar o aprendizado mais atraente e relevante.
+* A avaliação deve ser feita de forma objetiva e transparente para garantir a justiça e a equidade.

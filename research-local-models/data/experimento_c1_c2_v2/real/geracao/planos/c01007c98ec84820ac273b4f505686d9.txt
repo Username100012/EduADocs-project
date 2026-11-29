@@ -1,0 +1,93 @@
+## Plano de Aula: SELECT e WHERE em SQL
+
+**Disciplina:** Banco de Dados / Sistemas de Gerenciamento de Banco de Dados (SGBD)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Consultas Básicas em SQL: `SELECT` e `WHERE`
+**Duração:** 50 minutos
+**Objetivo Geral:** Capacitar os alunos a extrair informações específicas de um banco de dados relacional utilizando as cláusulas `SELECT` e `WHERE` em SQL.
+
+---
+
+### 1. Objetivos de Aprendizagem Específicos (Ao final da aula, o estudante deverá ser capaz de):
+
+1. **Compreender** a sintaxe básica do comando `SELECT` para projeção de colunas.
+2. **Aplicar** a cláusula `WHERE` para filtrar registros com base em condições específicas.
+3. **Escrever** uma consulta SQL funcional que selecione o nome e o preço de produtos cujo preço é superior a 100.
+4. **Analisar** o resultado de uma consulta, identificando quais registros foram excluídos pelo filtro.
+
+### 2. Recursos e Materiais:
+
+* **Tecnológicos:** Computadores com software SQLite instalado e configurado.
+* **Dados de Exemplo:** Uma tabela de produtos pré-carregada no SQLite (ver anexo de exemplo).
+* **Didáticos:** Quadro branco/projetor.
+* **Metodologia:** Exposição Dialogada $\rightarrow$ Resolução em Duplas.
+
+### 3. Estrutura da Aula (Cronograma Detalhado - 50 Minutos)
+
+| Tempo (Minutos) | Atividade | Metodologia | Descrição / Foco Principal |
+| :---: | :--- | :--- | :--- |
+| **0 - 5** | **Introdução e Contextualização** | Exposição Dialogada | Revisão rápida: O que é um banco de dados relacional? Por que precisamos consultar dados? Introdução à linguagem SQL como linguagem de consulta. |
+| **5 - 15** | **Explanação do `SELECT`** | Exposição Dialogada (Teoria) | Demonstração no projetor: Sintaxe básica (`SELECT coluna1, coluna2 FROM tabela`). Explicar que `SELECT *` significa "todas as colunas". *Demonstrar a consulta básica usando a tabela de produtos.* |
+| **15 - 25** | **Explanação do `WHERE`** | Exposição Dialogada (Teoria e Prática) | Demonstração no projetor: Sintaxe com filtro (`SELECT * FROM tabela WHERE condição`). Foco em operadores de comparação (`=`, `>`, `<`, `!=`). *Exemplificar com filtros de preço e nome.* |
+| **25 - 30** | **Sessão de Perguntas e Transição** | Interação (Q&A) | Esclarecer dúvidas sobre a sintaxe. Apresentar o Desafio Final. |
+| **30 - 45** | **Resolução de Exercícios em Duplas** | Prática Colaborativa | Os alunos trabalham em duplas para resolver o desafio proposto no ambiente SQLite de seus computadores. O professor circula auxiliando. |
+| **45 - 50** | **Conclusão e Avaliação** | Apresentação/Entrega | Coleta dos resultados. Revisão rápida do conceito de filtragem. Orientações para a entrega da avaliação. |
+
+---
+
+### 4. Detalhamento das Atividades
+
+#### A. Preparação dos Dados de Exemplo (Prévio à Aula)
+
+**Tabela:** `Produtos`
+
+| ProdutoID | Nome | Categoria | Preco | Estoque |
+| :---: | :--- | :--- | :---: | :---: |
+| 1 | Notebook Gamer | Eletrônicos | 2500.00 | 15 |
+| 2 | Mouse Óptico | Periféricos | 45.50 | 120 |
+| 3 | Teclado Mecânico | Periféricos | 110.00 | 50 |
+| 4 | Monitor Ultrawide | Eletrônicos | 899.99 | 30 |
+| 5 | Cabo HDMI 2m | Acessórios | 12.90 | 300 |
+| 6 | SSD 1TB | Armazenamento | 135.75 | 60 |
+
+*(Os alunos devem ter acesso a este banco de dados pré-configurado no SQLite.)*
+
+#### B. Desenvolvimento Teórico (Exposição Dialogada)
+
+1. **`SELECT` (O que queremos ver?):**
+    * *Diálogo:* "Se eu perguntar ao banco 'Quais são todos os produtos?', o que eu usaria em SQL?" $\rightarrow$ (Resposta esperada: `SELECT * FROM Produtos;`)
+    * *Foco:* Projetar apenas colunas específicas (Exemplo: `SELECT Nome, Preco FROM Produtos;`).
+2. **`WHERE` (Onde queremos ver?):**
+    * *Diálogo:* "Se eu quiser ver apenas os produtos caros, como eu digo ao banco 'somente se o preço for maior que X'?" $\rightarrow$ (Introdução ao `WHERE` e operadores de comparação como `>`).
+    * *Foco:* Combinar os dois: `SELECT Nome, Preco FROM Produtos WHERE Preco > 100.00;`.
+
+#### C. Prática em Duplas (Resolução do Desafio)
+
+**Desafio Proposto:**
+"Utilizando o banco de dados `Produtos`, escrevam a consulta SQL que seleciona **o nome e o preço** de todos os produtos cujo **preço seja estritamente superior a 100**."
+
+* **Monitoramento:** O professor circula, garantindo que as duplas estejam utilizando a sintaxe correta (`SELECT Nome, Preco FROM Produtos WHERE Preco > 100;`).
+
+---
+
+### 5. Avaliação (Entrega ao Final da Aula)
+
+A avaliação será **formativa e prática**, realizada ao final dos 50 minutos. Cada dupla/aluno deve entregar:
+
+1. **A Consulta SQL Completa:** O código exato que foi executado.
+2. **A Tabela Resultante:** Um *print* ou cópia da tabela gerada pelo SQLite após a execução da consulta.
+3. **Explicação dos Registros Excluídos:** Uma breve justificativa (em texto) listando quais produtos *não* apareceram no resultado e **por que** foram excluídos pelo filtro `WHERE`.
+
+**Exemplo de Resposta Esperada (para a avaliação):**
+
+* **Consulta SQL:** `SELECT Nome, Preco FROM Produtos WHERE Preco > 100;`
+* **Tabela Resultante:** (Deve mostrar Notebook Gamer, Teclado Mecânico, Monitor Ultrawide, SSD 1TB)
+* **Registros Excluídos:** Mouse Óptico (Preço: 45.50) e Cabo HDMI 2m (Preço: 12.90), pois ambos possuem preços menores ou iguais a 100.
+
+---
+
+### Observações do Professor (Dicas de Execução)
+
+* **Gerenciamento do Tempo:** O tempo de 50 minutos é apertado. É crucial manter a exposição teórica concisa e focar o maior tempo possível na prática supervisionada.
+* **Diferenciação:** Se houver alunos avançados, desafie-os a refinar a consulta (ex: "Como você faria se quisesse apenas produtos com preço maior que 100 E estoque menor que 60?").
+* **Foco na Linguagem:** Reforçar que SQL é uma linguagem de *consulta*, não de manipulação de dados (que seria feito com `INSERT`, `UPDATE`, `DELETE`).

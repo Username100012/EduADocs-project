@@ -1,0 +1,139 @@
+# Plano de Aula: Testes Unitários em Python
+
+**Disciplina:** Fundamentos de Programação / Engenharia de Software  
+**Público-alvo:** Graduação em Computação  
+**Tópico:** Desenvolvimento de testes unitários para funções de cálculo financeiro (Python & `unittest`)  
+**Duração:** 50 minutos  
+**Recursos necessários:** Computadores com Python 3 instalado, Quadro branco/pizarra, Documento de Contrato da Função.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1. Compreender a diferença entre código de negócio e teste unitário.
+2. Ler e interpretar um contrato funcional (Entradas, Saídas, Regras de Negócio).
+3. Identificar casos regulares e casos de fronteira em uma função matemática simples.
+4. Implementar testes unitários utilizando o framework padrão `unittest` do Python.
+5. Validar a execução dos testes e interpretar os resultados (Pass/Fail).
+
+## 2. Estrutura da Aula (50 minutos)
+
+| Tempo | Etapa Atividade | Descrição Detalhada |
+| :--- | :--- | :--- |
+| **00-05 min** | **Introdução e Contrato** | Apresentação do problema e leitura conjunta do contrato da função `calcular_desconto`. |
+| **05-15 min** | **Exposição Dialogada** | Discussão sobre conceitos de testes, tipos de casos (regular, fronteira) e estrutura do código. |
+| **15-30 min** | **Resolução em Duplas** | Os estudantes implementam os testes no computador baseados nas instruções dadas. |
+| **30-40 min** | **Execução e Análise** | Execução dos scripts, análise de erros (se houver) e correção coletiva. |
+| **40-50 min** | **Encerramento e Avaliação** | Entrega da tarefa prática e feedback final. |
+
+---
+
+## 3. Conteúdo Desenvolvidos
+
+### A. Contexto e Contrato da Função
+No quadro, desenhe um diagrama de sequência simples ou uma tabela com as especificações.
+
+**Função:** `def calcular_desconto(preco, porcentagem):`
+*   **Entrada (`preco`):** Valor numérico (float). Deve ser maior que zero.
+*   **Entrada (`porcentagem`):** Valor numérico (float). Representa a taxa de desconto em percentual (ex: 10% = 10, não 0.10). Deve estar entre 0 e 100.
+*   **Saída:** O valor final após o desconto aplicado (`preco * (1 - porcentagem/100)`).
+*   **Regras de Negócio:**
+    *   Se `porcentagem` for > 100 ou < 0: Devolver 0 ou lançar exceção (dependendo da regra específica escolhida para a aula; sugere-se retornar 0 para simplificar o teste inicial).
+    *   O cálculo deve ser arredondado para 2 casas decimais.
+
+### B. Conceitos-Chave (Explicação Dialogada)
+*   **O que é Teste Unitário?** É um teste de baixo nível que isola uma pequena parte do sistema (uma função) e verifica se ela funciona conforme o esperado, sem depender do ambiente externo.
+*   **Casos de Teste:**
+    1.  **Caso Regular:** Valores típicos dentro da faixa esperada (ex: preço = 100, desconto = 10). O objetivo é garantir que a lógica padrão funcione.
+    2.  **Caso de Fronteira:** Valores nos limites extremos do intervalo permitido ou fora dele (ex: desconto = 0, desconto = 100, desconto = -5, preço = 0). O objetivo é validar a robustez e as regras de erro/limite.
+*   **Framework `unittest`:** Breve revisão da sintaxe básica (`TestCase`, `assertEqual`, `setUp`, `tearDown`).
+
+### C. Estrutura do Código Proposto (Exemplo no Quadro)
+
+```python
+# arquivo: modelo_desconto.py
+def calcular_desconto(preco, porcentagem):
+    # Implementação básica fornecida pelo professor
+    if porcentagem < 0 or porcentagem > 100:
+        return 0.00
+    
+    desconto = preco * (porcentagem / 100)
+    return round(preco - desconto, 2)
+
+# arquivo: teste_desconto.py (para a aula)
+import unittest
+from modelo_desconto import calcular_desconto
+
+class TestarCalculoDesconto(unittest.TestCase):
+    def test_caso_regular(self): 
+        # Preencher aqui com o caso regular
+        pass
+    
+    def test_caso_fronteira1(self): 
+        # Preencher aqui com fronteira mínima (ex: 0%)
+        pass
+    
+    def test_caso_fronteira2(self): 
+        # Preencher aqui com fronteira máxima (ex: 100%)
+        pass
+```
+
+---
+
+## 4. Desenvolvimento da Aula Passo a Passo
+
+### Fase 1: Introdução e Contrato (5 min)
+O professor projeta o documento de contrato no quadro ou passa em papel.
+*   **Professor:** "Vamos olhar essa função de desconto. Ela recebe dois números e retorna um novo número. Mas como sabemos se ela está certa?"
+*   **Estudantes:** "Testando os valores."
+*   **Professor:** "Exatamente. Hoje vamos focar não em testar o banco ou o site inteiro, mas apenas nesta função isoladamente, usando casos típicos e limites extremos."
+
+### Fase 2: Exposição Dialogada sobre Casos de Teste (10 min)
+O professor pede para os estudantes pensarem em exemplos práticos antes de escrever.
+*   **Pergunta:** "Se eu tenho um produto de R$ 50,00 e faço um desconto de 10%, qual é o resultado esperado? O que acontece se eu tentar fazer 200% de desconto?"
+*   **Discussão:** O professor guia a turma para identificar:
+    *   **Regular:** `preco=100`, `porcentagem=15` -> Esperado: `85.00`.
+    *   **Fronteira (Limite Superior):** `porcentagem=100` -> Esperado: `0.00` (o produto sai de promoção).
+    *   **Fronteira (Limite Inferior/Erro):** `porcentagem=-5` ou `preco=0`.
+
+### Fase 3: Resolução em Duplas (15 min)
+Os estudantes montam-se em duplas. Cada dupla recebe um computador e o código fonte da função (`modelo_desconto.py`).
+*   **Tarefa:** Criar o arquivo `teste_desconto.py` contendo a classe de teste.
+*   **Requisito:** Implementar exatamente três métodos:
+    1.  Um caso regular válido.
+    2.  Um caso de fronteira (ex: desconto 0%).
+    3.  Um caso de fronteira que viola o contrato (ex: desconto > 100% ou < 0).
+*   **Instrução:** Usar `self.assertEqual(valor_esperado, valor_obtido)` para validar os resultados.
+
+*(Durante este tempo, o professor circula pela sala verificando se os alunos estão lendo o contrato e não apenas "achucando" os testes).*
+
+### Fase 4: Execução e Análise (10 min)
+Cada dupla roda os testes executando o arquivo de teste.
+*   **Comando:** `python teste_desconto.py`
+*   **Observação:** Se aparecerem mensagens de erro ou se algum teste falhar (red marks), as duplas devem analisar:
+    *   O valor esperado estava correto?
+    *   A implementação da função no modelo está correta?
+    *   Houve um bug nos cálculos de arredondamento?
+
+O professor interage, perguntando: "Por que o teste de fronteira falhou?" ou "Qual foi a diferença entre o valor esperado e o obtido?".
+
+### Fase 5: Avaliação e Encerramento (10 min)
+Os estudantes devem entregar o código do arquivo `teste_desconto.py` (pode ser enviado pelo sistema LMS ou impresso, conforme política da instituição).
+
+**Critérios de Avaliação na Entrega:**
+1.  **Código Validado:** Executa sem erros de sintaxe.
+2.  **Cobertura:** Contém pelo menos um caso regular e dois casos de fronteira (um positivo/limite e um negativo/sobre o limite).
+3.  **Comentários:** O código deve explicar *por que* foram escolhidos esses valores específicos, citando o contrato.
+
+**Exemplo de Resposta Oral Solicitada ao Final da Aula:**
+> "Para o caso regular, usei preço 100 e desconto 20%, esperando 80. Para a fronteira positiva, usei 100% de desconto, esperando 0. Para a fronteira negativa, usei -5% de desconto, confirmando que a função retorna 0 conforme o contrato."
+
+---
+
+## 5. Materiais Suportadores
+*   **Slide/Quadro:** Contrato da Função (Entradas, Saídas, Regras).
+*   **Código Fonte Base:** `modelo_desconto.py` (com a implementação da lógica de negócio pronta).
+*   **Template de Teste:** Estrutura esquelética da classe `unittest`.
+
+## 6. Considerações Finais para o Professor
+Este plano foca na **engenharia de software** e não apenas na sintaxe do Python. Ao exigir que os estudantes justifiquem os valores nos testes com base no contrato, reforça-se a importância da documentação técnica e da garantia de qualidade (QA) desde as fases iniciais do desenvolvimento. A duração curta exige atividades práticas diretas, minimizando teoria abstrata.

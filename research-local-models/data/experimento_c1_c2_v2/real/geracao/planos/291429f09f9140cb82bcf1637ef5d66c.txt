@@ -1,0 +1,59 @@
+**Plano de Aula: LEFT JOIN entre Clientes e Pedidos**
+
+**Título da Aula:** Análise de Dados com LEFT JOIN
+
+**Objetivo da Aula:** Entender e aplicar a técnica de LEFT JOIN para combinar tabelas de clientes e pedidos.
+
+**Duración da Aula:** 50 minutos
+
+**Metodologia:**
+
+1. **Introdução (5 minutos)**
+ * Explicar a importância da combinação de tabelas em análise de dados.
+ * Introduzir a técnica de LEFT JOIN.
+2. **Exposição Dialogada (15 minutos)**
+ * Explicar a lógica de LEFT JOIN.
+ * Utilizar exemplos práticos para ilustrar a técnica.
+ * Discutir as implicações da preservação de valores NULL.
+3. **Resolução de Exercícios em Duplas (20 minutos)**
+ * Dividir os alunos em duplas e fornecer exemplos de tabelas de clientes e pedidos.
+ * Solicitar que as duplas desenvolvam consultas LEFT JOIN para combinar as tabelas.
+ * Circular pela sala para auxiliar e responder a perguntas.
+4. **Resumo e Discussão (5 minutos)**
+ * Resumir os principais pontos da aula.
+ * Discutir os desafios e limitações da técnica de LEFT JOIN.
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabelas de clientes e pedidos com dados de exemplo
+* Quadro para anotações
+
+**Avaliação:**
+
+* Os alunos devem entregar a consulta SQL e a tabela resultante, identificando os valores NULL dos clientes sem pedidos.
+* A avaliação será baseada na clareza, precisão e eficiência da consulta.
+
+**Exemplo de Consulta SQL:**
+
+```sql
+SELECT c.id, c.nome, p.id, p.data, p.valor
+FROM clientes c
+LEFT JOIN pedidos p ON c.id = p.cliente_id;
+```
+
+**Exemplo de Tabela Resultante:**
+
+| id | nome | id | data | valor |
+| --- | --- | --- | --- | --- |
+| 1 | João | 1 | 2022-01-01 | 100,00 |
+| 2 | Maria | 2 | 2022-01-02 | 200,00 |
+| 3 | João | NULL | NULL | NULL |
+| 4 | Pedro | 3 | 2022-01-03 | 300,00 |
+
+**Dicas para a Aula:**
+
+* Utilize exemplos simples e claros para ilustrar a técnica de LEFT JOIN.
+* Circule pela sala para auxiliar e responder a perguntas.
+* Encoraje as duplas a trabalhar em equipe e compartilhar suas ideias.
+* Ajuste a duração da aula conforme necessário para garantir que os alunos consigam entender e aplicar a técnica de LEFT JOIN.

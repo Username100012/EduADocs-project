@@ -1,0 +1,81 @@
+## Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Disciplina:** Fundamentos de Programação / Algoritmos
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Estruturas de Repetição em Python – Foco no `for`
+**Duração:** 50 minutos
+**Objetivo Geral:** Capacitar o aluno a utilizar a estrutura de repetição `for` em Python para resolver problemas de iteração, especificamente o cálculo de somas acumuladas.
+
+---
+
+### 1. Objetivos Específicos de Aprendizagem (Ao final da aula, o aluno deverá ser capaz de):
+
+1. **Compreender** o conceito de iteração e a necessidade de estruturas de repetição em programação.
+2. **Sintetizar** a sintaxe e o funcionamento do laço `for` em Python, utilizando funções como `range()`.
+3. **Implementar** um programa em Python que calcule a soma de todos os inteiros de 1 até um limite positivo fornecido pelo usuário, utilizando um laço `for`.
+4. **Demonstrar** o processo de rastreamento (debugging mental) de um laço de repetição.
+
+### 2. Recursos Necessários:
+
+* **Tecnológicos:** Computadores com Python 3 instalado, Editor de Código (VS Code, PyCharm, Jupyter Notebook), Projeção.
+* **Didáticos:** Quadro branco/Flipchart, Canetas/Giz.
+* **Materiais de Apoio:** Enunciado do problema impresso ou projetado.
+
+### 3. Metodologia:
+
+A aula será conduzida em três fases principais: **Exposição Dialogada (20 min)**, **Prática Guiada/Discussão (15 min)** e **Trabalho em Duplas/Avaliação (15 min)**.
+
+---
+
+### 4. Cronograma Detalhado (50 Minutos)
+
+| Tempo Estimado | Fase da Aula | Atividade do Professor | Atividade do Aluno | Estratégia/Recurso |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-5 min** | **Introdução e Contextualização** | Apresentar o tema ("Repetição") e perguntar: "Quando precisamos fazer a mesma coisa várias vezes no código?". Relacionar com tarefas do dia a dia (contar, somar). | Participar da discussão, levantar exemplos de repetição. | Exposição Dialogada. |
+| **5-20 min** | **Exposição Dialogada: O Laço `for`** | **Explicação Conceitual:** O que é iteração. **Demonstração:** Apresentar a sintaxe `for item in sequencia:`. Focar em `range(inicio, fim+1)` para gerar a sequência de números. Mostrar exemplos simples (ex: imprimir 1 a 5). **Conceito de Acumulador:** Introduzir a variável de soma (`soma = 0`) e como ela é atualizada dentro do laço (`soma += i`). | Anotar a sintaxe. Fazer perguntas sobre o comportamento de `range()` e a necessidade do acumulador. | Quadro e Projeção (Código de Exemplo). |
+| **20-35 min** | **Prática Guiada e Desafio** | Apresentar o **Enunciado do Problema**: "Implementar um laço `for` que calcule a soma dos inteiros de 1 até um limite $N$ informado pelo usuário." Guiar a construção do esqueleto do código no quadro (Solicitar $N \rightarrow$ Inicializar `soma` $\rightarrow$ Loop `for` $\rightarrow$ Retornar). | Seguir o professor, codificando o esqueleto no editor de código pessoal, comentando as partes. | Exposição Dialogada + Codificação em Tempo Real. |
+| **35-45 min** | **Resolução em Duplas (Mão na Massa)** | Dividir a turma em duplas. Distribuir o enunciado. Circular pela sala, atuando como *tutor*, ajudando duplas com erros de lógica ou sintaxe. Reforçar a necessidade de testar com casos extremos (ex: limite 1). | Duplas trabalham juntas para completar o código funcional. | Trabalho Colaborativo (Duplas). |
+| **45-50 min** | **Conclusão e Avaliação** | Coletar o código finalizado. **Instruir sobre a Avaliação:** Cada dupla deve entregar o código *e* uma tabela de rastreamento para os limites $N=1$ e $N=5$. Fazer uma revisão rápida sobre o que foi aprendido. | Organizar o código e preencher a tabela de rastreamento (simulando a execução). | Entrega de Tarefa (Avaliação Formativa). |
+
+---
+
+### 5. Detalhamento do Enunciado e Avaliação
+
+#### 🎯 Enunciado do Problema (Para ser entregue e resolvido)
+
+**Título:** Soma de Sequência com Laço `for`
+
+**Descrição:** Desenvolva um programa em Python que solicite ao usuário um número inteiro positivo, $N$ (o limite superior). O programa deve, em seguida, calcular e exibir a soma de todos os números inteiros desde 1 até $N$ (inclusive).
+
+**Requisitos Técnicos:**
+1. Deve utilizar a estrutura de repetição `for`.
+2. Deve utilizar uma variável acumuladora para armazenar a soma.
+3. O programa deve receber o input do usuário.
+
+#### 📊 Critério de Avaliação (Entrega)
+
+O aluno/dupla deverá entregar dois itens:
+
+1. **O Código Fonte Completo (`.py`):** Que executa corretamente o cálculo.
+2. **Tabela de Rastreamento:** Uma tabela demonstrando o estado da variável `soma` (acumulador) a cada iteração, para os seguintes casos de teste:
+    * **Limite $N=1$**
+    * **Limite $N=5$**
+
+**Exemplo de Tabela de Rastreamento (Para $N=5$):**
+
+| Iteração (i) | Valor de `i` | Soma Atualizada |
+| :---: | :---: | :---: |
+| Inicial | - | 0 |
+| 1 | 1 | 1 |
+| 2 | 2 | 3 |
+| 3 | 3 | 6 |
+| 4 | 4 | 10 |
+| 5 | 5 | 15 |
+
+---
+
+### 6. Orientações Pedagógicas para o Professor
+
+* **Diálogo Constante:** Não apenas "fale", mas pergunte. "Por que precisamos desse `soma = 0` antes do loop?" ou "O que acontece se o `range` for `range(1, 5)` em vez de `range(1, 6)`?".
+* **Foco no Conceito, não no Erro:** Se os alunos errarem a sintaxe, corrija o erro, mas sempre volte ao conceito: "O que o `range` *deveria* estar gerando para incluir o 5?".
+* **Gestão do Tempo:** O tempo é curto. Seja rigoroso com a transição entre a teoria (Exposição) e a prática (Duplas). Se a teoria demorar muito, corte a profundidade da explicação, mas não corte a prática.

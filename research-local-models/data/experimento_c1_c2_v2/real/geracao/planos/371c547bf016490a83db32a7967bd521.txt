@@ -1,0 +1,129 @@
+**Plano de Aula – Refatoração por Extração de Função em Código Python com Duplicação**
+
+---
+
+### **Tema da Aula:**
+**Refatoração por extração de função em código Python com duplicação**
+
+---
+
+### **Nível de Ensino:**
+Graduação em Computação
+
+---
+
+### **Objetivo de Aprendizagem:**
+Ao final da aula, o estudante deverá extrair uma função de um trecho de código duplicado, preservando os resultados observados nos testes fornecidos.
+
+---
+
+### **Duração:**
+50 minutos
+
+---
+
+### **Metodologia:**
+- Exposição dialogada com apresentação teórica e exemplos.
+- Resolução de exercícios em duplas.
+- Discussão e compartilhamento de resultados.
+
+---
+
+### **Materiais Necessários:**
+- Computador com Python 3 instalado.
+- Código com duplicação (disponível em um arquivo .py).
+- Testes de regressão fornecidos (em formato de código ou em formato de expectativas).
+- Quadro branco para anotações e explicações.
+
+---
+
+### **Estrutura da Aula:**
+
+#### **1. Introdução (5 minutos)**
+- Apresentação do tema: Refatoração de código, importância da extração de funções.
+- Definição de duplicação de código e suas consequências.
+- Exemplo prático de código com duplicação (ex: cálculo de área de um retângulo em duas partes do código).
+- Discussão: Por que extrair uma função é importante?
+
+#### **2. Teoria e Prática (15 minutos)**
+- Explicação do conceito de "extração de função".
+- Passos para identificar e extrair uma função:
+  1. Identificar o trecho de código repetido.
+  2. Criar uma função com o mesmo comportamento.
+  3. Substituir as linhas duplicadas pela chamada à função.
+  4. Testar o código para garantir que o resultado permanece o mesmo.
+- Exemplo prático:
+  - Código original com duplicação:
+    ```python
+    def calcular_area_retangulo(comprimento, largura):
+        area = comprimento * largura
+        return area
+
+    # Chamada 1
+    comprimento = 5
+    largura = 3
+    area1 = calcular_area_retangulo(comprimento, largura)
+
+    # Chamada 2
+    comprimento = 7
+    largura = 2
+    area2 = calcular_area_retangulo(comprimento, largura)
+    ```
+
+  - Código com duplicação (exemplo de código com duplicação):
+    ```python
+    def calcular_area_retangulo(comprimento, largura):
+        area = comprimento * largura
+        return area
+
+    # Chamada 1
+    comprimento = 5
+    largura = 3
+    area1 = comprimento * largura
+
+    # Chamada 2
+    comprimento = 7
+    largura = 2
+    area2 = comprimento * largura
+    ```
+
+- Discutir os testes de regressão (ex: verificar que `area1` e `area2` são corretos).
+
+#### **3. Atividade em Duplas (20 minutos)**
+- Distribuir ao aluno um código com duplicação (ex: cálculo de área, soma de listas, etc.).
+- O aluno deve:
+  1. Identificar o trecho de código duplicado.
+  2. Criar uma função que substitui esse trecho.
+  3. Substituir as linhas duplicadas pela chamada à função.
+  4. Executar os testes de regressão fornecidos.
+  5. Anotar qual duplicação foi removida e como foi feita.
+
+#### **4. Discussão e Avaliação (10 minutos)**
+- Apresentação dos resultados em duplas.
+- Discussão sobre:
+  - Qual foi a duplicação identificada?
+  - Como foi realizada a extração da função?
+  - Os testes de regressão foram mantidos corretos?
+- Avaliação:
+  - Entrega do código antes e depois da refatoração.
+  - Execução dos testes.
+  - Explicação da duplicação removida.
+  - Aprendizado e reflexão sobre a importância da refatoração.
+
+---
+
+### **Avaliação:**
+- **Entrega do código antes e depois da refatoração.**
+- **Execução dos testes fornecidos.**
+- **Explicação do que foi refatorado e por quê.**
+
+---
+
+### **Conclusão (5 minutos)**
+- Resumo dos pontos principais da aula.
+- Destaque da importância da refatoração em projetos de software.
+- Recomendação para a próxima aula: Introdução a testes unitários e automação de testes.
+
+---
+
+**Nota:** Este plano de aula pode ser adaptado conforme a complexidade do código fornecido e o nível de maturidade dos alunos.

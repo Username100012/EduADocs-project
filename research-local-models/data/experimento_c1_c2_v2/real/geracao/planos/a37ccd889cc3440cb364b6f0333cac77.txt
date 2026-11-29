@@ -1,0 +1,93 @@
+# Plano de Aula: Requisitos Funcionais e Não Funcionais em Sistemas de Software
+
+**Curso:** Graduação em Computação  
+**Tópico:** Engenharia de Requisitos (Requisitos Funcionais vs. Não Funcionais)  
+**Duração:** 50 minutos  
+**Materiais Necessários:** Papel, lápis/caneta, quadro branco, projetor (opcional para contextualização).  
+**Público-alvo:** Estudantes do curso de Ciência da Computação.
+
+---
+
+## 1. Objetivos da Aula
+Ao final desta aula, o aluno deverá:
+1. Diferenciar conceitualmente e práticamente requisitos funcionais de requisitos não funcionais.
+2. Compreender a importância da mensurabilidade (critérios verificáveis) nos requisitos.
+3. Capacidade de redigir e classificar dois requisitos funcionais e dois não funcionais para um domínio específico, seguindo padrões estabelecidos (ex: GReQ).
+
+## 2. Estrutura da Aula (50 min)
+
+### A. Introdução e Contextualização (10 minutos)
+**Atividade:** Exposição Dialogada com Quadro.
+
+*   **Abertura:** O professor inicia explicando que o desenvolvimento de software começa antes do código: a definição do *o quê* será construído.
+*   **Definição Conceitual:**
+    *   No quadro, o professor escreve duas colunas lado a lado: **"Funcional"** e **"Não Funcional"**.
+    *   **Explanação Dialogada:** O professor lança uma pergunta ao aluno: *"Se eu quero construir um sistema de biblioteca, o que eu preciso saber sobre o que o sistema deve fazer versus como ele deve se comportar?"*.
+    *   **Definição (Baseada em GReQ):**
+        *   **Requisito Funcional:** Descreve uma função ou característica do sistema. Responde: *"O sistema deve fazer X"*.
+        *   **Requisito Não Funcional:** Descreve uma propriedade do sistema (qualidade). Responde: *"O sistema deve ter a qualidade Y quando faz X"* (ex: desempenho, segurança, usabilidade).
+
+### B. Descrição do Cenário e Tabela de Referência (10 minutos)
+**Atividade:** Exposição com Quadro (Sem material impresso neste momento).
+
+*   **Cenário:** O professor descreve um sistema hipotético chamado **"BiblioTech"**.
+    *   *Descrição:* Um software web que permite a estudantes registrar empréstimos de livros, buscar por títulos e devolver itens. Ele integra-se com o sistema acadêmico da universidade para verificar matrícula ativa.
+*   **Construção da Tabela Modelo:** O professor desenha no quadro uma tabela modelo com as seguintes colunas (inspirada nas diretrizes GReQ):
+    1.  ID do Requisito
+    2.  Descrição do Requisito
+    3.  Classificação (F ou NF)
+    4.  Critério Verificável (Mensurável)
+
+*   **Exemplo Prático no Quadro:** O professor preenche um exemplo de cada tipo para guiar a turma.
+    *   *Ex F-01:* "O sistema deve permitir que usuários autenticados busquem livros pelo ISBN." -> Critério: A busca retorna resultados em menos de 2 segundos após a entrada do ISBN.
+    *   *Ex NF-01:* "O sistema deve proteger as credenciais dos usuários." -> Critério: As senhas são armazenadas apenas como hash SHA-256 salto com uma senha única (Salt).
+
+### C. Atividade Prática em Duplas (20 minutos)
+**Atividade:** Resolução de Exercícios em Pares.
+
+*   **Organização:** Os alunos formam duplas. Cada dupla recebe um papel pardo (ou folhas A4) e um lápis.
+*   **Instrução:**
+    *   Analisar a descrição do sistema "BiblioTech" apresentada anteriormente.
+    *   Redigir uma tabela com 4 linhas correspondentes aos requisitos abaixo:
+        1.  Um requisito funcional relacionado ao empréstimo.
+        2.  Um requisito funcional relacionado à devolução/renovação.
+        3.  Um requisito não funcional relacionado ao desempenho/usabilidade.
+        4.  Um requisito não funcional relacionado à segurança/confidencialidade.
+*   **Requisito da Tarefa:** A tabela deve conter a ID, Descrição clara, Classificação (F/NF) e um **Critério Verificável** específico para cada um. O critério deve ser medível (tempo, número de caracteres, tipo de criptografia, etc.).
+*   **Dinâmica:** O professor circula pela sala observando as duplas, fazendo perguntas de "aprofundamento" (ex: *"Como vamos medir esse tempo?"*, *"Por que escolhemos SHA-256 e não MD5 para este caso?"*).
+
+### D. Fechamento e Avaliação Individual (10 minutos)
+**Atividade:** Entrega da Tarefa Final.
+
+*   **Socialização Rápida:** O professor pede que duas duplas diferentes leiam seus requisitos do papel para a turma, focando na clareza da descrição e na mensurabilidade do critério. O professor dá *feedback imediato* sobre a precisão dos critérios.
+*   **Avaliação Formal:**
+    *   Cada aluno recebe um novo papel (ou parte de uma folha) individualmente.
+    *   **Instrução Final:** "Copie para sua própria folha a tabela preenchida pelo grupo da dupla, garantindo que os quatro requisitos estejam corretamente classificados e mensuráveis."
+*   **Entrega:** O aluno entrega o papel ao professor no final da aula ou via plataforma LMS conforme o calendário.
+
+---
+
+## 3. Modelos para Tarefa do Aluno (Exemplo de Esboço)
+
+O aluno deverá entregar a tabela preenchida no seguinte formato:
+
+| ID do Requisito | Descrição do Requisito | Classificação | Critério Verificável (Mensurável) |
+| :--- | :--- | :--- | :--- |
+| **FR-01** | O sistema deve permitir que um usuário autenticado emite um empréstimo de livro válido para o seu cadastro. | Funcional | O sistema processa a emissão do empréstimo e atualiza o status do livro para "Empréstimo" imediatamente após a confirmação do pagamento da taxa, sem erro de transação. |
+| **FR-02** | O sistema deve permitir que um administrador renove o prazo de validade de um livro emprestado mediante solicitação. | Funcional | A interface exibe o botão "Renovar" apenas para livros com status "Empréstimo" e expiração dentro dos próximos 3 dias úteis. |
+| **NF-01** | O sistema deve responder a consultas de busca de livros de forma rápida para não bloquear o usuário. | Não Funcional | A resposta da API de busca deve ter um tempo médio de processamento inferior a 2 segundos sob carga normal (50 usuários concorrentes). |
+| **NF-02** | O sistema deve garantir que a lista de livros emprestados não seja acessível por usuários não autenticados. | Não Funcional | A requisição HTTP sem um token de autenticação válido retorna uma resposta 401 Unauthorized em menos de 500 milissegundos. |
+
+---
+
+## 4. Critérios de Avaliação da Tarefa Final
+Para obter a nota máxima, o aluno deve garantir que cada requisito:
+1.  **Clareza:** Seja escrito de forma ambígua e passível de ser executado por um sistema.
+2.  **Classificação Correta:** Diferencie claramente "o que faz" (Funcional) de "como faz/com qualidade" (Não Funcional).
+3.  **Mensurabilidade:** O critério verificável seja quantificável ou qualitativamente definido com limites claros (ex: "rápido demais", "seguro demais").
+4.  **Formatação:** Segra a tabela proposta no modelo da aula.
+
+## 5. Recursos Didáticos Utilizados
+*   **Quadro Branco:** Para desenhar as definições, o cenário e o modelo da tabela em tempo real.
+*   **Papel e Lápis:** Ferramentas essenciais para a atividade prática em duplas, promovendo pensamento rápido e escrita manual que reforça a memorização dos conceitos.
+*   **Descrição de Sistema:** Um contexto concreto (BiblioTech) para ancorar os conceitos abstratos na realidade do desenvolvimento de software.

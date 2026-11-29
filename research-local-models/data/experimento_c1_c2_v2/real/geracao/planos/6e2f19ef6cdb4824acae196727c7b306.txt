@@ -1,0 +1,157 @@
+# Plano de Aula: Refatoração por Extração de Função em Python
+
+**Disciplina:** Engenharia de Software / Programação Orientada a Objetos  
+**Público-alvo:** Estudantes de Graduação em Computação  
+**Tempo Total:** 50 minutos  
+**Tecnologias:** Python 3, Ambiente IDE (ex: VS Code ou Jupyter), Quadro Branco.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1. Identificar padrões de duplicação de código que violam o princípio DRY (*Don't Repeat Yourself*).
+2. Aplicar a técnica de **Refatoração por Extração de Função** para remover duplicações em Python.
+3. Preservar a lógica existente e garantir que os testes de regressão continuem passando após a refatoração.
+4. Articular verbalmente as mudanças realizadas e suas justificativas de design.
+
+## 2. Recursos Necessários
+- Computadores com Python 3 instalado (com IDE como VS Code ou Jupyter Notebook).
+- Código fonte com duplicação deliberada.
+- Suite de testes de regressão (ex: `pytest` ou scripts simples de `unittest`).
+- Quadro branco e marcadores.
+
+---
+
+## 3. Desenvolvimento da Aula (Cronograma)
+
+### Fase 1: Introdução e Conceito Teórico (10 minutos)
+*Modalidade: Exposição Dialogada*
+
+**Atividade do Professor:**
+1. **Contextualização (3 min):** Apresentar o conceito de código duplicado e como ele aumenta a complexidade cognitiva e o risco de bugs ao modificar apenas uma cópia.
+2. **A Técnica (5 min):** Explicar passo a passo a refatoração por extração de função:
+   - Identificar o bloco de código repetido.
+   - Definir um nome significativo para a nova função baseada no propósito do bloco.
+   - Substituir as ocorrências duplicadas pela chamada à nova função.
+   - Garantir que os parâmetros da nova função capturem corretamente os dados necessários.
+3. **Diálogo:** Perguntar aos alunos: *"Se eu mudar a lógica aqui, quantos lugares eu preciso verificar?"* para engajamento imediato.
+
+### Fase 2: Demonstração ao Vivo (10 minutos)
+*Modalidade: Exposição Dialogada + Quadro/Projetor*
+
+**Atividade do Professor:**
+1. Projetar no quadro ou tela o código Python com duplicação (veja exemplo abaixo na seção de "Material Didático").
+2. Executar os testes atuais, que devem falhar se houver erro ou passar se a lógica estiver estática.
+3. Realizar a refatoração em tempo real:
+   - Escrever a nova função.
+   - Substituir o código duplicado.
+4. Rolar para baixo e executar os testes novamente para demonstrar que o comportamento (*behavior*) foi preservado.
+
+### Fase 3: Atividade Prática em Duplas (25 minutos)
+*Modalidade: Resolução de Exercícios*
+
+**Instruções aos Estudantes:**
+1. Os alunos devem abrir o repositório fornecido contendo `codigo_duplicado.py` e `testes.py`.
+2. **Passo 1 (Análise):** Identificar a duplicação mais significativa no código.
+3. **Passo 2 (Refatoração):** Extrair uma função que encapsule essa lógica repetida.
+4. **Passo 3 (Validação):** Executar `pytest` (ou o script de teste) para garantir que todos os testes passem. Se falharem, ajustar a nova função ou seus parâmetros.
+5. **Passo 4 (Documentação):** Preparar uma breve explicação sobre qual duplicação foi removida e como ela foi resolvida.
+
+*O professor circula pela sala auxiliando em blocos de código complexos.*
+
+### Fase 4: Encerramento e Entrega (5 minutos)
+*Modalidade: Avaliação Rápida*
+
+**Atividade dos Estudantes:**
+1. Salvar o arquivo final.
+2. Entregar o código antes e depois da refatoração (pode ser anexado ao arquivo principal ou enviado via sistema de entrega).
+3. No próximo período ou via formulário rápido, explicar qual duplicação foi removida.
+
+---
+
+## 4. Material Didático: Exemplo Prático para a Aula
+
+Para facilitar a execução na aula, utilize o seguinte cenário no código fornecido aos alunos.
+
+### Código Inicial (`codigo_duplicado.py`)
+```python
+# Funções originais com duplicação de lógica
+
+def calcular_preco_produto(item1, qtd1):
+    return item1['preco'] * qtd1 + (item1['preco'] * qtd1 * 0.1) # Imposto de 10%
+
+def calcular_total_carrinho(produto_a, qtd_a, produto_b, qtd_b):
+    total = calcular_preco_produto(produto_a, qtd_a) + calcular_preco_produto(produto_b, qtd_b)
+    return total
+
+# Duplicação: A lógica de cálculo do imposto está repetida aqui explicitamente se quisermos refatorar o item 2
+def processar_item(item, quantidade):
+    valor_total = item['preco'] * quantidade
+    imposto = item['preco'] * quantidade * 0.15 # Nota: Aqui temos uma duplicação de lógica similar à anterior mas com taxa diferente ou mesmo cálculo repetido dentro do arquivo
+    return valor_total + imposto
+
+def calcular_fatura_final(item_x, qtd_x, item_y, qtd_y):
+    # Reutilizando a lógica duplicada se não fosse extraída anteriormente
+    # Vamos criar um cenário onde a função 'calcular_preco_produto' acima é copiada erradamente abaixo para demonstrar a refatoração
+    pass 
+
+def calcular_item_com_imposto(item, qtd):
+    return item['preco'] * qtd + (item['preco'] * qtd * 0.1)
+
+# Exemplo de duplicação explícita no corpo do arquivo para o exercício:
+def processar_venda_inglesa(produto, quantia):
+    subtotal = produto['preco'] * quantia
+    taxa_imposto = 0.10
+    total = subtotal + (subtotal * taxa_imposto)
+    return total
+
+def processar_venda_portuguesa(produto, quantia):
+    # Duplicação exata da função acima para forçar a refatoração
+    subtotal = produto['preco'] * quantia
+    taxa_imposto = 0.10
+    total = subtotal + (subtotal * taxa_imposto)
+    return total
+
+def calcular_total_mixido(a, b, c):
+    res_a = processar_venda_inglesa(a, b)
+    res_c = calcular_item_com_imposto(c, 5) # Lógica diferente
+    return res_a + res_c
+```
+
+### Código de Testes (`testes.py`)
+```python
+import pytest
+from codigo_duplicado import processar_venda_inglesa, processar_venda_portuguesa, calcular_total_mixido
+
+class TesteRefatoracao:
+    
+    def test_imposto_fixo(self):
+        # Produto com preço 100 e qtd 2 -> Subtotal 200 + Imposto 20 = 220
+        assert processar_venda_inglesa({'preco': 100}, 2) == 220.0
+    
+    def test_imposto_fixo_diferente_funcao(self):
+        # A função duplicada deve comportar-se idêntica à primeira para garantir refatoração segura
+        assert processar_venda_portuguesa({'preco': 150}, 3) == 465.0
+    
+    def test_mixido(self):
+        # Verifica se a soma das partes funciona após refatoração interna
+        item_a = {'preco': 50}
+        item_c = {'preco': 20}
+        assert calcular_total_mixido(item_a, 2, item_c) == (110.0 + (20 * 5 * 0.1)) 
+        # Nota: O teste simples acima verifica apenas a soma lógica, o aluno deve garantir que a refatoração não quebre isso.
+```
+
+---
+
+## 5. Critérios de Avaliação da Entrega
+
+Para ser aprovado na atividade prática, o estudante deve fornecer:
+
+1.  **Arquivo `codigo_refatorado.py`**: Contendo o código limpo onde as funções duplicadas (`processar_venda_inglesa` e `processar_venda_portuguesa`) foram fundidas em uma única função genérica (ex: `calcular_valor_com_imposto`).
+2.  **Relatório Breve**: Um texto de até 10 linhas explicando:
+    *   Qual trecho de código estava duplicado.
+    *   Como a nova função foi nomeada e quais parâmetros ela aceita.
+    *   Por que essa refatoração melhora a manutenibilidade do código.
+3.  **Evidência de Testes**: Prints ou saída de terminal mostrando que `pytest` (ou o runner de testes) reportou "Passed" para todos os casos antes e depois da alteração (se solicitado rodar ambos).
+
+**Nota ao Professor:** Durante a correção, verifique se o aluno não apenas copiou e colou, mas se realmente identificou a *duplicação semântica* (mesma lógica, mesmo propósito) e não apenas código visualmente similar.

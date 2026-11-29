@@ -1,0 +1,73 @@
+**Plano de Aula: Estruturas de Repetição em Python**
+
+**Durada da Aula:** 50 minutos
+
+**Nível de Ensinamento:** Graduação em Computação
+
+**Tópico:** Estruturas de Repetição em Python
+
+**Objetivos:**
+
+* Entender a necessidade de estruturas de repetição em programação;
+* Aprender a implementar um laço for em Python;
+* Aplicar a estrutura de repetição para calcular a soma dos inteiros de 1 até um limite inteiro positivo.
+
+**Avaliação:**
+
+* Código implementado: 40 pontos
+* Tabela de Rastreamento da Soma Acumulada: 30 pontos
+* Participação ativa na aula: 30 pontos
+
+**Plano de Aula:**
+
+**Parte 1: Exposição Dialogada (10 minutos)**
+
+1. Introdução:
+ * Apresentar o tópico de estruturas de repetição em Python.
+ * Discutir a necessidade de estruturas de repetição em programação.
+2. Estruturas de Repetição:
+ * Explicar a necessidade de estruturas de repetição em programação.
+ * Discutir as principais estruturas de repetição: for, while e para.
+3. Laço For:
+ * Introduzir o laço for.
+ * Explicar como o laço for funciona em Python.
+
+**Parte 2: Resolução de Exercícios em Duplas (20 minutos)**
+
+1. Exercício 1:
+ * Fornecer um exemplo de uso do laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo.
+ * Pedir que as duplas trabalhem em equipe para resolver o exercício.
+2. Exercício 2:
+ * Fornecer um exemplo de uso do laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo, considerando apenas números pares.
+ * Pedir que as duplas trabalhem em equipe para resolver o exercício.
+
+**Parte 3: Exposição Dialogada (10 minutos)**
+
+1. Implementação do Laço For:
+ * Apresentar exemplos de código que implementam o laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo.
+ * Discutir as implicações de usar o laço for em diferentes situações.
+2. Tabela de Rastreamento da Soma Acumulada:
+ * Apresentar a tabela de rastreamento da soma acumulada para os limites 1 e 5.
+ * Discutir a importância de criar uma tabela de rastreamento para seguir o progresso da soma.
+
+**Parte 4: Avaliação (10 minutos)**
+
+1. Entrega do Código:
+ * Pedir que os estudantes entreguem o código que implementam o laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo.
+2. Avaliação do Código:
+ * Avaliar o código entregue para garantir que esteja correto.
+3. Entrega da Tabela de Rastreamento da Soma Acumulada:
+ * Pedir que os estudantes entreguem a tabela de rastreamento da soma acumulada para os limites 1 e 5.
+
+**Quadro:**
+
+| Exercício | Tipo de Exercício | Tempo |
+| --- | --- | --- |
+| 1 | Resolução de Exercício em Duplas | 20 minutos |
+| 2 | Resolução de Exercício em Duplas | 20 minutos |
+| 3 | Exposição Dialogada | 10 minutos |
+| 4 | Avaliação | 10 minutos |
+
+**Enunciado do Problema:**
+
+Calcule a soma dos inteiros de 1 até um limite inteiro positivo, fornecido pelo estudante.

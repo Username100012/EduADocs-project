@@ -1,0 +1,87 @@
+# Plano de Aula: Estruturas Condicionais em Python
+
+**Disciplina:** Programação I / Algoritmos e Estrutura de Dados  
+**Público-alvo:** Estudantes de Graduação em Computação (Início do curso)  
+**Duração Total:** 50 minutos  
+**Tópico:** Estruturas condicionais (`if`, `elif`, `else`)  
+**Objetivo de Aprendizagem Específico:** Implementar uma estrutura condicional composta que classifique um número inteiro como positivo, negativo ou zero.
+
+---
+
+## 1. Recursos Necessários
+*   Computadores com acesso à internet e instalado Python 3 (recomenda-se Jupyter Notebook, VS Code ou PyCharm).
+*   Projetor multimídia para exibição do código no quadro virtual.
+*   Folhas de enunciado impressas ou exibidas na tela (problema da classificação numérica).
+*   Quadro branco/lousa digital para anotações rápidas e dúvidas.
+
+---
+
+## 2. Metodologia Pedagógica
+*   **Exposição Dialogada:** O professor apresenta o conceito, fazendo perguntas ao aluno para verificar a compreensão lógica antes de mostrar o código.
+*   **Resolução em Duplas:** Os estudantes trabalham colaborativamente para codificar, testar e depurar suas soluções.
+*   **Avaliação Prática:** Entrega do código funcional + demonstração oral/visual da execução com casos específicos (positivo, negativo, zero).
+
+---
+
+## 3. Cronograma Detalhado (50 Minutos)
+
+### A. Introdução e Contextualização (10 minutos)
+*   **Momento de Engajamento:** O professor inicia perguntando: *"Como nosso computador decide qual caminho seguir dependendo do valor que ele recebe?"*
+*   **Conceito Teórico Breve:**
+    *   Explicação da lógica booleana básica (`True` vs `False`).
+    *   Apresentação sintática de `if`, `elif` e `else`.
+    *   Discussão sobre a importância dos colchetes `{}` (ausentes em Python) e das indentações.
+*   **Diálogo:** Perguntar aos alunos: *"Qual é a ordem correta de verificação para não classificar mal um número?"* (Levar à conclusão de que `if x > 0`, depois `elif x < 0`, senão `else`).
+
+### B. Demonstração no Quadro/Projetor (10 minutos)
+*   O professor projeta o editor de código e escreve a estrutura lógica passo a passo no quadro virtual.
+*   Escreve um exemplo inicial incorreto e convida os alunos a identificar o erro lógico ou sintático.
+*   Corrigir em tempo real, destacando como Python lê a indentação para definir o escopo do bloco `if`.
+
+### C. Atividade Prática em Duplas (20 minutos)
+*   **Formação:** Os alunos formam duplas.
+*   **Enunciado Distribuído:** Cada dupla recebe (ou acessa na tela) o problema:
+    > *Crie um script em Python que leia um número inteiro inserido pelo usuário e exiba a mensagem "Positivo", "Negativo" ou "Zero". O código deve tratar corretamente o caso onde o número é exatamente 0.*
+*   **Execução:**
+    *   As duplas implementam a solução no editor de código.
+    *   Devem incluir a leitura da entrada (`input()`) e a impressão da saída (`print()`).
+    *   O professor circula pela sala (ou monitora remotamente), auxiliando apenas quando necessário, focando em questões como: "E se eu colocar o `else` antes do `elif`?", "Lembram que no Python usamos `int(input())`?".
+
+### D. Fechamento e Avaliação (10 minutos)
+*   **Solicitação de Entrega:** As duplas devem salvar seu arquivo/célula e preparar-se para a demonstração.
+*   **Demostração Rápida:** Se houver tempo, convidar 2 ou 3 duplas voluntárias para projetarem sua tela e rodarem os três casos de teste solicitados:
+    1.  Número positivo (ex: `5`) -> Esperado: "Positivo".
+    2.  Número negativo (ex: `-3`) -> Esperado: "Negativo".
+    3.  Zero (ex: `0`) -> Esperado: "Zero".
+*   **Feedback Final:** O professor reforça a importância da robustez do código ao lidar com o zero, que muitas vezes é esquecido em estruturas simples de `else`.
+*   **Encerramento:** Resumo dos pontos chave e anúncio da tarefa de casa (se houver) ou transição para o próximo tópico.
+
+---
+
+## 4. Critérios de Avaliação
+Para considerar a atividade concluída com sucesso, a dupla deve:
+1.  **Entregar o Código:** Arquivo funcional contendo a estrutura `if/elif/else` correta.
+2.  **Demonstrar Execução:** Rodar o código com pelo menos um exemplo de cada categoria (positivo, negativo, zero) mostrando que o programa responde corretamente em todos os cenários, incluindo o caso limite de zero.
+
+## 5. Sugestão de Roteiro de Código Esperado
+*(Para uso do professor na correção)*
+
+```python
+# Solicita ao usuário um número inteiro
+numero = int(input("Digite um número inteiro: "))
+
+# Estrutura condicional para classificação
+if numero > 0:
+    print("Positivo")
+elif numero < 0:
+    print("Negativo")
+else:
+    # Caso não seja maior que 0 nem menor que 0, então é zero
+    print("Zero")
+```
+
+---
+
+## 6. Observações para o Instrutor
+*   **Gestão de Tempo:** Se a atividade prática levar muito tempo, reduza o número de duplas que farão a demonstração oral, focando na verificação silenciosa do código.
+*   **Erros Comuns:** Esteja atento a erros como tentar usar chaves `{}` para blocos, esquecimento da função `int()` ao ler entrada, ou lógica invertida onde o `else` captura números negativos (o que indica erro de indentação ou ordem dos testes).

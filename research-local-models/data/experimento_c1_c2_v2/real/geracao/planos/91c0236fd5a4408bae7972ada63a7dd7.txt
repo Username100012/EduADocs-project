@@ -1,0 +1,114 @@
+## Plano de Aula: Testes Unitários de Funções de Cálculo de Desconto em Python
+
+**Curso:** Graduação em Computação
+**Disciplina:** Programação Orientada a Objetos / Testes de Software / Estruturas de Dados (Ajustável conforme o foco da disciplina)
+**Tópico:** Testes Unitários com `unittest` em Python
+**Duração:** 50 minutos
+**Público-Alvo:** Estudantes de Graduação em Computação
+**Pré-requisitos:** Conhecimento básico de Python (estruturas de dados, funções, classes básicas).
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar os alunos a escreverem testes unitários eficazes para funções de cálculo, garantindo a robustez e a conformidade com os requisitos (contrato) do código.
+
+**Objetivos Específicos:**
+1. Compreender a importância dos testes unitários no ciclo de desenvolvimento de software.
+2. Entender a estrutura básica da biblioteca `unittest` do Python.
+3. Implementar testes que verifiquem casos de uso regulares e valores de fronteira (edge cases) de uma função de cálculo.
+4. Desenvolver a habilidade de documentar os resultados dos testes.
+
+### 2. Recursos Necessários
+
+* **Hardware:** Computadores com acesso à internet.
+* **Software:** Python 3 instalado.
+* **Bibliotecas:** `unittest` (nativo do Python).
+* **Ambiente:** IDE (VS Code, PyCharm, etc.) ou ambiente de terminal para execução dos scripts.
+* **Material Didático:** Quadro branco/projetor, código de exemplo.
+
+### 3. Estrutura da Aula (50 Minutos)
+
+| Tempo (Minutos) | Etapa | Atividade | Metodologia | Foco Principal |
+| :---: | :--- | :--- | :--- | :--- |
+| 0-10 min | **Introdução e Contextualização** | Apresentação do problema (a necessidade de testes) e introdução ao conceito de Testes Unitários. | Exposição Dialogada | Por que testar? O que é um contrato de função? |
+| 10-20 min | **Exposição Teórica** | Demonstração da estrutura básica do `unittest`. Definição da função de cálculo de desconto (com contrato). Estrutura de um Teste Unitário. | Exposição Dialogada (Code Walkthrough) | Sintaxe de `unittest`, `TestCase`, métodos `test_...`, `assertEqual`. |
+| 20-35 min | **Resolução de Exercícios (Duplas)** | Os alunos, em duplas, implementam os testes para a função fornecida, focando em casos regulares e fronteiras. O professor circula para auxiliar. | Resolução de Exercícios em Duplas (Prática Guiada) | Aplicação prática dos conceitos aprendidos. |
+| 35-45 min | **Discussão e Revisão** | Apresentação de alguns códigos pelos alunos. Discussão sobre os resultados esperados vs. resultados obtidos. Revisão dos conceitos de fronteira. | Exposição Dialogada / Feedback | Análise de falhas e acertos nos testes. |
+| 45-50 min | **Avaliação e Encerramento** | Instruções finais para a entrega da atividade avaliativa. Resumo dos pontos-chave. | Instruções e Feedback | Definição da tarefa de casa/avaliação. |
+
+---
+
+### 4. Desenvolvimento Detalhado das Etapas
+
+#### Etapa 1: Introdução e Contextualização (10 min)
+
+* **Gancho:** Inicie perguntando: "O que acontece se um cálculo financeiro, como um desconto, retornar um valor incorreto? Quais são os riscos?"
+* **Conceito:** Apresente o conceito de **Contrato de Função** (o que a função *deve* fazer) e como os **Testes Unitários** servem como prova desse contrato.
+* **Introdução ao Tool:** Apresente brevemente o `unittest` como a ferramenta padrão em Python para essa tarefa.
+
+#### Etapa 2: Exposição Teórica (10 min)
+
+1. **Função de Exemplo:** Apresente a função de cálculo de desconto.
+    * *Exemplo de Contrato:* A função deve calcular o desconto de forma exata, seguindo a fórmula $Desconto = Preço \times Taxa$.
+2. **Estrutura `unittest`:** Demonstre a sintaxe básica:
+    * Importação do módulo `unittest`.
+    * Criação da classe que herda de `unittest.TestCase`.
+    * Definição de métodos de teste (`def test_nome_do_teste(self):`).
+    * Uso de *Assertions* (ex: `self.assertEqual(resultado_esperado, resultado_obtido)`).
+
+#### Etapa 3: Resolução de Exercícios em Duplas (15 min)
+
+**Tarefa para as Duplas:** Implementar um conjunto de testes unitários para a função de desconto.
+
+**Função de Exemplo (Para ser fornecida ao aluno):**
+
+```python
+def calcular_desconto(preco: float, taxa: float) -> float:
+    """
+    Calcula o valor do desconto aplicado a um preço, dado uma taxa percentual.
+    Contrato: Retorna o valor do desconto (Preço * Taxa).
+    """
+    if preco < 0 or taxa < 0:
+        raise ValueError("Preço e taxa devem ser positivos.")
+    return preco * taxa
+```
+
+**Casos a serem testados (Foco nos Alunos):**
+
+1. **Caso Regular:** Preço = 100.0, Taxa = 0.10 (10%). (Esperado: 10.0)
+2. **Caso Fronteira (Limite Superior):** Preço = 500.0, Taxa = 0.20 (20%). (Esperado: 100.0)
+3. **Caso Fronteira (Limite Inferior/Zero):** Preço = 100.0, Taxa = 0.0 (0%). (Esperado: 0.0)
+4. **Caso de Erro (Opcional, mas recomendado):** Testar se a função levanta `ValueError` com entradas negativas.
+
+#### Etapa 4: Discussão e Revisão (10 min)
+
+* Peça a duas ou três duplas para rodarem seus testes no ambiente.
+* **Discussão Focada:**
+    * "Qual foi o resultado do Teste 1 (Caso Regular)? Ele corresponde ao esperado?"
+    * "No Teste 3 (Taxa Zero), o que aconteceu? Isso confirma que o contrato foi respeitado?"
+    * Reforce a diferença entre **casos regulares** (validação de funcionalidade) e **casos de fronteira** (validação dos limites da lógica).
+
+#### Etapa 5: Avaliação e Encerramento (5 min)
+
+**Avaliação (Entrega):**
+Os estudantes devem entregar o arquivo Python contendo a função original e o arquivo de teste (`test_desconto.py`) implementado, **junto com a execução dos testes**.
+
+**Instrução de Entrega:**
+"Para a sua avaliação, escolha um **caso regular** e um **caso de fronteira**. Para cada um, você deve fornecer:
+1. O código do teste executado.
+2. O **Valor Esperado** (o resultado correto).
+3. O **Resultado Obtido** (o que o seu teste gerou).
+4. Uma breve explicação de como o teste validou o contrato da função."
+
+---
+
+### 5. Avaliação
+
+A avaliação será baseada na entrega do código de teste e na análise da documentação exigida (Valores Esperados vs. Resultados Obtidos e a explicação).
+
+**Critérios de Sucesso:**
+* Estrutura correta do `unittest`.
+* Cobertura dos casos regulares e fronteiras especificados.
+* Clareza na explicação dos resultados obtidos e da validação do contrato.

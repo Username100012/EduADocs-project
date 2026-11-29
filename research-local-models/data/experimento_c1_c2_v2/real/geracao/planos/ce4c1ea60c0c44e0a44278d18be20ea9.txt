@@ -1,0 +1,90 @@
+## Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+
+**Disciplina:** Engenharia de Software / Análise de Sistemas (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+**Duração:** 50 minutos
+**Objetivo Geral da Aula:** Capacitar o estudante a identificar, descrever e classificar requisitos funcionais e não funcionais para um sistema de software, utilizando um caso prático.
+
+---
+
+### 1. Objetivos de Aprendizagem Específicos (O que o aluno deve ser capaz de fazer ao final da aula):
+
+Ao final desta aula, o estudante deverá ser capaz de:
+1. Diferenciar claramente entre requisitos funcionais (RF) e requisitos não funcionais (RNF).
+2. Redigir, de forma clara e concisa, dois requisitos funcionais para um sistema de biblioteca.
+3. Redigir, de forma mensurável, dois requisitos não funcionais para um sistema de biblioteca.
+4. Apresentar esses quatro requisitos em uma tabela, classificando-os e definindo um critério de verificação de atendimento.
+
+### 2. Recursos Necessários:
+
+* **Material Didático:** Slides ou anotações preparadas (para exposição).
+* **Ferramentas:** Quadro branco/Flipchart e Pincel/Canetas.
+* **Material para o Aluno:** Papel e Lápis.
+
+### 3. Estrutura da Aula (Cronograma Detalhado)
+
+| Tempo (min) | Fase da Aula | Atividade do Professor | Atividade do Aluno | Método de Ensino |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-5** | **Introdução e Contextualização** | Apresentação do tema (Requisitos) e importância na Engenharia de Software. Introdução ao caso: "Sistema de Biblioteca". | Escuta ativa, anotações. | Exposição Dialogada |
+| **5-15** | **Desenvolvimento Teórico (RF vs. RNF)** | Definição e exemplos claros de Requisitos Funcionais (O que o sistema *faz*). Definição e exemplos claros de Requisitos Não Funcionais (Como o sistema *é* – performance, segurança, usabilidade). Uso do quadro para exemplificar. | Participação em perguntas conceituais (Ex: "Cadastrar um livro é RF ou RNF?"). | Exposição Dialogada |
+| **15-20** | **Aprofundamento em RNF Mensuráveis** | Foco na importância da mensurabilidade. Apresentação de modelos de tabelas de requisitos. Discussão sobre como transformar "O sistema deve ser rápido" em algo verificável (Ex: Tempo de resposta $\le 2$ segundos). | Observação atenta e anotações sobre a necessidade de métricas. | Exposição Dialogada |
+| **20-22** | **Transição para Prática** | Divisão dos alunos em duplas. Explicação da tarefa: Criar e classificar 2 RF e 2 RNF mensuráveis para o Sistema de Biblioteca. Distribuição do papel e lápis. | Organização em duplas e leitura detalhada das instruções. | Instrução Direta |
+| **22-45** | **Resolução em Duplas (Mão na Massa)** | Circulação pela sala, atuando como mediador/consultor. Sanar dúvidas pontuais sobre a redação ou a mensurabilidade dos requisitos. Incentivar a discussão entre os pares. | Discussão em dupla, elaboração dos requisitos, preenchimento da tabela proposta. | Resolução de Exercícios (Colaborativo) |
+| **45-50** | **Conclusão e Entrega** | Recolhimento das tabelas (avaliação). Breve resumo dos pontos chave (a diferença entre "funcional" e "qualidade"). Definição da entrega final. | Finalização da tabela e entrega ao professor. | Avaliação Formativa |
+
+---
+
+### 4. Detalhamento das Atividades
+
+#### A. Exposição Dialogada (0-15 min)
+
+**Contextualização:** Iniciar perguntando: "Se fôssemos construir um sistema de biblioteca, quais seriam as funções básicas que ele precisaria ter?" (Esperar respostas como: Buscar livro, Emprestar, Devolver).
+
+**RF vs. RNF:**
+* **RF (Funcional):** Foca no *comportamento* do sistema. O que ele faz? (Ex: `O sistema deve permitir que o usuário consulte o catálogo por título.`)
+* **RNF (Não Funcional):** Foca em *qualidades* do sistema. Como ele faz? (Ex: Velocidade, Segurança, Confiabilidade).
+
+**Ênfase na Mensurabilidade:**
+* **Professor:** "Um requisito como 'O sistema deve ser rápido' não é útil para um desenvolvedor. Precisamos de métricas."
+* **Exemplo prático (no quadro):**
+    * **Ruim (RNF vago):** "O sistema deve ser seguro."
+    * **Bom (RNF Mensurável):** "O sistema deve criptografar todas as senhas de usuários utilizando o algoritmo AES-256."
+
+#### B. Resolução de Exercícios em Duplas (22-45 min)
+
+**Tarefa:** Cada dupla deve criar uma tabela contendo 4 requisitos para um Sistema de Biblioteca.
+
+**Modelo de Tabela (A ser preenchida pelos alunos):**
+
+| ID | Requisito (Redação Clara) | Classificação (RF ou RNF) | Critério Verificável de Atendimento |
+| :---: | :--- | :--- | :--- |
+| R1 | | | |
+| R2 | | | |
+| R3 | | | |
+| R4 | | | |
+
+**Direcionamento para as Duplas:**
+* **RFs:** Devem descrever ações (Ex: Cadastro de Usuário, Busca por ISBN).
+* **RNFs:** Devem focar em qualidade e ser mensuráveis (Ex: Tempo de resposta, Disponibilidade).
+
+### 5. Avaliação
+
+**Tipo:** Avaliação Formativa (entrega no final da aula).
+**Instrumento:** A Tabela de Requisitos elaborada em dupla.
+
+**Critérios de Correção (Para o professor):**
+1. **Relevância:** Os requisitos propostos são pertinentes a um sistema de biblioteca?
+2. **Classificação Correta:** O requisito foi classificado corretamente como RF ou RNF?
+3. **Mensurabilidade (RNF):** Se for um RNF, ele possui uma métrica clara (tempo, porcentagem, frequência, etc.)?
+4. **Verificabilidade:** O "Critério Verificável de Atendimento" permite que um testador diga "Sim" ou "Não" ao final do projeto?
+
+---
+## Roteiro Sugerido para o Professor (Checklist Rápido)
+
+**Pré-Aula:** Preparar um exemplo de tabela de requisitos e um ou dois exemplos de RF e RNF de biblioteca.
+
+**Durante a Aula:**
+* **Ritmo:** Ser rigoroso com o tempo. O tempo de exposição deve ser curto para maximizar o tempo de prática.
+* **Intervenção:** Focar a intervenção nas duplas que estão tendo dificuldade em *quantificar* os RNF.
+* **Fechamento:** Reforçar que a qualidade da especificação do requisito define a qualidade do software final.

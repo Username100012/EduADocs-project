@@ -1,0 +1,109 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**
+
+---
+
+### **1. Dados da Aula**
+
+- **Disciplina**: Banco de Dados
+- **Nível de Ensino**: Graduação em Computação
+- **Tópico**: GROUP BY com COUNT em SQL
+- **Duração**: 50 minutos
+- **Objetivo de Aprendizagem**: Ao final da aula, o estudante deverá escrever uma consulta que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+
+---
+
+### **2. Metodologia**
+
+- **Exposição dialogada**: Introdução teórica com exemplos e discussão em sala.
+- **Resolução de exercícios em duplas**: Aplicação prática com orientação do professor.
+- **Avaliação formativa**: Revisão e entrega de consulta SQL e tabela de contagens.
+
+---
+
+### **3. Conteúdo da Aula**
+
+#### **3.1. Introdução (5 minutos)**
+
+- **Contextualização**: Em sistemas de vendas, é comum precisar saber quantos pedidos foram feitos por cliente.
+- **Objetivo da aula**: Entender como usar o comando `GROUP BY` com `COUNT` para realizar agrupamentos e contagens em SQL.
+- **Objetivo específico**: Agrupar pedidos por cliente e contar o número de pedidos por cada cliente.
+
+---
+
+#### **3.2. Explicação Teórica (10 minutos)**
+
+- **Comando GROUP BY**: Serve para agrupar registros com base em uma ou mais colunas.
+- **Função COUNT**: Conta o número de registros em cada grupo.
+- **Exemplo de sintaxe**:
+  ```sql
+  SELECT cliente_id, COUNT(*) AS total_pedidos
+  FROM pedidos
+  GROUP BY cliente_id;
+  ```
+- **Explicação do exemplo**:
+  - Agrupa todos os registros da tabela `pedidos` por `cliente_id`.
+  - Conta quantos pedidos existem para cada cliente.
+  - Resultado: uma linha por cliente com o total de pedidos.
+
+---
+
+#### **3.3. Atividade Prática em Duplas (25 minutos)**
+
+- **Material**: Computadores com SQLite, tabela de pedidos com dados de exemplo e quadro.
+- **Instruções**:
+  - Cada dupla receberá uma tabela de pedidos com dados fictícios.
+  - A tarefa é: escrever uma consulta SQL que agrupe os pedidos por cliente e conte o número de pedidos por cliente.
+  - Após a escrita da consulta, os alunos devem executá-la e preencher uma tabela de contagens por cliente.
+- **Orientação do professor**:
+  - Circula pela sala para orientar e auxiliar os alunos.
+  - Destaca pontos importantes como a necessidade de usar `GROUP BY` e a função `COUNT`.
+
+---
+
+#### **3.4. Apresentação e Revisão (10 minutos)**
+
+- **Avaliação formativa**:
+  - Cada aluno entrega a consulta SQL e a tabela de contagens por cliente.
+  - O professor revisa as respostas, destacando erros comuns e corrigindo.
+- **Discussão em sala**:
+  - Destaca a importância de agrupar e contar dados em sistemas de informações.
+  - Introduz a ideia de que o `GROUP BY` é uma ferramenta essencial para análise de dados.
+
+---
+
+### **4. Materiais Necessários**
+
+- Computadores com SQLite instalado.
+- Tabela de pedidos com dados de exemplo.
+- Quadro branco ou pizzaria para anotações.
+- Ficha de atividade com orientações para a dupla.
+
+---
+
+### **5. Avaliação**
+
+- **Critérios de avaliação**:
+  - A consulta SQL está correta e utiliza `GROUP BY` e `COUNT`.
+  - A tabela de contagens por cliente está completa e organizada.
+  - O aluno demonstra compreensão do conceito de agrupamento e contagem.
+- **Forma de entrega**: As respostas serão entregues em formato de ficha de atividade, com as consultas SQL e tabelas de contagens.
+
+---
+
+### **6. Recursos Complementares**
+
+- Exemplos adicionais de consultas com `GROUP BY` e `COUNT`.
+- Vídeo demonstrativo de consulta SQL com agrupamento.
+- Guia de referência para comandos SQL básicos.
+
+---
+
+### **7. Encerramento (5 minutos)**
+
+- Resumo da aula: `GROUP BY` + `COUNT` = agrupamento e contagem de registros.
+- Questão de reflexão: “Por que é importante conhecer o `GROUP BY` em consultas SQL?”
+- Anúncio da próxima aula: Operadores de agregação (`SUM`, `AVG`, etc.).
+
+---
+
+**Observação**: A atividade pode ser adaptada para outros tipos de agrupamento, como por data, categoria ou região, conforme o avanço do curso.

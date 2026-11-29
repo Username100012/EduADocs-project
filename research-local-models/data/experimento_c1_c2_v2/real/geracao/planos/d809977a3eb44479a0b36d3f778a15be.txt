@@ -1,0 +1,109 @@
+# Plano de Aula: Modelagem Entidade-Relacionamento (ER) para Sistemas de Biblioteca
+
+**Curso:** Graduação em Computação  
+**Tópico:** Modelagem de Dados – Diagrama Entidade-Relacionamento (DER)  
+**Duração:** 50 minutos  
+**Recursos Necessários:** Quadro branco, marcadores (papel e lápis), quadro de giz ou pizarra digital.  
+**Material do Aluno:** Folha de papel e canetas/lápis para desenhar em duplas.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o aluno será capaz de:
+*   Identificar as entidades principais de um sistema de empréstimos de biblioteca.
+*   Definir atributos relevantes para cada entidade.
+*   Estabelecer relacionamentos entre entidades e determinar suas cardinalidades (1:N, M:N) com base em regras de negócio.
+*   Representar graficamente o diagrama ER completo.
+
+---
+
+## 2. Desenvolvimento da Aula (50 minutos)
+
+### Fase 1: Introdução e Contextualização (5 min)
+**Atividade:** Exposição Dialogada (Professor x Alunos)
+
+*   **Professor:** "Boa tarde, computação. Vamos conversar sobre um sistema comum que todos conhecemos: o empréstimo de livros em uma biblioteca universitária. Imagine que você é o programador responsável por criar a base de dados para esse sistema. Antes de escrever qualquer código (SQL, Java, Python), precisamos entender a estrutura dos dados."
+*   **Professor:** "Quem aqui já perdeu um livro emprestado ou tentou devolver atrasadamente? O problema central aqui não é apenas guardar o nome do aluno, mas saber *quem*, *o que*, *quando* e *por quanto tempo*."
+*   **Alunos (Espontâneo):** Respondem sobre a dificuldade de controlar devoluções e evitar empréstimos repetidos.
+
+### Fase 2: Definição dos Conceitos Básicos (5 min)
+**Atividade:** Exposição Dialogada (Professor solo, com verificação rápida)
+
+*   **Professor:** "Para modelarmos isso, precisamos mapear o mundo real para elementos abstratos no nosso diagrama. Vamos revisar rapidamente as regras do nosso cenário fictício:
+    1.  Uma biblioteca possui vários livros.
+    2.  Um aluno pode ter vários empréstimos em andamento.
+    3.  Cada livro só pode ser emprestado a um aluno por vez (se estiver disponível).
+    4.  Um aluno pode devolver múltiplos livros ao mesmo tempo.
+    
+    *Pergunta aos alunos:* "Se eu tiver 10 livros na minha estante, quantas vezes posso tomar emprestados deles simultaneamente? E se eu for o único livro da biblioteca, quantos alunos podem me pegar?"
+
+*   **Resposta Esperada:** O aluno pode ter vários empréstimos (Muitos); um livro só tem um emissor por vez (Um). Isso nos indica relacionamentos de multiplicidade.
+
+### Fase 3: Identificação das Entidades e Atributos (10 min)
+**Atividade:** Exposição Dialogada + Brainstorming Grupal
+
+*   **Professor:** "Agora, vamos identificar os atores principais desse sistema. Quem são eles? E qual dado é essencial para cada um?"
+    *   *Alunos:* Aluno, Livro, Empréstimo (ou Prestação).
+*   **Professor:** "Excelente. Vamos detalhar as entidades com seus atributos fundamentais:"
+
+| Entidade | Atributos Sugeridos (Exemplo) | Cardinalidade Interna (Auto-referência ou externa?) |
+| :--- | :--- | :--- |
+| **Aluno** | ID, Nome, Matrícula, Data Cadastro | 1 (para o registro do aluno) |
+| **Livro** | ID, Título, Autor, Ano Publicação, Status | 1 |
+| **Empréstimo** | ID, Data Emprestimo, Data Devolucao, Valor Multa | 0 ou 1 (depende da regra) |
+
+*   **Discussão:** O professor pergunta: "O atributo 'Status' do livro é o suficiente? Não, precisamos saber quem tem o livro."
+    *   *Conclusão:* Criar uma entidade **Empréstimo** como ponte entre Aluno e Livro.
+
+### Fase 4: Estabelecimento de Relacionamentos e Cardinalidades (15 min)
+**Atividade:** Resolução de Exercícios em Duplas (Guiada)
+
+*   **Professor:** "Agora, vocês trabalharão em duplas. Peguem seus papéis e lápis. O desafio é desenhar o diagrama conectando as entidades que acabamos de listar."
+    *   **Regra 1 (Aluno - Empréstimo):** Um aluno pode realizar múltiplos empréstimos ao longo do tempo, mas cada empréstimo específico envolve um único aluno naquele momento.
+        *   *Cardinalidade:* Um Aluno tem Múltiplos Empréstimos | Um Empréstimo tem Um Aluno. **(1 para N)**.
+    *   **Regra 2 (Livro - Empréstimo):** Um livro pode ser emprestado várias vezes ao longo dos anos, mas em um único empréstimo específico, apenas uma cópia do livro está sendo utilizada por um aluno.
+        *   *Cardinalidade:* Um Livro tem Múltiplos Empréstimos | Um Empréstimo tem Um Livro. **(1 para N)**.
+    *   **Regra 3 (Aluno - Livro):** Aqui é onde a regra muda. Um aluno pode pegar vários livros diferentes de uma vez? Sim. Uma única cópia de um livro específico só pode ser pegada por um aluno.
+        *   *Cardinalidade:* Um Aluno tem Múltiplos Livros emprestados (em geral) | Um Livro tem Um Aluno ativo por vez.
+
+*   **Intervenção do Professor:** Circula pela sala, verificando se as duplas estão definindo corretamente a cardinalidade mínima e máxima (ex: "Um aluno pode ter 0 empréstimos? Sim, mas o máximo é infinito").
+
+### Fase 5: Construção do Diagrama e Justificação Final (10 min)
+**Atividade:** Finalização do Desenho e Argumentação Oral
+
+*   **Professor:** "Vou projetar um quadro modelo rápido no giz. Vocês devem adaptar ao desenho que eles fizeram."
+    *   *(O professor desenha esquemático: Aluno <---(N:M ou 1:N)--- Empréstimo <---(N:M ou 1:N)--- Livro)*
+    *   **Nota de Pedagogia:** Em muitos sistemas simplificados, o "Empréstimo" é a ponte (relacionamento) que conecta Aluno e Livro.
+        *   Relação **Aluno-Empréstimo**: 1 para N (Um aluno tem vários empréstimos).
+        *   Relação **Livro-Empréstimo**: 1 para N (Um livro tem várias ocorrências de empréstimo no histórico, ou 1 se considerarmos apenas o ativo atual. Vamos assumir histórico completo: Múltiplos).
+        *   *Correção comum:* Se o foco é "quem tem o livro agora", é 1:N. Se é "histórico", é M:N indiretamente via atributos no relacionamento. Vamos simplificar para a grade clássica de empréstimo: **Aluno (1) <---(M) Empréstimo <--- (N) Livro**.
+        *   Explicação: Um Aluno pode ter muitos livros emprestados (via vários registros de empréstimo). Um Livro só pode estar em um registro ativo por vez, mas tem histórico.
+
+*   **Professor:** "Finalmente, para a avaliação formal, cada dupla deve selecionar duas cardinalidades do diagrama que eles construíram e explicar *por que* elas são assim, citando a regra de negócio."
+    *   **Exemplo esperado de justificativa:** "A cardinalidade entre Aluno e Empréstimo é 1:N porque o sistema permite que um aluno faça múltiplos empréstimos ao longo do semestre, mas cada registro de empréstimo pertence exclusivamente a um único aluno."
+
+### Fase 6: Encerramento e Avaliação (5 min)
+**Atividade:** Entrega e Feedback Rápido
+
+*   **Professor:** "Para concluir, peço que entreguem o diagrama ER preenchido no quadro branco do grupo ou na folha impressa, junto com a justificativa escrita das duas cardinalidades escolhidas."
+    *   **Critérios de Avaliação:**
+        1.  Identificação correta das entidades (Aluno, Livro, Empréstimo).
+        2.  Inclusão de atributos essenciais para cada uma.
+        3.  Correta representação dos relacionamentos e setas de cardinalidade.
+        4.  Clareza na justificação das regras de negócio aplicadas às cardinalidades.
+
+*   **Professor:** "Ótimo trabalho computação! Lembrem que o modelo ER é a fundação do banco de dados. Se a lógica de empréstimo estiver errada no desenho, todo o código posterior falhará. A próxima aula exploraremos como transformar este desenho em uma linguagem SQL."
+
+---
+
+## 3. Roteiro de Avaliação (Para o Professor)
+
+Ao revisar os diagramas entregues, verifique se os alunos conseguiram:
+1.  **Identificar Entidades:** Presença das entidades `Aluno`, `Livro` e `Empréstimo`.
+2.  **Definir Atributos:** Verificação de que atributos como `Nome`, `Matrícula`, `Título`, `Autor` estão presentes.
+3.  **Cardinalidade 1 para N (Um para Muitos):**
+    *   Justificar corretamente: "Um Aluno pode ter múltiplos registros de empréstimo, mas cada registro é único."
+4.  **Cardinalidade Múltipla entre Entidades:**
+    *   Explicar se entenderam que um Livro e um Aluno se conectam através do relacionamento `Empréstimo`, criando uma estrutura onde a cardinalidade flui corretamente (ex: Um Aluno empresta vários livros, cada livro emprestado é único).
+
+**Critério de Aprovação:** O diagrama deve ser legível, contornar as entidades e relacionamentos com linhas claras, e as justificativas devem referenciar explicitamente as regras do sistema discutidas na aula.

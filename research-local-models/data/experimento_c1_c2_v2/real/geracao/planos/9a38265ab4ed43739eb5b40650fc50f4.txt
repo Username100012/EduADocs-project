@@ -1,0 +1,62 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**
+
+**Objetivos:**
+
+1. Entender o conceito de GROUP BY e COUNT em SQL.
+2. Aprender a utilizar o GROUP BY com COUNT para agrupar registros por identificador de cliente.
+3. Desenvolver habilidades de resolução de exercícios em duplas para aplicar a prática.
+
+**Durabilidade:**
+
+* 50 minutos
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabela de pedidos com dados de exemplo
+* Quadro para a avaliação
+
+**Ordem do Plano:**
+
+1. Introdução (5 minutos)
+2. Exposição Dialogada (15 minutos)
+3. Exercícios em Duplas (20 minutos)
+4. Avaliação (10 minutos)
+
+**Introdução (5 minutos)**
+
+- Apresente o tópico da aula e explique o objetivo.
+- Destaque a importância do GROUP BY e COUNT em SQL.
+- Discuta os benefícios de utilizar essas funcionalidades para agrupar dados.
+
+**Exposição Dialogada (15 minutos)**
+
+- Presente uma tabela de pedidos com dados de exemplo.
+- Explique como utilizar o GROUP BY com COUNT para agrupar registros por identificador de cliente.
+- Demonstre como aplicar a prática com um exemplo de tabela de pedidos.
+
+**Exercícios em Duplas (20 minutos)**
+
+- Divida os estudantes em duplas.
+- Proporcionem a tabela de pedidos e os dados de exemplo.
+- O estudante da primeira dupla deve realizar os seguintes passos:
+ + Utilizar o GROUP BY com COUNT para agrupar registros por identificador de cliente.
+ + Contar os pedidos de cada grupo.
+ + Exibir a tabela de contagens por cliente.
+ + Proporcionar a tabela de contagens por cliente.
+- O estudante da segunda dupla deve realizar os seguintes passos:
+ + Utilizar o GROUP BY com COUNT para agrupar registros por identificador de cliente.
+ + Contar os pedidos de cada grupo.
+ + Exibir a tabela de contagens por cliente.
+- O estudante deve compartilhar suas resoluções com a dupla.
+
+**Avaliação (10 minutos)**
+
+- Proporcionar a consulta SQL que o estudante deve realizar para agrupar os registros de uma tabela de pedidos pelo identificador do cliente e contar os pedidos de cada grupo.
+- Exibir a tabela de contagens por cliente.
+- Avalie a solução do estudante e as resoluções da dupla.
+
+**Conclusão (5 minutos)**
+
+- Resuma os pontos importantes da aula.
+- Destaque a importância da prática e da aplicação de conceitos teóricos em problemas reais.

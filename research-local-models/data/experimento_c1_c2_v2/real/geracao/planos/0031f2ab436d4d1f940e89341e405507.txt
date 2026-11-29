@@ -1,0 +1,59 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo de Aprendizagem:** O estudante deverá escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100.
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabela de produtos com dados de exemplo
+* Quadro
+
+**Aula:**
+
+**Parte 1: Introdução (5 minutos)**
+
+* Introduzir o conceito de SELECT e WHERE em SQL
+* Explicar a importância da seleção de dados e dos filtros em consultas SQL
+
+**Parte 2: Exposição Dialogada (15 minutos)**
+
+* Explicar o comando SELECT e seus parâmetros (colunas, tabelas, etc.)
+* Exemplificar o uso do comando SELECT com dados de exemplo
+* Explicar o comando WHERE e seus operadores (>, <, =, etc.)
+* Exemplificar o uso do comando WHERE com dados de exemplo
+* Explicar como combinar o comando SELECT com o comando WHERE
+
+**Parte 3: Exercícios em Duplas (20 minutos)**
+
+* Distribuir um exercício em duplas: escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100
+* Apoiar os estudantes com dicas e orientações
+* Encorajar os estudantes a trabalhar em equipe e compartilhar suas soluções
+
+**Parte 4: Avaliação (10 minutos)**
+
+* Solicitar que os estudantes entreguem a consulta SQL e a tabela resultante
+* Avaliar a consulta SQL e a tabela resultante
+* Solicitar que os estudantes expliquem quais registros foram excluídos pelo filtro
+
+**Observações:**
+
+* Durante a aula, utilize o quadro para gravar as consultas SQL e as tabelas resultantes
+* Encoraje os estudantes a fazer perguntas e a compartilhar suas dúvidas
+* Se necessário, forneça exemplos adicionais para ilustrar os conceitos
+
+**Avaliação:**
+
+* Entrega da consulta SQL e da tabela resultante
+* Explicação de quais registros foram excluídos pelo filtro
+
+**Créditos:**
+
+* O estudante que completar a aula receberá os créditos correspondentes
+
+**Conclusão:**
+
+* Ao final da aula, o estudante deverá ser capaz de escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100.

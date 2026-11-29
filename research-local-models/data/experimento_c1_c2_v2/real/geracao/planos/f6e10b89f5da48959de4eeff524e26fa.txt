@@ -1,0 +1,63 @@
+**Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+* Identificar e classificar requisitos funcionais e não funcionais de um sistema de biblioteca;
+* Redigir e classificar requisitos funcionais e não funcionais mensuráveis para um sistema de biblioteca.
+
+**Materiais:**
+
+* Papel
+* Lápis
+* Quadro
+* Descrição de um sistema de biblioteca
+* Modelo de tabela de requisitos
+
+**Aula:**
+
+**Tempo 1 (5 minutos): Introdução**
+
+* Apresente o tema da aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca.
+* Peça aos alunos que compartilhem exemplos de sistemas de biblioteca que conhecem.
+
+**Tempo 2 (10 minutos): Exposição Dialogada**
+
+* Mostre um exemplo de sistema de biblioteca e peça aos alunos que identifiquem os requisitos funcionais e não funcionais.
+* Explique a diferença entre requisitos funcionais e não funcionais:
+ + Requisitos funcionais: são aquelas que descrevem o que o sistema deve fazer (ex: "o sistema deve permitir que os usuários façam buscas por títulos de livros");
+ + Requisitos não funcionais: são aquelas que descrevem como o sistema deve funcionar (ex: "o sistema deve responder em menos de 2 segundos a uma busca").
+* Use o quadro para criar uma tabela de requisitos e coloque exemplos de requisitos funcionais e não funcionais.
+
+**Tempo 3 (15 minutos): Resolução de Exercícios em Duplas**
+
+* Peça aos alunos que, em duplas, redigam e classifiquem dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+* Exija que eles usem o modelo de tabela de requisitos e que cada requisito tenha um critério verificável de atendimento.
+
+**Tempo 4 (20 minutos): Apresentação dos Requisitos**
+
+* Peça aos alunos que apresentem os requisitos que eles redigiram e classificaram.
+* Encoraje os outros alunos a fazer perguntas e a discutir os requisitos apresentados.
+
+**Tempo 5 (10 minutos): Conclusão**
+
+* Peça aos alunos que reflitam sobre o que eles aprenderam durante a aula.
+* Reitere a importância de identificar e classificar requisitos funcionais e não funcionais em um sistema de biblioteca.
+
+**Avaliação:**
+
+* Peça aos alunos que entreguem uma tabela com os quatro requisitos (dois funcionais e dois não funcionais), sua classificação e um critério verificável de atendimento para cada requisito.
+* Avalie a entrega e a classificação dos requisitos, bem como a consistência da tabela.
+
+**Orientações:**
+
+* Encoraje os alunos a perguntar se eles tiverem alguma dúvida.
+* Peça aos alunos que trabalhem em duplas para facilitar a discussão e a troca de ideias.
+
+**Observações:**
+
+* Certifique-se de que os alunos entendam a diferença entre requisitos funcionais e não funcionais.
+* Peça aos alunos que sejam criativos e que redigam requisitos que sejam relevantes para um sistema de biblioteca.

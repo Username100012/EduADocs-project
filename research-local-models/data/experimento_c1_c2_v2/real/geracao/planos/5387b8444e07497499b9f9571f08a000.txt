@@ -1,0 +1,87 @@
+# Plano de Aula: Filtragem em Listas do Python (Números Pares)
+
+**Disciplina:** Programação I / Algoritmos e Estruturas de Dados  
+**Público-alvo:** Estudantes de Graduação em Computação  
+**Duração Total:** 50 minutos  
+**Tecnologias Utilizadas:** Computadores com Python 3, Editor de Código (ex: VS Code, Jupyter ou IDLE), Quadro Branco.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a estrutura e mutabilidade das listas (`list`) em Python.
+*   Utilizar condicionais (`if`) dentro de laços de repetição (`for`) para filtrar dados.
+*   Implementar lógica para preservar a ordem original dos elementos selecionados.
+*   Lidar com casos de borda (caso base) como listas vazias ou sem resultados.
+
+## 2. Recursos Necessários
+*   Computadores equipados com Python 3 instalado e um editor de código ou notebook.
+*   Lista impressa ou projetada com exemplos de arrays de inteiros.
+*   Quadro branco e marcadores para rascunho da lógica.
+
+---
+
+## 3. Cronograma da Aula (50 Minutos)
+
+### Fase 1: Introdução e Revisão Conceitual (10 min)
+*   **Metodologia:** Exposição Dialogada.
+*   **Conteúdo:**
+    *   O professor inicia perguntando no quadro: *"Como acessamos o segundo elemento de uma lista em Python?"* (Espera-se a resposta `lista[1]`).
+    *   Breve revisão sobre a sintaxe de definição de listas e índices.
+    *   **Conceito Central:** Introdução à ideia de "filtragem". Explicar que criar uma nova lista contendo apenas os elementos desejados é uma operação comum em processamento de dados.
+    *   **Problema do Dia:** Apresentar o desafio: *"Dada a lista `[3, 4, 5, 6, 7, 8]`, escreva um código que crie uma nova lista contendo apenas `4, 6, 8`, mantendo essa ordem."*
+    *   Discussão rápida no quadro sobre diferentes abordagens possíveis (usar duas variáveis, usar índices, etc.), destacando a abordagem iterativa clássica para graduação.
+
+### Fase 2: Desenvolvimento da Solução em Grupo (25 min)
+*   **Metodologia:** Resolução de Exercícios em Duplas.
+*   **Atividade Prática:**
+    1.  Os alunos se organizam em duplas nos computadores.
+    2.  Cada dupla deve receber uma lista de teste no terminal ou arquivo fornecido pelo professor (ex: `lista_original = [1, 3, 4, 5, 8, 10, 12]`).
+    3.  **Desafio:** Escrever um script que itere sobre a lista original e, se o número for par (`num % 2 == 0`), adicione-o à nova lista.
+    4.  O professor circula pela sala, auxiliando em dúvidas de sintaxe (indentação, operadores de módulo) e incentivando a análise de erro (*debugging*).
+    5.  **Desafio Extra (opcional para grupos rápidos):** Inverter a ordem da nova lista sem usar métodos complexos, apenas manipulando índices (para estimular o pensamento lógico).
+
+### Fase 3: Verificação e Avaliação (10 min)
+*   **Metodologia:** Demonstração e Validação.
+*   **Atividade de Entrega:** As duplas devem executar o código final no console para validar os seguintes cenários obrigatórios:
+    1.  **Cenário A:** Lista vazia (`[]`). O resultado esperado deve ser uma lista vazia `[]`.
+    2.  **Cenário B:** Lista sem números pares (ex: `[1, 3, 5]`). O resultado esperado deve ser `[]`.
+    3.  **Cenário C:** Lista com valores repetidos (ex: `[2, 2, 4, 4, 6]`). O resultado esperado deve preservar as repetições (`[2, 2, 4, 4, 6]`), demonstrando que a lógica não remove duplicatas automaticamente, apenas filtra por condição.
+*   As duplas compartilham os resultados no quadro ou projetam o terminal.
+
+### Fase 4: Encerramento e Feedback (5 min)
+*   **Metodologia:** Síntese.
+*   O professor resume os pontos principais: a importância da inicialização da lista de destino (`nova_lista = []`), o uso do operador módulo (`%`) para verificar paridade e como o Python preserva a ordem de inserção nas listas nativas.
+*   Entrega das tarefas (salvar o arquivo com nome específico).
+
+---
+
+## 4. Guia Rápido para o Professor (Sugestão de Código Base)
+
+Para auxiliar na correção ou fornecimento de exemplo durante a aula, utilize este padrão:
+
+```python
+def filtrar_pares(lista_inteiros):
+    # Inicialização da lista que receberá os pares
+    pares = []
+    
+    # Iteração sobre cada elemento da lista original
+    for numero in lista_inteiros:
+        # Condicional para verificar se o número é par
+        if numero % 2 == 0:
+            pares.append(numero)
+            
+    return pares
+
+# Exemplos de teste para a avaliação
+print(filtrar_pares([]))              # Saída esperada: []
+print(filtrar_pares([1, 3, 5]))      # Saída esperada: []
+print(filtrar_pares([2, 4, 6]))      # Saída esperada: [2, 4, 6]
+```
+
+## 5. Critérios de Avaliação
+A entrega será considerada aprovada se:
+1.  O código roda sem erros de sintaxe.
+2.  A saída para a lista vazia retorna uma lista vazia (não causa erro de índice).
+3.  A saída para lista ímpar retorna lista vazia.
+4.  A saída para lista com repetições mantém todas as ocorrências dos números pares na ordem original.

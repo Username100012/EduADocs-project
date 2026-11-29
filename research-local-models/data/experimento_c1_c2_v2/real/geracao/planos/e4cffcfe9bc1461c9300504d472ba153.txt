@@ -1,0 +1,152 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Funções com parâmetros e retorno em Python  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+**Objetivo:** Compreender a estrutura de funções em Python, incluindo parâmetros e retorno de valor, e aplicar esse conhecimento ao cálculo de média aritmética com três notas.
+
+---
+
+## **1. Introdução (5 minutos)**
+
+**Objetivo:** Introduzir o conceito de funções, parâmetros e retorno de valores em Python.
+
+**Conteúdo:**
+
+- Definição de função: bloco de código reutilizável.
+- Parâmetros: valores que são passados para a função.
+- Retorno: valor que a função devolve após sua execução.
+- Exemplo simples de função com parâmetros e retorno.
+
+**Apoio:**  
+- Slides com exemplos de funções simples.
+- Quadro com conceitos básicos.
+- Exemplo de função:  
+  ```python
+  def soma(a, b):
+      return a + b
+  ```
+
+**Discussão:**  
+- Como a função “soma” recebe valores e retorna o resultado?
+- O que aconteceria se a função não tivesse retorno?
+
+---
+
+## **2. Explicação de Funções com Parâmetros e Retorno (10 minutos)**
+
+**Objetivo:** Explicar como definir e usar funções com múltiplos parâmetros e retorno de valor.
+
+**Conteúdo:**
+
+- Declaração de função: `def nome_funcao(parametro1, parametro2, ...):`
+- Parâmetros: podem ser de qualquer tipo (int, float, string, etc.).
+- Bloco de código dentro da função.
+- `return`: instrução para retornar um valor.
+
+**Exemplo ilustrativo:**
+
+```python
+def calcular_media(nota1, nota2, nota3):
+    return (nota1 + nota2 + nota3) / 3
+```
+
+**Explicação:**  
+- A função recebe três notas como parâmetros.
+- Calcula a soma e divide por 3 para obter a média.
+- Retorna o resultado.
+
+**Apoio:**  
+- Quadro com o exemplo acima.
+- Exemplos de uso da função em diferentes cenários.
+
+---
+
+## **3. Prática em Duplas – Implementação da Função (20 minutos)**
+
+**Objetivo:** Os alunos implementam a função de cálculo de média em duplas, usando valores de exemplo.
+
+**Instruções:**
+
+- Cada dupla recebe um conjunto de notas de exemplo:
+  - Exemplo 1: 7, 8, 9
+  - Exemplo 2: 5, 6, 7
+  - Exemplo 3: 10, 10, 10
+
+- Cada dupla deve:
+  1. Implementar a função `calcular_media(nota1, nota2, nota3)`.
+  2. Chamar a função com os valores de exemplo.
+  3. Mostrar o resultado de cada chamada.
+  4. Registrar os valores de retorno.
+
+**Apoio:**
+
+- Editor de código (ex: VS Code, PyCharm, ou Jupyter Notebook).
+- Exemplo de código para ser copiado e colado nas duplas.
+- Quadro com instruções e exemplos.
+
+---
+
+## **4. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Os alunos apresentam suas implementações e explicam como a função funciona.
+
+**Atividade:**
+
+- Cada dupla apresenta a função e mostra os três resultados.
+- Professor verifica se a função está correta.
+- Discussão sobre possíveis erros (ex: divisão por zero, parâmetros incorretos).
+- Resolução de dúvidas.
+
+**Apoio:**
+
+- Quadro para anotações.
+- Comentários do professor sobre a execução das funções.
+
+---
+
+## **5. Conclusão e Avaliação (5 minutos)**
+
+**Objetivo:** Revisar o conteúdo e avaliar o desempenho dos alunos.
+
+**Avaliação:**
+
+- Cada aluno deve entregar:
+  - A função `calcular_media(nota1, nota2, nota3)`.
+  - Três chamadas com os valores de exemplo e os resultados.
+- O professor verifica a correção da função e os resultados.
+
+**Conclusão:**
+
+- Resumir os conceitos principais.
+- Incentivar a prática com outras funções no futuro.
+- Encerrar com um questionamento: "Como você usaria essa função em um contexto real?"
+
+---
+
+## **Materiais Necessários**
+
+- Computador com Python 3 instalado.
+- Editor de código (ex: VS Code, PyCharm).
+- Conjunto de notas de exemplo.
+- Quadro para anotações.
+- Slides e exemplos de código.
+
+---
+
+## **Estrutura do Código Esperado**
+
+Exemplo de código que os alunos devem entregar:
+
+```python
+def calcular_media(nota1, nota2, nota3):
+    return (nota1 + nota2 + nota3) / 3
+
+# Chamadas com exemplos
+print(calcular_media(7, 8, 9))  # 8.0
+print(calcular_media(5, 6, 7))  # 6.0
+print(calcular_media(10, 10, 10))  # 10.0
+```
+
+---
+
+**Nota:** Este plano de aula foi elaborado para ser aplicado em uma aula prática com foco no entendimento e aplicação de funções em Python, com ênfase em parâmetros e retorno de valor.

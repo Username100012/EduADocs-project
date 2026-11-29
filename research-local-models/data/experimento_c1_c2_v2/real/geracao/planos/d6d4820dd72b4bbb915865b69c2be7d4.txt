@@ -1,0 +1,69 @@
+**Plano de Aula: "Construção de Listas Pares em Python"**
+
+**Objetivo de Aprendizagem:**
+
+- Ao final da aula, o estudante deverá construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+- Utilizar exposição dialogada para explicar os conceitos básicos de listas e operações de lista em Python.
+- Utilizar resolução de exercícios em duplas para praticar a aplicação do conceito aprendido.
+
+**Materiais:**
+
+- Computador com Python 3
+- Editor de código
+- Listas de exemplo
+- Quadro
+
+**Avaliação:**
+
+- Na avaliação, o estudante deverá entregar o código e demonstrar os resultados para:
+  - Uma lista vazia
+  - Uma lista sem números pares
+  - Uma lista com valores repetidos
+
+**Estructura do Plano de Aula:**
+
+### 1. Introdução (5 minutos)
+
+- Apresentação do tópico: "O tópico da aula é listas em Python".
+- Breve explicação sobre a importância das listas na programação em Python.
+- Discussão sobre a estrutura de um programa Python que exiba listas.
+
+### 2. Exposição Dialogada (10 minutos)
+
+- Explicação detalhada sobre listas em Python:
+  - Definição de uma lista
+  - Inserção de elementos em uma lista
+  - Sorteio de elementos em uma lista
+  - Exemplos com código para ilustrar os conceitos.
+- Discussão sobre como utilizar listas para realizar tarefas específicas.
+
+### 3. Exercícios em Duplas (20 minutos)
+
+- Divisão do estudante em duplas.
+- Exercícios para construir listas com números pares, ordenados.
+- Exercícios para remover elementos da lista, ordenando a lista.
+- Exercícios para inserir elementos em uma lista.
+- Exercícios para consultar a lista e verificar a ordem.
+
+### 4. Desenvolvimento do Código (15 minutos)
+
+- Explicação detalhada sobre como utilizar listas para construir a lista pares.
+- Discussão sobre como utilizar listas para remover elementos da lista.
+- Discussão sobre como utilizar listas para consultar a lista e verificar a ordem.
+
+### 5. Avaliação (10 minutos)
+
+- Divisão da atividade em sub-atividades para avaliar os estudantes.
+- Avaliação dos resultados apresentados pelos estudantes.
+- Discussão sobre como os estudantes podem melhorar a estrutura de suas listas.
+
+**Observações:**
+
+- O professor deve estar disposto a responder perguntas e fornecer orientações detalhadas durante a aula.
+- O professor pode usar um quadro para ajudar a organizar as informações durante a aula.
+- O professor pode fornecer exemplos e código para ilustrar os conceitos e ajudar os estudantes a aprender.

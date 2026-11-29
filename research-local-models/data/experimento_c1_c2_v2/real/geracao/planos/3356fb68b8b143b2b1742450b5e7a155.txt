@@ -1,0 +1,67 @@
+Aqui está um plano de aula em português para a graduação em Computação sobre a refatoração por extração de função em código Python com duplicação:
+
+**Tópico: O tópico da aula é refatoração por extração de função em código Python com duplicação.**
+
+**Nível de ensino:** O nível de ensino é a graduação em Computação.
+
+**Objetivo de aprendizagem:**
+
+* Ao final da aula, o estudante deverá extrair uma função de um trecho de código duplicado, preservando os resultados observados nos testes fornecidos.
+* O estudante deverá entender como identificar e remover duplicações de código em um trecho de código duplicado.
+
+**Duração:** A duração da aula é de 50 minutos.
+
+**Metodologia:**
+
+1. **Exposição dialogada (15 minutos)**: Os alunos receberão um trecho de código duplicado com uma mensagem de erro que não faz sentido. Eles deverão tentar entender o que está errado e como resolver a situação.
+2. **Resolução de exercícios em duplas (25 minutos)**: Os alunos serão divididos em duplas e fornecerão os trechos de código duplicados. Eles trabalharão juntos para identificar e remover as duplicações de código.
+3. **Exercícios individuais (10 minutos)**: Os alunos receberão um novo trecho de código com uma mensagem de erro que pode conter duplicações de código. Eles deverão encontrar e remover as duplicações de código.
+
+**Materiais:**
+
+* Computador com Python 3
+* Código com duplicação
+* Testes de regressão fornecidos
+* Quadro para a apresentação dos resultados
+
+**Avaliação:**
+
+* Na avaliação, o estudante deverá entregar o código antes e depois da refatoração, executar os testes fornecidos e explicar qual duplicação foi removida.
+* O professor poderá avaliar o trabalho dos alunos em base ao cumprimento das seguintes características:
+ + A função está correta e funcional.
+ + A refatoração foi feita corretamente e as duplicações foram identificadas e removidas.
+ + Os testes de regressão foram executados corretamente e os resultados estão apresentados corretamente.
+
+**Exemplo de código para refatoração:**
+
+```python
+def soma(a, b):
+    return a + b
+
+def multiplicar(a, b):
+    return a * b
+
+def potencia(a, b):
+    return a ** b
+
+# Código duplicado
+def calculadora():
+    a = 5
+    b = 10
+    return soma(a, b)
+    return multiplicar(a, b)
+    return potencia(a, b)
+
+# Duplicação de código
+def calculadora_duplicada():
+    a = 5
+    b = 10
+    return soma(a, b) * multiplicar(a, b) ** potencia(a, b)
+```
+
+**Dicas para a refatoração:**
+
+* Verifique se a função está correta e funcional.
+* Verifique se as duplicações de código foram identificadas e removidas.
+* Verifique se os testes de regressão foram executados corretamente e os resultados estão apresentados corretamente.
+* Verifique se a refatoração foi feita corretamente e as duplicações foram removidas.

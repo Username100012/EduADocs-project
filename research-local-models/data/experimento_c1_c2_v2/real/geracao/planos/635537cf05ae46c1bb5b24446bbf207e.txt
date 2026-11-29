@@ -1,0 +1,93 @@
+# Plano de Aula: Engenharia de Requisitos para Sistemas de Biblioteca
+
+**Disciplina:** Engenharia de Software / Arquitetura de Software  
+**Público-alvo:** Estudantes de Graduação em Computação (6º ou 7º semestre)  
+**Duração:** 50 minutos  
+**Tópico:** Requisitos Funcionais e Não Funcionais em um Sistema de Biblioteca  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Diferenciar claramente entre requisitos funcionais (o que o sistema faz) e não funcionais (como o sistema funciona).
+*   Redigir requisitos utilizando verbos de ação claros e linguagem precisa.
+*   Classificar corretamente os requisitos em uma tabela estruturada.
+*   Definir critérios de verificação mensuráveis para cada requisito proposto.
+
+## 2. Recursos Necessários
+*   Quadro branco e marcadores de várias cores.
+*   Papel e lápis para todos os estudantes.
+*   Folhas impressas com o "Modelo de Tabela de Requisitos" (ou modelo projetado no quadro).
+*   Exemplos de descrições de um sistema de biblioteca simplificado.
+
+---
+
+## 3. Desenvolvimento da Aula (Cronograma de 50 minutos)
+
+### A. Introdução e Conceituação (10 min)
+**Metodologia:** Exposição dialogada com apoio no quadro.
+
+1.  **Contextualização (2 min):**
+    *   O professor descreve brevemente um cenário: "Imagine que precisamos desenvolver um software para uma biblioteca universitária atual. Ela precisa gerenciar empréstimos, catalogar livros e permitir buscas."
+    *   Pergunta à turma: *"O que o sistema DEVE fazer?"* vs *"De que forma o sistema DEVE ser construído?"*
+
+2.  **Definição de Requisitos Funcionais (RF) (3 min):**
+    *   Explicação interativa: RFs descrevem as funções específicas do sistema e seus relacionamentos com os atores (usuários). Responder a: *"O que o usuário consegue fazer?"*
+    *   Exemplo no quadro: "O sistema deve permitir que um usuário busque livros por título."
+    *   Características chave: Uso de verbos de ação (buscar, imprimir, validar), entrada/saída de dados específicos.
+
+3.  **Definição de Requisitos Não Funcionais (RNF) (5 min):**
+    *   Explicação interativa: RNFs descrevem atributos qualitativos do sistema. Responder a: *"Como o sistema deve comportar-se ou performar?"*
+    *   Categorias principais no quadro: Desempenho (tempo de resposta), Segurança, Confiabilidade, Usabilidade.
+    *   **Ponto crucial:** Enfatizar que RNFs devem ser **mensuráveis**. Não basta dizer "rápido", deve-se dizer "menos de 2 segundos".
+
+### B. Aplicação Prática: Resolução em Duplas (30 min)
+**Metodologia:** Atividade prática com papel, lápis e colaboração em pares.
+
+1.  **Instrução da Tarefa (3 min):**
+    *   Os estudantes formam duplas.
+    *   Distribui-se o modelo de tabela ou eles desenham um rascunho no verso do caderno. A tabela deve conter as colunas: *Código*, *Tipo (RF/RNF)*, *Descrição do Requisito* e *Critério Verificável/Mensurável*.
+    *   **Desafio:** Redigir **dois RFs** e **dois RNFs** para o sistema de biblioteca descrito na introdução.
+    *   Regra de ouro: Os critérios de verificação devem ser quantificáveis (números, unidades de tempo, porcentagens, limites lógicos).
+
+2.  **Trabalho em Duplas (15 min):**
+    *   Os estudantes discutem e escrevem os requisitos. O professor circula pela sala para orientar, corrigindo conceitos comuns (ex: evitar termos vagos como "rápido" ou "seguro" sem métricas).
+
+3.  **Socialização e Correção Rápida (12 min):**
+    *   Um voluntário de cada dupla lê um dos seus requisitos no quadro.
+    *   A turma ajuda a validar se o critério é realmente mensurável.
+    *   O professor destaca erros comuns observados na sala (ex: confundir uma regra de negócio com uma restrição de desempenho).
+
+### C. Conclusão e Entrega (10 min)
+**Metodologia:** Encerramento e instruções de avaliação formal.
+
+1.  **Síntese Rápida (3 min):**
+    *   Reafirmação da diferença: RF = O que faz; RNF = Como faz/Qualidade.
+    *   Importância dos critérios mensuráveis para testes unitários e integração.
+
+2.  **Instruções de Avaliação (5 min):**
+    *   Explicação de como a atividade será formalizada.
+    *   Cada estudante deve individualmente entregar uma tabela contendo os quatro requisitos trabalhados em dupla (ou escolher seus próprios dois de cada tipo se preferir, mas focando no mesmo contexto).
+    *   A tabela final deve conter obrigatoriamente: Classificação e Critério Verificável para cada um.
+
+3.  **Fechamento (2 min):**
+    *   Encerramento da aula com tempo suficiente para recolher os materiais e organizar as duplas para a entrega.
+
+---
+
+## 4. Modelo de Tabela de Requisitos (Para uso em sala)
+
+| Código | Tipo (RF/RNF) | Descrição do Requisito | Critério Verificável / Mensurável |
+| :--- | :--- | :--- | :--- |
+| *Ex: RF01* | *Funcional* | *O sistema deve permitir...* | *Dado X, Y e Z, o sistema deve gerar o relatório em formato PDF dentro de 5 segundos.* |
+
+*(Nota para o professor: Os alunos preencherão esta tabela)*
+
+---
+
+## 5. Critérios de Avaliação da Entrega
+Para ser aprovado na atividade, a tabela entregue por cada estudante deve conter:
+1.  **Quatro requisitos distintos:** Dois classificados como Funcionais e dois como Não Funcionais.
+2.  **Clareza na Classificação:** Justificativa implícita clara (ex: uso de verbos de ação para RF, métricas de qualidade para RNF).
+3.  **Mensurabilidade:** Todos os requisitos não funcionais devem possuir unidades de medida explícitas (ex: ms, %, Mbps) e todos os funcionais devem ter condições de entrada/saída definidas.
+4.  **Relevância Contextual:** Os requisitos devem estar coerentes com o cenário de sistema de biblioteca.

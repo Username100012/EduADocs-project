@@ -1,0 +1,78 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Estruturas de Repetição em Python  
+**Duração:** 50 minutos  
+**Objetivo:** Ao final da aula, o estudante deverá implementar um laço `for` que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.  
+**Método:** Exposição dialogada seguida de resolução de exercícios em duplas.  
+**Ferramentas:** Computador com Python 3, editor de código (como o IDLE ou VS Code), quadro branco, enunciado do problema.  
+**Avaliação:** Entrega do código e da tabela de rastreamento para os limites 1 e 5.
+
+---
+
+### **1. Exposição Dialogada (10 minutos)**  
+**Formato:** Perguntas e respostas com o professor e os estudantes.  
+**Tópicos abordados:**  
+- Estruturas de repetição em Python.  
+- A estrutura `for`: uso básico.  
+- Variáveis, inicialização, incremento e cálculo da soma acumulada.  
+- Aplicação prática: somar inteiros de 1 a N.  
+
+**Perguntas-chave:**  
+- O que acontece se o limite for 0 ou negativo?  
+- Como o laço controla a execução?  
+- Como a variável de controle (`i`) é inicializada, verificada e incrementada?  
+- Qual a importância da ordem das operações no cálculo da soma?  
+
+**Objetivo da exposição:**  
+Garantir compreensão prévia do tema e do programa que será implementado.
+
+---
+
+### **2. Resolução de Exercícios em Duplas (25 minutos)**  
+**Formato:** Trabalho em duplas, com apoio do professor.  
+**Enunciado do problema:**  
+> "Implemente um laço `for` que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado pelo usuário. Exiba o resultado.  
+> Exemplo: Se o limite for 5, a soma é 1 + 2 + 3 + 4 + 5 = 15."
+
+**Etapas do exercício:**  
+1. O estudante escreve o código no editor de Python.  
+2. O estudante e o parceiro leem o código e discutem possíveis erros.  
+3. O professor circula para verificar compreensão.  
+4. Os estudantes corrigem o código e rodam o programa.  
+5. Os estudantes preenchem a **tabela de rastreamento** (ver abaixo).  
+
+**Procedimento:**  
+- O professor apresenta o quadro com o enunciado e a tabela de rastreamento.  
+- Os estudantes preenchem a tabela juntos, explicando cada linha do laço.  
+- O código final deve imprimir a soma e a tabela deve mostrar o valor acumulado após cada iteração.  
+
+---
+
+### **3. Avaliação (15 minutos)**  
+**Entrega ao professor:**  
+1. O código em Python (com comentários, se necessário).  
+2. A **tabela de rastreamento** para os limites 1 e 5.  
+
+**Tabela de rastreamento (exemplo):**  
+
+| i (valor) | Soma acumulada |  
+|-----------|----------------|  
+| 1         | 1              |  
+| 2         | 3              |  
+| 3         | 6              |  
+| 4         | 10             |  
+| 5         | 15             |  
+
+**Critérios de avaliação:**  
+- Código correto e funcional.  
+- Tabela preenchida com valores corretos e explicação clara.  
+- Coerência entre código e tabela.  
+
+---
+
+**Referências:**  
+- Python 3 (versão 3.x)  
+- Editor de código (IDLE ou VS Code)  
+- Quadro branco e marcador  
+
+**Conclusão:**  
+A aula visa consolidar o entendimento das estruturas de repetição em Python, com foco na aplicação prática do laço `for` para cálculo de soma acumulada.

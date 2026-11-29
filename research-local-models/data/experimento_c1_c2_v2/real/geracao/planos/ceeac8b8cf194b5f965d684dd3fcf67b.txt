@@ -1,0 +1,112 @@
+## Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação
+
+**Curso:** Graduação em Computação
+
+**Disciplina:** Programação Orientada a Objetos / Estruturas de Dados (ou similar)
+
+**Tópico:** Refatoração por Extração de Função em Código Python com Duplicação
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante deverá ser capaz de:
+
+* **Compreender** o problema da duplicação de código (code duplication) em um projeto.
+* **Identificar** trechos de código repetitivo que podem ser encapsulados em funções.
+* **Implementar** a refatoração, extraindo uma função para eliminar a duplicação, mantendo a funcionalidade original do programa.
+* **Validar** a correção da refatoração através da execução de testes de regressão.
+* **Comunicar** a decisão de refatoração de forma clara.
+
+### 2. Conteúdo Programático
+
+1. **Introdução à Duplicação de Código:** Por que o código repetido é um problema (manutenção, bug, baixa legibilidade).
+2. **Conceito de Refatoração:** Definindo refatoração como a melhoria da estrutura interna do código sem alterar seu comportamento externo.
+3. **Extração de Função:** Como mover blocos de código repetidos para uma função reutilizável.
+4. **Prática:** Aplicação da extração de função em um cenário prático.
+
+### 3. Metodologia
+
+A aula será estruturada em três fases principais: Exposição Dialogada, Prática em Duplas e Discussão/Avaliação.
+
+**Fase 1: Exposição Dialogada (15 minutos)**
+
+* **Introdução (5 min):** Apresentar o conceito de código "sujo" (code smell) e o impacto da duplicação.
+* **Conceito (5 min):** Definir formalmente o que é uma função e como ela resolve a duplicação (Princípio DRY - Don't Repeat Yourself).
+* **Demonstração (5 min):** O professor apresentará o código inicial com duplicação e demonstrará passo a passo como a extração da função deve ser feita, explicando a sintaxe correta em Python.
+
+**Fase 2: Resolução de Exercícios em Duplas (25 minutos)**
+
+* **Distribuição do Material:** Cada dupla receberá o ambiente de desenvolvimento (Python 3), o código inicial com duplicação e os testes de regressão.
+* **Tarefa:** As duplas deverão trabalhar juntas para refatorar o código, extraindo a função necessária.
+* **Monitoramento:** O professor circulará pela sala, auxiliando as duplas que enfrentarem dificuldades conceituais ou sintáticas, focando em guiar a identificação do bloco repetido e a definição da assinatura da nova função.
+
+**Fase 3: Avaliação e Discussão (10 minutos)**
+
+* **Entrega:** As duplas devem apresentar (ou deixar disponível) o código *antes* e *depois* da refatoração.
+* **Verificação:** Execução dos testes de regressão fornecidos pelo professor.
+* **Discussão (5 min):** Cada dupla (ou representantes) deverá explicar oralmente:
+    1. Qual duplicação foi removida.
+    2. Como a nova função resolve o problema de duplicação.
+    3. Confirmação de que os testes passaram.
+
+### 4. Materiais Necessários
+
+* **Hardware:** Computador com Python 3 instalado para cada dupla (ou laboratório de informática).
+* **Software:** Ambiente de desenvolvimento Python (IDE ou editor de texto).
+* **Material Didático:**
+    * **Código de Exemplo:** Um script Python contendo uma função ou bloco de código que está duplicado (ex: cálculo de impostos, processamento de dados repetitivo, etc.).
+    * **Testes de Regressão:** Um conjunto de casos de teste (inputs e expected outputs) para garantir que a refatoração não quebrou a lógica original.
+    * **Quadro/Projetor:** Para a exposição inicial e para anotações importantes.
+
+### 5. Avaliação
+
+A avaliação será **formativa e processual**, focada na aplicação prática e na compreensão conceitual:
+
+| Critério de Avaliação | Peso | Descrição |
+| :--- | :--- | :--- |
+| **Implementação da Refatoração** | 40% | Capacidade de extrair a função de forma correta, seguindo as melhores práticas de Python. |
+| **Validação Funcional** | 30% | Sucesso na execução dos testes de regressão (o código refatorado deve produzir os mesmos resultados que o original). |
+| **Comunicação Técnica** | 30% | Clareza na explicação da duplicação removida e da lógica da refatoração durante a discussão final. |
+
+---
+
+### **Exemplo de Estrutura do Código (Para o Professor)**
+
+**Cenário Hipotético:** Cálculo de área e perímetro de diferentes formas geométricas.
+
+**Código Original (Duplicado):**
+
+```python
+# Bloco 1: Cálculo de Área
+def calcular_area_quadrado(lado):
+    return lado * lado
+
+# Bloco 2: Cálculo de Área (Duplicado)
+def calcular_area_quadrado_duplicado(lado):
+    return lado * lado
+
+# Bloco 3: Cálculo de Perímetro
+def calcular_perimetro_quadrado(lado):
+    return 4 * lado
+
+# Bloco 4: Cálculo de Perímetro (Duplicado)
+def calcular_perimetro_quadrado_duplicado(lado):
+    return 4 * lado
+
+# Uso do código (Testes seriam aplicados aqui)
+lado_a = 5
+area1 = calcular_area_quadrado(lado_a)
+area2 = calcular_area_quadrado_duplicado(lado_a)
+
+perimetro1 = calcular_perimetro_quadrado(lado_a)
+perimetro2 = calcular_perimetro_quadrado_duplicado(lado_a)
+
+# ... (Testes de Regressão)
+```
+
+**Objetivo da Refatoração:** Criar uma função genérica (ou refatorar as duas funções para usar uma função base) para evitar a duplicação.

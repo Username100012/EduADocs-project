@@ -1,0 +1,121 @@
+# Plano de Aula: Refatoração por Extração de Função em Python
+
+**Disciplina:** Programação Avançada / Engenharia de Software  
+**Público-alvo:** Graduação em Computação  
+**Tópico:** Refatoração – Extração de Função (Remoção de Duplicação)  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada + Prática colaborativa em duplas  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Identificar padrões de código duplicado (DRY - Don't Repeat Yourself) dentro de um bloco lógico simples.
+*   Extrair uma função a partir de um trecho repetido mantendo a integridade lógica.
+*   Aplicar os testes de regressão para validar que as alterações não alteraram o comportamento original do programa.
+
+---
+
+## 2. Desenvolvimento da Aula
+
+### Fase 1: Exposição Dialogada (15 minutos)
+
+**Objetivo:** Introduzir o conceito, analisar um exemplo concreto e discutir benefícios.
+
+1.  **Contextualização (5 min):**
+    *   O professor apresenta um trecho de código Python simples que realiza uma operação aritmética, mas a lógica está repetida em múltiplos locais ou dentro de um `if/else` complexo.
+    *   *Exemplo visual no quadro:*
+        ```python
+        def processar_dados(lista):
+            # Duplicação 1: Cálculo A se par
+            if len(lista) % 2 == 0:
+                resultado = (lista[0] + lista[1]) * 2
+            
+            # Lógica intercalada repetida aqui...
+            if len(lista) % 2 != 0:
+                resultado = (lista[0] - lista[-1]) / 2
+            
+            return resultado
+        ```
+    *   **Discussão:** Perguntar aos alunos: "O que acontece se a lógica de cálculo mudar em outro lugar do código? O risco é alto ou baixo?".
+
+2.  **Definição da Técnica (5 min):**
+    *   Explicar o conceito de **Extração de Função**: Isolar uma sequência de instruções com propósito claro em uma função própria, retornando seu resultado e chamá-la onde necessário.
+    *   Destacar que não é apenas "criar variáveis", mas criar blocos reutilizáveis.
+
+3.  **Análise dos Benefícios (5 min):**
+    *   Redução da complexidade ciclomática.
+    *   Melhora na legibilidade ("o código fala o que faz, não como faz").
+    *   Facilitação de testes unitários (funções isoladas são mais fáceis de testar).
+
+---
+
+### Fase 2: Prática em Duplas (30 minutos)
+
+**Objetivo:** Resolver um exercício prático guiado, garantindo cobertura dos testes.
+
+1.  **Organização:**
+    *   Os alunos formam duplas. Cada dupla recebe uma pasta local com:
+        *   `script_duplicado.py`: Código fonte contendo duplicação intencional.
+        *   `testes_solucao.py`: Arquivo de testes unitários (usando `unittest` ou `pytest`) que devem passar após a refatoração.
+
+2.  **Desafio:**
+    *   Os alunos devem analisar o código fonte, identificar o bloco repetido e extrair uma função chamada `calcular_operacao_especial`.
+    *   Eles devem modificar o `script_duplicado.py` para remover as duplicações e chamar a nova função.
+    *   **Requisito Obrigatório:** Executar os testes fornecidos no terminal (`python testes_solucao.py`). Se um teste falhar, eles devem diagnosticar o erro até que todas as green lights apareçam.
+
+3.  **Circulação do Professor:**
+    *   O professor observa as duplas, corrigindo dúvidas em tempo real sobre:
+        *   Parâmetros da função (qual a lista? qual o tipo de dado?).
+        *   Tratamento de exceções (se houver `IndexError`).
+        *   Variáveis globais vs. passagens de parâmetro.
+
+4.  **Checkpoint Intermediário:**
+    *   A cada 10 minutos, o professor verifica se os alunos conseguiram identificar qual bloco foi duplicado antes de tentarem a extração.
+
+---
+
+### Fase 3: Encerramento e Avaliação (5 minutos)
+
+**Objetivo:** Consolidar o aprendizado através da apresentação do resultado.
+
+1.  **Entrega Rápida:**
+    *   Os alunos copiam seu código original (`antes_refatoracao.py`) e o novo código (`depois_refatoracao.py`) para um arquivo de submissão na plataforma (LMS/Google Drive).
+
+2.  **Explicação Final (Dialogada):**
+    *   Um aluno por dupla apresenta brevemente:
+        *   Qual duplicação foi removida?
+        *   Qual o nome da função criada e quais são seus parâmetros?
+        *   Como eles confirmaram que os testes passaram?
+
+3.  **Feedback:**
+    *   O professor valida a correção do código e reforça boas práticas (ex: evitar funções vazias, manter nomes descritivos).
+
+---
+
+## 3. Materiais Necessários
+
+*   Computadores com acesso à internet e ambiente de desenvolvimento configurado.
+*   **Versão:** Python 3.8 ou superior.
+*   **Bibliotecas sugeridas:** `unittest` (padrão) ou `pytest`.
+*   **Conteúdo do Kit do Aluno:**
+    *   Arquivo `código_duplicado.py`: Exemplo com lógica repetida em dois blocos diferentes de um programa que calcula médias ponderadas.
+    *   Arquivo `testes_regression.py`: 3 a 5 casos de teste cobrindo cenários normais e borda (ex: listas vazias, números negativos).
+*   Quadro branco/marcação digital para esquematizar o fluxo antes e depois da refatoração.
+
+---
+
+## 4. Critérios de Avaliação
+
+A avaliação será formativa e baseada no produto final (código) e na explicação oral. O aluno receberá nota máxima se:
+
+1.  **Código Original:** Apresentar um trecho claramente com duplicação lógica visível.
+2.  **Refatoração:**
+    *   A função extraída contém todo o bloco repetido, exceto chamadas a outras funções ou variáveis externas não passadas como argumento.
+    *   O código original utiliza a nova função sem duplicação.
+    *   Não foram introduzidas novas falhas de sintaxe ou lógica.
+3.  **Testes:**
+    *   Execução bem-sucedida de todos os testes fornecidos (`assert True` em todos).
+4.  **Explicação:** Capacidade de descrever claramente qual duplicação foi identificada e o motivo da extração (legibilidade/reutilização).
+
+> **Nota do Professor:** Se um aluno não conseguir extrair a função corretamente, ele será orientado a revisar a definição de "função" (bloco com nome, parênteses, `def` e `return`) antes de prosseguir.

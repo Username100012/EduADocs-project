@@ -1,0 +1,108 @@
+## Plano de Aula: Funções com Parâmetros e Retorno em Python
+
+**Disciplina:** Estruturas de Dados / Programação Orientada a Objetos (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Funções com Parâmetros e Retorno em Python
+**Duração:** 50 minutos
+**Objetivo Geral da Aula:** Capacitar os estudantes a criar e utilizar funções em Python que aceitam entradas (parâmetros) e produzem saídas (valores de retorno).
+**Objetivo Específico (Aprendizagem):** Ao final da aula, o estudante deverá implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+
+---
+
+### 1. Recursos Necessários
+
+* **Tecnológicos:** Computadores com Python 3 instalado, Editor de Código (VS Code, PyCharm, ou Jupyter Notebook), Projetor.
+* **Didáticos:** Quadro branco/Flipchart, Canetas/Giz.
+* **Materiais:** Conjunto de notas de exemplo (para demonstração e exercícios).
+
+---
+
+### 2. Estrutura da Aula (50 Minutos)
+
+| Fase | Tempo Estimado | Atividades do Professor | Atividades do Aluno | Metodologia |
+| :--- | :--- | :--- | :--- | :--- |
+| **Introdução e Contextualização** | 5 min | Apresentação do tema. Revisão rápida: Por que usar funções (reutilização, modularidade). Apresentação do objetivo da aula. | Escuta ativa, anotações. | Exposição Dialogada |
+| **Desenvolvimento Teórico (Exposição)** | 15 min | Explicação detalhada da sintaxe: `def nome_funcao(parametro1, parametro2):`. Demonstração de como usar `return`. **Exemplo chave:** Função que soma dois números. | Observação, perguntas pontuais, anotações. | Exposição Dialogada com Demonstração Prática |
+| **Prática Guiada (Aplicação)** | 10 min | Apresentação do problema-alvo: Média de três notas. Esboço da lógica no quadro (entrada $\rightarrow$ processamento $\rightarrow$ saída). Sugestão de estrutura da função. | Tentativa de prever a estrutura da função, acompanhando o raciocínio. | Exposição Dialogada e Brainstorming Guiado |
+| **Resolução em Duplas (Mão na Massa)** | 15 min | Distribuição de um pequeno cenário de notas de exemplo. Orientação para que os alunos implementem a função em duplas no editor de código. Monitoramento ativo, corrigindo erros conceituais. | Trabalho colaborativo em duplas, implementação do código no computador. | Resolução de Exercícios em Duplas |
+| **Conclusão e Avaliação** | 5 min | Coleta de um exemplo de solução ou solicitação de demonstração rápida. Reforço dos conceitos (Parâmetro vs. Valor Retornado). Definição clara dos critérios de entrega. | Apresentação breve de suas funções, confirmação de entendimento. | Feedback e Síntese |
+
+---
+
+### 3. Detalhamento das Etapas
+
+#### A. Introdução e Contextualização (5 min)
+
+* **Professor:** Inicia perguntando: "Se tivéssemos que calcular a soma de dois números 100 vezes no código, o que faríamos?" (Espera-se a resposta: copiar/colar ou usar uma função).
+* **Conexão:** Introduzir a função como uma "caixa preta" reutilizável que executa um bloco de código específico.
+* **Foco:** Hoje, focaremos em como essa "caixa" recebe informações (Parâmetros) e o que ela nos devolve (Retorno).
+
+#### B. Desenvolvimento Teórico (Exposição) (15 min)
+
+* **Sintaxe (`def`):** Mostrar a estrutura básica em Python.
+    ```python
+    def saudacao(nome):
+        print(f"Olá, {nome}!")
+    ```
+* **Parâmetros:** Explicar que os parâmetros são os *inputs* que a função espera receber (variáveis de entrada).
+* **Retorno (`return`):** Enfatizar que `return` é o valor que a função *entrega* ao código que a chamou.
+    ```python
+    def dobrar(numero):
+        resultado = numero * 2
+        return resultado  # O código que chamou a função receberá este valor
+    
+    x = dobrar(5) # x agora vale 10
+    ```
+* **Exemplo Prático (Quadro):** Reforçar a diferença entre `print()` (mostrar na tela) e `return` (devolver um valor para ser usado em outra parte do código).
+
+#### C. Prática Guiada (Aplicação) (10 min)
+
+* **Problema-Alvo:** Calcular a média de três notas ($N_1, N_2, N_3$).
+* **Raciocínio Lógico (Quadro):**
+    1. **O que a função precisa?** Três notas (3 parâmetros).
+    2. **O que ela deve fazer?** Somar e dividir por 3.
+    3. **O que ela deve entregar?** O valor da média (retorno).
+* **Estrutura Sugerida:**
+    ```python
+    def calcular_media(nota1, nota2, nota3):
+        # Lógica aqui
+        return media
+    ```
+* **Implementação:** O professor orienta os alunos a preencherem a lógica dentro da função no editor de código, usando os conjuntos de notas de exemplo fornecidos.
+
+#### D. Resolução em Duplas (Mão na Massa) (15 min)
+
+* **Tarefa:** Os alunos, em duplas, devem completar a função `calcular_media` e, em seguida, escrever o código principal para testá-la.
+* **Testes Obrigatórios:** Devem demonstrar **três chamadas** da função, cada uma com um conjunto de notas diferente, e imprimir o valor de retorno de cada chamada.
+
+**Exemplo de Teste:**
+```python
+# Teste 1
+media1 = calcular_media(7.0, 8.0, 9.0)
+print(f"Média 1: {media1}")
+
+# Teste 2 (com notas baixas)
+media2 = calcular_media(4.0, 5.0, 3.0)
+print(f"Média 2: {media2}")
+# ... e o terceiro teste
+```
+
+#### E. Conclusão e Avaliação (5 min)
+
+* **Revisão Rápida:** Perguntar à turma: "Qual a diferença fundamental entre usar `print()` e usar `return` dentro de uma função?"
+* **Entrega da Avaliação:** Informar que a avaliação será a entrega do script Python contendo:
+    1. A função `calcular_media` completa.
+    2. Três chamadas bem definidas da função.
+    3. A impressão dos três valores retornados.
+
+---
+
+### 4. Critérios de Avaliação (Entrega)
+
+O estudante será avaliado com base na entrega do código Python, verificando:
+
+1. **Sintaxe Correta:** A definição da função (`def`) está correta?
+2. **Parâmetros:** A função aceita exatamente três argumentos?
+3. **Lógica de Negócio:** O cálculo da média aritmética está implementado corretamente?
+4. **Retorno:** A função utiliza `return` para devolver o valor da média?
+5. **Demonstração:** O código executa e demonstra **três chamadas** distintas, exibindo os respectivos valores de retorno?

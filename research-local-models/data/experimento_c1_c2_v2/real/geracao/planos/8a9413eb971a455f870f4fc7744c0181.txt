@@ -1,0 +1,86 @@
+## Plano de Aula: LEFT JOIN em SQL (Clientes e Pedidos)
+
+**Curso:** Graduação em Computação
+**Disciplina:** Banco de Dados / SQL
+**Tópico:** LEFT JOIN
+**Duração:** 50 minutos
+**Nível:** Graduação
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar os alunos a utilizar a operação `LEFT JOIN` em SQL para combinar dados de duas tabelas, garantindo que todos os registros da tabela da esquerda sejam mantidos, mesmo que não haja correspondência na tabela da direita.
+
+**Objetivos Específicos:**
+1. Compreender o conceito e a sintaxe do `LEFT JOIN`.
+2. Diferenciar o `LEFT JOIN` de outros tipos de `JOIN` (ex: `INNER JOIN`).
+3. Aplicar o conceito em um cenário prático (Clientes e Pedidos).
+4. Elaborar uma consulta SQL funcional que liste todos os clientes e seus respectivos pedidos, incluindo clientes sem pedidos.
+
+### 2. Conteúdo Programático
+
+* Revisão rápida sobre as estruturas de dados (tabelas).
+* Introdução ao conceito de Relacionamentos entre Tabelas.
+* Explicação detalhada da sintaxe do `LEFT JOIN`.
+* Demonstração prática com exemplos.
+* Resolução de exercícios em duplas.
+
+### 3. Recursos Necessários
+
+* **Hardware:** Computador com acesso a um ambiente de banco de dados (SQLite).
+* **Software:** Cliente SQLite ou ferramenta de gerenciamento de SQL (ex: DB Browser for SQLite).
+* **Material Didático:** Quadro branco/Projetor, slides (opcional), script SQL de exemplo.
+* **Dados de Exemplo:** Estrutura de duas tabelas: `Clientes` e `Pedidos`.
+
+### 4. Metodologia de Ensino
+
+A aula será estruturada em três fases principais: Exposição Dialogada, Prática Guiada e Resolução de Exercícios.
+
+#### Fase 1: Exposição Dialogada (15 minutos)
+
+1. **Introdução (5 min):** Apresentar o cenário: Temos duas entidades, Clientes e Pedidos. O objetivo é ver *todos* os clientes e seus pedidos.
+2. **Conceituação (5 min):** Explicar o que é o `LEFT JOIN`. Focar na regra: "Manter todos os registros da tabela da esquerda e trazer as correspondências da tabela da direita."
+3. **Sintaxe (5 min):** Apresentar a sintaxe formal do `LEFT JOIN`.
+   * *Exemplo conceitual:* `SELECT * FROM Clientes LEFT JOIN Pedidos ON Clientes.ID = Pedidos.ClienteID;`
+   * Enfatizar o papel da cláusula `ON` (a condição de junção).
+
+#### Fase 2: Prática Guiada (15 minutos)
+
+1. **Configuração do Ambiente (5 min):** O professor prepara o banco de dados SQLite com as tabelas preenchidas com dados de exemplo (incluindo pelo menos um cliente sem pedidos).
+2. **Demonstração no Quadro (10 min):** O professor executa a consulta `LEFT JOIN` passo a passo no ambiente SQLite, explicando como o resultado se comporta, especialmente a coluna que virá `NULL` quando não houver pedido.
+
+#### Fase 3: Resolução de Exercícios em Duplas (20 minutos)
+
+1. **Divisão de Grupos (2 min):** Dividir a turma em duplas.
+2. **Entrega da Tarefa (3 min):** Apresentar a tarefa final: Escrever a consulta SQL que lista todos os clientes e seus pedidos, preservando clientes sem pedidos.
+3. **Execução e Monitoramento (15 min):** As duplas devem escrever a consulta. O professor circula pela sala, auxiliando na sintaxe e na lógica do `LEFT JOIN`.
+
+### 5. Avaliação
+
+A avaliação será realizada de forma formativa e somativa, baseada na entrega final da dupla.
+
+**Entrega Esperada:**
+
+1. **Consulta SQL:** A sintaxe correta do `LEFT JOIN` que atende ao requisito.
+2. **Tabela Resultante:** O resultado da execução da consulta SQL no SQLite.
+3. **Identificação de NULLs:** A dupla deve identificar e apontar claramente quais registros de clientes não possuem pedidos (onde as colunas de pedido estão `NULL`).
+
+**Critérios de Sucesso:**
+* Correta utilização da sintaxe `LEFT JOIN`.
+* Inclusão de todos os clientes.
+* Correta representação dos pedidos associados.
+* Identificação precisa dos valores `NULL` nos clientes sem pedidos.
+
+---
+
+### Roteiro Detalhado (Sugestão de Fluxo)
+
+| Tempo | Fase | Atividade | Foco Principal |
+| :---: | :---: | :--- | :--- |
+| 0-5 min | Introdução | Apresentação do problema e objetivos. | Contextualização |
+| 5-20 min | Exposição Dialogada | Explicação da teoria, sintaxe e comparação com `INNER JOIN`. Demonstração no SQLite. | Conceito e Sintaxe |
+| 20-23 min | Transição | Distribuição dos dados de exemplo e formação das duplas. | Preparação |
+| 23-43 min | Prática Guiada | Duplas escrevem a consulta. Professor circula, tira dúvidas sobre a cláusula `ON`. | Aplicação Prática |
+| 43-50 min | Conclusão e Entrega | Apresentação de exemplos resolvidos (se houver tempo) e recolhimento da tarefa final. | Verificação de Aprendizagem |

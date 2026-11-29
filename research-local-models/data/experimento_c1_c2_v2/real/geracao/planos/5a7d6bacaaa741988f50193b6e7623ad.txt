@@ -1,0 +1,141 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Testes Unitários de uma Função de Cálculo de Desconto em Python  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+**Método:** Exposição dialogada + Resolução de exercícios em duplas  
+**Ferramentas:** Python 3, biblioteca `unittest`, função de cálculo de desconto com contrato  
+
+---
+
+### **Objetivos da Aula**
+
+Ao final desta aula, o estudante deverá:
+1. Compreender o conceito de **testes unitários** e sua importância na verificação de correção de código.
+2. Implementar testes unitários para uma função de cálculo de desconto em Python, utilizando a biblioteca `unittest`.
+3. Testar casos regulares e valores de fronteira conforme o **contrato da função**.
+4. Executar os testes e interpretar os resultados, explicando os valores esperados e os resultados obtidos.
+
+---
+
+### **Materiais Necessários**
+
+- Computador com Python 3 instalado  
+- IDE ou terminal para rodar código (ex: VS Code, IDLE, PyCharm)  
+- Função de cálculo de desconto com contrato (fornecida)  
+- Quadro branco (ou projeção)  
+- Projetor ou tela para exibir código  
+
+---
+
+### **Conteúdo da Aula (50 minutos)**
+
+#### **1. Exposição Dialogada (15 minutos)**
+
+**Professor:**  
+"Bom dia, pessoal! Hoje vamos falar sobre **testes unitários** — uma prática essencial no desenvolvimento de software. Eles nos ajudam a garantir que nosso código funciona corretamente, mesmo quando ele é alterado ou refatorado.  
+
+Hoje, vamos focar em **testes unitários para uma função de cálculo de desconto em Python**. Esta função, chamada `calcular_desconto`, tem um contrato bem definido:  
+- Aceita um valor e uma taxa de desconto.  
+- Calcula o valor com desconto.  
+- Em caso de entrada inválida (ex: valor negativo, taxa maior que 100%), retorna um valor de erro — como `None` ou lança exceção.  
+
+Nossa tarefa é **escrever testes unitários** que verifiquem:  
+1. **Casos regulares** (ex: desconto de 10% sobre R$ 100 → R$ 90);  
+2. **Casos de fronteira** (ex: desconto de 100% → R$ 0; desconto de 0% → valor original).  
+
+Além disso, vamos usar a biblioteca `unittest`, que é nativa do Python e muito usada em projetos.  
+
+Antes de começarmos, vamos verificar se o contrato está claro?  
+O contrato é:  
+```python
+def calcular_desconto(valor: float, taxa: float) -> float:
+    if valor < 0:
+        raise ValueError("Valor não pode ser negativo")
+    if taxa < 0 or taxa > 100:
+        raise ValueError("Taxa de desconto deve estar entre 0 e 100")
+    return valor * (1 - taxa / 100)
+```
+
+Agora, vamos montar os testes juntos."
+
+---
+
+#### **2. Resolução de Exercícios em Duplas (30 minutos)**
+
+**Atividade:**  
+Cada dupla recebe uma cópia do contrato da função `calcular_desconto` e um template vazio para testes.  
+Sua tarefa:  
+1. Escrever testes unitários com o `unittest` para os casos regulares e de fronteira.  
+2. Executar os testes e verificar se passam.  
+3. Interpretar os resultados e explicar o que aconteceu.
+
+**Procedimento:**
+
+- **5 minutos:** Distribuir o contrato e o template de testes.  
+- **20 minutos:** Duplas escrevem e rodam os testes.  
+- **5 minutos:** Coleta de dúvidas e entrega dos testes.
+
+**Exemplos de testes esperados:**
+
+```python
+import unittest
+
+class TestarDesconto(unittest.TestCase):
+    
+    def test_caso_regular(self):
+        self.assertEqual(calcular_desconto(100, 10), 90.0)
+    
+    def test_caso_fronteira_100(self):
+        self.assertEqual(calcular_desconto(100, 100), 0.0)
+    
+    def test_caso_fronteira_0(self):
+        self.assertEqual(calcular_desconto(100, 0), 100.0)
+```
+
+**Dicas para a dupla:**
+- Use `self.assertEqual` para comparar valores.
+- Teste os casos de erro com `assertRaises`.
+- Não esqueça de chamar `unittest.main()` para executar os testes.
+
+---
+
+#### **3. Conclusão e Avaliação (5 minutos)**
+
+**Professor:**  
+"Ótimo trabalho, duplas! Agora, cada uma das duplas deve entregar os testes que escreveram e executar com `unittest.main()`.  
+
+Para a avaliação, cada estudante deverá:  
+1. Submeter os testes no repositório (ou em um link compartilhado).  
+2. Executar os testes e capturar os resultados.  
+3. Explicar em uma frase:  
+   - Qual é o valor esperado no caso regular?  
+   - Qual é o valor esperado no caso de fronteira?  
+   - Qual foi o valor obtido?  
+   - Por que o teste passou ou falhou?"
+
+**Dica final:**  
+"Testes bem escritos não só garantem a correção do código, mas também nos dão confiança. Isso é o que chamamos de **qualidade por código**."
+
+---
+
+### **Avaliação**
+
+- **Trabalho entregue:** 30%  
+  (Código dos testes, correto e executado)  
+- **Interpretação dos resultados:** 40%  
+  (Explicação clara dos casos regulares e de fronteira, com base nos resultados)  
+- **Participação na resolução em duplas:** 30%  
+
+---
+
+### **Dicas para o Professor**
+
+- Verifique se todos têm Python 3 e `unittest` funcionando.  
+- Prepare um exemplo simples para mostrar em caso de dúvida.  
+- Reforce a importância de **testes unitários** como parte do ciclo de desenvolvimento (CI).  
+- Considere usar o `pytest` como extensão, mas mantendo o foco no `unittest` para familiaridade.
+
+---
+
+**Fim da aula.**  
+**Prova da prática: Testes unitários de cálculo de desconto.**

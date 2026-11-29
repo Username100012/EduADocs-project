@@ -1,0 +1,89 @@
+## Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+
+**Curso:** Graduação em Computação
+
+**Tópico:** Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante deverá ser capaz de:
+
+* **Compreender** a diferença fundamental entre requisitos funcionais e não funcionais em sistemas de software.
+* **Identificar** e **redigir** requisitos funcionais claros e específicos para um sistema de biblioteca.
+* **Elaborar** requisitos não funcionais mensuráveis (como desempenho, segurança ou usabilidade) para um sistema de biblioteca.
+* **Classificar** corretamente os requisitos identificados.
+* **Definir** um critério verificável para o atendimento de cada requisito.
+
+### 2. Conteúdo Programático
+
+1. **Introdução aos Requisitos de Software:** O que são e por que são cruciais (a ponte entre o negócio e o desenvolvimento).
+2. **Requisitos Funcionais (RF):** O que o sistema *deve fazer* (as funcionalidades diretas).
+3. **Requisitos Não Funcionais (RNF):** Como o sistema *deve ser* (qualidades, restrições, métricas).
+    * Exemplos: Desempenho, Segurança, Usabilidade, Confiabilidade.
+4. **Estudo de Caso:** Aplicação dos conceitos em um sistema de biblioteca.
+
+### 3. Metodologia de Ensino
+
+A aula será estruturada em três fases principais, totalizando 50 minutos:
+
+**Fase 1: Exposição Dialogada (15 minutos)**
+
+* **Introdução (5 min):** Apresentação do tema e a importância dos requisitos no ciclo de vida do desenvolvimento de software.
+* **Explicação Teórica (10 min):**
+    * Definição detalhada de Requisitos Funcionais (ex: "O sistema deve permitir o empréstimo de livros").
+    * Definição detalhada de Requisitos Não Funcionais (focando na mensurabilidade – o conceito de *SMART* aplicado a RNF).
+    * Discussão de exemplos práticos (comparando um requisito funcional com um não funcional para a biblioteca).
+
+**Fase 2: Análise Guiada (15 minutos)**
+
+* **Descrição do Sistema (5 min):** O professor apresentará a descrição detalhada do sistema de biblioteca (Ex: "Um sistema que gerencia acervo, cadastro de usuários, empréstimos e devoluções").
+* **Brainstorming Inicial (10 min):** O professor guiará a turma para identificar, em conjunto, exemplos de RFs e RNFs para o sistema apresentado, utilizando o quadro para anotar as sugestões.
+
+**Fase 3: Resolução de Exercícios em Duplas (15 minutos)**
+
+* **Divisão de Grupos:** Os alunos serão divididos em duplas.
+* **Aplicação Prática (10 min):** Cada dupla receberá a tarefa de **redigir e classificar** os requisitos solicitados (conforme o objetivo de aprendizagem).
+* **Discussão Rápida (5 min):** O professor circula pela sala, auxiliando nas dificuldades e reforçando a necessidade de um **critério verificável** para cada item.
+
+### 4. Materiais Necessários
+
+* **Quadro Branco/Projetor:** Para anotações da teoria e brainstorming.
+* **Descrição do Sistema de Biblioteca:** Um texto pré-preparado (ou projetado) descrevendo as funcionalidades básicas esperadas de um sistema de biblioteca.
+* **Modelo de Tabela de Requisitos:** (Distribuído ou projetado) Estrutura sugerida:
+    * ID | Tipo (RF/RNF) | Requisito | Critério de Verificação
+* **Papel e Lápis:** Para a atividade em dupla.
+
+### 5. Avaliação
+
+A avaliação será **formativa** durante a resolução de exercícios e **somativa** através da entrega do produto final.
+
+**Entrega Esperada:**
+
+Cada dupla deverá entregar uma tabela preenchida contendo **quatro (4) requisitos** para o sistema de biblioteca, seguindo o formato:
+
+| ID | Tipo (RF ou RNF) | Requisito Redigido | Critério de Verificação |
+| :---: | :---: | :--- | :--- |
+| 1 | Funcional | *Exemplo:* O sistema deve permitir que um usuário consulte a disponibilidade de um livro. | *Exemplo:* O tempo de resposta da consulta não deve exceder 2 segundos. |
+| 2 | Funcional | ... | ... |
+| 3 | Não Funcional | ... | ... |
+| 4 | Não Funcional | ... | ... |
+
+**Critérios de Sucesso da Avaliação:**
+
+1. **Classificação Correta:** 100% dos requisitos devem estar corretamente classificados como Funcionais ou Não Funcionais.
+2. **Clareza:** Os requisitos devem ser bem definidos e específicos (evitando ambiguidades).
+3. **Mensurabilidade:** Os requisitos não funcionais devem ser quantificáveis (ex: "tempo de resposta de 2 segundos", em vez de "rápido").
+4. **Verificabilidade:** Cada requisito deve possuir um critério claro que permita testar se o sistema atende àquela necessidade.
+
+---
+### Observações para o Professor
+
+* **Gestão do Tempo:** Os 50 minutos são apertados. Mantenha a exposição teórica concisa e dedique a maior parte do tempo à aplicação prática (Fase 3).
+* **Foco na Mensurabilidade:** Reforce constantemente que a maior dificuldade na prática é transformar uma "vontade" (ex: "o sistema deve ser rápido") em um requisito mensurável (ex: "o sistema deve carregar a tela de busca em menos de 3 segundos").
+* **Diferenciação:** Este tópico é fundamental para a Engenharia de Software. Enfatize que a qualidade do software depende diretamente da qualidade dos requisitos.

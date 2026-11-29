@@ -1,0 +1,95 @@
+**PLANO DE AULA**  
+**Disciplina:** Computação – Graduação  
+**Tema:** Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca  
+**Duração:** 50 minutos  
+**Objetivo da Aula:** Ao final da aula, o estudante deverá redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.  
+
+---
+
+### **MATERIAIS UTILIZADOS**  
+- Quadro branco e projetor  
+- Papel e lápis (para os alunos)  
+- Modelo de tabela de requisitos (impresso ou projetado)  
+
+---
+
+### **STRUTURA DA AULA**
+
+#### **1. Exposição Dialogada (15 minutos)**  
+**Objetivo:** Estabelecer o contexto do sistema e os conceitos-chave.  
+
+**Professor:**  
+"Olá a todos! Hoje vamos falar sobre o sistema de biblioteca. Esse sistema é um exemplo clássico de software que atende a necessidades de usuários. Ele permite que usuários empruntem livros, verifiquem o prazo de devolução e acessem o catálogo online.  
+
+Agora, vamos conhecer os **requisitos funcionais** e **não funcionais**.  
+
+- **Requisitos funcionais** são aqueles que definem o *que* o sistema deve fazer. Por exemplo: ‘O sistema deve permitir ao usuário pesquisar livros por título ou autor.’  
+- **Requisitos não funcionais** são sobre *como* o sistema deve funcionar. Por exemplo: ‘O sistema deve responder em no máximo 2 segundos quando o usuário digita uma busca.’  
+
+Vamos analisar juntos: qual é um requisito funcional e qual é um não funcional para nosso sistema de biblioteca?"
+
+**Alunos participam com sugestões.**  
+**Professor registra as respostas no quadro e esclarece dúvidas.**
+
+---
+
+#### **2. Desdobramento do Exercício em Duplas (20 minutos)**  
+**Objetivo:** Aplicar o conhecimento em um exercício colaborativo.  
+
+**Instruções para o professor:**  
+- Divida a turma em duplas.  
+- Cada dupla recebe um papel com o modelo da tabela de requisitos.  
+- O professor explica que devem:  
+  1. Redigir **dois requisitos funcionais** e **dois não funcionais** para o sistema de biblioteca.  
+  2. Classificar cada requisito como *funcional* ou *não funcional*.  
+  3. Definir um **critério verificável de atendimento** para cada requisito.  
+
+**Exemplo de tabela (impressa ou projetada):**  
+
+| Nº | Requisito | Tipo (Funcional/Non-Funcional) | Critério Verificável |
+|----|-----------|-------------------------------|------------------------|
+| 1  | O sistema permite o usuário pesquisar livros por título. | Funcional | A busca retorna resultados em até 2 segundos. |
+| 2  | O sistema deve permitir o empréstimo de até 3 livros por usuário. | Funcional | O sistema não permite mais de 3 livros emprestados simultaneamente. |
+| 3  | O sistema deve responder em no máximo 2 segundos quando o usuário digita uma busca. | Não Funcional | Tempo de resposta ≤ 2 segundos. |
+| 4  | O sistema deve ser acessível para pessoas com deficiência visual. | Não Funcional | O sistema oferece texto em formato de áudio. |
+
+**Professor circula, orienta e verifica o entendimento.**  
+**Tempo estimado:** 20 minutos (com 5 minutos para correção coletiva).
+
+---
+
+#### **3. Apresentação e Encerramento (15 minutos)**  
+**Objetivo:** Consolidar o aprendizado e avaliar a contribuição.  
+
+**Professor:**  
+"Agora, cada dupla apresenta brevemente seus quatro requisitos, sua classificação e o critério verificável.  
+
+Se tiverem dúvidas, façam perguntas.  
+Ao final, entregarei um modelo de avaliação com a tabela completa e os critérios de correção."
+
+**Professor revisa as respostas e destaca os pontos importantes.**  
+**Entrega a tabela de avaliação com a correção.**
+
+---
+
+### **AVALIAÇÃO**  
+A avaliação será baseada na **entrega da tabela** com:  
+1. Dois requisitos funcionais (com classificação).  
+2. Dois requisitos não funcionais (com classificação).  
+3. Critério verificável mensurável para cada requisito.  
+
+**Critérios de correção:**  
+- Requisitos bem formulados e alinhados ao sistema.  
+- Classificação correta (funcional vs. não funcional).  
+- Critério verificável claro e mensurável (ex: tempo ≤ 2 segundos, limite de 3 livros).  
+
+---
+
+### **REFORÇO DO CONHECIMENTO**  
+Esta aula reforça a capacidade de identificar, formular e validar requisitos em sistemas de software, especialmente na área de Computação. O uso de duplas promove a colaboração e o pensamento crítico, fundamentais para a formação de profissionais de tecnologia.
+
+--- 
+
+**Professor:** [Nome do Professor]  
+**Data:** [Data da Aula]  
+**Turma:** [Número da Turma]

@@ -1,0 +1,45 @@
+**Plano de Aula: Estruturas de Repetição em Python**
+
+**Duração:** 50 minutos
+
+**Objetivo de Aprendizagem:**
+
+* Implementar um laço `for` em Python para calcular a soma dos inteiros de 1 até um limite inteiro positivo informado.
+* Entender o conceito de estruturas de repetição e sua aplicação em Python.
+
+**Materiais:**
+
+* Computador com Python 3
+* Editor de código
+* Enunciado do problema
+* Quadro
+
+**Metodologia:**
+
+1. **Exposição Dialogada (10 minutos)**
+
+   - Introdução ao tópico: estruturas de repetição em Python.
+   - Explicação do conceito de laço `for` e sua sintaxe básica.
+   - Discussão sobre a aplicação prática dos laços `for`.
+
+2. **Resolução de Exercícios em Duplas (30 minutos)**
+
+   - Distribuição de exercícios em duplas, onde cada par de estudantes receberá um editor de código e um limite de 1 a 5.
+   - Os estudantes deverão implementar um laço `for` que calcule a soma dos inteiros de 1 até o limite informado.
+   - O professor circula entre as duplas para esclarecer dúvidas e fornecer feedback.
+
+3. **Avaliação (10 minutos)**
+
+   - Os estudantes devem entregar o código desenvolvido e uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+   - A tabela deve ser preenchida com as iterações do laço `for`, mostrando o valor atual da soma em cada passo.
+
+**Avaliação:**
+
+- Código: O estudante deve entregar o código completo que implementa o laço `for` para calcular a soma dos inteiros de 1 até o limite informado.
+- Tabela de Rastreamento: Além do código, o estudante deve entregar uma tabela que mostre as iterações do laço `for` e a soma acumulada para os limites 1 e 5.
+
+**Observações:**
+
+- Durante a resolução de exercícios em duplas, o professor deve estar disponível para responder perguntas e fornecer orientação.
+- É importante incentivar a colaboração entre os estudantes, pois a resolução de problemas em equipe é uma habilidade valiosa em ambientes de desenvolvimento de software.
+- O professor deve revisar o código entregue e a tabela de rastreamento para avaliar a compreensão do conceito de estruturas de repetição e a habilidade em implementar um laço `for` em Python.

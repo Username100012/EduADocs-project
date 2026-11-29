@@ -1,0 +1,127 @@
+# Plano de Aula: Testes Unitários em Python para Graduação em Computação
+
+**Tópico:** Implementação de testes unitários para uma função de cálculo de desconto (Casos regulares e fronteira).  
+**Nível:** Graduação em Computação.  
+**Duração Total:** 50 minutos.  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a estrutura básica do método `unittest.TestCase`.
+*   Identificar casos de teste regulares e valores de fronteira (limite) com base em um contrato de função.
+*   Implementar métodos de teste (`test_case_regular`, `test_fronteira`) que verifiquem o retorno esperado de uma função específica.
+*   Executar testes e interpretar resultados de sucesso ou falha, relacionando-os ao comportamento da função original.
+
+---
+
+## 2. Estrutura da Aula (50 minutos)
+
+### A. Introdução e Exposição Dialogada (10 min)
+**Contextualização:**
+*   O professor apresenta um cenário real: uma loja online precisa garantir que o cálculo de desconto seja sempre preciso para evitar perdas financeiras ou erros em relatórios.
+*   **Discussão sobre Contrato de Função:**
+    *   Apresentar a assinatura da função no quadro (ex: `def calcular_desconto(preco, taxa, limite_minimo):`).
+    *   Definir o contrato lógico (ex: Se o preço for menor que 100, não há desconto; se a taxa for negativa, retorna erro ou zero; etc.).
+*   **Conceito-chave:** Explicar que testes unitários são "pequenas conversas" entre o código e os dados para garantir que o código faça exatamente o que foi prometido no contrato.
+
+### B. Resolução de Exercícios em Duplas (30 min)
+**Atividade Prática:**
+*   **Formação:** Os estudantes formam duplas. Cada dupla recebe:
+    1.  O arquivo Python contendo a implementação da função `calcular_desconto` (com comentários explicando a lógica).
+    2.  Um documento de contrato simplificado com exemplos de entradas/saídas.
+    3.  Uma pasta vazia para os testes.
+*   **Passo a Passo:**
+    1.  **Identificar Casos:** As duplas devem listar mentalmente dois casos: um regular (ex: preço = 50, taxa = 10%) e um de fronteira (ex: preço = 99,99 ou limite atingido).
+    2.  **Escrever o Teste:** Utilizando `unittest`, escreverem a classe de teste. Devem usar o método `assertEqual` para comparar o resultado real com o esperado.
+    3.  **Execução e Debugging:** Rodar os testes (`python -m unittest`). Caso falhem, debater juntos onde está o erro no código original ou na lógica do teste até que os testes passem (verde).
+
+### C. Fechamento e Avaliação (10 min)
+*   **Revisão Rápida:** O professor faz uma pergunta rápida: "Qual foi a diferença entre testar um caso regular e um de fronteira?" (Resposta esperada: Fronteira testa limites de tolerância, condições extremas ou vazios).
+*   **Entrega Final:** Cada dupla envia o arquivo do teste executado no ambiente da sala.
+
+---
+
+## 3. Materiais Didáticos
+
+### Para o Professor
+*   Quadro branco e marcadores (para desenhar diagramas de fluxo simples e listar contratos).
+*   Projetor para mostrar exemplos de código falho vs. correto durante a exposição.
+*   Lista de erros comuns em testes unitários (ex: esquecer importar `unittest`, usar variáveis globais incorretamente).
+
+### Para o Estudante (Grupos)
+*   Computadores com ambiente Python 3 instalado e biblioteca `unittest` disponível.
+*   Fichas de tarefa contendo:
+    *   Código da função alvo (`funcao_calculo.py`).
+    *   Documento de Contrato (input/output esperado).
+
+### Exemplo de Código Base (Para referência)
+```python
+# funcao_calculo.py
+def calcular_desconto(preco, taxa, limite_minimo):
+    """
+    Calcula o desconto final.
+    Contrato:
+    - Se preco <= limite_minimo: retorna preco (sem desconto).
+    - Se preco > limite_minimo: retorna preco * (1 - taxa/100).
+    """
+    if preco <= limite_minimo:
+        return preco
+    else:
+        return preco * (1 - taxa / 100)
+```
+
+### Exemplo de Solução Esperada (Para referência do professor)
+```python
+# teste_calculo.py
+import unittest
+from funcao_calculo import calcular_desconto
+
+class TestCalculoDesconto(unittest.TestCase):
+    
+    def test_caso_regular(self):
+        """Teste um cenário normal: preço acima do limite com taxa válida."""
+        # Dado
+        preco = 150.00
+        taxa = 10
+        limite = 100
+        
+        # Ação (chamada da função)
+        resultado = calcular_desconto(preco, taxa, limite)
+        
+        # Verificação: Esperado = 150 * 0.9 = 135.0
+        self.assertEqual(resultado, 135.0)
+
+    def test_fronteira(self):
+        """Teste o caso de fronteira: preço exatamente igual ao limite."""
+        # Dado
+        preco = 100.00
+        taxa = 15
+        limite = 100
+        
+        # Ação
+        resultado = calcular_desconto(preco, taxa, limite)
+        
+        # Verificação: Deve retornar o preço original (sem desconto por ser igual ao limite)
+        self.assertEqual(resultado, preco)
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+---
+
+## 4. Critérios de Avaliação
+
+A avaliação será contínua e focada na entrega do código executável pelos grupos.
+
+1.  **Correção Sintática e Estrutural (30%):** O código segue a sintaxe do `unittest` (importação correta, uso de classes e métodos adequados).
+2.  **Qualidade dos Casos de Teste (40%):**
+    *   **Caso Regular:** Utiliza valores típicos dentro da faixa operacional da função.
+    *   **Caso Fronteira:** Utiliza um valor crítico definido no contrato (ex: igual ao limite mínimo, ou zero).
+3.  **Clareza na Explicação Oral (30%):** Durante a entrega, o estudante deve descrever brevemente:
+    *   Quais são os valores de entrada usados.
+    *   Qual é o valor esperado teórico baseado no contrato.
+    *   O que o teste verificou exatamente (`assertEqual`).
+
+**Nota:** Se o teste não passar (falhar), o grupo terá 2 minutos para corrigir o erro antes da correção final ser considerada como "aprovada".

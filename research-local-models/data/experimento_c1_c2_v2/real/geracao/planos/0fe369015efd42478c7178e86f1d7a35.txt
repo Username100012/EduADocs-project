@@ -1,0 +1,102 @@
+# Plano de Aula: Agrupamento de Dados (`GROUP BY`) com Contagem (`COUNT`)
+
+**Disciplina:** Banco de Dados I / Introdução à Engenharia de Software  
+**Público-alvo:** Graduandos em Computação (Nível Superior)  
+**Duração Total:** 50 minutos  
+**Tecnologia Utilizada:** SQLite (via terminal ou interface gráfica como DB Browser for SQLite/DBeaver).
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a semântica do comando `GROUP BY` na cláusula `SELECT`.
+*   Utilizar a função agregadora `COUNT()` para contar elementos dentro de grupos definidos.
+*   Construir uma consulta SQL que agrupe registros de uma tabela de pedidos por identificador de cliente e exiba o total de pedidos por cliente.
+*   Interpretar os resultados, identificando explicitamente quais registros formam cada grupo lógico.
+
+## 2. Recursos Necessários
+*   Computadores equipados com instalação do **SQLite**.
+*   Arquivo `.sql` contendo a DDL (Definição da Estrutura de Dados) e um conjunto de dados de exemplo (tabela `pedidos`) para ser executado antes da aula.
+*   Quadro branco/pincel para anotações conceituais.
+
+---
+
+## 3. Roteiro da Aula (Cronograma de 50 min)
+
+### Fase 1: Introdução e Conceito Teórico (15 minutos)
+**Metodologia:** Exposição dialogada (Professor fala, alunos interagem respondendo perguntas).
+
+1.  **Contextualização (3 min):**
+    *   Apresentar o problema real: "Precisamos saber não apenas quem fez um pedido, mas quantos pedidos cada cliente fez para identificar clientes VIP ou perfis de consumo."
+    *   Mostrar a tabela `pedidos` no quadro/monitor:
+        ```text
+        id_pedido | id_cliente | data       | valor
+        -------------------------------------------------
+        1         | A001       | 2023-01-01 | 50.00
+        2         | A002       | 2023-01-02 | 120.00
+        3         | A001       | 2023-01-03 | 80.00
+        4         | A002       | 2023-01-04 | 90.00
+        5         | A003       | 2023-01-05 | 60.00
+        6         | A001       | 2023-01-06 | 45.00
+        ```
+
+2.  **Explicação do `GROUP BY` (7 min):**
+    *   Explicar que o `GROUP BY` funciona como um filtro lógico: ele diz ao banco de dados "Trate todas as linhas com o mesmo valor na coluna X como se fossem uma única linha".
+    *   **Analogia:** Comparar com organizar cartas em envelopes. Se agruparmos por "País", todas as cartas da França ficam juntas e formam um grupo.
+    *   Discutir a regra de ouro: *Toda coluna não agregada na cláusula SELECT deve estar presente no GROUP BY*.
+
+3.  **Explicação do `COUNT()` (5 min):**
+    *   Apresentar `COUNT(*)` vs `COUNT(coluna)`. Para este caso, focar em `COUNT(*)` para contar linhas inteiras do grupo.
+    *   Mostrar a sintaxe básica: `SELECT coluna_agrupamento, COUNT(*) AS total_pedidos FROM tabela GROUP BY coluna_agrupamento;`
+
+### Fase 2: Demonstração ao Vivo e Resolução de Exercícios (25 minutos)
+**Metodologia:** O professor executa no computador enquanto os alunos observam e anotações. Em seguida, distribuição dos exercícios para resolução em duplas.
+
+1.  **Execução Guiada (8 min):**
+    *   Abrir o SQLite no computador.
+    *   Executar o script de carregamento dos dados (se necessário).
+    *   Escrever a consulta inicial: `SELECT id_cliente, COUNT(*) FROM pedidos GROUP BY id_cliente;`
+    *   **Análise Crítica:** Pedir aos alunos que expliquem por que o resultado não lista os IDs dos pedidos individuais (1, 2, 3...), mas sim o resumo.
+    *   Reforçar a visualização de como os registros originais se "dissolvem" para formar as contagens.
+
+2.  **Atividade em Duplas (17 min):**
+    *   Os alunos devem abrir seus próprios terminais/IDEs.
+    *   **Desafio:** Fornecer um cenário ligeiramente mais complexo (ex: Tabela `pedidos` com colunas `id`, `cliente`, `item`).
+    *   **Tarefa:** Escrever a consulta que agrupe por `cliente` e conte os pedidos.
+    *   **Requisito Extra:** Eles devem comentar no código ou anotar no papel quais linhas específicas (IDs) compõem o grupo do cliente "B002" para demonstrar compreensão da formação dos grupos.
+
+### Fase 3: Fechamento e Avaliação Rápida (10 minutos)
+**Metodologia:** Revisão rápida e entrega de tarefas.
+
+1.  **Correção Coletiva (4 min):**
+    *   Um aluno voluntário lê a consulta escrita no quadro/projetor.
+    *   O professor valida a sintaxe e discute se houve erros comuns (ex: esquecer o `GROUP BY` ou incluir colunas não agrupadas).
+
+2.  **Entrega da Avaliação (6 min):**
+    *   Distribuir uma folha simples ou pedir para salvar no arquivo local.
+    *   **Instrução de Entrega:** "Salve sua consulta SQL em um arquivo `.sql` e gere a tabela de resultados. Envie até o próximo encontro."
+
+---
+
+## 4. Avaliação da Aula (Entregável do Aluno)
+
+Os estudantes devem entregar, individualmente ou via plataforma LMS:
+
+1.  **Arquivo de Consulta (`consulta.sql`):**
+    Contendo o código SQL final. Exemplo esperado:
+    ```sql
+    SELECT id_cliente, COUNT(*) AS num_pedidos
+    FROM pedidos
+    GROUP BY id_cliente;
+    ```
+2.  **Relatório Visual (Captura de Tela ou Texto):**
+    Uma imagem ou bloco de texto mostrando:
+    *   A saída da consulta (`SELECT ...`).
+    *   Uma explicação breve apontando para os registros originais que compõem cada grupo (ex: "O grupo do cliente C005 é formado pelos IDs 4, 9 e 12").
+
+---
+
+## 5. Dicas para o Professor (Gestão de Sala)
+*   **Monitoramento:** Durante a fase em duplas, circule pela sala verificando se estão usando `GROUP BY` corretamente e não apenas selecionando duas colunas diferentes sem agrupar.
+*   **Pergunta Desafio:** Se algum aluno terminar rápido, pergunte: "O que acontece se adicionarmos uma coluna `data` no SELECT? Por que o banco de dados rejeitaria?" (Resposta esperada: Erro de sintaxe, pois a data não é única nem agrupada).
+*   **Inclusão:** Certifique-se de que todos tenham acesso ao script de dados de exemplo antes de começar a atividade em duplas para evitar tempo perdido executando tabelas vazias.

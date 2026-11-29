@@ -1,0 +1,102 @@
+## Plano de Aula: Refatoração por Extração de Função em Python com Duplicação
+
+**Curso:** Graduação em Computação
+**Disciplina:** Programação Orientada a Objetos / Estruturas de Dados / Engenharia de Software (Ajustar conforme a disciplina)
+**Tópico:** Refatoração por Extração de Função em Código Python com Duplicação
+**Duração:** 50 minutos
+**Nível:** Graduação
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar os alunos a identificar código duplicado em Python e refatorá-lo de forma eficiente através da extração de funções, melhorando a legibilidade, manutenibilidade e aderência aos princípios de programação (como DRY - Don't Repeat Yourself).
+
+**Objetivos Específicos:**
+1. Compreender o problema da duplicação de código e seus impactos na manutenção do software.
+2. Entender o conceito de abstração e como as funções podem ser usadas para resolver a duplicação.
+3. Praticar a extração de blocos de código repetitivos em funções reutilizáveis em Python.
+4. Validar a correção da refatoração através de testes de regressão.
+
+### 2. Conteúdo Programático
+
+* Revisão breve sobre princípios de boa programação (DRY).
+* Identificação de padrões de duplicação em código Python.
+* Conceito e sintaxe de definição de funções (`def`).
+* Processo de refatoração: Identificar o bloco repetido $\rightarrow$ Criar função $\rightarrow$ Substituir chamadas pelo nome da função.
+
+### 3. Recursos Necessários
+
+* **Hardware:** Computador para cada dupla (ou individual, dependendo da estratégia de teste).
+* **Software:** Python 3 instalado.
+* **Material de Apoio:**
+    * Quadro branco/Projetor.
+    * Slides (para introdução e conceitos).
+    * Arquivo de código Python com duplicação (o "código inicial").
+    * Arquivo de testes (com *inputs* e *expected outputs*).
+
+### 4. Metodologia de Ensino (50 Minutos)
+
+| Tempo Estimado | Etapa | Atividades do Professor | Atividades dos Alunos | Recursos/Foco |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-10 min** | **Introdução e Contextualização (Exposição Dialogada)** | Apresentar o conceito de código duplicado. Discutir os problemas (manutenção, bugs, retrabalho). Introduzir o princípio DRY. Definir o objetivo da aula: Refatorar usando funções. | Participar da discussão, levantar dúvidas sobre a importância da organização do código. | Quadro (para anotar os problemas), Slides. |
+| **10-20 min** | **Exposição Conceitual (Demonstração)** | Apresentar o código de exemplo com duplicação. Demonstrar passo a passo: 1. Identificar o bloco repetido. 2. Criar a função. 3. Substituir o código duplicado pela chamada da função. | Observar a demonstração, acompanhar a lógica da refatoração. | Computador (Execução do código inicial). |
+| **20-35 min** | **Resolução de Exercícios em Duplas (Prática Guiada)** | Distribuir o código inicial e os testes. Orientar as duplas a trabalharem em conjunto para realizar a refatoração. Circular pela sala, auxiliando na identificação de erros de sintaxe ou lógica. | Trabalhar em duplas para refatorar o código, testar as mudanças com os testes fornecidos. | Código, Testes, Computadores. **Foco:** Refatoração e Testes de Regressão. |
+| **35-45 min** | **Discussão e Verificação (Quadro)** | Solicitar a apresentação de 1 ou 2 duplas. Pedir que expliquem *qual* duplicação foi removida e *como* a função resolveu o problema. Revisar os resultados dos testes. | Apresentar suas soluções, justificar as mudanças feitas, comparar os resultados antes e depois da refatoração. | Quadro (para registrar as melhores soluções e justificativas). |
+| **45-50 min** | **Conclusão e Feedback** | Resumir os aprendizados (benefícios da refatoração). Dar feedback final sobre a compreensão do conceito. Sugerir próximos passos (ex: funções mais complexas, classes). | Tirar dúvidas finais. Anotar os pontos chave da aula. | Feedback. |
+
+### 5. Avaliação
+
+A avaliação será **formativa e processual**, baseada na entrega final do trabalho da dupla:
+
+**Entrega do Estudante:**
+1. **Código Original:** O trecho de código com a duplicação.
+2. **Código Refatorado:** O mesmo trecho de código após a extração da função.
+3. **Resultados dos Testes:** Comprovação de que o código refatorado passou em todos os testes fornecidos (Testes de Regressão).
+4. **Justificativa Escrita:** Uma breve explicação (máximo de 5 linhas) identificando qual bloco de código duplicado foi abstraído e como a nova função resolveu a duplicação.
+
+**Critérios de Sucesso:**
+* **Funcionalidade:** O código refatorado deve produzir exatamente os mesmos resultados que o código original.
+* **Eficiência:** A duplicação deve ter sido removida de forma clara e a nova função deve ser reutilizável.
+* **Compreensão:** A justificativa deve demonstrar que o aluno compreendeu o propósito da refatoração.
+
+---
+
+### Exemplo de Estrutura do Material (Para o Professor)
+
+#### **Exemplo de Código Inicial (Para o Quadro/Distribuição)**
+
+```python
+# Código Inicial com Duplicação
+def calcular_area_quadrado(lado):
+    """Calcula a área de um quadrado."""
+    return lado * lado
+
+def calcular_area_retangulo(largura, altura):
+    """Calcula a área de um retângulo."""
+    return largura * altura
+
+# --- Bloco Duplicado 1 ---
+def calcular_area_quadrado_duplicado(l):
+    return l * l
+
+# --- Bloco Duplicado 2 (Exemplo de duplicação em outra parte do código) ---
+def calcular_area_retangulo_duplicado(l, w):
+    return l * w
+
+# Testes de Regressão
+testes = [
+    ((5,), 25),
+    ((4, 6), 24),
+    ((10,), 100)
+]
+
+print("--- Testes ---")
+for input_data, expected in testes:
+    result = calcular_area_quadrado_duplicado(*input_data)
+    assert result == expected, f"Falha no teste com input {input_data}. Esperado: {expected}, Obtido: {result}"
+print("Todos os testes passaram com o código original.")
+```
+
+**Instrução para os Alunos:** *Sua tarefa é refatorar o código acima, extraindo uma função para substituir as duas funções duplicadas, garantindo que os testes continuem passando.*

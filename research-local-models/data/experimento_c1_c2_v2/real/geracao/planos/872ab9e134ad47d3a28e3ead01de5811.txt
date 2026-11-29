@@ -1,0 +1,33 @@
+**Plano de Aula: Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá implementar testes unitários que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto conforme seu contrato.
+
+**Durante a Aula:**
+
+1. **Introdução (5 minutos)**:
+   - Introduzir o tópico da aula e explicar a importância da implementação de testes unitários em Python.
+   - Discutir os principais objetivos da aula e como o estudante será avaliado.
+
+2. **Exposição Dialogada (10 minutos)**:
+   - Expor a função de cálculo de desconto implementada em Python utilizando o módulo `scipy` e `numpy`.
+   - Discutir os casos regulares e valores de fronteira para a função de cálculo de desconto.
+
+3. **Resolução de Exercícios em Duplas (20 minutos)**:
+   - Em duplas, os alunos trabalharão juntos para resolver exercícios que envolvem a implementação de testes unitários para a função de cálculo de desconto.
+   - Os alunos irão resolver casos regulares e valores de fronteira para a função de cálculo de desconto.
+
+4. **Entrega e Execução (15 minutos)**:
+   - Os alunos entregar os exercícios resolvidos e executar os testes unitários para avaliar a implementação da função de cálculo de desconto.
+   - Os professores avaliarão os resultados e discutirão as dificuldades encontradas.
+
+**Metodologia:**
+
+- **Exposição Dialogada**: Utilizar exposição dialogada seguida de resolução de exercícios em duplas para permitir que os alunos trabalhem em equipe.
+- **Resolução de Exercícios em Duplas**: Em duplas, os alunos trabalharão juntos para resolver exercícios que envolvem a implementação de testes unitários para a função de cálculo de desconto.
+
+**Avaliação:**
+
+- **Entrega de Exercícios**: Os alunos entregar os exercícios resolvidos e executar os testes unitários para avaliar a implementação da função de cálculo de desconto.
+- **Execução de Testes**: Os professores avaliarão os resultados e discutirão as dificuldades encontradas.

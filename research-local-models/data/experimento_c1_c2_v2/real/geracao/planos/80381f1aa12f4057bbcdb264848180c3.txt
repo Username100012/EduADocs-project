@@ -1,0 +1,55 @@
+**Plano de Aula: Listas em Python**
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+* Entender a estrutura e sintaxe das listas em Python;
+* Saber como criar e manipular listas em Python;
+* Conhecer as funções de filtragem e manipulação de listas em Python.
+
+**Materiais:**
+
+* Computador com Python 3 e editor de código;
+* Listas de exemplo;
+* Quadro para anotações.
+
+**Estrutura da Aula:**
+
+1. **Exposição Dialogada (15 minutos)**
+	* Introdução às listas em Python: definição, sintaxe e exemplos básicos.
+	* Discussão sobre a estrutura e sintaxe das listas em Python.
+	* Anotações no quadro para resumir os principais conceitos.
+2. **Resolução de Exercícios em Duplas (20 minutos)**
+	* Distribuição de exercícios para os alunos:
+		+ Criar uma lista vazia e uma lista com alguns elementos;
+		+ Criar uma lista com números ímpares e números pares;
+		+ Usar as funções de filtragem e manipulação de listas para obter uma lista de números pares.
+	* Alunos trabalham em duplas para resolver os exercícios.
+3. **Demonstração e Discussão (10 minutos)**
+	* Alunos demonstram os resultados para uma lista vazia, uma lista sem números pares e uma lista com valores repetidos.
+	* Discussão sobre as soluções e correções de erros.
+
+**Avaliação:**
+
+* Os alunos devem entregar o código que resolva os exercícios e demonstrar os resultados para as listas de exemplo.
+* O código deve ser entregue em formato de arquivo Python (.py).
+* A avaliação visa verificar a compreensão da estrutura e sintaxe das listas em Python e a habilidade de manipulá-las.
+
+**Exemplos de Códigos:**
+
+* Exemplo de lista vazia: `my_list = []`
+* Exemplo de lista com números pares: `my_list = [2, 4, 6, 8, 10]`
+* Exemplo de uso da função `filter()`: `odd_numbers = list(filter(lambda x: x % 2 != 0, my_list))`
+
+**Quadro de Aula:**
+
+* Conceitos principais:
+	+ Definição de lista em Python
+	+ Sintaxe de criação de lista
+	+ Funções de filtragem e manipulação de listas
+* Exemplos de código
+
+Lembre-se de que o objetivo da aula é que os alunos aprendam e pratiquem a manipulação de listas em Python. A avaliação deve ser orientada para verificar a compreensão da estrutura e sintaxe das listas e a habilidade de manipulá-las.

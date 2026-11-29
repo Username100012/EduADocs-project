@@ -1,0 +1,122 @@
+**Plano de Aula – Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca**
+
+---
+
+### **Disciplina:** Sistemas de Informação  
+**Carga horária:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Tema da aula:** Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca  
+
+---
+
+## **Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá construir um diagrama entidade-relacionamento que represente entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.
+
+---
+
+## **Metodologia:**
+
+- **Exposição dialogada:** Introdução teórica sobre o conceito de modelagem entidade-relacionamento (ER), com exemplos práticos.
+- **Resolução de exercícios em duplas:** Os alunos trabalharão em duplas para construir o diagrama com base em uma descrição do sistema de empréstimos.
+- **Avaliação formativa:** Verificação do diagrama e justificação de duas cardinalidades com base nas regras do sistema.
+
+---
+
+## **Materiais:**
+
+- Descrição de um sistema de empréstimos de biblioteca.
+- Papel, lápis e caneta.
+- Quadro para anotações.
+- Pincel e papel quadriculado (opcional, para diagrama).
+
+---
+
+## **Estrutura da Aula:**
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Contextualizar o tema e motivar os alunos.
+
+- Apresentar o conceito de modelagem entidade-relacionamento.
+- Explicar brevemente os componentes: entidades, atributos, relacionamentos e cardinalidades.
+- Explicar o objetivo da aula: construir um modelo ER para um sistema de empréstimos de biblioteca.
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Objetivo:** Introduzir os conceitos de ER com exemplos práticos.
+
+- Definição de **entidades**: objetos ou conceitos que possuem características distintas (ex.: livro, leitor, funcionário).
+- **Atributos**: características ou propriedades das entidades (ex.: título, autor, data de nascimento).
+- **Relacionamentos**: ligações entre entidades (ex.: "um leitor pode emprestar vários livros").
+- **Cardinalidades**: quantidade mínima e máxima de elementos envolvidos em um relacionamento (ex.: 1 leitor pode emprestar 1 livro, 1 livro pode ser emprestado por 1 leitor).
+
+**Exemplo prático:**
+- Entidade: **Livro**
+- Atributos: código, título, autor, ano, gênero, estado (empréstimo, disponível, em atraso).
+- Entidade: **Leitor**
+- Atributos: código, nome, CPF, data de nascimento, endereço.
+- Entidade: **Funcionário**
+- Atributos: código, nome, cargo, CPF, data de contratação.
+- Relacionamento: **Leitor empresta Livro**
+- Relacionamento: **Funcionário regista empréstimo**
+- Relacionamento: **Livro está em atraso**
+
+---
+
+### **3. Trabalho em Duplas (25 minutos)**
+
+**Objetivo:** Os alunos construem o diagrama ER com base na descrição fornecida.
+
+- Distribuir a descrição do sistema de empréstimos de biblioteca.
+- Os alunos devem identificar:
+  - As entidades do sistema.
+  - Os atributos de cada entidade.
+  - Os relacionamentos entre as entidades.
+  - As cardinalidades dos relacionamentos.
+- Os alunos devem representar o diagrama em papel quadriculado ou em papel comum.
+
+**Dica:** Incentivar os alunos a justificar as cardinalidades com base nas regras do sistema (ex.: "um livro pode ser emprestado por apenas um leitor por vez", "um leitor pode emprestar vários livros").
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Verificação e correção do diagrama.
+
+- Cada dupla apresenta seu diagrama.
+- O professor verifica a corretude do diagrama.
+- Os alunos justificam duas cardinalidades do diagrama.
+- Discussão sobre possíveis erros ou melhorias.
+
+---
+
+## **Avaliação:**
+
+- **Diagrama Entidade-Relacionamento:** 5 pontos
+- **Justificação de duas cardinalidades:** 5 pontos
+- **Total: 10 pontos**
+
+---
+
+## **Conclusão (5 minutos)**
+
+**Objetivo:** Reforçar o conteúdo e orientar para a próxima aula.
+
+- Resumir os principais pontos da aula.
+- Destacar a importância da modelagem ER no projeto de sistemas de informação.
+- Incentivar os alunos a revisar o diagrama e fazer correções caso necessário.
+
+---
+
+## **Referências (opcional):**
+
+- **Larman, C.** *Object-Oriented Software Engineering: A Unified Approach.*  
+- **M. A. R. S.** *Modelagem de Sistemas de Informação.*  
+- **Também pode ser usado um modelo ER de exemplo para comparar com o que os alunos desenvolveram.**
+
+---
+
+**Nota:** Este plano de aula pode ser adaptado conforme a complexidade do nível dos alunos e o tempo disponível.

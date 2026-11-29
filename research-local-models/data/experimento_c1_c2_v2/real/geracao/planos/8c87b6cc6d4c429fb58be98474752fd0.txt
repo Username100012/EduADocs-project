@@ -1,0 +1,115 @@
+**Plano de Aula – Funções com Parâmetros e Retorno em Python**
+
+---
+
+**Disciplina:** Computação  
+**Tema:** Funções com parâmetros e retorno em Python  
+**Nível de ensino:** Graduação em Computação  
+**Duração da aula:** 50 minutos  
+**Metodologia:** Exposição dialogada + resolução de exercícios em duplas  
+**Materiais:** Computador com Python 3, editor de código (ex: VS Code, Thonny), conjuntos de notas de exemplo, quadro de whiteboard  
+
+---
+
+### **Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+
+---
+
+### **Estrutura da Aula:**
+
+#### **1. Introdução (5 minutos)**
+
+- **Objetivo da aula:** Introduzir o conceito de funções com parâmetros e retorno em Python.
+- **Contexto:** Funções são blocos de código reutilizáveis que podem receber dados (parâmetros) e retornar resultados.
+- **Importância:** Permite modularização do código, facilitando a manutenção e reutilização.
+- **Definição de função em Python:**
+  ```python
+  def nome_funcao(parametro1, parametro2, ...):
+      # bloco de código
+      return valor
+  ```
+
+---
+
+#### **2. Explicação teórica (10 minutos)**
+
+- **Parâmetros:** Dados passados para a função.
+- **Retorno:** Valor ou resultado que a função devolve.
+- **Exemplo de função com retorno:**
+  ```python
+  def calcular_media(nota1, nota2, nota3):
+      media = (nota1 + nota2 + nota3) / 3
+      return media
+  ```
+
+- **Exemplo de chamada de função:**
+  ```python
+  resultado = calcular_media(7, 8, 9)
+  print(resultado)
+  ```
+
+- **Avaliação do aluno:** Demonstrar três chamadas com diferentes valores e mostrar os resultados.
+
+---
+
+#### **3. Resolução de exercícios em duplas (25 minutos)**
+
+**Exercício 1: Implementar a função `calcular_media` com 3 parâmetros.**  
+**Exercício 2: Criar três chamadas diferentes com valores de notas e imprimir os resultados.**
+
+- Os alunos trabalham em duplas, com orientação do professor.
+- O professor circula entre as duplas, oferecendo ajuda e corrigindo dúvidas.
+- Os alunos devem entregar o código fonte e as três chamadas com resultados.
+
+---
+
+#### **4. Apresentação e correção (10 minutos)**
+
+- Cada dupla apresenta o código e mostra três chamadas.
+- Professor analisa o código, corrigindo erros e destacando aspectos importantes.
+- Discussão sobre:
+  - Como a média é calculada.
+  - Como a função retorna o resultado.
+  - Como os valores são passados como parâmetros.
+  - Possíveis erros comuns (ex: divisão por zero, tipo de dados).
+
+---
+
+#### **5. Conclusão e revisão (5 minutos)**
+
+- Resumo dos pontos principais:
+  - Funções com parâmetros e retorno.
+  - Cálculo da média aritmética.
+  - Importância da modularização.
+- Perguntas de revisão:
+  - O que é uma função em Python?
+  - Como passar parâmetros para uma função?
+  - Como retornar um valor de uma função?
+- Aprendizado esperado:
+  - O aluno consegue implementar uma função com parâmetros e retorno.
+  - O aluno consegue usar a função para calcular a média de três notas.
+
+---
+
+### **Avaliação:**
+
+- **Entrega:** O aluno deverá entregar o código da função `calcular_media` e três chamadas com valores de notas e os respectivos resultados.
+- **Critérios:**
+  - Correto uso de parâmetros.
+  - Correto cálculo da média.
+  - Correto retorno do valor.
+  - Demonstração das três chamadas.
+
+---
+
+### **Referências:**
+
+- Livro: *Python para todos* – autor desconhecido
+- Site: [Python.org](https://www.python.org/)
+- Documentação oficial de Python
+
+---
+
+**Fim da aula.**

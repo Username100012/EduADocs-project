@@ -1,0 +1,106 @@
+# Plano de Aula: Listas em Python (Filtragem e Ordenação)
+
+**Disciplina:** Programação I / Estrutura de Dados  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Tópico:** Manipulação de Listas – Filtragem condicional (Pares vs. Ímpares)  
+**Objetivo Geral:** Compreender a estrutura e métodos de acesso a listas em Python, aplicando lógica de decisão para filtrar elementos com base em uma condição matemática.
+
+---
+
+### 1. Objetivos Específicos
+Ao final da aula, o estudante será capaz de:
+*   Criar e acessar listas em Python usando sintaxe nativa e métodos como `append()` ou list comprehension (conforme abordado na dinâmica).
+*   Implementar uma lógica que itere sobre os elementos de uma lista original.
+*   Filtrar números pares mantendo a ordem de aparição original, sem alterar a estrutura subjacente da lista fonte até o momento da criação da nova lista.
+*   Validar o código em cenários extremos (lista vazia, ausência de pares, valores repetidos).
+
+### 2. Recursos Necessários
+*   Laboratório com computadores conectados à internet.
+*   Ambiente Python 3 instalado (recomenda-se Jupyter Notebook ou VS Code com terminal integrado).
+*   Quadro branco e marcadores para anotações conceituais.
+*   Projetor para demonstração de código em tempo real.
+
+---
+
+### 3. Roteiro da Aula (Cronograma de 50 min)
+
+#### **A. Introdução e Revisão Conceitual (10 minutos)**
+*   **Atividade:** Exposição dialogada com auxílio do quadro.
+*   **Conteúdo:**
+    *   Definição de lista em Python (`[]`).
+    *   Diferença entre mutabilidade de listas vs. imutabilidade de tuplas (breve menção).
+    *   Índices e iteração (`for i in lista` vs `for item in lista`).
+    *   **Ponto Chave:** A condição de paridade (`num % 2 == 0`) e como ela preserva a ordem original se aplicarmos a iteração sequencial.
+*   **Interação:** Perguntar à turma: *"Se eu quiser apenas os pares, devo alterar a lista original ou criar uma nova?"* (Levar ao conceito de não mutação acidental da fonte).
+
+#### **B. Demonstração Prática no Computador (10 minutos)**
+*   **Atividade:** O professor projeta o ambiente e digita o código passo a passo na tela.
+*   **Código Exemplo Inicial:**
+    ```python
+    numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    
+    # Método 1: Lista Comprehension (Abordagem moderna e eficiente)
+    pares = [x for x in numeros if x % 2 == 0]
+    
+    print(f"Original: {numeros}")
+    print(f"Pares filtrados: {pares}")
+    ```
+*   **Discussão:** Explicar como o `if` dentro da lista cria uma nova estrutura, preservando a ordem de entrada. Mostrar também uma abordagem com loop `for` tradicional para fins didáticos comparativos.
+
+#### **C. Resolução de Exercícios em Duplas (20 minutos)**
+*   **Organização:** Os alunos formam duplas e acessam seus computadores.
+*   **Desafio Principal:** Escrever uma função ou bloco de código que receba uma lista arbitrária de inteiros e retorne uma nova lista contendo apenas os pares.
+*   **Guias de Implementação (no quadro/projetor):**
+    *   Como lidar com a entrada?
+    *   Como estruturar o loop/filtro?
+    *   Como retornar o resultado?
+*   **Monitoramento:** O professor circula entre as bancadas, auxiliando em dúvidas sintáticas e lógicas, garantindo que utilizem Python 3.
+
+#### **D. Avaliação e Fechamento (10 minutos)**
+*   **Entrega Rápida:** Cada dupla deve rodar seu código com os casos de teste obrigatórios no terminal/notebook e mostrar o resultado para o professor ou projetar na tela (se possível).
+    *   *Caso 1:* Lista vazia `[]`.
+    *   *Caso 2:* Lista sem pares `[1, 3, 5]`.
+    *   *Caso 3:* Lista com repetidos e pares `[1, 2, 2, 4, 4, 4]`.
+*   **Critério de Aprovação:** O código deve rodar sem erros (`Traceback`) e a saída deve refletir exatamente os pares encontrados, respeitando a ordem original.
+*   **Conclusão:** Breve recapitulação sobre quando usar List Comprehension versus loops explícitos em contextos reais de engenharia de software.
+
+---
+
+### 4. Material de Apoio para o Professor (Exemplo de Código para a Avaliação)
+
+Para facilitar a verificação durante os últimos 10 minutos, o professor pode projetar este script de teste que as duplas devem adaptar ou executar:
+
+```python
+def filtrar_pares(lista_inteiros):
+    """Função que retorna uma lista com apenas os números pares."""
+    # Implementação esperada dos alunos
+    pares = [num for num in lista_inteiros if num % 2 == 0]
+    return pares
+
+# --- Casos de Teste para Demonstração ---
+
+print("--- Caso 1: Lista Vazia ---")
+teste1 = []
+resultado1 = filtrar_pares(teste1)
+print(f"Entrada: {teste1}")
+print(f"Saída: {resultado1}") # Esperado: []
+
+print("\n--- Caso 2: Sem Números Pares ---")
+teste2 = [1, 3, 5, 7, 9]
+resultado2 = filtrar_pares(teste2)
+print(f"Entrada: {teste2}")
+print(f"Saída: {resultado2}") # Esperado: []
+
+print("\n--- Caso 3: Com Valores Repetidos ---")
+teste3 = [1, 2, 2, 4, 4, 4, 5]
+resultado3 = filtrar_pares(teste3)
+print(f"Entrada: {teste3}")
+print(f"Saída: {resultado3}") # Esperado: [2, 2, 4, 4, 4] (Ordem preservada)
+```
+
+### 5. Critérios de Avaliação
+*   **Funcionalidade:** O código roda sem erros em Python 3.
+*   **Lógica:** A lista resultante contém *apenas* os pares.
+*   **Integridade:** A ordem original dos elementos é mantida (não pode ter ocorrido ordenação numérica que misture a ordem).
+*   **Robustez:** O código lida corretamente com listas vazias e sem pares (retornando lista vazia, não causando erro).

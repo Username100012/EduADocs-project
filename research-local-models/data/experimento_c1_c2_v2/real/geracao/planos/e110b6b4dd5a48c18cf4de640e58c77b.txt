@@ -1,0 +1,103 @@
+# Plano de Aula: Estruturas Condicionais em Python
+
+**Disciplina:** Introdução à Programação / Lógica de Programação  
+**Público-alvo:** Graduação em Computação  
+**Tópico:** Estruturas condicionais (`if`, `elif`, `else`)  
+**Duração:** 50 minutos  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Compreender a sintaxe e a lógica das estruturas condicionais em Python.
+*   Implementar um algoritmo que utilize `if`, `elif` e `else` para classificação de números inteiros.
+*   Garantir que todas as condições sejam avaliadas corretamente, especialmente o caso do zero (evitando erros lógicos comuns).
+
+### 2. Metodologia Didática
+A aula seguirá a abordagem **Exposição Dialogada** seguida de **Resolução Prática em Duplas**.
+*   **Fase Teórica (15 min):** O professor expõe o conceito utilizando questionamento para verificar a compreensão prévia dos alunos e destacar armadilhas comuns.
+*   **Fase Prática (30 min):** Os alunos realizam exercícios em duplas, com orientação do professor circulantando pela sala.
+*   **Fase de Feedback (5 min):** Retomada rápida das dificuldades identificadas durante a prática.
+
+### 3. Materiais Necessários
+*   Computadores pessoais com acesso à internet.
+*   Ambiente de execução Python 3 instalado (ex: VS Code, PyCharm ou Jupyter Notebook).
+*   Enunciado impresso ou projetado no quadro.
+*   Quadro branco e marcadores.
+
+---
+
+### 4. Roteiro da Aula
+
+#### **Fase 1: Exposição Dialogada (00:00 – 15:00)**
+
+**1. Introdução Contextualizada (5 min)**
+*   O professor inicia perguntando: *"Como um computador decide qual mensagem exibir dependendo do valor de uma variável?"*
+*   Discute-se a necessidade do fluxo condicional em algoritmos reais (ex: aprovação/reprovação, acesso à área restrita).
+*   **Exposição Dialogada:** O professor projeta cenários rápidos e pede para os alunos prever o comportamento antes de mostrar o código.
+
+**2. Sintaxe e Lógica (10 min)**
+*   Apresentação da estrutura padrão do Python:
+    ```python
+    if condição1:
+        ação1
+    elif condição2:
+        ação2
+    else:
+        ação3
+    ```
+*   **Ponto de Atenção:** Destaca-se que em Python não há chaves `{}`. O uso de `indentação` é obrigatório.
+*   Discussão sobre a ordem de avaliação: Se uma condição é verdadeira, as demais são ignoradas (`break`).
+
+#### **Fase 2: Resolução de Exercícios em Duplas (15:00 – 30:00)**
+
+**Enunciado do Problema:**
+> "Crie um programa que leia um número inteiro digitado pelo usuário e mostre na tela se ele é positivo, negativo ou zero. Atenção especial ao valor zero, pois muitas vezes não é considerado nem positivo nem negativo."
+
+**Dinâmica da Prática:**
+1.  **Formação de Duas (3 min):** Os alunos formam duplas para discutir a estratégia.
+2.  **Desenvolvimento (15 min):**
+    *   Um dos alunos digita o código enquanto o outro verifica a lógica e a sintaxe.
+    *   O professor circula pela sala, corrigindo erros de indentação e verificando se os alunos estão testando múltiplos cenários imediatamente.
+3.  **Teste Rápido (10 min):** As duplas devem rodar seu código com pelo menos três valores: um positivo (`1`), um negativo (`-5`) e o zero (`0`).
+
+**Exemplo de Código Esperado:**
+```python
+# Entrada de dados
+numero = int(input("Digite um número inteiro: "))
+
+# Lógica condicional
+if numero > 0:
+    print(f"O número {numero} é positivo.")
+elif numero < 0:
+    print(f"O número {numero} é negativo.")
+else:
+    print(f"O número {numero} é zero.")
+```
+
+#### **Fase 3: Feedback e Encerramento (30:00 – 50:00)**
+
+**1. Discussão de Erros Comuns (5 min)**
+*   O professor projeta um código com erro lógico no `else` (ex: apenas `if numero > 0` seguido de `elif numero < 0`, deixando o zero sem ação) e pede para quem errou identificar o problema.
+*   Explicação sobre a importância da ordem das comparações e do uso do `else` para capturar casos restantes.
+
+**2. Avaliação Formativa (15 min)**
+*   **Entrega:** Cada dupla envia o código finalizado para um local designado ou no ambiente de sala de aula virtual.
+*   **Demonstração:** Dois alunos voluntários são convidados a projetar seus códigos e executar os testes com os valores `1`, `-5` e `0`.
+*   O restante da turma observa, anota questões e faz perguntas sobre as melhorias feitas durante a aula.
+
+**3. Conclusão (5 min)**
+*   Resumo dos principais conceitos: Indentação, múltiplas condições (`elif`) e o uso do `else`.
+*   Tarefa de casa (opcional): Criar um programa que classifique notas escolares (0-4.9 reprova, 5-6.9 bom, 7-10 muito bom) usando a mesma estrutura.
+
+---
+
+### 5. Critérios de Avaliação
+A avaliação será formativa e focada na aplicação prática:
+1.  **Correção do Código:** O código deve seguir a sintaxe correta do Python (indentação e uso de `if/elif/else`).
+2.  **Lógica de Controle:** O programa deve classificar corretamente positivo, negativo e zero sem falhar em nenhum dos três casos testados.
+3.  **Execução:** Os alunos devem demonstrar a execução interativa, validando cada caso com entrada manual do teclado.
+
+### 6. Recursos Didáticos Sugeridos (Adicionais)
+*   Para quem tem dificuldade: Um diagrama de fluxo simples desenhado no quadro comparando `if/elif` com um decisão em árvore.
+*   Para avançar o conteúdo: Uma breve menção sobre estruturas condicionais compostas (`and`, `or`) como exercício extra para a próxima aula.

@@ -1,0 +1,152 @@
+# Plano de Aula: Introdução ao LEFT JOIN em Banco de Dados Relacionais
+
+**Curso:** Graduação em Computação  
+**Disciplina:** Fundamentos de Bancos de Dados / SQL Avançado  
+**Tópico:** O comando `LEFT JOIN` (Join à Esquerda)  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada e resolução de exercícios em duplas  
+**Recursos:** Computadores com SQLite, Quadro Branco, Dados de exemplo
+
+---
+
+## 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante será capaz de:
+1.  Compreender conceitualmente a diferença entre `INNER JOIN`, `LEFT JOIN` e outros tipos de junção.
+2.  Identificar sintaticamente a estrutura correta do comando `SELECT ... FROM ... LEFT JOIN ...`.
+3.  Interpretar corretamente os valores `NULL` gerados quando uma chave estrangeira não possui registro correspondente.
+4.  Escrever uma consulta SQL que liste todos os clientes e seus pedidos associados, mantendo clientes sem pedidos na lista final.
+
+---
+
+## 2. Estrutura da Aula (50 Minutos)
+
+### Fase 1: Introdução e Exposição Dialogada (15 min)
+
+**Atividade:** O professor apresenta o problema no quadro enquanto a turma dialoga sobre as expectativas.
+
+1.  **Contextualização (3 min):**
+    *   **Professor:** Exibe um esquema de banco de dados simples no quadro: `CLIENTES` (id, nome, telefone) e `PEDIDOS` (id, id_cliente, produto).
+    *   **Pergunta à turma:** "Se eu quiser ver *todos* os clientes, mesmo aqueles que nunca fizeram nenhum pedido no nosso sistema, qual comando SQL devo usar? E se eu fizer um `INNER JOIN`, o que acontece com os clientes sem pedidos?"
+    *   **Resposta esperada dos alunos:** Com `INNER JOIN`, só aparecem quem comprou. O professor destaca a necessidade de preservar a tabela esquerda (`CLIENTES`).
+
+2.  **Definição do Conceito (5 min):**
+    *   **Explicação:** Define-se o `LEFT JOIN` (ou `LEFT OUTER JOIN`) como uma operação que retorna todas as linhas da tabela à esquerda (`LEFT`) e as linhas correspondentes da tabela à direita. Se não houver correspondência, os campos da tabela à direita são preenchidos com `NULL`.
+    *   **Analogia:** "É como uma lista de espera. Você lista todos os pacientes (tabela esquerda), mesmo aqueles que ainda não foram atendidos (não têm registro na tabela direita)."
+
+3.  **Sintaxe e Diferenciais (7 min):**
+    *   O professor escreve no quadro a sintaxe básica:
+        ```sql
+        SELECT ... 
+        FROM Tabela_Esquerda 
+        LEFT JOIN Tabela_Direita ON condicao_juncao;
+        ```
+    *   **Dialogo:** "Por que usamos `ON` e não na cláusula `WHERE`?"
+    *   **Explicação:** Se colocarmos a condição de junção em `WHERE`, o banco de dados filtra linhas onde a condição é falsa. Como `NULL <> X` é falso, os clientes sem pedidos acabam sendo filtrados. No `LEFT JOIN`, a condição `ON` é usada apenas para *tentar* encontrar o par; se falhar, mantém a linha da esquerda com `NULL`.
+
+### Fase 2: Experimentação Prática no SQLite (15 min)
+
+**Atividade:** Os alunos abrem seus ambientes de desenvolvimento (Python/IDLE com módulo sqlite3 ou uma interface web como DB Browser) e executam comandos guiados.
+
+1.  **Criação de Tabelas e Inserção de Dados (5 min):**
+    *   O professor projeta o script inicial no monitor:
+        ```sql
+        -- Tabela Clientes
+        CREATE TABLE clientes (
+            id INTEGER PRIMARY KEY,
+            nome TEXT,
+            telefone TEXT
+        );
+
+        -- Tabela Pedidos
+        CREATE TABLE pedidos (
+            id INTEGER PRIMARY KEY,
+            cliente_id INTEGER,
+            produto TEXT,
+            FOREIGN KEY (cliente_id) REFERENCES clientes(id)
+        );
+
+        -- Inserção de Dados (Exemplo)
+        INSERT INTO clientes VALUES (1, 'Ana Silva', '(11) 9999-0000');
+        INSERT INTO clientes VALUES (2, 'Carlos Souza', '(11) 8888-1111');
+        INSERT INTO clientes VALUES (3, 'Beatriz Lima', '(11) 7777-2222'); -- Cliente sem pedido
+
+        INSERT INTO pedidos VALUES (101, 1, 'Notebook Dell');
+        INSERT INTO pedidos VALUES (102, 1, 'Mouse Logitech');
+        INSERT INTO pedidos VALUES (103, 3, 'Teclado Samsung'); -- Pedido para Beatriz
+        ```
+
+2.  **Execução Guiada (10 min):**
+    *   O professor pede para os alunos executarem uma consulta `INNER JOIN` primeiro e observarem a falta de "Beatriz".
+    *   Em seguida, o professor escreve no quadro o alvo da aula:
+        ```sql
+        SELECT clientes.id, clientes.nome, pedidos.produto
+        FROM clientes
+        LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id;
+        ```
+    *   Os alunos executam. O professor circula pela sala verificando se eles observaram os `NULL` aparecendo nas linhas de produtos para a cliente sem pedido.
+
+### Fase 3: Resolução de Exercícios em Duplas (20 min)
+
+**Atividade:** Trabalho colaborativo focado na aplicação prática e depuração.
+
+1.  **Desafio da Dupla (5 min):**
+    *   Os alunos formam duplas. Cada dupla recebe um arquivo SQL contendo tabelas `produtos` e `fornecedores`.
+    *   **Dados de exemplo:**
+        *   Fornecedores: A Tech, B Global, C Intermédia.
+        *   Produtos: Produto X (A), Produto Y (B), Produto Z (C), Produto W (sem fornecedor registrado).
+    *   **Missão:** Escrever uma consulta que liste todos os produtos e seus fornecedores, preservando o "Produto W" com `NULL` no campo do fornecedor.
+
+2.  **Desenvolvimento da Consulta (10 min):**
+    *   Os alunos discutem: Qual tabela é a esquerda? (`produtos`). Qual o critério de junção? (`produtos.fornecedor_id = fornecedores.id`).
+    *   Eles tentam escrever o código. O professor pode fornecer "dicas" no quadro para duplas travadas (ex: "Lembrem-se do `ON` na cláusula de join e não da `WHERE`").
+
+3.  **Verificação Rápida e Troca de Resultados (5 min):**
+    *   As duplas trocam seus scripts SQL entre si para testar uma solução diferente ou validar a lógica.
+    *   Todos executam suas consultas no SQLite local para gerar o resultado esperado.
+
+### Fase 4: Encerramento e Avaliação (0 min)
+
+**Atividade:** Entrega formal do trabalho e feedback imediato.
+
+1.  **Entrega da Tarefa (Avaliação):**
+    *   Os alunos devem entregar em seus computadores (ou enviar por email/ambiente LMS antes do término da aula, dependendo do fluxo real):
+        1.  O código SQL completo executado.
+        2.  A captura de tela ou cópia da tabela resultante.
+    *   **Critérios de Avaliação:**
+        *   Uso correto de `LEFT JOIN`.
+        *   Inclusão de todas as linhas da tabela esquerda.
+        *   Identificação explícita dos valores `NULL` para registros sem correspondência na tabela direita.
+
+2.  **Feedback Final (Opcional se tempo permitir):**
+    *   O professor projeta uma das soluções corretas geradas pelas duplas no quadro, destacando os pontos de atenção comuns (ex: esquecimento do alias de coluna ou uso indevido de `WHERE`).
+
+---
+
+## 3. Recursos Necessários
+
+*   **Hardware:** Computadores com acesso à internet e ambiente de desenvolvimento configurado (ex: Python + sqlite3, ou ferramentas como DB Browser for SQLite).
+*   **Software:** SQLite instalado ou via módulo do Python.
+*   **Material Didático:** Quadro branco/marcação para esquema relacional e sintaxe; Slide breve com estrutura SQL.
+
+## 4. Exemplo de Script de Entrega Esperado pelo Aluno
+
+```sql
+-- Consulta solicitada: Lista todos os produtos e seus fornecedores
+SELECT 
+    p.id AS id_produto, 
+    p.nome AS nome_produto, 
+    f.nome AS fornecedor_nome
+FROM 
+    produtos p
+LEFT JOIN 
+    fornecedores f ON p.fornecedor_id = f.id;
+
+-- Resultado Esperado (Exemplo parcial):
+-- | id_produto | nome_produto       | fornecedor_nome |
+-- |------------|--------------------|-----------------|
+-- | 1          | Notebook Pro       | A Tech          |
+-- | 2          | Monitor Ultra      | B Global        |
+-- | 3          | Cabo HDMI          | C Intermédia    |
+-- | 4          | Mouse Gamer        | NULL            <-- Cliente sem pedido aparece aqui
+```

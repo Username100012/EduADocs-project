@@ -1,0 +1,129 @@
+**Plano de Aula – Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca**
+
+---
+
+### **Disciplina:** Computação  
+**Carga horária:** 50 minutos  
+**Tema da aula:** Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca  
+**Nível de ensino:** Graduação em Computação  
+
+---
+
+## **Objetivos de Aprendizagem:**
+
+- Entender os conceitos de entidades, atributos, relacionamentos e cardinalidades no contexto de modelagem de dados.
+- Construir um diagrama entidade-relacionamento (ERD) que represente um sistema de empréstimos de biblioteca.
+- Justificar duas cardinalidades com base nas regras do sistema apresentado.
+
+---
+
+## **Materiais:**
+
+- Descrição do sistema de empréstimos de biblioteca
+- Papel, lápis
+- Quadro de quadro branco (ou papel quadriculado)
+- Pincel de giz (opcional)
+- Páginas de diagrama (opcional)
+
+---
+
+## **Metodologia:**
+
+Aula dividida em duas partes:
+
+1. **Exposição dialogada (20 minutos):** Introdução aos conceitos de modelagem ER, com exemplos práticos.
+2. **Resolução de exercícios em duplas (30 minutos):** O estudante constrói o diagrama com base na descrição do sistema.
+
+---
+
+## **Conteúdo da Aula:**
+
+### **1. Introdução à Modelagem Entidade-Relacionamento (10 minutos)**
+
+- Definição de entidade, atributo, relacionamento e cardinalidade.
+- Exemplo prático: sistema de empréstimos de biblioteca.
+- Apresentação de uma descrição do sistema (em anexo – ver abaixo).
+
+### **2. Exposição do Sistema de Empréstimos de Biblioteca (10 minutos)**
+
+**Descrição do Sistema:**
+
+O sistema de empréstimos de biblioteca permite que os usuários:
+
+- Cadastrarem-se como alunos ou professores.
+- Busquem livros por título, autor ou categoria.
+- Empréstiem livros com uma data de devolução.
+- Devolvam livros com possíveis multas.
+- Verifiquem o status de empréstimo de um livro.
+
+**Entidades envolvidas:**
+
+- **Aluno**
+- **Professor**
+- **Livro**
+- **Empréstimo**
+- **Multas**
+
+**Atributos:**
+
+- **Aluno:** código, nome, CPF, data de cadastro
+- **Professor:** código, nome, CPF, departamento
+- **Livro:** código, título, autor, ano, categoria
+- **Empréstimo:** código, data_emprestimo, data_devolucao, aluno_professor
+- **Multas:** código, valor, data_pagamento, emprestimo
+
+**Relacionamentos:**
+
+- **Aluno** empresta **Livro**
+- **Professor** empresta **Livro**
+- **Empréstimo** está associado a **Multas** (se aplicável)
+
+### **3. Exercício em Duplas (30 minutos)**
+
+- Os estudantes, em duplas, devem:
+  1. Identificar as entidades, atributos e relacionamentos do sistema.
+  2. Representar o diagrama ER com as entidades, atributos e relacionamentos.
+  3. Definir as cardinalidades para os relacionamentos, justificando a escolha.
+  4. Entregar o diagrama e uma justificativa de duas cardinalidades.
+
+---
+
+## **Avaliação:**
+
+- **Diagrama Entidade-Relacionamento:** 30 pontos
+- **Justificação de duas cardinalidades:** 20 pontos
+- **Participação e desempenho na atividade em duplas:** 20 pontos
+- **Total: 70 pontos**
+
+---
+
+## **Desenvolvimento da Aula (Horário sugerido):**
+
+| Tempo | Atividade |
+|-------|-----------|
+| 00:00 – 00:10 | Introdução ao tema e conceitos de modelagem ER |
+| 00:10 – 00:20 | Apresentação do sistema de empréstimos |
+| 00:20 – 00:30 | Explicação dos conceitos (entidades, atributos, relacionamentos, cardinalidades) |
+| 00:30 – ointo | Divisão em duplas e início da atividade prática |
+| 01:00 – 02:30 | Realização do exercício em duplas |
+| 02:30 – 02:50 | Apresentação dos diagramas e justificativas |
+| 02:50 – 03:00 | Conclusão da aula e resumo dos conceitos principais |
+
+---
+
+## **Apoio:**
+
+- **Descrição do Sistema (exemplo):**
+
+> Um sistema de empréstimo de biblioteca permite que alunos e professores emprestem livros. Cada livro pode ser emprestado por apenas um usuário por vez. Quando um livro é emprestado, ele deve ser devolvido em uma data específica. Se a devolução for atrasada, uma multa é aplicada. O sistema deve armazenar informações sobre os usuários, livros, empréstimos e multas.
+
+---
+
+## **Referências:**
+
+- *Modelo de Dados Relacional – Introdução à Modelagem de Dados* – Livro de Fundamentos de Banco de Dados
+- *UML e Diagramas de Entidade-Relacionamento* – Livro de Modelagem de Sistemas
+
+---
+
+**Fim do Plano de Aula**

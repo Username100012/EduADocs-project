@@ -1,0 +1,97 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** SELECT e WHERE em SQL  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100.  
+
+---
+
+### **1. Objetivo da Aula**
+Ao final da aula, os estudantes deverão ser capazes de:
+- Entender a sintaxe e a finalidade das cláusulas `SELECT` e `WHERE` em SQL.
+- Construir consultas SQL que filtrem dados com base em condições.
+- Escrever uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100.
+- Identificar e explicar quais registros foram excluídos pelo filtro.
+
+---
+
+### **2. Conteúdo Programático**
+- **Cláusula SELECT:** Seleciona os campos que desejamos visualizar.
+- **Cláusula WHERE:** Filtra os registros com base em condições lógicas.
+- **Exemplo de tabela de produtos:**
+  | ID | Nome         | Preço |
+  |----|--------------|-------|
+  | 1  | Mouse        | 50    |
+  | 2  | Teclado      | 120   |
+  | 3  | Monitor      | 300   |
+  | 4  | Notebook     | 2500  |
+  | 5  | Impressora   | 80    |
+
+---
+
+### **3. Metodologia**
+- **Exposição dialogada (15 minutos):**
+  - Introdução ao SQL e suas principais cláusulas.
+  - Demonstração de consultas com `SELECT` e `WHERE`.
+  - Explicação sobre como a cláusula `WHERE` filtra registros com base em condições.
+
+- **Resolução de exercícios em duplas (25 minutos):**
+  - Os alunos trabalharão em duplas para resolver uma atividade prática.
+  - Cada dupla receberá um banco de dados com a tabela de produtos.
+  - Eles devem escrever uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100.
+  - Após a escrita, eles devem explicar quais registros foram excluídos pelo filtro.
+
+- **Avaliação e correção (10 minutos):**
+  - Os alunos entregam a consulta SQL e a tabela resultante.
+  - O professor corrige e comenta sobre as respostas, destacando boas práticas e possíveis erros.
+
+---
+
+### **4. Materiais Necessários**
+- Computadores com instalação do SQLite.
+- Tabela de produtos com dados de exemplo (a ser criada no SQLite).
+- Quadro branco ou lousa para demonstração e explanação.
+- Folha de atividade para os alunos.
+
+---
+
+### **5. Estrutura da Aula**
+
+| **Tempo** | **Atividade** |
+|----------|----------------|
+| 0 – 15 min | Exposição dialogada sobre SELECT e WHERE. Exemplos e explicação. |
+| 15 – 40 min | Resolução de exercícios em duplas. Cada aluno escreve uma consulta SQL e explica os registros filtrados. |
+| 40 – 50 min | Entrega da consulta SQL e da tabela resultante. Comentários e correção da atividade. |
+
+---
+
+### **6. Avaliação**
+- **Critérios de Avaliação:**
+  - Corretude da consulta SQL.
+  - Exatidão da tabela resultante.
+  - Explicação clara sobre quais registros foram excluídos.
+  - Participação ativa e colaboração nas duplas.
+
+- **Entrega:**
+  - Cada aluno entregará uma cópia da consulta SQL e da tabela resultante.
+  - A explicação sobre os registros excluídos será feita individualmente ou em dupla.
+
+---
+
+### **7. Recursos Complementares**
+- Exemplos de consultas SQL com `WHERE` e `SELECT`.
+- Link para tutorial de SQLite (opcional).
+- Guia de sintaxe SQL para consulta rápida.
+
+---
+
+### **8. Considerações Finais**
+- A aula busca integrar teoria e prática, promovendo o entendimento de como filtrar dados em um banco de dados.
+- A utilização do SQLite facilita a aprendizagem prática e a visualização imediata dos resultados.
+- A colaboração em duplas estimula a troca de ideias e o aprendizado cooperativo.
+
+---
+
+**Professor:** [Nome do Professor]  
+**Turma:** [Nome da Turma]  
+**Data:** [Data da Aula]

@@ -1,0 +1,81 @@
+# Plano de Aula: Modelagem Entidade-Relacionamento (ER) para Sistemas de Empréstimos
+
+**Disciplina:** Engenharia de Software / Banco de Dados  
+**Público-alvo:** Estudantes de Graduação em Computação  
+**Duração Total:** 50 minutos  
+**Tema:** Modelagem Entidade-Relacionamento (ER) – Caso Prático: Sistema de Empréstimos de Biblioteca  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Identificar as entidades principais e seus atributos em um contexto real.
+*   Determinar os relacionamentos entre as entidades e definir suas cardinalidades (um-para-muitos, muitos-para-muitos).
+*   Esboçar um Diagrama Entidade-Relacionamento (DER) correto utilizando notação padrão (como Chen ou Crow's Foot).
+*   Justificar as escolhas de cardinalidade com base nas regras de negócio do sistema.
+
+### 2. Recursos Necessários
+*   Quadro branco e marcadores de cores diferentes.
+*   Folhas de papel A4 para os estudantes (para desenho em duplas).
+*   Lápis, borracha e canetas.
+*   Descrição textual do cenário do sistema de biblioteca (distribuída ou projetada no quadro).
+
+### 3. Desenvolvimento da Aula (Cronograma de 50 min)
+
+#### **Fase 1: Introdução e Contextualização (10 minutos)**
+*   **Exposição Dialogada (7 min):**
+    *   O professor apresenta o cenário: "Imagine uma biblioteca universitária onde precisamos controlar livros, membros, empréstimos e multas."
+    *   Perguntas-chave para a turma:
+        *   "Quem pode pegar um livro?" (Membros)
+        *   "O que é sendo emprestado?" (Livros)
+        *   "Qual evento conecta o membro ao livro?" (Empréstimo)
+        *   "Um livro pertence a uma só pessoa ou pode ser emprestado para vários?"
+    *   Revisão rápida dos conceitos de Entidade, Atributo, Relacionamento e Cardinalidade.
+
+*   **Leitura do Caso Prático (3 min):**
+    *   O professor projeta ou escreve no quadro as regras do sistema:
+        1.  Existem **Livros** com título, autor, ISBN e status (disponível/emprestado).
+        2.  Existem **Membros** com nome, matrícula e data de cadastro.
+        3.  Um **Empréstimo** ocorre quando um Membro pega um Livro em uma determinada Data.
+        4.  Regra de Negócio: Um livro pode ser emprestado para muitos membros ao longo do tempo. Um membro pode pegar muitos livros. Um empréstimo envolve exatamente um livro e um membro naquele momento específico.
+        5.  Existência de **Multas** associadas a um empréstimo, se o prazo for excedido (opcional para simplificar, focar apenas na relação principal Membro-Livro via Empréstimo).
+
+#### **Fase 2: Resolução Guiada e Atividade em Duplas (30 minutos)**
+*   **Instrução da Tarefa (5 min):**
+    *   A turma é dividida em duplas.
+    *   Cada dupla recebe uma folha em branco.
+    *   Objetivo: Desenhar o DER completo contendo as três entidades principais (*Livro*, *Membro*, *Empréstimo*), seus atributos, relacionamentos e cardinalidades.
+
+*   **Trabalho em Duplas (20 min):**
+    *   Os alunos discutem e desenham no papel. O professor circula pela sala observando as dificuldades comuns (ex: confundir o relacionamento direto com indireto, esquecer de identificar o atributo transiente 'Data' do empréstimo).
+    *   *Dica do Professor:* Lembre-os de que "Empréstimo" é uma entidade relacional (tabela associativa) necessária porque a relação entre Membro e Livro é muitos-para-muitos.
+
+*   **Apresentação Rápida e Feedback (5 min):**
+    *   Duas duplas voluntárias levantam o desenho para o quadro ou projetam sua solução (se houver projetor).
+    *   O professor corrige erros comuns no quadro, destacando:
+        *   A diferença entre a entidade `Livro` e a entidade relacional `Empréstimo`.
+        *   Como representar o atributo "Data do Empréstimo" (pertence à relação ou à entidade de vínculo?).
+
+#### **Fase 3: Avaliação e Encerramento (10 minutos)**
+*   **Entrega da Atividade:**
+    *   As duplas devem entregar a folha com o desenho finalizado.
+    *   Na folha, ao lado do diagrama, devem estar escritas as justificativas para duas cardinalidades específicas escolhidas pelo professor (ex: "Por que Membro-Livro é muitos-para-muitos?" e "Por que Livro-Empréstimo é um-para-muitos?").
+
+*   **Conclusão e Próximos Passos:**
+    *   O professor reforça que o próximo passo na vida do estudante será normalizar esse modelo para uma estrutura relacional (tabelas SQL).
+    *   Distribuição de uma atividade de casa baseada no mesmo cenário para refinar o diagrama.
+
+---
+
+### 4. Critérios de Avaliação
+A avaliação será qualitativa e quantitativa, focada nos entregues:
+1.  **Completude do Diagrama (50%):** O desenho deve conter todas as entidades mencionadas no caso, com atributos relevantes e setas de relacionamento claras.
+2.  **Correção das Cardinalidades (30%):** As cardinalidades devem respeitar a lógica dos muitos-para-muitos entre Membros e Livros, exigindo a entidade intermediária de empréstimo.
+3.  **Justificativa Teórica (20%):** A explicação escrita deve demonstrar entendimento lógico ("Um livro pode ser emprestado para vários membros historicamente, logo é Muitos-Para-Muitos").
+
+### 5. Sugestão de Resposta Esperada (Para o Professor)
+*   **Entidades:** `Membro`, `Livro`, `Empréstimo`.
+*   **Relacionamentos:**
+    *   `Membro` --< Empréstimo >-- `Livro` (Muitos-Para-Muitos).
+    *   A entidade `Empréstimo` contém os atributos: ID_Empréstimo, Data_Emprestimo, Data_Volta.
+*   **Justificativa Típica:** "A cardinalidade entre Membro e Livro é muitos-para-muitos porque não há restrição de um membro pegar apenas um livro nem um livro ser lido por uma única pessoa ao longo da história da biblioteca; portanto, precisamos de uma tabela intermediária (Empréstimo) para registrar cada transação individual."

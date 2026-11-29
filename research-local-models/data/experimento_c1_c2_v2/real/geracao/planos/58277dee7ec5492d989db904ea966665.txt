@@ -1,0 +1,46 @@
+**Plano de Aula: LEFT JOIN entre Clientes e Pedidos**
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração:** 50 minutos
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá:
+
+1. Entender a sintaxe e o significado do LEFT JOIN na linguagem SQL.
+2. Escrever uma consulta SQL que realize um LEFT JOIN entre as tabelas clientes e pedidos, listando todos os clientes e seus pedidos, preservando clientes sem pedidos.
+3. Identificar os valores NULL nos clientes sem pedidos.
+
+**Metodologia:**
+
+1. **Exposição Dialogada (10 minutos):**
+   - Introdução ao tópico: LEFT JOIN.
+   - Explicação da sintaxe e do significado do LEFT JOIN, destacando a diferença entre LEFT JOIN e INNER JOIN.
+   - Discussão sobre a preservação de dados em casos de não coincidência.
+
+2. **Resolução de Exercícios em Duplas (20 minutos):**
+   - Distribuição de computadores com SQLite, tabelas de clientes e pedidos preenchidas com dados de exemplo.
+   - Acompanhamento e orientação em grupos para que os estudantes escrevam consultas SQL para realizar o LEFT JOIN.
+   - Encorajamento para que os estudantes experimentem diferentes abordagens e resolvam problemas que podem surgir, como clientes sem pedidos.
+
+3. **Discussão e Exemplo em Grupo (10 minutos):**
+   - Pequena discussão em grupo sobre os resultados obtidos até então.
+   - Apresentação de um exemplo de consulta SQL escrita em sala, demonstrando como a consulta deve ser estruturada para obter os resultados desejados.
+
+4. **Avaliação (10 minutos):**
+   - Distribuição de um formulário com um cenário hipotético: uma lista de clientes e uma lista de pedidos.
+   - Os estudantes devem entregar uma consulta SQL que realize o LEFT JOIN entre as duas listas, preservando clientes sem pedidos.
+   - Além da consulta SQL, os estudantes também devem entregar a tabela resultante e identificar os valores NULL dos clientes sem pedidos.
+
+**Materiais:**
+
+- Computadores com SQLite, tabelas de clientes e pedidos com dados de exemplo.
+- Quadro para anotações e resolução de dúvidas.
+- Formulário de avaliação com cenário hipotético.
+
+**Considerações Finais:**
+
+- A prática ao longo da aula é fundamental. O professor deve ser ativo, interagindo com os estudantes e oferecendo ajuda quando necessária.
+- O uso de dados de exemplo e cenários práticos facilita a compreensão e o envolvimento dos estudantes.
+- A avaliação deve ser realizada de forma que os estudantes possam demonstrar suas habilidades de escrita de consultas SQL e compreensão do conceito de LEFT JOIN.

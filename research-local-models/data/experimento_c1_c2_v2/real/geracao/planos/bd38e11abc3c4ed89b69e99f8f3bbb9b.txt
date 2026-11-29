@@ -1,0 +1,141 @@
+# Plano de Aula: Fundamentos de Banco de Dados (SQL)
+
+**Disciplina:** Introdução aos Bancos de Dados  
+**Nível:** Graduação em Computação  
+**Tópico:** Seleção de Registros (`SELECT`) e Filtragem (`WHERE`)  
+**Duração Total:** 50 minutos  
+**Recursos Necessários:** Computadores com SQLite instalado, Quadro Branco/Projetor.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a sintaxe básica da linguagem SQL para extrair dados.
+*   Identificar o papel das cláusulas `SELECT` e `WHERE`.
+*   Construir consultas simples que filtrem registros baseados em condições específicas.
+*   Interpretar resultados de queries e entender como filtros alteram o conjunto de dados retornado.
+
+## 2. Conteúdo Programático
+*   Sintaxe básica: `SELECT coluna(s) FROM tabela`.
+*   O operador lógico `WHERE` para filtragem.
+*   Operador de comparação `>` (maior que).
+*   Execução prática no ambiente SQLite.
+
+---
+
+## 3. Desenvolvimento da Aula
+
+### Fase 1: Introdução e Exposição Dialogada (0 – 15 minutos)
+
+**Atividades:** O professor conduz a aula através de perguntas e respostas, utilizando o quadro branco para anotar conceitos-chave enquanto explica.
+
+**Roteiro Sugerido:**
+
+1.  **Contextualização (3 min):**
+    *   *Pergunta ao aluno:* "Imagine que você é um gerente de estoque e precisa gerar uma lista apenas dos produtos caros para enviar ao departamento financeiro. Como diria isso a um computador?"
+    *   *Resposta esperada:* Algo como "mostre-me os itens onde o preço seja alto".
+
+2.  **Definição de `SELECT` (5 min):**
+    *   O professor escreve no quadro: `SELECT nome, preco FROM produtos;`
+    *   *Explicação Dialogada:* "O que essa linha faz? Ela puxa tudo da tabela?"
+    *   *Pergunta:* "E se quisesse apenas o ID e não o nome?"
+    *   *Registro no quadro:* `SELECT id, preco FROM produtos;` (Destacar a lista de colunas antes do `FROM`).
+
+3.  **Introdução do `WHERE` (7 min):**
+    *   O professor apresenta um cenário: "Preciso dos produtos que custam mais de R$ 100".
+    *   Explica que o comando anterior trazia dados desnecessários e, pior, poderia trazer produtos baratos.
+    *   Apresenta a solução usando `WHERE`. Escreve no quadro: `SELECT ... FROM ... WHERE condição;`
+    *   *Explicação:* "A cláusula `WHERE` significa 'onde' ou 'sujeito'. Ela age como um filtro que elimina linhas antes de mostrar o resultado."
+
+---
+
+### Fase 2: Demonstração Prática e Resolução de Exercícios (15 – 40 minutos)
+
+**Configuração:** Os alunos trabalham em duplas em computadores com SQLite acessível. O professor monitora e circula pela sala.
+
+#### Atividade 1: Criação da Tabela e Inserção de Dados (5 min)
+O professor projeta no quadro a estrutura da tabela `produtos` e o comando para preenchê-la com dados fictícios variados.
+
+**Comando no Computador:**
+```sql
+-- Criar a tabela
+CREATE TABLE produtos (
+    id INTEGER PRIMARY KEY,
+    nome TEXT,
+    preco REAL
+);
+
+-- Inserção de dados de exemplo
+INSERT INTO produtos VALUES (1, 'Mouse Básico', 25.00),
+                           (2, 'Teclado Mecânico', 150.00),
+                           (3, 'Monitor 24 polegadas', 89.90),
+                           (4, 'Cadeira Ergonômica', 320.00),
+                           (5, 'Hub USB', 45.00);
+```
+*O professor explica que a tabela agora contém 5 registros com preços variados.*
+
+#### Atividade 2: Execução da Consulta Alvo (10 min)
+**Desafio:** Escreva uma consulta que selecione o `nome` e o `preco` dos produtos cujo preço seja superior a 100.
+
+*   **Passo A - Rascunho no Quadro:** O professor escreve a estrutura base:
+    ```sql
+    SELECT nome, preco 
+    FROM produtos 
+    -- aqui vai o filtro?
+    ```
+*   **Passo B - Proposta de Alunos:** Os alunos são convidados a propor onde colocar o filtro. O professor corrige ortografia e lógica no quadro.
+*   **Passo C - Execução:**
+    1.  Um aluno digita: `SELECT nome, preco FROM produtos WHERE preco > 100;`
+    2.  O outro aluno clica em Executar (`Run`).
+    3.  Observação do resultado: Apenas duas linhas (Teclado Mecânico e Cadeira Ergonômica) aparecem.
+
+#### Atividade 3: Discussão dos Registros Excluídos (5 min)
+*   *Pergunta ao grupo:* "Olhem para a tabela completa que temos no banco de dados e olhem para o resultado da query. Quais registros foram excluídos? Por quê?"
+*   **Análise:** Os alunos identificam que os produtos com preços 25, 89.90 e 45.00 não apareceram porque `25 > 100` é falso, `89.9 > 100` é falso e `45 > 100` é falso.
+*   **Conceito Chave:** Reforçar que o filtro atua antes da projeção de dados.
+
+#### Atividade 4: Exercício Autônomo em Duplas (10 min)
+Cada dupla recebe um novo comando no projetor para aplicar o conhecimento imediatamante:
+
+> *Comando:* Selecione o `nome` e o `preco` das pessoas (tabela `funcionarios`) que tenham mais de 25 anos. *(Nota: O professor pode instruir a criação da tabela rapidamente ou usar uma tabela já existente se houver tempo, mas para este plano focado em SELECT/WHERE, o foco é a lógica).*
+
+*Revisão Rápida:*
+```sql
+SELECT nome, idade 
+FROM funcionarios 
+WHERE idade > 25;
+```
+
+---
+
+### Fase 3: Avaliação e Fechamento (40 – 50 minutos)
+
+**Avaliação Prática:**
+Os estudantes devem entregar a consulta final escrita e interpretada.
+
+**Instruções para Entrega:**
+1.  Escreva o código SQL completo no caderno ou em um arquivo de texto.
+2.  Mostre (ou descreva detalhadamente) a tabela resultante que foi gerada na tela do computador.
+3.  Responda à seguinte pergunta em uma frase: "Explique quais registros foram excluídos pelo filtro e por qual motivo lógico."
+
+**Exemplo de Espera da Resposta:**
+> "Os registros com preço igual ou inferior a 100 (ex: Mouse Básico, Monitor) foram excluídos porque a condição `preco > 100` retornou falso para eles, restando apenas os produtos onde o valor do preço é estritamente maior que 100."
+
+**Feedback Imediato:**
+O professor passa em duplas verificando:
+*   Corretude da sintaxe (`SELECT`, `FROM`, `WHERE`).
+*   Uso correto do operador `>`.
+*   Capacidade de explicar a lógica de exclusão.
+
+---
+
+## 4. Recursos Didáticos e Materiais
+*   **Hardware:** Computadores com ambiente SQLite instalado (ou acesso via browser como DB Browser for SQLite).
+*   **Softwares:** SQLite, Bloco de Notas ou IDE simples.
+*   **Visualização:** Quadro branco para escrita da sintaxe durante a exposição dialogada.
+
+## 5. Critérios de Avaliação
+A nota será atribuída com base em:
+1.  **Corretude Sintática (40%):** Uso adequado das palavras-chave SQL.
+2.  **Precisão do Filtro (30%):** O resultado exato contendo apenas os registros que atendem à condição matemática.
+3.  **Compreensão Conceitual (30%):** Capacidade de explicar oralmente ou por escrito quais dados foram removidos e o motivo lógico da remoção.

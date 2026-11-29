@@ -1,0 +1,99 @@
+# Plano de Aula: Introdução ao SELECT e WHERE em SQL
+
+**Disciplina:** Fundamentos de Bancos de Dados / Sistemas de Informação  
+**Público-alvo:** Graduação em Computação (Nível Inicial)  
+**Duração Total:** 50 minutos  
+**Recursos Necessários:** Computadores com instalação do SQLite (ou acesso a um servidor SQL), Quadro e marcadores, Projetor (opcional para mostrar a interface).
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1.  Compreender a estrutura sintática básica da cláusula `SELECT`.
+2.  Entender a lógica de filtragem de dados utilizando a cláusula `WHERE`.
+3.  Escrever uma consulta SQL válida para recuperar registros específicos baseados em condições numéricas.
+4.  Analisar o resultado da execução, identificando quais linhas foram incluídas e quais foram excluídas pelo filtro.
+
+## 2. Estrutura da Aula (Cronograma de 50 min)
+
+| Tempo | Atividade | Descrição |
+| :--- | :--- | :--- |
+| **00-10 min** | **Exposição Dialogada (Teoria)** | Conceitos, sintaxe e demonstração ao vivo no quadro/computador. |
+| **10-45 min** | **Atividade Prática em Duplas** | Os alunos criam o script, executam no SQLite e analisam os resultados. |
+| **45-50 min** | **Encerramento e Entrega** | Discussão rápida dos resultados e submissão da tarefa. |
+
+---
+
+## 3. Desenvolvimento Detalhado
+
+### Parte 1: Exposição Dialogada (10 minutos)
+
+*   **Contextualização:** O professor inicia perguntando aos alunos como buscar informações específicas em uma planilha gigante sem abrir tudo. Introduz o conceito de "consulta" e "filtro".
+*   **Conceitos-Chave no Quadro:**
+    1.  **`SELECT`**: A ferramenta para "pescar" colunas específicas da tabela. Explicar que não precisamos mostrar todas as colunas (`*`), apenas as relevantes (ex: `nome`, `preco`).
+    2.  **`WHERE`**: O guarda-chuva lógico que decide quais linhas passam adiante. Explicar que ele é comparativo (igualdade, maior que, menor que).
+    3.  **Ordem de Execução Lógica:** Relembrar rapidamente que o banco processa a tabela inteira e *então* aplica o filtro (logo, não precisamos carregar tudo na memória antes de filtrar no código, mas logicamente o `WHERE` vem depois do `SELECT`).
+    4.  **Operadores Básicos:** Focar no operador `>` (maior que) para a tarefa do dia.
+
+*   **Demonstração ao Vivo (Comunicação com SQLite):**
+    *   O professor abre uma janela de terminal ou IDE com SQLite conectado à tabela `produtos`.
+    *   Mostra a tabela bruta (`SELECT * FROM produtos;`) contendo cerca de 10 linhas mistas (alguns abaixo de 100, alguns acima).
+    *   Executa a consulta alvo:
+        ```sql
+        SELECT nome, preco FROM produtos WHERE preco > 100;
+        ```
+    *   Explica o resultado: "Vejam que só apareceram os itens caros. Os de 50 reais sumiram por quê? Porque não satisfazem a condição do `WHERE`."
+
+### Parte 2: Resolução de Exercícios em Duplas (30 minutos)
+
+*   **Organização:** A turma é dividida em duplas. Cada dupla recebe um computador com o SQLite rodando e acesso à base de dados `produtos.db` (tabela pré-populada).
+*   **Tarefa dos Alunos:**
+    1.  Conectar ao banco de dados.
+    2.  Visualizar a tabela completa para entender o contexto.
+    3.  Escrever no editor de texto ou linha de comando a consulta solicitada: Selecionar `nome` e `preco` onde `preco > 100`.
+    4.  Executar a consulta e observar a saída na tela do SQLite.
+    5.  **Análise Crítica:** Identificar manualmente quais linhas da tabela original *não* apareceram no resultado e por que (valores de preço <= 100).
+*   **Circulação do Professor:** O professor caminha entre as duplas, corrigindo erros de sintaxe comuns (esquecer o ponto e vírgula, usar espaços errados na string, esquecer a cláusula WHERE) e orientando sobre a análise dos dados.
+
+### Parte 3: Encerramento e Avaliação (10 minutos)
+
+*   **Discussão Rápida:** Perguntar a duas duplas diferentes como elas interpretaram o resultado. "Por que exatamente esses registros foram excluídos?".
+*   **Entrega da Tarefa:**
+    Os estudantes devem salvar seu arquivo de script (`.sql`) ou fazer um print da tela contendo:
+    1.  O código SQL escrito.
+    2.  A tabela resultante exibida pelo SQLite.
+    3.  Um breve comentário textual (pode ser no próprio arquivo ou em um documento anexo) explicando quais registros foram excluídos e o motivo lógico (ex: "Foram excluídos os produtos 'Camisa' (50), 'Café' (20) pois seus preços não superaram 100").
+*   **Fechamento:** O professor reforça que essa é a base para consultas mais complexas (JOINs, agrupamentos) e encerra a aula.
+
+---
+
+## 4. Critérios de Avaliação da Aula
+
+A entrega final será avaliada com base nos seguintes pontos:
+1.  **Correção Sintática:** A consulta SQL está escrita corretamente?
+2.  **Precisão Lógica:** A tabela resultante corresponde exatamente aos itens com preço > 100?
+3.  **Análise de Dados:** O estudante identificou corretamente os registros filtrados (excluídos) e forneceu a explicação lógica correta sobre o motivo da exclusão.
+
+## 5. Material de Apoio para o Professor (Script SQL de Exemplo)
+
+*Caso precise preparar o banco de dados antes da aula, utilize este script para criar a tabela `produtos` no SQLite:*
+
+```sql
+CREATE TABLE produtos (
+    id INTEGER PRIMARY KEY,
+    nome TEXT NOT NULL,
+    preco REAL NOT NULL
+);
+
+INSERT INTO produtos (nome, preco) VALUES 
+('Notebook Gamer', 2500.00),
+('Mouse Sem Fio', 45.50),
+('Teclado Mecânico', 180.00),
+('Monitor Curvo', 850.00),
+('Cadeira de Escritório', 320.00),
+('Luminária LED', 60.00),
+('Smartphone X', 1200.00),
+('Fones Bluetooth', 90.00),
+('Tablet Pro', 450.00),
+('Cabo USB-C', 25.00);
+```

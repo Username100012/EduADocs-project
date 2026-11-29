@@ -1,0 +1,47 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**
+
+**Duração:** 50 minutos
+
+**Objetivo de Aprendizagem:** Escrever uma consulta SQL que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabela de pedidos com dados de exemplo
+* Quadro para anotações
+
+**Metodologia:**
+
+1. **Introdução (5 minutos)**
+
+   - Apresente o objetivo da aula e a importância do comando GROUP BY em SQL.
+   - Faça uma breve revisão sobre os comandos de agrupamento e contagem.
+
+2. **Exposição Dialogada (15 minutos)**
+
+   - Explique o que é o comando GROUP BY e como ele é utilizado para agrupar os registros de uma tabela.
+   - Mostre exemplos de como agrupar os registros por diferentes colunas.
+   - Explique o que é o comando COUNT e como ele é utilizado para contar o número de registros em cada grupo.
+   - Mostre exemplos de como usar COUNT em conjunto com GROUP BY para obter a contagem de registros em cada grupo.
+
+3. **Resolução de Exercícios (20 minutos)**
+
+   - Forneça uma tabela de pedidos com dados de exemplo e peça aos estudantes que, em duplas, escrevam uma consulta SQL que agrupe os registros da tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+   - Encoraje os estudantes a utilizar o comando GROUP BY e COUNT para resolver o problema.
+
+4. **Avaliação (10 minutos)**
+
+   - Peça que os estudantes entreguem suas consultas SQL e tabelas de contagens por cliente.
+   - Avalie as consultas e tabelas apresentadas pelos estudantes, verificando se elas estão corretas e atendem ao objetivo proposto.
+
+**Avaliação:**
+
+- **Consulta SQL:** A consulta deve ser capaz de agrupar os registros da tabela de pedidos pelo identificador do cliente e contar os pedidos de cada grupo.
+- **Tabela de Contagens por Cliente:** A tabela deve conter a contagem de pedidos para cada cliente.
+- **Demonstração:** O estudante deve demonstrar como os registros formam cada grupo e como foi realizada a contagem de pedidos em cada grupo.
+
+**Considerações Finais:**
+
+- O tempo da aula pode variar dependendo do nível de dificuldade e da velocidade dos estudantes.
+- Encoraje os estudantes a revisar os conceitos de GROUP BY e COUNT antes da próxima aula.
+- Peça feedback dos estudantes sobre a aula, para melhorar o conteúdo e a apresentação em futuras aulas.

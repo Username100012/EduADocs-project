@@ -1,0 +1,136 @@
+**Plano de Aula: SELECT e WHERE em SQL**  
+**Disciplina:** Banco de Dados  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Objetivo:** Compreender e aplicar os comandos SELECT e WHERE em consultas SQL para filtrar registros em uma tabela.  
+**Materiais:** Computador com SQLite, tabela de produtos com dados de exemplo, quadro branco, papel e lápis.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+Boa tarde, pessoal! Hoje vamos aprender sobre dois comandos essenciais no SQL: **SELECT** e **WHERE**.  
+Você já viu como consultar dados em uma tabela?  
+**Aluno:** Sim, já fizemos isso, mas acho que não sabemos como filtrar os dados.
+
+**Professor:**  
+Exato! Hoje vamos aprender a selecionar apenas os registros que atendem a certos critérios. Por exemplo, selecionar todos os produtos com preço acima de 100 reais.  
+Vamos começar com a teoria?
+
+---
+
+### **2. Aula Teórica (10 minutos)**
+
+**Professor:**  
+Vamos falar sobre o comando **SELECT**, que é usado para extrair dados de uma tabela.  
+Por exemplo:  
+```sql
+SELECT * FROM Produtos;
+```
+Isso vai mostrar todos os registros da tabela **Produtos**.
+
+Agora, para filtrar esses registros, usamos o **WHERE**.  
+O WHERE permite especificar condições. Por exemplo:  
+```sql
+SELECT * FROM Produtos WHERE Preço > 100;
+```
+Isso vai mostrar apenas os produtos com preço maior que 100 reais.
+
+**Professor:**  
+Vamos ver um exemplo da tabela que vamos usar. A tabela **Produtos** tem as seguintes colunas:  
+- ID  
+- Nome  
+- Preço  
+- Categoria  
+
+E os dados de exemplo são:
+
+| ID | Nome        | Preço | Categoria |
+|----|-------------|-------|-----------|
+| 1  | Notebook    | 1200  | Eletrônicos |
+| 2  | Mouse       | 50    | Eletrônicos |
+| 3  | Caneta      | 2     | Escritório |
+| 4  | Impressora  | 800   | Eletrônicos |
+| 5  | Caderno     | 15    | Escritório |
+
+**Professor:**  
+Com base nessa tabela, quais são os registros que seriam excluídos se usarmos `WHERE Preço > 100`?
+
+**Aluno:** O Mouse e o Caderno.
+
+**Professor:**  
+Correto! Esses dois teriam seus preços menores que 100 reais.  
+Agora, vamos fazer uma atividade prática.
+
+---
+
+### **3. Atividade Prática em Duplas (20 minutos)**
+
+**Professor:**  
+Vamos trabalhar em duplas. Cada dupla vai receber um computador com o SQLite instalado e uma tabela **Produtos** com os dados acima.
+
+**Instruções para as duplas:**
+
+1. Abra o SQLite e crie a tabela **Produtos** com os dados apresentados.
+2. Escreva uma consulta SQL que selecione o **Nome** e o **Preço** dos produtos com preço **superior a 100**.
+3. Execute a consulta e anote os resultados obtidos.
+4. Explique quais registros foram **excluídos** pelo filtro.
+
+**Professor:**  
+Estou aqui para ajudar se precisarem. Vamos ver como foi a execução.
+
+---
+
+### **4. Resolução em Grupo (10 minutos)**
+
+**Professor:**  
+Vamos reunir as duplas para compartilhar as respostas.  
+Quem quiser, pode mostrar a consulta e a tabela resultante.
+
+**Exemplo de consulta:**
+
+```sql
+SELECT Nome, Preço FROM Produtos WHERE Preço > 100;
+```
+
+**Resultado:**
+
+| Nome     | Preço |
+|----------|-------|
+| Notebook | 1200  |
+| Impressora | 800 |
+
+**Explicação dos registros excluídos:**
+- Mouse (50 reais)
+- Caneta (2 reais)
+- Caderno (15 reais)
+
+**Professor:**  
+Muito bem! Todos entenderam o conceito. Vamos resumir.
+
+---
+
+### **5. Resumo e Avaliação (5 minutos)**
+
+**Professor:**  
+Hoje aprendemos a usar os comandos **SELECT** e **WHERE** para filtrar registros em uma tabela.  
+Você deve entregar:
+
+- A consulta SQL que seleciona o **Nome** e o **Preço** dos produtos com preço **superior a 100**.
+- A tabela resultante da consulta.
+- Uma explicação dos registros que foram excluídos.
+
+**Professor:**  
+Se tiver dúvidas, podem me perguntar. Até a próxima aula!
+
+---
+
+### **6. Tarefas para Casa (opcional)**
+
+- Repita a atividade com uma tabela de sua escolha (ex: clientes, funcionários).
+- Explique com um exemplo os operadores **>**, **<**, **>=**, **<=**, **=**, e **!=** no WHERE.
+
+---
+
+**Fim da aula.**

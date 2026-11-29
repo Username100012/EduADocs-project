@@ -1,0 +1,132 @@
+## Plano de Aula: Funções com Parâmetros e Retorno em Python
+
+**Disciplina:** Programação Estruturada / Introdução à Programação
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Funções com Parâmetros e Retorno em Python
+**Duração:** 50 minutos
+**Objetivo Geral:** Capacitar os estudantes a definir, chamar e utilizar funções em Python, compreendendo o papel dos parâmetros de entrada e do valor de retorno.
+
+---
+
+### 1. Objetivos de Aprendizagem Específicos (Ao final da aula, o estudante deverá ser capaz de):
+
+1. **Compreender** o conceito de modularização de código através de funções.
+2. **Implementar** uma função em Python que aceite múltiplos argumentos (parâmetros).
+3. **Utilizar** a instrução `return` para devolver um valor processado da função.
+4. **Implementar** uma função específica que receba três notas e retorne a média aritmética dessas notas.
+
+### 2. Recursos Necessários:
+
+* **Hardware:** Computadores com acesso à internet e sistema operacional adequado.
+* **Software:** Python 3 instalado, Editor de Código (VS Code, PyCharm, Jupyter Notebook, etc.).
+* **Materiais:** Projetor, Quadro branco/Flipchart, Conjuntos de notas de exemplo (para discussão).
+
+### 3. Estrutura da Aula (Cronograma de 50 minutos)
+
+| Tempo Estimado | Atividade | Metodologia | Foco Principal |
+| :---: | :--- | :--- | :--- |
+| 0-10 min | **Introdução e Conceituação** | Exposição Dialogada | O que é modularização? Por que usar funções? Sintaxe básica (`def`). |
+| 10-20 min | **Parâmetros e Retorno** | Exposição Dialogada + Demonstração Prática | Diferença entre argumentos e parâmetros. Uso de `return`. Exemplos simples (soma, multiplicação). |
+| 20-25 min | **Exemplo Guiado (Média)** | Exposição Dialogada + Demonstração no Quadro | Definição da função `calcular_media(n1, n2, n3)`. |
+| 25-45 min | **Resolução de Exercícios em Duplas** | Aprendizagem Colaborativa (Hands-on) | Implementação da função de média e testes com casos de exemplo. |
+| 45-50 min | **Conclusão e Avaliação** | Revisão Rápida + Orientações de Entrega | Síntese dos conceitos e explicação da tarefa de avaliação. |
+
+---
+
+### 4. Detalhamento das Atividades
+
+#### A. Introdução e Conceituação (10 minutos)
+
+* **Início (2 min):** Pergunta disparadora: "Se tivéssemos que calcular a média de 100 alunos, quantas linhas de código teríamos para repetir a mesma lógica? Como podemos evitar repetição?" (Conduzir a discussão para o conceito de **Modularização**).
+* **Conceito de Função (5 min):** Apresentar a função como um bloco de código reutilizável que executa uma tarefa específica.
+    * Apresentar a sintaxe básica: `def nome_da_funcao(parametro1, parametro2):`
+    * Explicar que os **Parâmetros** são variáveis esperadas na definição da função (os "ingredientes").
+* **Demonstração Rápida (3 min):** Exemplo simples de função sem retorno, apenas para impressão:
+    ```python
+    def saudar(nome):
+        print(f"Olá, {nome}!")
+    saudar("Maria")
+    ```
+
+#### B. Parâmetros e Retorno (10 minutos)
+
+* **O Poder do `return` (5 min):** Diferenciar o `print` (que mostra um valor, mas não o devolve) do `return` (que devolve um valor para ser usado em outra parte do código).
+    * **Exemplo prático no quadro:** Função que soma dois números e *retorna* o resultado.
+    ```python
+    def somar(a, b):
+        resultado = a + b
+        return resultado
+    
+    # Demonstração de uso:
+    soma_total = somar(5, 3) # A variável soma_total recebe o valor 8
+    print(soma_total)
+    ```
+* **Discussão Guiada (5 min):** Reforçar a importância de usar `return` quando o resultado da função precisa ser usado em cálculos subsequentes, e não apenas exibido.
+
+#### C. Exemplo Guiado: Média Aritmética (5 minutos)
+
+* **Problema:** Calcular a média de três notas ($N_1, N_2, N_3$).
+* **Modelagem no Quadro:**
+    1. **Entrada:** Três notas (Parâmetros: $n_1, n_2, n_3$).
+    2. **Processamento:** Soma e divisão por 3.
+    3. **Saída:** O valor da média (Retorno).
+* **Codificação Conjunta:** Escrever a função no quadro e no editor de código, guiando os alunos:
+    ```python
+    def calcular_media(n1, n2, n3):
+        media = (n1 + n2 + n3) / 3
+        return media
+    ```
+
+#### D. Resolução de Exercícios em Duplas (20 minutos)
+
+* **Instrução:** Os alunos devem se dividir em duplas. Eles devem abrir o editor de código e implementar a função `calcular_media` (ou replicá-la) e, crucialmente, **testá-la**.
+* **Exercício de Teste:** Utilizando os seguintes conjuntos de notas de exemplo (fornecidos pelo professor):
+    1. **Caso Ideal:** (7.0, 8.0, 9.0) $\rightarrow$ Média esperada: 8.0
+    2. **Caso Baixo:** (4.0, 5.0, 3.0) $\rightarrow$ Média esperada: 4.0
+    3. **Caso Variado:** (10.0, 6.5, 7.5) $\rightarrow$ Média esperada: 8.0
+* **Ação:** As duplas devem escrever o código de chamada e imprimir os resultados para cada um dos três casos de teste.
+    ```python
+    # Exemplo de como testar (deve ser feito pelos alunos)
+    nota1 = 7.0
+    nota2 = 8.0
+    nota3 = 9.0
+    resultado = calcular_media(nota1, nota2, nota3)
+    print(f"A média é: {resultado}")
+    ```
+* **Monitoramento:** O professor circula pela sala, corrigindo erros conceituais (ex: usar `print` em vez de `return`, passar argumentos incorretos) e reforçando a sintaxe.
+
+#### E. Conclusão e Avaliação (5 minutos)
+
+* **Síntese (3 min):** Revisitar os pontos chave: Funções organizam o código. Parâmetros recebem os dados de entrada. `return` envia o resultado processado de volta para onde a função foi chamada.
+* **Instruções de Avaliação (2 min):** Esclarecer o requisito de entrega:
+    * O estudante deve entregar um script contendo a função `calcular_media`.
+    * O script deve demonstrar **três chamadas** à função com argumentos diferentes (usando os casos de teste ou outros) e **imprimir** o valor de retorno de cada chamada.
+
+---
+
+### 5. Avaliação (Entrega)
+
+**Critérios de Sucesso:** O estudante deve entregar um arquivo `.py` que cumpra rigorosamente os seguintes pontos:
+
+1. **Definição Correta:** Presença da função `calcular_media(n1, n2, n3)`.
+2. **Lógica Correta:** A função deve calcular e **retornar** a média aritmética corretamente.
+3. **Demonstração de Uso:** O código deve conter pelo menos três linhas que chamam a função com diferentes conjuntos de notas.
+4. **Verificação:** As chamadas devem demonstrar o valor de retorno (ex: armazenando em uma variável e imprimindo, ou imprimindo diretamente o resultado da chamada).
+
+**Exemplo de código esperado (para referência do professor):**
+
+```python
+def calcular_media(n1, n2, n3):
+    """Calcula e retorna a média de três notas."""
+    return (n1 + n2 + n3) / 3
+
+# Demonstração das chamadas
+media1 = calcular_media(7.0, 8.0, 9.0)
+print(f"Média 1: {media1}")
+
+media2 = calcular_media(4.0, 5.0, 3.0)
+print(f"Média 2: {media2}")
+
+media3 = calcular_media(10.0, 6.5, 7.5)
+print(f"Média 3: {media3}")
+```

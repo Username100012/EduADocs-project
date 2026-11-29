@@ -1,0 +1,61 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+* O estudante será capaz de utilizar a cláusula SELECT para selecionar colunas específicas em uma tabela.
+* O estudante será capaz de utilizar a cláusula WHERE para filtrar registros em uma tabela com base em condições.
+* O estudante será capaz de criar uma consulta SQL que selecione apenas os registros que atendam a determinadas condições.
+
+**Materiais:**
+
+* Computador com SQLite instalado
+* Tabela de produtos com dados de exemplo
+* Quadro para anotações
+
+**Aula:**
+
+**Tempo 1-5 minutos: Introdução**
+
+* Apresente o tema da aula: SELECT e WHERE em SQL.
+* Peça aos alunos que compartilhem suas expectativas sobre o que aprenderão hoje.
+
+**Tempo 5-15 minutos: Exposição Dialogada - SELECT**
+
+* Pergunte aos alunos se eles sabem o que é a cláusula SELECT em SQL.
+* Explique que a cláusula SELECT é utilizada para selecionar colunas específicas em uma tabela.
+* Mostre exemplos de consultas SELECT utilizando a tabela de produtos com dados de exemplo:
+ + `SELECT * FROM produtos;` (seleciona todas as colunas)
+ + `SELECT nome, preço FROM produtos;` (seleciona apenas colunas nome e preço)
+* Peça aos alunos para compartilhar suas observações sobre as consultas SELECT.
+
+**Tempo 15-25 minutos: Exposição Dialogada - WHERE**
+
+* Pergunte aos alunos se eles sabem o que é a cláusula WHERE em SQL.
+* Explique que a cláusula WHERE é utilizada para filtrar registros em uma tabela com base em condições.
+* Mostre exemplos de consultas WHERE utilizando a tabela de produtos com dados de exemplo:
+ + `SELECT * FROM produtos WHERE preço > 100;` (seleciona registros onde preço é maior que 100)
+ + `SELECT * FROM produtos WHERE nome = 'Produto X';` (seleciona registros onde nome é igual a 'Produto X')
+* Peça aos alunos para compartilhar suas observações sobre as consultas WHERE.
+
+**Tempo 25-40 minutos: Resolução de Exercícios em Duplas**
+
+* Distribua a seguinte tarefa aos alunos:
+ + Escrever uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100.
+ + Executar a consulta em SQLite e obter a tabela resultante.
+ + Identificar quais registros foram excluídos pelo filtro.
+* Permita que os alunos trabalhem em duplas para resolver o exercício.
+
+**Tempo 40-50 minutos: Avaliação**
+
+* Peça que os alunos entreguem a consulta SQL e a tabela resultante.
+* Pergunte aos alunos quais registros foram excluídos pelo filtro e por quê.
+* Avalie a consulta SQL e a explicação dos alunos.
+
+**Conclusão:**
+
+* Recapitule os principais conceitos aprendidos na aula: SELECT e WHERE em SQL.
+* Peça aos alunos para compartilhar suas impressões sobre a aula e sugerir melhorias para futuras aulas.
+
+Essa estrutura de aula permite aos alunos aprender e praticar a seleção de colunas e o filtro de registros em uma tabela com base em condições, utilizando a cláusula SELECT e WHERE em SQL. Ao final da aula, os alunos estarão aptos a criar consultas SQL que atendam a necessidades específicas de seleção e filtro.

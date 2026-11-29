@@ -1,0 +1,88 @@
+## Plano de Aula: Modelagem Entidade-Relacionamento (MER) para Sistema de Empréstimos de Biblioteca
+
+**Disciplina:** Banco de Dados / Engenharia de Software (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Modelagem Entidade-Relacionamento (MER) de um Sistema de Empréstimos de Biblioteca
+**Duração:** 50 minutos
+**Objetivo Geral:** Ao final desta aula, o estudante deverá ser capaz de construir um Diagrama Entidade-Relacionamento (MER) que represente corretamente as entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.
+
+---
+
+### 1. Objetivos Específicos de Aprendizagem (OEA)
+
+Ao final da aula, o estudante deverá ser capaz de:
+
+1. **Identificar** as principais entidades (conceitos) presentes em um sistema de biblioteca.
+2. **Definir** os atributos relevantes para cada entidade.
+3. **Estabelecer** os relacionamentos lógicos entre as entidades.
+4. **Determinar** as cardinalidades corretas (1:1, 1:N, N:M) para cada relacionamento, justificando-as com base nas regras de negócio.
+5. **Desenhar** o MER final utilizando a notação padrão (ex: Chen ou UML, a ser definida pelo professor).
+
+### 2. Recursos e Materiais
+
+* **Para o Professor:** Quadro branco/projetor, pincel/caneta, cópias do enunciado do sistema (se houver).
+* **Para os Alunos:** Caderno, lápis, papel, canetas.
+
+### 3. Estrutura da Aula (Cronograma Detalhado)
+
+| Tempo Estimado | Etapa da Aula | Atividade Principal | Metodologia |
+| :---: | :--- | :--- | :--- |
+| 0-5 min | **Introdução e Contextualização** | Apresentação do tema, objetivos e revisão rápida de conceitos básicos (Entidade, Atributo, Relacionamento). | Exposição Dialogada |
+| 5-15 min | **Descrição do Sistema (Levantamento de Requisitos)** | Apresentação detalhada do cenário do sistema de empréstimos de biblioteca. Discussão guiada sobre o que precisa ser armazenado. | Exposição Dialogada/Brainstorming |
+| 15-25 min | **Modelagem Conceitual (Construção do MER)** | Demonstração passo a passo (no quadro) de como transformar as regras do negócio em entidades, atributos e relacionamentos. Foco na identificação de chaves primárias e relacionamentos. | Exposição Dialogada Guiada |
+| 25-45 min | **Resolução de Exercícios em Duplas** | Os alunos aplicam o conhecimento em um exercício prático (diferente do quadro) em duplas, construindo seu próprio MER. O professor circula, orientando e sanando dúvidas. | Prática Colaborativa (Duplas) |
+| 45-50 min | **Conclusão e Avaliação** | Breve fechamento dos conceitos-chave. Instruções claras sobre a entrega da avaliação. | Feedback e Síntese |
+
+---
+
+### 4. Detalhamento Metodológico
+
+#### A. Exposição Dialogada (25 minutos)
+
+**Fase 1: Introdução (5 min)**
+* **Professor:** Inicia perguntando: "O que precisamos registrar em uma biblioteca? Quem usará? O que será emprestado?"
+* **Revisão:** Reforçar a diferença entre Entidade (substantivo que existe no mundo real, ex: Livro, Usuário) e Atributo (característica da entidade, ex: Título, Nome).
+
+**Fase 2: Descrição do Sistema de Empréstimos (10 min)**
+O professor apresenta o cenário (exemplo de sistema):
+
+> **Cenário do Sistema:** "Nossa biblioteca precisa gerenciar livros, usuários e os empréstimos. **Livros** possuem um ISBN (único), título, ano de publicação e status (disponível/emprestado). **Usuários** possuem um ID de matrícula, nome completo e e-mail. Um **Usuário** pode pegar emprestado vários **Livros**, mas um **Livro** pode ser emprestado por apenas um **Usuário** por vez. Cada **Empréstimo** deve registrar a data de empréstimo e a data prevista de devolução."
+
+* **Discussão Guiada:** O professor guia os alunos para identificar as entidades (Livro, Usuário, Empréstimo). Em seguida, pergunta sobre os atributos e como os elementos se conectam.
+
+**Fase 3: Construção do MER no Quadro (10 min)**
+* O professor desenha o MER no quadro, seguindo a lógica da descrição:
+    * **Entidades:** Usuário, Livro, Empréstimo.
+    * **Relacionamentos:**
+        * Usuário $\leftrightarrow$ Empréstimo (Um Usuário realiza N Empréstimos).
+        * Livro $\leftrightarrow$ Empréstimo (Um Livro está em N Empréstimos ao longo do tempo, mas em um momento só está em 1).
+    * **Cardinalidades:** Foco na justificativa: Por que é 1:N e não N:M? (Pois o Empréstimo é a entidade de ligação que registra a ocorrência específica).
+
+#### B. Resolução de Exercícios em Duplas (20 minutos)
+
+* **Instrução:** Os alunos, em duplas, receberão um pequeno conjunto de regras adicionais ou deverão refinar o MER inicial (ex: "Adicione a entidade 'Editora' e vincule-a aos Livros").
+* **Execução:** As duplas trabalham em seus próprios papéis para construir o diagrama completo.
+* **Monitoramento:** O professor circula pela sala, atuando como consultor, questionando as escolhas: "Por que você definiu essa cardinalidade? Qual regra de negócio suporta isso?"
+
+#### C. Conclusão e Avaliação (5 minutos)
+
+* **Síntese:** O professor consolida os pontos principais: A modelagem é a ponte entre a necessidade do negócio e a estrutura do banco de dados.
+* **Entrega:** Os alunos recebem o enunciado da avaliação.
+
+---
+
+### 5. Avaliação (Tarefa Pós-Aula)
+
+**Formato:** Entrega individual (ou em dupla, dependendo da política do curso).
+
+**O que deve ser entregue:**
+
+1. **Diagrama Entidade-Relacionamento (MER)** completo e bem desenhado do sistema de empréstimos de biblioteca, incluindo entidades, atributos (com chaves primárias destacadas) e os relacionamentos com suas respectivas cardinalidades.
+2. **Justificativa Escrita:** O estudante deverá escolher **dois** relacionamentos distintos no seu diagrama e escrever um parágrafo justificando a cardinalidade escolhida (ex: "A cardinalidade entre Usuário e Empréstimo é 1:N, pois um único Usuário pode registrar múltiplos eventos de empréstimo, mas cada registro de Empréstimo pertence a exatamente um Usuário.").
+
+---
+### Notas para o Professor
+
+* **Adaptação de Notação:** Se o curso focar em UML, utilize a notação de "Association Classes" e "Multiplicidade". Se focar em teoria de bancos de dados, a notação de Chen é mais adequada. Mantenha a notação consistente.
+* **Gestão do Tempo:** O tempo é apertado. Seja muito rigoroso na transição entre a exposição (teoria) e a prática (aplicação).
+* **Foco na Justificativa:** Reforce que a parte mais importante do MER não é apenas desenhar, mas **justificar** o porquê de cada ligação (a regra de negócio é o motor da modelagem).

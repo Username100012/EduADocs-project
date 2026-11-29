@@ -1,0 +1,55 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**
+
+**Título da Aula:** Funções com Parâmetros e Retorno em Python
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo de Aprendizagem:**
+
+* Entender a definição e a implementação de funções com parâmetros e retorno em Python.
+* Implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+* Demonstrar a função com chamadas com seus argumentos e respectivos valores de retorno.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Introdução** (5 minutos)
+ * Apresentar o tópico das funções com parâmetros e retorno em Python.
+ * Discutir a importância das funções em programação.
+2. **Exposição Dialogada** (15 minutos)
+ * Explorar a sintaxe de definição de funções em Python.
+ * Discutir os tipos de parâmetros: nomeados, não nomeados, variáveis.
+ * Mostrar exemplos de funções com parâmetros e retorno.
+3. **Exercícios em Duplas** (20 minutos)
+ * Distribuir os alunos em duplas e fornecer um conjunto de notas de exemplo.
+ * Pedir que as duplas crie uma função que calcule a média aritmética de três notas.
+ * Circulare as duplas para ajudar e oferecer feedback.
+4. **Demonstração e Avaliação** (10 minutos)
+ * Pedir que as duplas compartilhem suas funções com a classe.
+ * Avaliar as funções e fornecer feedback.
+ * Pedir que os alunos demonstrem três chamadas com seus argumentos e respectivos valores de retorno.
+
+**Materiais:**
+
+* Computador com Python 3
+* Editor de código
+* Conjuntos de notas de exemplo
+* Quadro
+
+**Avaliação:**
+
+* Entrega da função: 30%
+* Demonstração de chamadas: 40%
+* Feedback e avaliação individual: 30%
+
+**Estrutura do Plano de Aula:**
+
+1. Introdução (5 minutos)
+2. Exposição Dialogada (15 minutos)
+3. Exercícios em Duplas (20 minutos)
+4. Demonstração e Avaliação (10 minutos)
+
+**Conclusão:**
+
+Essa aula visa proporcionar aos alunos uma compreensão sólida de funções com parâmetros e retorno em Python, além de praticar a implementação de uma função que calcule a média aritmética de três notas. A avaliação individual e a demonstração de chamadas com os argumentos e valores de retorno garantem que os alunos entendam a utilidade das funções em programação.

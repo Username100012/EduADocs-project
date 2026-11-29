@@ -1,0 +1,82 @@
+## Plano de Aula: Listas em Python - Filtragem de Números Pares
+
+**Disciplina:** Estruturas de Dados / Programação Orientada a Objetos (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Listas em Python (Foco em Iteração e Filtragem)
+**Duração:** 50 minutos
+**Data:** [Inserir Data]
+**Instrutor:** [Seu Nome]
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Objetivo Geral:** Capacitar o estudante a manipular estruturas de dados fundamentais em Python para resolver problemas algorítmicos básicos.
+
+**Objetivo Específico (Ao final da aula):** Ao final da aula, o estudante deverá ser capaz de construir uma nova lista contendo **apenas os números pares** de uma lista de inteiros fornecida, **preservando a ordem original** dos elementos.
+
+### 2. Metodologia de Ensino
+
+A aula será estruturada em duas fases principais, seguindo a metodologia **Exposição Dialogada** seguida de **Resolução de Exercícios em Duplas**.
+
+* **Exposição Dialogada (Teoria e Demonstração):** Apresentação dos conceitos de forma interativa, estimulando a participação dos alunos para construir o conhecimento.
+* **Prática Guiada (Exercícios em Duplas):** Os alunos aplicarão o conhecimento adquirido em um ambiente colaborativo para solidificar o aprendizado.
+
+### 3. Materiais Necessários
+
+* **Tecnológicos:** Computador com Python 3 instalado, Editor de Código (VS Code, PyCharm, ou Jupyter Notebook), Projetor.
+* **Didáticos:** Quadro branco/Flipchart e canetas para anotações e esquemas.
+* **Recursos:** Listas de exemplo pré-definidas.
+
+---
+
+### 4. Cronograma Detalhado (50 Minutos)
+
+| Tempo (Min.) | Etapa da Aula | Atividade do Instrutor | Atividade do Aluno | Recursos |
+| :----------: | :------------ | :---------------------- | :------------------ | :------- |
+| 0 - 5 min | **Introdução e Revisão** | Apresentar o tema ("Listas em Python"). Revisar brevemente o que é uma lista (mutabilidade, indexação). Apresentar o objetivo de aprendizagem do dia. | Participar da discussão, relembrar conceitos básicos de listas. | Quadro |
+| 5 - 15 min | **Exposição Dialogada: O Conceito de Paridade** | Explicar a lógica da verificação de paridade usando o operador Módulo (`%`). Demonstrar como iterar sobre uma lista (`for item in lista:`). Mostrar o conceito de *filtragem* (criar uma nova estrutura). | Observar a demonstração, fazer perguntas sobre o uso de `%` e `for`. | Projetor, Código de Exemplo |
+| 15 - 25 min | **Construção da Solução (Guidance)** | Guiar a turma na construção do código passo a passo: 1. Inicializar lista vazia. 2. Loop `for`. 3. Condicional `if` (verificação de par). 4. Adição (`.append()`) à nova lista. **(Foco na sintaxe e lógica)**. | Seguir o instrutor no editor de código, anotando a lógica central. | Computador, Editor |
+| 25 - 45 min | **Resolução de Exercícios em Duplas** | Divisão dos alunos em duplas. Apresentar o desafio principal e os casos de teste (ver seção 6). Circular pela sala, auxiliando e orientando, mas sem dar a resposta pronta. | Trabalhar em duplas para implementar a função de filtragem, testando com os casos fornecidos. | Computador, Listas de Teste |
+| 45 - 50 min | **Conclusão e Avaliação** | Pedir que 1 ou 2 duplas compartilhem suas soluções e demonstrem os resultados nos casos de teste. Revisar os pontos chave (Iteração + Condicional + Filtragem). Informar sobre a entrega da avaliação. | Apresentar o código, discutir as abordagens, tirar dúvidas finais. | Projetor, Quadro |
+
+---
+
+### 5. Detalhamento da Exposição Dialogada (Exemplo de Diálogo)
+
+**Instrutor:** "Pessoal, hoje vamos aprimorar nosso uso de listas. Se eu tenho uma lista de números, como eu consigo pegar *apenas* os pares sem perder a ordem? Pensem em um filtro."
+
+**(Espera a resposta dos alunos)**
+
+**Instrutor:** "Certo. Para verificar se um número é par, qual operador matemático usamos? Sim, o Módulo (`%`). Se `número % 2` for igual a zero, ele é par."
+
+**(Demonstração em tempo real no editor de código):**
+
+```python
+lista_original = [1, 2, 3, 4, 5, 6]
+lista_pares = [] # <-- 1. Inicializamos o recipiente
+for numero in lista_original: # <-- 2. Iteramos sobre cada elemento
+    if numero % 2 == 0: # <-- 3. Aplicamos o filtro
+        lista_pares.append(numero) # <-- 4. Adicionamos ao novo recipiente
+print(lista_pares) # Saída esperada: [2, 4, 6]
+```
+
+### 6. Estrutura da Avaliação (Entrega e Demonstração)
+
+A avaliação será prática e focada na robustez do código. Cada dupla deve entregar o script Python contendo a função de filtragem e demonstrar os seguintes cenários:
+
+**Função Esperada:** `filtrar_pares(lista: list[int]) -> list[int]`
+
+**Casos de Teste Obrigatórios:**
+
+1. **Lista Padrão:** `[10, 1, 4, 7, 2]` $\rightarrow$ Esperado: `[10, 4, 2]`
+2. **Lista Vazia:** `[]` $\rightarrow$ Esperado: `[]`
+3. **Lista Sem Pares:** `[1, 3, 5, 7]` $\rightarrow$ Esperado: `[]`
+4. **Lista com Valores Repetidos:** `[2, 2, 3, 4, 4, 1]` $\rightarrow$ Esperado: `[2, 2, 4, 4]`
+
+---
+
+### 7. Reflexão Pós-Aula (Para o Instrutor)
+
+* **Pontos de Dificuldade Comuns:** Geralmente, os alunos lutam para entender por que precisam criar uma *nova* lista em vez de modificar a original (questão de imutabilidade conceitual do filtro).
+* **Próximos Passos:** Na aula seguinte, podemos explorar abordagens mais "Pythônicas" para este problema, como **List Comprehensions**, que oferece uma sintaxe mais concisa para a mesma lógica.

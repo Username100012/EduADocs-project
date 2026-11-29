@@ -1,0 +1,78 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+**Duração:** 50 minutos
+
+**Objetivo:** Implementar uma estrutura if/elif/else em Python para classificar números inteiros como positivos, negativos ou zero.
+
+**Estrutura de Aula:**
+
+1. **Introdução e Exposição Dialogada (10 minutos)**
+
+*   Ensaio de apresentação da estrutura if/elif/else em Python.
+*   Explicação das condições e operadores de comparação.
+*   Exemplo de como criar um programa simples que aceite números inteiros e mostre o resultado da classificação.
+
+**Emissão de Exemplos:**
+
+*   Exemplo de código com números inteiros positivos, negativos e zero.
+*   Exemplo de como usar if, elif e else em um programa simples.
+
+2. **Entrenamento em Exercícios (20 minutos)**
+
+*   Divisão do programa em partes menores.
+*   Explicação dos passos a seguir para implementar o programa.
+*   Exemplos de como resolver problemas com if, elif e else.
+
+**Emissão de Exemplos:**
+
+*   Exemplo de como resolver problemas com if, elif e else.
+*   Exemplo de como implementar o programa em um ambiente de escritório.
+
+3. **Prática em Duplas (15 minutos)**
+
+*   Divisão em duplas.
+*   Explicação da importância de trabalhar em equipe.
+*   Exemplo de como resolver problemas em equipe.
+
+**Emissão de Exemplos:**
+
+*   Exemplo de como trabalhar em equipe.
+*   Exemplo de como resolver problemas em duplas.
+
+4. **Entrega e Avaliação (10 minutos)**
+
+*   O estudante deve entregar o programa implementado.
+*   O professor avalia a execução do programa e entrega feedback.
+
+**Quadro:**
+
+| Número | Positivo | Negativo | Zero | Resultado |
+| :--- | :--- | :--- | :--- | :--- |
+| 1   | **1**   | 0    | 0   | **Zero** |
+| 2   | **2**   | 0    | 0   | **Zero** |
+| 3   | **3**   | 0    | 0   | **Zero** |
+| 4   | **4**   | 0    | 0   | **Zero** |
+| 5   | **5**   | 0    | 0   | **Zero** |
+
+**Observações:**
+
+*   O programa deve ser implementado em Python.
+*   O programa deve ser executado em um ambiente de escritório.
+*   O programa deve ser validado e feedback dado pelo professor.
+
+**Regras de Exame:**
+
+*   O programa deve ser executado corretamente.
+*   O programa deve ser validado e feedback dado pelo professor.
+*   O programa deve ser entregue em um formato adequado.
+
+**Pontuação:**
+
+*   10 pontos por apresentação e explicação adequadas.
+*   10 pontos por implementação do programa.
+*   10 pontos por feedback de professor.
+
+**Observações adicionais:**
+
+*   O programa deve ser revisado e corrigido para garantir a precisão e a consistência.
+*   O programa deve ser testado em diferentes cenários para garantir a sua robustez.

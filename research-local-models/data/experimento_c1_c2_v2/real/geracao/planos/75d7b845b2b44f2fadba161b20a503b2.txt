@@ -1,0 +1,120 @@
+**PLANO DE AULA EM PORTUGUÊS – GRADUAÇÃO EM COMPUTAÇÃO**  
+**Tema:** SELECT e WHERE em SQL  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Material:** Computador com SQLite, tabela de produtos com dados de exemplo, quadro  
+
+---
+
+### **1. Contextualização (5 min)**  
+**Professor:**  
+“Nós já vimos a diferença entre **SELECT** e **WHERE**. O **SELECT** é usado para selecionar dados de uma tabela, e o **WHERE** é um *cláusula de filtro* que permite escolher apenas os registros que atendem a uma condição. Hoje, vamos praticar essa combinação, especificamente com o exemplo de uma loja de produtos.”
+
+**Estimativa (1 min):**  
+“Já sabem o que será o resultado? Qualquer produto com preço maior que 100 será selecionado, mostrando apenas o nome e o preço.”
+
+---
+
+### **2. Exposição Dialogada (15 min)**  
+**Professor:**  
+“Vamos revisar o conceito. O **SELECT** é o comando que diz ao banco qual informação queremos. O **WHERE** é uma condição, no nosso caso, ‘preço > 100’. Quando combinamos, fica:”
+
+> `SELECT nome, preco FROM produtos WHERE preco > 100;`
+
+**Professor (com exemplo):**  
+“Vamos supor que temos uma tabela chamada **produtos** com os seguintes dados:  
+- Produto A: preço 50  
+- Produto B: preço 120  
+- Produto C: preço 95  
+- Produto D: preço 150  
+
+Se aplicarmos o filtro **preco > 100**, quais produtos aparecerão? Quais serão excluídos?  
+*Respostas esperadas:*  
+- Aplicado ao produto A (50 ≤ 100) → excluído  
+- Aplicado ao produto B (120 > 100) → incluído  
+- Aplicado ao produto C (95 ≤ 100) → excluído  
+- Aplicado ao produto D (150 > 100) → incluído  
+
+Logo, a consulta devolve apenas B e D.”
+
+**Estimativa (5 min):**  
+“Vamos testar isso agora no SQLite. Digamos que a tabela já exista com os dados. Digamos que a tabela seja assim:  
+
+| nome   | preco |
+|--------|-------|
+| Produto A | 50 |
+| Produto B | 120 |
+| Produto C | 95 |
+| Produto D | 150 |
+
+E a consulta é:  
+`SELECT nome, preco FROM produtos WHERE preco > 100;`  
+
+O que devemos obter?  
+*Resposta:* Produto B (120) e Produto D (150). Os demais são excluídos porque não atendem à condição.”
+
+---
+
+### **3. Resolução de Exercícios em Duplas (20 min)**  
+**Professor:**  
+“Agora, em duplas, vocês vão trabalhar com um novo conjunto de dados. O banco já está configurado com a tabela **produtos**, que contém 8 registros. Sua missão é escrever uma consulta **SELECT nome, preco FROM produtos WHERE preco > 100**; e depois, apresentar os resultados na tela.”
+
+**Instruções:**  
+1. Abra o SQLite (arquivo: `produtos.db`).  
+2. Execute a consulta: `SELECT nome, preco FROM produtos WHERE preco > 100;`  
+3. Anote os registros retornados.  
+4. Reflita: *Quais produtos foram excluídos e por quê?*  
+
+**Atividade guiada (5 min):**  
+“Se o resultado for:  
+- Produto A: 50 → excluído (50 ≤ 100)  
+- Produto B: 120 → incluído  
+- Produto C: 95 → excluído (95 ≤ 100)  
+- Produto D: 150 → incluído  
+- Produto E: 105 → incluído  
+- Produto F: 80 → excluído  
+- Produto G: 110 → incluído  
+
+Qual é o total de produtos incluídos? 4.”  
+
+**Professor (intervenção):**  
+“Observem que o filtro **preco > 100** é **estritamente maior que 100**, não maior ou igual. Portanto, produtos com preço exatamente 100 não são incluídos.”
+
+---
+
+### **4. Conclusão e Avaliação (10 min)**  
+**Professor:**  
+“Agora, cada dupla deve entregar:  
+1. A consulta SQL escrita.  
+2. A tabela resultante (exibida no SQLite).  
+3. Uma explicação clara: *Quais registros foram excluídos e por quê?*  
+
+*Exemplo de explicação:*  
+‘O filtro WHERE preco > 100 exclui produtos com preço menor ou igual a 100. Assim, produtos A (50), C (95), F (80) foram excluídos porque não atendem à condição. Foram incluídos apenas B (120), D (150), E (105), G (110).’”
+
+**Avaliação:**  
+- **Correção da consulta:** 10 pontos  
+- **Apresentação da tabela:** 10 pontos  
+- **Explicação clara:** 10 pontos  
+- **Total: 30 pontos**
+
+---
+
+### **5. Resumo Final (5 min)**  
+**Professor:**  
+“Hoje, aprendemos que o **SELECT** traz os dados que queremos, e o **WHERE** filtra os registros com base em uma condição. A combinação é poderosa:  
+`SELECT nome, preco FROM produtos WHERE preco > 100;`  
+Isso nos permite obter apenas os produtos caros, sem precisar percorrer todos os dados.”
+
+---
+
+### **Resumo da Aula**  
+- **Tópicos:** SELECT e WHERE em SQL  
+- **Objetivo:** Escrever consulta `SELECT nome, preco FROM produtos WHERE preco > 100;`  
+- **Resultado esperado:** Produtos com preço > 100  
+- **Técnica:** Exposição dialogada + exercício em duplas  
+- **Avaliação:** Consulta + tabela + explicação  
+
+---  
+**Professor:** Boa aula!

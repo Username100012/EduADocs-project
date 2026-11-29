@@ -1,0 +1,150 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** LEFT JOIN entre clientes e pedidos  
+**Duração:** 50 minutos  
+**Nível:** Graduação  
+**Modalidade:** Exposição dialogada + Resolução de exercícios em duplas  
+**Ferramenta:** SQLite  
+**Objetivo:** Que o estudante escreva uma consulta LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos, e identifique os valores NULL resultantes.
+
+---
+
+### **Objetivos da Aula**
+1. Compreender o uso da operação `LEFT JOIN` em consultas SQL.
+2. Listar todos os clientes e seus pedidos, mesmo que um cliente não tenha feito nenhum pedido.
+3. Identificar os valores `NULL` que aparecem nas colunas de pedidos de clientes sem pedidos.
+4. Praticar a escrita de consultas SQL com SQLite.
+
+---
+
+### **Materiais Necessários**
+- Computador com sistema operacional Linux ou Windows (com SQLite instalado e no PATH).
+- Tabelas já criadas com dados de exemplo: `clientes` e `pedidos`.
+- Quadro branco ou slide com a estrutura das tabelas.
+- Planilha com dados de exemplo (para distribuição).
+- Acesso à ferramenta `sqlite3` ou qualquer IDE com suporte ao SQLite.
+
+---
+
+### **Estrutura das Tabelas (exemplo)**
+
+```sql
+CREATE TABLE clientes (
+    id_cliente INTEGER PRIMARY KEY,
+    nome TEXT,
+    email TEXT
+);
+
+CREATE TABLE pedidos (
+    id_pedido INTEGER PRIMARY KEY,
+    id_cliente INTEGER,
+    produto TEXT,
+    valor REAL,
+    FOREIGN KEY (id_cliente) REFERENCES clientes(id_cliente)
+);
+```
+
+**Dados de exemplo:**
+
+```sql
+INSERT INTO clientes (id_cliente, nome, email) VALUES
+(1, 'Ana Silva', 'ana@example.com'),
+(2, 'Bruno Costa', 'bruno@example.com'),
+(3, 'Clara Mendes', 'clara@example.com'),
+(4, 'Davi Oliveira', 'davi@example.com');
+
+INSERT INTO pedidos (id_pedido, id_cliente, produto, valor) VALUES
+(1, 1, 'Laptop', 1200.00),
+(2, 1, 'Mouse', 25.00),
+(3, 3, 'Teclado', 80.00);
+```
+
+---
+
+### **Atividade: Exposição Dialogada (15 minutos)**
+
+**Instrutor:**  
+"Vamos falar sobre a operação `LEFT JOIN` no SQLite. Por que ela é importante?  
+- O `LEFT JOIN` permite combinar tabelas mantendo todos os registros da tabela esquerda (clientes), mesmo que não haja correspondência na tabela direita (pedidos).  
+- Ou seja, todos os clientes aparecerão, mas os pedidos de clientes sem pedidos terão valores `NULL` nas colunas de `produto`, `valor`, etc."
+
+**Pergunta ao grupo:**  
+"Se fizermos um `LEFT JOIN` entre `clientes` e `pedidos`, o que será retornado?"  
+(Esperar respostas: "Todos os clientes, com os pedidos dos que os têm, e `NULL` para os sem pedidos.")
+
+**Exemplo de consulta a ser mostrada:**
+
+```sql
+SELECT 
+    c.nome,
+    c.email,
+    p.produto,
+    p.valor
+FROM clientes c
+LEFT JOIN pedidos p ON c.id_cliente = p.id_cliente;
+```
+
+**Dica:** "A tabela `pedidos` tem 3 registros, mas 2 clientes (2 e 4) não têm pedidos. O `LEFT JOIN` garantirá que eles apareçam com `NULL` nos campos do pedido."
+
+---
+
+### **Atividade em Duplas: Resolução de Exercício (25 minutos)**
+
+**Tarefa:**  
+"Escrevam juntos uma consulta `LEFT JOIN` que liste todos os clientes e seus pedidos, preservando clientes sem pedidos. Use a tabela SQLite com os dados de exemplo. Se um cliente não tiver pedidos, as colunas do pedido devem mostrar `NULL`."
+
+**Quadro com a estrutura da consulta:**
+
+| Campo        | Tipo             |
+|--------------|------------------|
+| c.nome       | TEXT             |
+| c.email      | TEXT             |
+| p.produto    | TEXT (NULL)      |
+| p.valor      | REAL (NULL)      |
+
+**Instruções:**  
+1. Formem duplas.  
+2. Leiam os dados de exemplo.  
+3. Escrevam a consulta no computador.  
+4. Execute a consulta e gerem a tabela resultante.  
+5. Identifiquem os clientes sem pedidos (ex: Davi Oliveira) e os valores `NULL` que aparecerão.
+
+**Tempo:** 20 minutos para elaboração e execução.  
+**15 minutos para apresentação e feedback.**
+
+---
+
+### **Encerramento e Apresentação dos Resultados (5 minutos)**
+
+**Instrutor:**  
+"Agora, cada dupla apresenta sua consulta e o resultado da tabela. Destaque os valores `NULL` que aparecem nas colunas de produto e valor. Explique por que isso acontece."
+
+**Exemplo de saída esperada:**
+
+| nome        | email            | produto | valor |
+|-------------|------------------|---------|-------|
+| Ana Silva   | ana@example.com  | Laptop  | 1200  |
+| Ana Silva   | ana@example.com  | Mouse   | 25.00 |
+| Clara Mendes| clara@example.com| Teclado | 80.00 |
+| Bruna Costa | bruno@example.com| NULL    | NULL  |
+| Davi Oliveira| davi@example.com | NULL    | NULL  |
+
+---
+
+### **Avaliação (Formativa)**
+
+**Entrega:**  
+- Consulta SQL correta (usando `LEFT JOIN` entre `clientes` e `pedidos`).  
+- Tabela resultante com todos os clientes, incluindo os sem pedidos.  
+- Identificação correta dos valores `NULL` nos clientes sem pedidos.
+
+**Critérios de avaliação:**  
+- Correção sintática da consulta.  
+- Preservação de todos os clientes.  
+- Uso adequado de `NULL` para indicar ausência de pedidos.  
+- Clareza na apresentação.
+
+---
+
+### **Resumo Final**
+
+Aula concluída com sucesso. O estudante demonstrou domínio da operação `LEFT JOIN` no SQLite, aplicou o conceito em uma consulta prática e conseguiu identificar os valores `NULL` que indicam clientes sem pedidos. A abordagem dialogada e a resolução em duplas favoreceram a aprendizagem colaborativa e o entendimento profundo do tema.

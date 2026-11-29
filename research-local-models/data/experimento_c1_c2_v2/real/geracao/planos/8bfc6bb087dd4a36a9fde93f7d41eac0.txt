@@ -1,0 +1,89 @@
+# Plano de Aula: Introdução a `SELECT` e `WHERE` em SQL
+
+**Disciplina:** Bancos de Dados I  
+**Público-alvo:** Graduação em Computação (Semestre inicial)  
+**Tempo Total:** 50 minutos  
+**Ambiente:** Laboratório de Informática com instalação do SQLite (ou acesso online ao SQLite Playground/SQLFiddle).
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a sintaxe básica da cláusula `SELECT` para recuperação de dados específicos.
+*   Utilizar a cláusula `WHERE` para aplicar condições de filtragem em conjuntos de dados.
+*   Escrever uma consulta SQL que selecione apenas registros onde o preço do produto seja superior a 100.
+*   Interpretar os resultados, identificando quais linhas foram excluídas pelo filtro lógico.
+
+---
+
+## 2. Recursos e Materiais Necessários
+*   Computadores com acesso à internet ou ambiente local com SQLite instalado.
+*   Arquivo de script SQL contendo a criação da tabela `produtos` e inserção de dados simulados (ex: `create_table_produtos.sql`).
+*   Quadro branco/marcador para explicação conceitual inicial.
+*   Projetor multimídia (opcional, para mostrar exemplos em tempo real).
+
+---
+
+## 3. Desenvolvimento da Aula (Cronograma)
+
+### Momento 1: Introdução e Contextualização (5 minutos)
+*   **Exposição Dialogada:** O professor inicia a aula questionando a turma: *"Imagine que temos uma prateleira com 1.000 produtos, mas vocês só interessam pelos itens caros. Como o computador pode 'enxergar' apenas esses itens sem mostrar os baratos?"*
+*   **Conceito Chave:** Explicar que o banco de dados armazena tudo, mas a linguagem SQL permite "perguntar" (query) especificamente o que se deseja ver.
+*   **Introdução à Sintaxe:** Apresentar no quadro a estrutura básica:
+    ```sql
+    SELECT colunas_especificas
+    FROM tabela
+    WHERE condição;
+    ```
+    *   Destacar que `SELECT` define *o que* queremos ver.
+    *   Destacar que `WHERE` define *quais* linhas devemos manter.
+
+### Momento 2: Demonstração Teórica e Sintaxe (10 minutos)
+*   **Exemplo Prático no Quadro/Tela:**
+    Criar uma tabela mental ou escrita no quadro: `produtos(id, nome, preco)`.
+    Dados de exemplo hipotéticos:
+    *   Laptop X (R$ 800)
+    *   Mouse Y (R$ 45)
+    *   Teclado Z (R$ 120)
+    *   Pen Drive A (R$ 30)
+*   **Execução de Código:** O professor executa no terminal/projetor o comando para criar a tabela e inserir esses dados (usando SQLite).
+    ```sql
+    CREATE TABLE produtos (id INTEGER, nome TEXT, preco REAL);
+    INSERT INTO produtos VALUES (1, 'Laptop X', 800.00),
+                                (2, 'Mouse Y', 45.00),
+                                (3, 'Teclado Z', 120.00),
+                                (4, 'Pen Drive A', 30.00);
+    ```
+*   **Consulta Sem Filtro:** Executar `SELECT nome, preco FROM produtos;` e mostrar que todos aparecem.
+*   **Aplicação do Filtro:** Introduzir a cláusula `WHERE`. Escrever no quadro: `WHERE preco > 100`. Explicar que o operador `>` compara valores numéricos e retorna verdadeiro (true) apenas para linhas que satisfazem a lógica booleana.
+
+### Momento 3: Resolução de Exercícios em Duplas (25 minutos)
+*   **Organização:** Os alunos formam duplas. Cada dupla recebe um computador com o script já carregado na base SQLite.
+*   **Tarefa Principal:**
+    1.  Escrever no editor de texto ou terminal a consulta que seleciona `nome` e `preco` de produtos com `preco > 100`.
+    2.  Executar a consulta.
+    3.  Analisar o resultado: Listar quais registros apareceram e, crucialmente, **explicar quais foram excluídos** (os que tinham preço <= 100).
+*   **Desafio Opcional (para grupos mais rápidos):** Tentar modificar a consulta para usar `AND` (ex: `WHERE preco > 100 AND nome LIKE '%X%'`) e discutir se ainda atende ao objetivo principal.
+*   **Circulação:** O professor monitora as duplas, auxiliando quem estiver com dúvidas sobre sintaxe ou lógica de comparação.
+
+### Momento 4: Encerramento e Avaliação Rápida (10 minutos)
+*   **Entrega:** Cada dupla entrega no compartilhamento da sala (ou via chat/email rápido):
+    1.  O código SQL escrito.
+    2.  Um print ou tabela com os resultados.
+    3.  Uma breve explicação escrita: *"O filtro excluiu os registros [Mouse Y e Pen Drive A] porque seus preços não satisfazem a condição > 100."*
+*   **Feedback Imediato:** O professor projeta um exemplo de resposta correta e corrige rapidamente erros comuns (como esquecer o ponto e vírgula ou confundir operadores).
+*   **Resumo Final:** Reforçar que `SELECT` puxa dados, mas `WHERE` faz a triagem lógica antes da exibição.
+
+---
+
+## 4. Critérios de Avaliação
+A avaliação será processual e baseada na entrega final do momento 4:
+*   **Correção Sintática (40%):** O código SQL está correto? (`SELECT`, `FROM`, `WHERE`, parênteses, pontuação).
+*   **Acerto Lógico (40%):** A consulta retornou exatamente os produtos acima de 100? Os registros excluídos identificados na explicação correspondem corretamente aos dados da tabela.
+*   **Clareza da Explicação (20%):** A justificativa textual sobre quais registros foram descartados e por quê está clara e coerente com os dados exibidos.
+
+---
+
+## 5. Recursos Adicionais para o Professor
+*   *Dica de Ouro:* Se houver alunos que esquecem a vírgula após a última coluna no `SELECT`, lembre-os: "O banco de dados é rigoroso; se não houver ponto e vírgula final, ele dará erro de sintaxe".
+*   *Adaptação:* Caso o tempo seja apertado na etapa prática, o professor pode fornecer o código da consulta pronta apenas para que os alunos analisem a lógica e expliquem o resultado, focando no entendimento conceitual.

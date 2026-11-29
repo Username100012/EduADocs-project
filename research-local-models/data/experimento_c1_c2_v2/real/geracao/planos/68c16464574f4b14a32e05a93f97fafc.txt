@@ -1,0 +1,94 @@
+# Plano de Aula: Listas em Python (Nível Graduação)
+
+**Tópico:** Manipulação de Listas – Filtragem e Preservação de Ordem  
+**Disciplina:** Programação I / Estruturas de Dados  
+**Público-alvo:** Estudantes de graduação em Computação  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada → Resolução de exercícios em duplas  
+**Materiais necessários:** Projetor, computador com Python 3 e Jupyter Notebook ou IDE (VS Code/PyCharm), quadro branco.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Compreender a estrutura interna de listas em Python (mutabilidade).
+*   Utilizar list comprehensions ou loops (`for`/`while`) para filtrar elementos baseados em condições específicas.
+*   Garantir a preservação da ordem original dos elementos ao extrair subconjuntos.
+*   Identificar cenários críticos, como listas vazias ou com duplicatas, aplicando lógica correta de iteração.
+
+---
+
+## 2. Desenvolvimento da Aula (50 min)
+
+### Fase 1: Exposição Dialogada e Conceituação (15 min)
+
+**Objetivo:** Introduzir o conceito de filtragem e a importância da ordem na lista.
+
+1.  **Quebra-gelo (3 min):**
+    *   O professor projeta no quadro: `lista = [1, 2, 3, 4, 5, 6]`.
+    *   Pergunta ao aluno: *"Se eu querer extrair apenas os números pares, qual seria a lógica? E se o resultado fosse uma lista nova ou uma modificada?"*
+    *   Discutir brevemente a diferença entre criar uma nova lista vs. modificar a existente (mutabilidade).
+
+2.  **Conceito Chave: List Comprehension e Iteração (10 min):**
+    *   O professor explica que, para preservar a ordem, precisamos iterar sequencialmente sobre a lista original e decidir se o elemento é mantido ou descartado.
+    *   Apresenta a sintaxe da **List Comprehension**: `[x for x in iterable if condição]`.
+    *   **Exemplo Prático no Quadro:**
+        ```python
+        numeros = [10, 4, 8, 2, 6, 5, 3]
+        pares = [n for n in numeros if n % 2 == 0]
+        print(pares) # Output: [10, 4, 8, 2, 6]
+        ```
+    *   **Discussão:** O professor destaca que o operador `%` (módulo) retorna 0 apenas para divisores exatos de 2.
+
+### Fase 2: Resolução de Exercícios em Duplas (25 min)
+
+**Objetivo:** Aplicar o conhecimento em cenários complexos e validar a robustez do código.
+
+*   **Organização:** Os alunos formam duplas. Cada dupla possui um editor de código aberto no computador.
+*   **Desafio:** Escrever uma função chamada `filtrar_pares` que aceite uma lista como argumento e retorne uma nova lista com apenas os pares, mantendo a ordem original.
+
+**Cenários de Teste (Avaliação In-aula):**
+O professor projeta três casos específicos na tela para que as duplas executem e verifiquem o comportamento:
+
+1.  **Lista Vazia:** `filtrar_pares([])`
+    *   *Expectativa:* Devolver `[]` sem erros de índice ou vazamento.
+2.  **Sem Pares:** `filtrar_pares([1, 3, 5])`
+    *   *Expectativa:* Devolver `[]`.
+3.  **Com Repetidos e Ordem:** `filtrar_pares([4, 2, 8, 2, 6])`
+    *   *Nota para alunos:* O exercício pede preservar a ordem original. Se o número `2` aparecer duas vezes na entrada, ele deve aparecer duas vezes na saída (diferente de usar um `Set`, que remove duplicatas).
+
+**Guia do Professor durante a atividade:**
+*   Circular pela sala verificando se os alunos estão usando loops ou list comprehensions corretamente.
+*   Alertar para erros comuns: tentar modificar a lista original enquanto ela está sendo iterada (pode causar pular elementos em alguns linguagens, embora em Python `for` seja seguro em relação à estrutura, mas alterar o tamanho da lista durante a iteração pode confundir). Recomendar fortemente a criação de uma nova lista.
+*   Verificar se os alunos estão imprimindo o resultado para cada caso específico solicitado na avaliação.
+
+### Fase 3: Fechar e Avaliação Formal (10 min)
+
+**Objetivo:** Consolidar o aprendizado através da entrega do produto final.
+
+1.  **Apresentação Rápida (5 min):**
+    *   Escolher 2 ou 3 duplas para apresentarem seus códigos no projetor.
+    *   Exigir a execução das três test cases mencionados acima.
+    *   Discutir brevemente: *"Como o código lida com a lista vazia?"* e *"O que acontece se eu inserir '5' na lista de inteiros? (Tratamento de tipos - opcional, mas recomendado em computação)".*
+
+2.  **Entrega Formal (5 min):**
+    *   Os estudantes devem salvar seu arquivo com o nome `filtrar_pares.py` ou `.py`.
+    *   **Requisito da Entrega:** O código deve conter:
+        *   A função de filtragem.
+        *   Um bloco de testes (`if __name__ == "__main__":`) que execute explicitamente as três situações solicitadas (Lista vazia, sem pares, com repetidos).
+    *   O professor verificará se o código rodou corretamente e se a saída impressa no terminal corresponde à expectativa (ordem preservada, duplicatas mantidas).
+
+---
+
+## 3. Critérios de Avaliação
+
+A nota final será composta por:
+1.  **Correção da Lógica (60%):** A função extrai apenas os pares sem introduzir erros de sintaxe ou lógica de iteração.
+2.  **Tratamento de Casos Extremos (25%):** O código lida corretamente com listas vazias e não gera exceções (`IndexError`, etc.).
+3.  **Preservação de Ordem e Dados (15%):** A saída mantém a posição original dos elementos e, crucialmente, preserva duplicatas se existirem na entrada (diferenciação entre lista e conjunto).
+
+## 4. Recursos Didáticos Sugeridos
+
+*   **Python 3.x:** Garantir versão compatível para uso de f-strings e métodos modernos.
+*   **Ambiente:** Jupyter Notebook é recomendado para visualização imediata dos resultados durante a aula.
+*   **Referência Rápida (Post-it):** No quadro, manter visível a sintaxe da List Comprehension: `[condição for item in lista]`.

@@ -1,0 +1,65 @@
+## Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas
+
+**Disciplina:** Engenharia de Software / Análise e Projeto de Sistemas (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Especificação Textual de Casos de Uso para Reserva de Salas
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral:** Capacitar os alunos a documentar requisitos funcionais de um sistema de software utilizando a notação textual de Casos de Uso.
+
+**Objetivo Específico (Alcançável nesta aula):** Ao final da aula, o estudante deverá ser capaz de especificar um caso de uso de reserva de sala, detalhando claramente o ator, pré-condição, fluxo principal e o tratamento de um fluxo alternativo (indisponibilidade da sala).
+
+### 2. Conteúdo Programático
+
+* Revisão conceitual de Casos de Uso (O que são, por que são usados).
+* Estrutura formal de um Caso de Uso (Ator, Pré-condição, Fluxo Principal, Fluxos Alternativos/Exceções).
+* Aplicação prática ao domínio de "Sistema de Reserva de Salas".
+
+### 3. Metodologia de Ensino
+
+A aula será conduzida utilizando uma abordagem mista:
+
+1. **Exposição Dialogada (Teoria e Demonstração):** Apresentação do conceito e da estrutura do caso de uso, seguida de exemplos guiados.
+2. **Resolução de Exercícios em Duplas (Prática):** Aplicação imediata do conhecimento adquirido, com acompanhamento do professor.
+
+### 4. Recursos e Materiais
+
+* **Professor:** Quadro branco/projetor, canetas/giz.
+* **Alunos:** Papel, lápis.
+* **Material de Apoio:** Descrição concisa do "Sistema de Reserva de Salas" (fornecida pelo professor).
+* **Modelo:** Template/Modelo textual de Caso de Uso (a ser projetado ou distribuído).
+
+---
+
+### 5. Desenvolvimento da Aula (Cronograma Detalhado - 50 minutos)
+
+| Tempo (minutos) | Etapa da Aula | Atividade do Professor | Atividade do Aluno | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0 – 5** | **Introdução e Contextualização (5 min)** | Apresentação do tema. Retomada rápida: O que é um requisito funcional? Por que o Caso de Uso é uma ferramenta essencial em engenharia de software? Apresentar o cenário: "Sistema de Reserva de Salas". | Participação na discussão, anotações. | Quadro, Descrição do Sistema. |
+| **5 – 15** | **Exposição Dialogada: Estrutura (10 min)** | Apresentação detalhada do *Template* de Caso de Uso (Ator, Pré-condição, Fluxo Principal, Fluxo Alternativo). **Demonstração:** O professor preenche um exemplo simples de reserva (ex: Sucesso na reserva) no quadro, explicando a função de cada seção. | Observação atenta, anotação do template. Perguntas conceituais. | Quadro, Modelo Textual. |
+| **15 – 20** | **Foco no Fluxo Alternativo (5 min)** | Ênfase no cenário de falha: A tentativa de reserva quando a sala está **indisponível**. O professor guia a transformação do "Fluxo de Sucesso" para o "Fluxo Alternativo de Indisponibilidade". | Compreensão do tratamento de exceção dentro do fluxo. | Quadro. |
+| **20 – 25** | **Transição para a Prática (5 min)** | Distribuição do material de exercício. Instrução clara: "Vocês trabalharão em duplas para detalhar o caso de uso: **'Reservar Sala'**". | Formação das duplas, leitura do exercício. | Papel, Lápis. |
+| **25 – 45** | **Resolução em Duplas (20 min)** | Circulação pela sala, atuando como consultor. Sanar dúvidas pontuais sobre a nomenclatura (ex: "O que é uma pré-condição de sucesso?"). Incentivar a discussão técnica dentro das duplas. | Elaboração da especificação textual completa do caso de uso em dupla. | Papel, Lápis. |
+| **45 – 50** | **Conclusão e Avaliação (5 min)** | Recolhimento dos trabalhos. Breve resumo dos pontos chave aprendidos (A importância do Fluxo Alternativo). Informação sobre a entrega formal (Avaliação). | Organização do material e atenção às instruções finais. | N/A. |
+
+---
+
+### 6. Avaliação
+
+**Forma de Avaliação:** Entrega de trabalho escrito (ao final da aula ou como tarefa).
+
+**Critérios de Sucesso (O que será avaliado):**
+
+1. **Estrutura Completa:** O estudante deve ter formalizado todos os elementos exigidos no template.
+2. **Especificidade do Domínio:** O caso de uso deve ser claramente sobre "Reserva de Sala".
+3. **Tratamento do Fluxo Alternativo:** **Critério Crítico:** O estudante deve demonstrar, no Fluxo Alternativo, o tratamento adequado para a situação onde a sala solicitada está indisponível (ex: Mensagem de erro clara, sugestão de datas alternativas, etc.).
+
+### 7. Observações e Adaptações (Para o Professor)
+
+* **Gestão do Tempo:** A fase de resolução em dupla é a mais crítica. Se o debate teórico for muito longo, priorizar a demonstração rápida e passar mais tempo na prática.
+* **Complexidade:** Se os alunos demonstrarem alta proficiência, pode-se introduzir um terceiro fluxo alternativo, como "Credenciais de Usuário Inválidas".
+* **Feedback:** No início da próxima aula, o professor deve selecionar 1 ou 2 exemplos (anonimizados) para apresentar ao grupo, reforçando o padrão de qualidade esperado.

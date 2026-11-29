@@ -1,0 +1,149 @@
+# Plano de Aula: Joins em SQL (Foco em LEFT JOIN)
+
+**Disciplina:** Bases de Dados
+**Nível:** Graduação em Computação
+**Tópico:** Unão Externa (LEFT JOIN) entre tabelas Clientes e Pedidos.
+**Duração:** 50 minutos
+**Metodologia:** Exposição dialogada e resolução colaborativa em duplas.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o aluno será capaz de:
+*   Diferenciar entre `INNER JOIN` e `LEFT JOIN` na lógica de unificação de resultados.
+*   Escrever uma consulta SQL que liste todos os clientes independentemente de terem ou não feito pedidos.
+*   Identificar corretamente os valores `NULL` nas colunas da tabela "Pedidos" para registros de clientes sem histórico.
+
+## 2. Recursos Necessários
+*   Computadores com acesso à base de dados **SQLite**.
+*   Tabelas pré-criadas (`Clientes` e `Pedidos`) com dados de exemplo no SQLite.
+*   Quadro branco/marcação digital para rascunhos e diagramas.
+
+## 3. Preparação Prévia
+O professor deve ter aberto o terminal do SQLite (ou ferramenta gráfica como DB Browser) e executado o seguinte script inicial antes da aula começar:
+
+```sql
+-- Criando as tabelas (para referência rápida, pode estar pronto no ambiente)
+CREATE TABLE Clientes (
+    id INTEGER PRIMARY KEY,
+    nome TEXT NOT NULL,
+    cidade TEXT
+);
+
+CREATE TABLE Pedidos (
+    id INTEGER PRIMARY KEY,
+    cliente_id INTEGER,
+    produto TEXT,
+    quantidade INTEGER,
+    FOREIGN KEY (cliente_id) REFERENCES Clientes(id)
+);
+
+-- Inserindo dados de exemplo
+INSERT INTO Clientes VALUES 
+(1, 'Ana Silva', 'São Paulo'),
+(2, 'Carlos Souza', 'Rio de Janeiro'),
+(3, 'Beatriz Lima', 'Curitiba');
+
+INSERT INTO Pedidos VALUES 
+(1, 1, 'Notebook', 1),
+(2, 1, 'Mouse', 2),
+(3, 2, 'Teclado', 1);
+```
+
+---
+
+## 4. Roteiro da Aula (50 minutos)
+
+### Fase 1: Exposição Dialogada e Contextualização (15 minutos)
+
+**Objetivo:** Conectar o conceito teórico ao problema prático e analisar a diferença entre tipos de joins.
+
+1.  **Abertura e Problema Prático (3 min):**
+    *   O professor apresenta o cenário: "Precisamos enviar um relatório gerencial com a lista completa de todos os clientes cadastrados na empresa, incluindo aqueles que nunca fizeram compras."
+    *   Pergunta aos alunos: *"Se fizermos apenas uma consulta normal ou INNER JOIN entre Clientes e Pedidos, quais clientes apareceriam?"*
+    *   Espera-se que alunos apontem que clientes sem pedidos (ex: Beatriz Lima) deixariam de aparecer.
+
+2.  **Definição Conceitual (7 min):**
+    *   O professor explica o conceito de **União Externa (Outer Join)**.
+    *   Definição chave no quadro: `LEFT JOIN` significa "Tudo do lado esquerdo, e apenas o que bater no direito".
+    *   Análise visual no quadro com um pequeno diagrama de tabela:
+        ```text
+        Clientes [LADO ESQUERDO]      Pedidos [LADO DIREITO]
+        Ana (1)              ->       Notebook (1)          (BATE)
+        Carlos (2)           ->       Teclado (3)           (BATE)
+        Beatriz (3)         ->       [NENHUM REGISTRO]      (NÃO BATE)
+        ```
+    *   Destaque: Quando não há correspondência (`NÃO BATE`), o registro do `Pedidos` vira `NULL`.
+
+3.  **Síntese da Sintaxe (5 min):**
+    *   O professor escreve a estrutura padrão no quadro:
+        ```sql
+        SELECT Cliente.nome, Pedido.produto
+        FROM Clientes
+        LEFT JOIN Pedidos ON Clientes.id = Pedidos.cliente_id;
+        ```
+    *   Dialoga com os alunos sobre a ordem das tabelas: *"Por que o `Clientess` vem primeiro? E se trocássemos as posições?"* (Explicação breve sobre como isso mudaria o foco para pedidos sem cliente).
+
+### Fase 2: Resolução de Exercícios em Duplas (30 minutos)
+
+**Objetivo:** Aplicação prática da sintaxe e verificação visual dos resultados.
+
+1.  **Organização em Duplas (2 min):**
+    *   Os alunos formam duplas e abrem o ambiente SQLite com os dados já carregados.
+    *   O professor circula pelo grupo, verificando a configuração do banco de dados.
+
+2.  **Desafio 1: Escrever a Consulta (10 min):**
+    *   Cada dupla deve escrever em um bloco de notas ou editor SQL uma consulta completa que liste:
+        *   `Nome` do cliente.
+        *   `Cidade` do cliente.
+        *   `Produto` comprado (pode ser NULL).
+        *   `Quantidade` comprada (pode ser NULL).
+    *   *Restrição:* A consulta deve usar explicitamente o operador `LEFT JOIN`.
+
+3.  **Execução e Validação Visual (15 min):**
+    *   As duplas executam suas consultas.
+    *   O professor projeta no quadro a tabela resultante de uma execução correta (exemplo abaixo) enquanto os alunos veem o resultado do seu computador:
+        ```text
+        Nome       | Cidade     | Produto  | Quantidade
+        Ana Silva  | São Paulo  | Notebook | 1
+        Ana Silva  | São Paulo  | Mouse    | 2
+        Carlos Souza | Rio de Janeiro | Teclado | 1
+        Beatriz Lima | Curitiba   | NULL     | NULL
+        ```
+    *   **Discussão Guiada:** O professor pergunta: *"Onde está o cliente Beatriz? Onde aparecem os NULL?"*
+    *   Alunos devem confirmar que Beatriz está lá (graças ao `LEFT JOIN`) e que as colunas de Pedido estão vazias (`NULL`), confirmando que ela não comprou nada.
+
+4.  **Correção de Erros Comuns (5 min):**
+    *   Se algum grupo apresentar resultados incompletos ou sem NULLs, o professor incentiva a dupla a revisar:
+        *   A ordem das tabelas na cláusula `FROM`.
+        *   A condição no `ON` (verificar se está comparando `Clientess.id` com `Pedidos.cliente_id`).
+
+### Fase 3: Avaliação e Fechamento (5 minutos)
+
+**Objetivo:** Entrega formal do produto de aprendizagem.
+
+1.  **Entrega da Consulta (2 min):**
+    *   Cada dupla deve imprimir ou salvar em arquivo a consulta SQL escrita durante a aula. O professor pode coletar os arquivos ou pedir que um representante leia o código projetado no quadro.
+    *   *Critério:* Código legível, uso correto de `LEFT JOIN`, cláusula `WHERE` ausente (ou correta, mas idealmente sem filtro que elimine NULLs).
+
+2.  **Entrega da Tabela Resultante (3 min):**
+    *   As duplas devem apresentar a tabela resultante obtida na execução.
+    *   **Critério de Avaliação:** A tabela deve conter todos os clientes listados no início, e para os clientes sem pedidos (`Beatriz Lima`), as colunas associadas à tabela `Pedidos` devem exibir o valor `NULL`, demonstrando que o cliente não foi excluído do resultado.
+
+3.  **Encerramento:**
+    *   O professor reforça que o `LEFT JOIN` é essencial para relatórios de "totalidade" (todos os clientes, independentemente da ação) e diferencia-o do `INNER JOIN`.
+    *   Avisos sobre a próxima aula ou leitura recomendada (se houver material complementar).
+
+---
+
+## 4. Critérios de Avaliação
+
+| Componente | Descrição | Peso |
+| :--- | :--- | :--- |
+| **Correção da Sintaxe** | Uso adequado de `LEFT JOIN`, tabelas na ordem correta e condição `ON` precisa. | 40% |
+| **Resultado Esperado** | Lista todos os clientes; registros sem pedidos mostram `NULL` nas colunas da tabela de pedidos. | 30% |
+| **Trabalho em Equipe** | Colaboração efetiva entre os membros da dupla na resolução do exercício. | 20% |
+| **Clareza** | Código legível e apresentação clara dos resultados. | 10% |
+
+## 5. Dica para o Professor (Observação)
+Durante a fase de execução, é comum alunos confundirem `LEFT JOIN` com `WHERE ... IS NOT NULL`. Se um aluno tentar filtrar com `WHERE Pedido.produto IS NOT NULL`, ele perderá os clientes sem pedidos. Use isso como uma oportunidade didática final: *"Se aplicarmos um WHERE depois do Join que exclui NULLs, o resultado vira um INNER JOIN. Por que não queremos isso?"*

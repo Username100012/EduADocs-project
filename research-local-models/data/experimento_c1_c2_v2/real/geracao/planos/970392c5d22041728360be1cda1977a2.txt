@@ -1,0 +1,60 @@
+**Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação**
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá extrair uma função de um trecho de código duplicado, preservando os resultados observados nos testes fornecidos.
+
+**Duração:**
+
+50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada (10 minutos)**
+
+* Apresente o conceito de refatoração e a importância da extração de funções em programação.
+* Explique como a duplicação de código pode ser um problema e como a refatoração pode ajudar a resolver isso.
+* Mostre exemplos de código duplicado e como isso pode afetar a manutenção e a escalabilidade do código.
+
+2. **Análise do Código (10 minutos)**
+
+* Forneça um trecho de código com duplicação e os testes de regressão correspondentes.
+* Peça aos estudantes que analisem o código e identifiquem as partes duplicadas.
+* Encoraje-os a discutir como a duplicação pode afetar o código e como a refatoração pode ajudar a resolver isso.
+
+3. **Resolução de Exercícios em Duplas (20 minutos)**
+
+* Dê aos estudantes os exercícios em duplas, em que eles devem extrair uma função de um trecho de código duplicado.
+* Peça que eles preservem os resultados observados nos testes fornecidos.
+* Encoraje-os a trabalhar em duplas e a discutir suas soluções.
+
+4. **Avaliação (10 minutos)**
+
+* Peça aos estudantes para entregar o código antes e depois da refatoração.
+* Execute os testes fornecidos para garantir que a refatoração não afetou os resultados.
+* Peça aos estudantes para explicar qual duplicação foi removida e como a refatoração ajudou a resolver o problema.
+
+**Materiais:**
+
+* Computador com Python 3
+* Código com duplicação
+* Testes de regressão fornecidos
+* Quadro para discussão e resolução de problemas
+
+**Avaliação:**
+
+* O estudante deve entregar o código antes e depois da refatoração.
+* O estudante deve executar os testes fornecidos para garantir que a refatoração não afetou os resultados.
+* O estudante deve explicar qual duplicação foi removida e como a refatoração ajudou a resolver o problema.
+
+**O que será avaliado:**
+
+* Capacidade do estudante em extrair uma função de um trecho de código duplicado.
+* Capacidade do estudante em preservar os resultados observados nos testes fornecidos.
+* Capacidade do estudante em explicar como a duplicação foi removida e como a refatoração ajudou a resolver o problema.
+
+**O que será alcançado:**
+
+* O estudante aprenderá a refatorar código por extração de funções em Python.
+* O estudante aprenderá a identificar e resolver problemas de duplicação de código.
+* O estudante desenvolverá habilidades em resolução de problemas e pensamento crítico.

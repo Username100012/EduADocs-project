@@ -1,0 +1,90 @@
+## Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Curso:** Graduação em Ciência da Computação/Computação
+**Disciplina:** Programação/Estruturas de Controle
+**Tópico:** Estruturas de Repetição - Laço `for` em Python
+**Duração:** 50 minutos
+**Nível:** Graduação
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar os estudantes a compreenderem, utilizarem e aplicarem a estrutura de repetição `for` em Python para automatizar tarefas repetitivas e iterar sobre sequências.
+
+**Objetivos Específicos:**
+1. Compreender o conceito e a sintaxe da estrutura de repetição `for` em Python.
+2. Diferenciar o uso do `for` em relação a outros laços (conceitualmente).
+3. Implementar um laço `for` para realizar cálculos iterativos.
+4. Desenvolver habilidades de depuração e rastreamento de código.
+
+### 2. Pré-requisitos
+
+* Conhecimento básico de sintaxe Python (variáveis, tipos de dados, declaração de funções simples).
+* Familiaridade com o ambiente de desenvolvimento (IDE/Editor de Código).
+
+### 3. Recursos Necessários
+
+* **Hardware:** Computadores com acesso a Python 3 instalado.
+* **Software:** Python 3, Editor de Código (VS Code, PyCharm, etc.).
+* **Material Didático:** Quadro branco/Projetor, slides (opcional, para reforço conceitual), enunciado do problema impresso ou projetado.
+
+### 4. Metodologia (Duração: 50 minutos)
+
+| Fase | Tempo Estimado | Atividade do Professor | Atividade do Aluno | Recursos |
+| :--- | :--- | :--- | :--- | :--- |
+| **Introdução e Exposição Dialogada** | 15 min | Apresentar o conceito de repetição. Explicar a sintaxe do `for` em Python (iteráveis, `range()`). Fazer perguntas para verificar a compreensão inicial. | Participar da discussão, anotar conceitos-chave, tirar dúvidas sobre a sintaxe. | Quadro/Projetor, Código de exemplo no editor. |
+| **Exposição Detalhada e Exemplo Prático** | 10 min | Apresentar o problema proposto (Calcular a soma de 1 até $N$). Escrever o algoritmo passo a passo, focando em como o `for` e a variável acumuladora funcionam. | Observar a lógica de implementação, acompanhar o desenvolvimento do esqueleto do código. | Quadro, Código de exemplo. |
+| **Resolução de Exercícios em Duplas (Prática)** | 20 min | Dividir a turma em duplas. Distribuir o enunciado e solicitar que implementem a solução. Circular pela sala, auxiliando na sintaxe e na lógica de iteração. | Trabalhar em duplas para escrever o código, debater a lógica, testar o código e preencher a tabela de rastreamento. | Computadores, Enunciado do Problema. |
+| **Fechamento e Entrega** | 5 min | Solicitar que as duplas apresentem brevemente suas soluções ou coletar os resultados. Reforçar os pontos principais da aula. Definir a tarefa de entrega. | Finalizar a implementação, preparar a entrega dos códigos e tabelas. | Quadro. |
+
+### 5. Conteúdo Programático Detalhado
+
+**A. Conceitos Fundamentais (15 min)**
+
+1. **O que são Estruturas de Repetição?** (Necessidade de automatizar tarefas).
+2. **Introdução ao `for` loop:**
+    * Sintaxe básica: `for item in iterável:`.
+    * O papel do `range()`: Como gerar sequências de números para iteração.
+3. **Exemplo Conceitual:** Mostrar um exemplo simples (ex: imprimir os números de 0 a 4).
+
+**B. Aplicação Prática: Soma de Inteiros (10 min)**
+
+1. **Definição do Problema:** Implementar um laço `for` que calcule a soma dos inteiros de 1 até um limite positivo ($N$).
+2. **Desenvolvimento da Solução:**
+    * Necessidade de uma variável de **acumulação** (inicializada em 0).
+    * Como o `for` irá percorrer a sequência de números.
+    * Como a soma será atualizada dentro do loop.
+
+**C. Prática em Duplas (20 min)**
+
+* **Enunciado do Problema:** Implementar a função/bloco de código que calcula a soma dos inteiros de 1 até um limite $N$, onde $N$ é um número inteiro positivo fornecido pelo usuário (ou um valor fixo para teste).
+* **Requisito de Rastreamento:** O código deve gerar uma tabela que mostre o valor da soma acumulada a cada iteração (ou em pontos chave, como para os limites $N=1$ e $N=5$).
+
+### 6. Avaliação (Critérios de Sucesso)
+
+A avaliação será baseada na entrega dos seguintes artefatos, a serem submetidos ao final da aula:
+
+1. **Código Python:** O script funcional que implementa o laço `for` para calcular a soma dos inteiros de 1 até o limite.
+2. **Tabela de Rastreamento:** Uma tabela (em formato de texto simples, Markdown, ou estrutura de dados) que demonstre o processo de acumulação da soma para os limites $N=1$ e $N=5$.
+
+**Exemplo de Tabela Esperada (para $N=5$):**
+
+| Iteração (i) | Número Atual | Soma Acumulada |
+| :----------: | :----------: | :------------: |
+| 1            | 1            | 1              |
+| 2            | 2            | 3              |
+| 3            | 3            | 6              |
+| 4            | 4            | 10             |
+| 5            | 5            | 15             |
+
+### 7. Reflexão Pós-Aula (Para o Professor)
+
+* Os alunos entenderam a diferença entre a iteração e o acúmulo?
+* A sintaxe do `range()` foi clara para todos?
+* A atividade prática permitiu identificar dificuldades comuns na implementação de laços?
+* O tempo de 50 minutos foi suficiente para a exposição e a prática?
+
+---
+**Observações do Professor:** *Incentivar a utilização de `print()` dentro do loop durante a prática para facilitar a visualização do rastreamento.*

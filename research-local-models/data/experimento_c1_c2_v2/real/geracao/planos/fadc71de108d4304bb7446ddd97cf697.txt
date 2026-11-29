@@ -1,0 +1,61 @@
+**Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Sala**
+
+**Objetivo:**
+
+* Entender a importância da especificação textual de casos de uso em sistemas de computação;
+* Desenvolver habilidades de análise e descrição de casos de uso;
+* Aprender a modelar um caso de uso para reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo.
+
+**Materiais:**
+
+* Sistema de reserva de salas (descrição verbal);
+* Papel, lápis e quadro;
+* Exemplos de casos de uso de reserva de sala (opcional).
+
+**Duração:** 50 minutos
+
+**Aula:**
+
+**Introdução (5 minutos)**
+
+* Apresente-se e explique o objetivo da aula: entender a importância da especificação textual de casos de uso em sistemas de computação.
+* Peça aos alunos para compartilhar suas experiências anteriores com casos de uso e especificação textual.
+
+**Descrição do Sistema de Reserva de Salas (10 minutos)**
+
+* Descreva um sistema de reserva de salas simples, explicando como funciona:
+ + Os usuários podem enviar uma solicitação de reserva de sala;
+ + O sistema verifica a disponibilidade da sala e, se disponível, reserva-a para o usuário;
+ + Se a sala não estiver disponível, o sistema envia uma notificação de espera ou não disponível.
+* Peça aos alunos para anotar as funcionalidades do sistema.
+
+**Modelagem de um Caso de Uso (15 minutos)**
+
+* Peça aos alunos para trabalhar em duplas e criar um caso de uso para reserva de sala.
+* Exija que cada caso de uso inclua:
+ + Ator (usuário que está realizando a ação);
+ + Pré-condição (condições necessárias para que a ação possa ser realizada);
+ + Fluxo principal (sequência de ações que ocorrem quando a ação é realizada);
+ + Fluxo alternativo (sequência de ações que ocorrem quando a ação não é realizada).
+* Circule pela sala para ajudar os alunos e fornecer feedback.
+
+**Exercícios em Duplas (10 minutos)**
+
+* Peça aos alunos para trabalhar em duplas e resolver os seguintes exercícios:
+ + Qual é o ator que está realizando a ação de reserva de sala?
+ + Qual é a pré-condição para que a ação de reserva de sala possa ser realizada?
+ + Qual é o fluxo principal para a ação de reserva de sala?
+ + Qual é o fluxo alternativo para a ação de reserva de sala quando a sala não estiver disponível?
+* Circule pela sala para ajudar os alunos e fornecer feedback.
+
+**Conclusão e Avaliação (10 minutos)**
+
+* Peça aos alunos para compartilhar seus casos de uso e fluxos alternativos.
+* Avalie a especificação textual de casos de uso dos alunos e forneça feedback.
+* Peça aos alunos para entregar a especificação textual de seus casos de uso e demonstrar como o fluxo alternativo trata uma tentativa de reserva de sala indisponível.
+
+**Avaliação:**
+
+* Entrega da especificação textual de caso de uso de reserva de sala;
+* Demonstração do fluxo alternativo para a ação de reserva de sala quando a sala não estiver disponível;
+* Qualidade da especificação textual e fluidez do fluxo alternativo.

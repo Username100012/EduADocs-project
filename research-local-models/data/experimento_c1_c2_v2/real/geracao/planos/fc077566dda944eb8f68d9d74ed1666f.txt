@@ -1,0 +1,75 @@
+## Plano de Aula: Modelagem Entidade-Relacionamento (MER) para Sistema de Empréstimos de Biblioteca
+
+**Curso:** Graduação em Computação
+
+**Tópico:** Modelagem Entidade-Relacionamento (MER)
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Informações Gerais
+
+* **Disciplina:** Banco de Dados, Engenharia de Software, ou similar.
+* **Tema Central:** Modelagem de Dados (Conceitos Fundamentais de MER).
+* **Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá construir um diagrama entidade-relacionamento que represente entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.
+
+### 2. Objetivos Específicos
+
+* Compreender os conceitos fundamentais de Entidade, Atributo, Relacionamento e Cardinalidade no contexto de modelagem de dados.
+* Ser capaz de identificar as entidades e seus respectivos atributos em um cenário prático.
+* Aplicar as regras de cardinalidade (1:1, 1:N, N:M) para definir as interações entre as entidades.
+* Desenvolver a habilidade de traduzir um requisito de negócio (sistema de empréstimos) em um modelo conceitual (MER).
+
+### 3. Metodologia de Ensino
+
+A aula será estruturada em três fases principais:
+
+1. **Exposição Dialogada (20 minutos):** Apresentação conceitual do MER e aplicação prática ao cenário.
+2. **Resolução de Exercícios em Duplas (20 minutos):** Aplicação imediata dos conceitos aprendidos.
+3. **Discussão e Feedback (10 minutos):** Correção dos exercícios e esclarecimento de dúvidas.
+
+### 4. Materiais Necessários
+
+* **Quadro/Projetor:** Para exposição dos conceitos e do diagrama final.
+* **Papel e Lápis:** Para anotações e desenvolvimento dos exercícios.
+* **Descrição do Sistema (Material de Apoio):** Um texto detalhado descrevendo as regras e funcionalidades de um sistema de empréstimos de biblioteca (será distribuído ou projetado).
+
+---
+
+### 5. Desenvolvimento da Aula (Passo a Passo)
+
+| Tempo Estimado | Fase | Atividades do Professor | Atividades do Aluno | Recursos/Foco |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-5 min** | **Introdução e Contextualização** | Apresentar o tema, o objetivo da aula e a importância do MER na engenharia de software. | Escuta ativa e preparação para o tema. | Definição clara do objetivo. |
+| **5-15 min** | **Exposição Dialogada (Teoria)** | **Apresentação dos Conceitos:** Definir Entidade, Atributo, Relacionamento e Cardinalidade. **Aplicação ao Cenário:** Apresentar a descrição do sistema de empréstimos de biblioteca e guiar a identificação das entidades principais (Ex: Livro, Usuário, Empréstimo, Biblioteca). | Anotações, participação em perguntas conceituais. | Quadro/Projetor. Foco na distinção entre os elementos do MER. |
+| **15-35 min** | **Resolução de Exercícios (Prática em Dupla)** | Distribuir o cenário detalhado e solicitar que os alunos, em duplas, desenhem o primeiro esboço do Diagrama Entidade-Relacionamento (MER). Circular pela sala, auxiliando na identificação correta das entidades e na definição das relações iniciais. | Trabalho em dupla, discussão sobre a melhor forma de representar as relações (conexões). | Papel e Lápis. Foco na aplicação prática dos conceitos. |
+| **35-45 min** | **Discussão e Validação** | Solicitar a apresentação rápida dos diagramas. Focar na justificativa das cardinalidades. Corrigir possíveis equívocos e reforçar as regras de cardinalidade (ex: como a cardinalidade N:M é resolvida em um modelo relacional). | Apresentação dos trabalhos, debate sobre as escolhas de cardinalidade. | Feedback imediato e correção coletiva. |
+| **45-50 min** | **Conclusão e Avaliação** | Revisar os pontos-chave da aula. Informar claramente os critérios de avaliação. | Organização do material e entendimento das tarefas de casa/avaliação. | Esclarecimento de dúvidas finais. |
+
+---
+
+### 6. Avaliação
+
+A avaliação será **formativa** (observação da participação e do desenvolvimento dos exercícios em dupla) e **somativa** (entrega do produto final).
+
+**Entrega Solicitada:**
+
+1. **Diagrama Entidade-Relacionamento (MER):** O diagrama final representando o sistema de empréstimos de biblioteca.
+2. **Justificativa de Cardinalidade:** O estudante deverá selecionar **duas relações** identificadas no diagrama e justificar a cardinalidade escolhida (ex: 1:N, N:M) com base nas regras do sistema de empréstimos apresentado (Ex: "A relação entre Livro e Empréstimo é 1:N, pois um livro pode estar em múltiplos empréstimos ao longo do tempo").
+
+**Critérios de Sucesso:**
+
+* Correta identificação das entidades e seus atributos.
+* Representação correta dos relacionamentos.
+* Justificativa lógica e fundamentada das cardinalidades selecionadas.
+
+---
+
+### 7. Reflexões do Professor (Para uso pós-aula)
+
+*(Espaço reservado para o professor anotar o que funcionou bem, o que precisa ser reforçado na próxima aula, e se o tempo foi adequado.)*
+
+---

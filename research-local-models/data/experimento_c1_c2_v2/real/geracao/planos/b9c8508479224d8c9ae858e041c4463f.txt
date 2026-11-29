@@ -1,0 +1,105 @@
+# Plano de Aula: Estruturas Condicionais em Python (Graduação em Computação)
+
+**Disciplina:** Fundamentos de Programação / Introdução a Algoritmos  
+**Tópico:** Estruturas Condicionais (`if`, `elif`, `else`)  
+**Público-alvo:** Estudantes da graduação em Ciência da Computação  
+**Duração total:** 50 minutos  
+**Recursos necessários:** Projetor multimídia, quadro branco, computadores com Python 3 instalado e editor de código (ex: VS Code, PyCharm, Thonny), enunciados impressos ou projetados.
+
+---
+
+## 1. Objetivos de Aprendizagem
+
+Ao final da aula, o estudante será capaz de:
+1.  Compreender a sintaxe e a lógica das estruturas condicionais (`if`, `elif`, `else`) em Python.
+2.  Avaliar expressões booleanas para controle de fluxo baseado em múltiplas condições.
+3.  Implementar um programa que classifique um número inteiro (positivo, negativo ou zero).
+4.  Testar a robustez do código executando cenários específicos.
+
+---
+
+## 2. Estrutura da Aula
+
+### Fase 1: Exposição Dialogada e Conceitualização (15 minutos)
+
+**Atividade:** O professor apresenta o conceito de decisão no fluxo de programação através de uma discussão interativa com os alunos.
+
+*   **Introdução:** O professor inicia perguntando: *"Como um computador decide qual caminho seguir quando temos várias possibilidades para uma mesma entrada?"*
+    *   *Espera-se resposta dos alunos:* "Verificar condições", "Usar 'senhas'".
+*   **Conceito Chave:** Explica-se que programas precisam de lógica condicional para reagir a diferentes estados. Introduz-se a analogia do "despenseiro" ou "trânsito": se tem dinheiro, compra; se não, não compra. Se é vermelho, para; se amarelo, alerta; se verde, avança (`if`, `elif`, `else`).
+*   **Sintaxe Visual:** O professor escreve no quadro a estrutura básica:
+    ```python
+    if condição_1:
+        ação_1
+    elif condição_2:
+        ação_2
+    else:
+        ação_default
+    ```
+*   **Discussão sobre Tipos de Dados:** Reforça-se que as condições envolvem comparação entre valores (ex: `>`, `<`, `==`) que resultam em um valor booleano (`True` ou `False`).
+
+### Fase 2: Resolução Guiada e Código Exemplo (10 minutos)
+
+**Atividade:** O professor apresenta um problema resolvido no projetor, comentando linha por linha.
+
+*   **Enunciado do Problema Resolvido:** Criar um script que leia um número inteiro `n` da entrada padrão e imprima na saída:
+    *   "Positivo" se `n > 0`
+    *   "Negativo" se `n < 0`
+    *   "Zero" caso contrário.
+*   **Execução no Computador:** O professor demonstra a execução em tempo real usando um editor de código.
+    *   Mostra a leitura da entrada (`input()`).
+    *   Mostra a conversão para inteiro (`int()`), crucial pois comparações entre string e número geram erro.
+    *   Implementa a estrutura `if/elif/else`.
+    *   Mostra a impressão da saída (`print()`).
+*   **Explicação de Erros Comuns:** O professor projeta rapidamente cenários de erro (comparar string com número, usar `=` ao invés de `==`) e corrige-os junto à turma para evitar erros comuns.
+
+### Fase 3: Prática em Duplas (20 minutos)
+
+**Atividade:** Trabalho prático guiado. Os alunos formam duplas e recebem um enunciado desafiador no computador ou impresso na sala.
+
+*   **Distribuição de Tarefas:**
+    *   **Estudante 1 (Analista):** Leitura do problema, definição da lógica, escrita da estrutura condicional.
+    *   **Estudante 2 (Testador/Codificador):** Execução do código com diferentes entradas, registro dos resultados e depuração inicial.
+    *   *Nota:* As duplas podem trocar de papéis ou trabalhar em conjunto, mas cada um deve interagir ativamente.
+*   **Enunciado para os Alunos:**
+    > "Desenvolva um programa que receba dois números inteiros `a` e `b`. O programa deve informar qual é o maior número. Se houver empate, deve informar 'Empate'. Utilize as estruturas condicionais apropriadas."
+*   **Suporte do Professor:** O professor circula pela sala observando, respondendo dúvidas pontuais e corrigindo erros de sintaxe sem fazer a tarefa pelos alunos. O foco está na tomada de decisão algorítmica.
+
+### Fase 4: Avaliação Formativa (5 minutos)
+
+**Atividade:** Entrega de evidências práticas.
+
+*   **Entrega do Código:** Cada estudante deve ter o arquivo `.py` pronto na pasta de trabalho, contendo a solução completa com comentários explicativos.
+*   **Demonstração Oral:** O professor seleciona voluntários para executarem seu código em tempo real (ou projetar), pedindo explicitamente que rodem os três cenários obrigatórios:
+    1.  Entrada Positiva.
+    2.  Entrada Negativa.
+    3.  Entrada Zero.
+*   **Critério de Aceitação:** O código deve ter a lógica correta, converter corretamente o input para inteiro e imprimir as mensagens correspondentes sem gerar exceções (`Traceback`).
+
+---
+
+## 3. Recursos Didáticos e Materiais
+
+*   **Computadores:** Equipados com Python 3.x e IDE (VS Code recomendado para iniciantes avançados).
+*   **Quadro Branco:** Utilizado para esboçar a lógica antes da codificação.
+*   **Enunciado do Problema:** Documento projetado ou impresso contendo as especificações claras de entrada e saída esperadas.
+*   **Material de Apoio (Opcional):** Um "Cheat Sheet" simplificado com a sintaxe `if`, `elif` e `else`.
+
+## 4. Avaliação e Feedback
+
+A avaliação é contínua e baseada na execução prática:
+1.  **Correção Lógica:** O fluxo decide corretamente entre positivo, negativo e zero?
+2.  **Robustez de Entrada:** O código lida com a conversão de string para inteiro sem quebrar?
+3.  **Comunicação:** O estudante consegue explicar por que usou `elif` em vez de apenas mais um `if` aninhado ou múltiplos `if` independentes?
+
+**Feedback Imediato:** Após a demonstração, o professor fornece feedback específico sobre:
+*   A escolha das condições (`condição_1`, `condição_2`).
+*   A indentação (padrão PEP 8 é vital para legibilidade).
+*   A clareza da mensagem de saída.
+
+---
+
+## 5. Diferenciação e Inclusão
+
+*   **Para estudantes com dificuldade:** Fornecer um esqueleto do código na tela ou impresso, preenchendo apenas as partes condicionais.
+*   **Para estudantes avançados:** Desafiar a dupla a adicionar tratamento de erro (`try-except`) caso o usuário insira algo que não seja um número inteiro na entrada.

@@ -1,0 +1,67 @@
+**Plano de Aula: Estruturas de Repetição em Python**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+1. Compreender o conceito de estruturas de repetição em Python.
+2. Conhecer a sintaxe básica do laço for em Python.
+3. Implementar um laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo informado.
+
+**Materiais:**
+
+* Computador com Python 3 e editor de código.
+* Quadro e canetas.
+* Enunciado do problema.
+
+**Estrutura da Aula:**
+
+**1. Introdução (5 minutos)**
+
+* Perguntar se os estudantes já conhecem a sintaxe básica do laço for em Python.
+* Fazer uma breve revisão sobre estruturas de repetição em Python.
+
+**2. Exposição Dialogada (15 minutos)**
+
+* Perguntar ao estudante se ele sabe o que é um laço for e como ele é utilizado.
+* Escrever no quadro a sintaxe básica do laço for em Python: `for variável in iterável:`
+* Exemplificar como utilizar o laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo informado.
+* Explicar a funcionalidade do laço for e como ele funciona.
+
+**3. Resolução de Exercícios em Duplas (20 minutos)**
+
+* Distribuir os exercícios para os estudantes resolverem em duplas.
+* O exercício é:
+ + Calcular a soma dos inteiros de 1 até 1.
+ + Calcular a soma dos inteiros de 1 até 5.
+
+**4. Avaliação (10 minutos)**
+
+* Solicitar que os estudantes entreguem o código implementado.
+* Solicitar que os estudantes entreguem uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+
+**Exemplo de Implementação:**
+
+```python
+# Laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo informado.
+limite = int(input("Digite o limite: "))
+soma = 0
+
+for i in range(1, limite + 1):
+    soma += i
+
+print("A soma dos inteiros de 1 até", limite, "é:", soma)
+```
+
+**Tabela de Rastreamento da Soma Acumulada:**
+
+| Limite | Soma Acumulada |
+| --- | --- |
+| 1 | 1 |
+| 5 | 15 (1 + 2 + 3 + 4 + 5) |
+
+**Observações:**
+
+* Certifique-se de que os estudantes entendem a sintaxe básica do laço for em Python.
+* Peça aos estudantes que expliquem como a sintaxe básica do laço for em Python funciona.
+* Certifique-se de que os estudantes entendem como o laço for é utilizado para calcular a soma dos inteiros de 1 até um limite inteiro positivo informado.

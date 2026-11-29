@@ -1,0 +1,72 @@
+# Plano de Aula: Modelagem Entidade-Relacionamento (ER) para Sistemas de Empréstimo
+
+**Disciplina:** Engenharia de Software / Bases de Dados  
+**Público-alvo:** Graduação em Computação (Semestre 5 ou 6)  
+**Duração:** 50 minutos  
+**Objetivo Geral:** Compreender e aplicar os conceitos fundamentais de modelagem Entidade-Relacionamento (ER), focando em entidades, atributos, relacionamentos e cardinalidades.  
+**Objetivo Específico:** Ao final da aula, o estudante será capaz de desenhar um Diagrama ER funcional para um sistema de biblioteca e justificar as restrições de cardinalidade baseadas em regras de negócio definidas.
+
+---
+
+### 1. Materiais Necessários
+*   Quadro branco e marcadores de várias cores (para diferenciar entidades, relacionamentos e atributos).
+*   Papel A3 ou cartolina grande para o esboço final do diagrama.
+*   Lápis e borracha para os estudantes.
+*   Projetor (opcional, apenas se houver slides de revisão rápida no início).
+
+---
+
+### 2. Estrutura da Aula (Cronograma de 50 min)
+
+#### **Fase 1: Introdução e Contextualização (10 minutos)**
+*   **Atividade:** Exposição dialogada.
+*   **Conteúdo:**
+    *   O professor lança um desafio: "Como representar digitalmente as regras de uma biblioteca tradicional?"
+    *   Breve revisão dos conceitos-chave:
+        *   **Entidade:** Objeto do mundo real (ex: Livro, Sócio).
+        *   **Atributo:** Características da entidade (ex: Título, Data_Nascimento).
+        *   **Relacionamento:** Associação entre entidades (ex: Empréstimo conecta Sócio e Livro).
+        *   **Cardinalidade:** Quantidade de ocorrências permitidas (1:1, 1:N, M:N).
+    *   **Regra de Negócio do Cenário:**
+        > "Cada sócio pode emprestar vários livros. Cada livro pode ser emprestado para vários sócios (ao longo do tempo). No entanto, um sócio não pode ter mais de um empréstimo ativo ao mesmo tempo, e cada empréstimo envolve exatamente um livro e um sócio."
+
+#### **Fase 2: Construção Guiada no Quadro (15 minutos)**
+*   **Atividade:** O professor desenha o diagrama passo a passo no quadro enquanto explica as decisões lógicas. Os estudantes acompanham com lápis/papel.
+*   **Passo a Passo Visual:**
+    1.  **Definir Entidades:** Escrever "SÓCIO" e "LIVRO" no quadro (usando retângulos).
+    2.  **Definir Atributos:** Listar atributos essenciais para cada entidade (Nome, RG, ISBN, Categoria) e conectá-los com linhas tracejadas.
+    3.  **Criar o Relacionamento:** Desenhar um losango chamado "EMPRÉSTIMO" entre as duas entidades.
+    4.  **Definir Cardinalidades (O Ponto Crítico):**
+        *   Explicar por que Sócio -> Empréstimo é `1:N` (Um sócio faz muitos empréstimos).
+        *   Explicar por que Livro -> Empréstimo é `1:N` (Um livro pode ter histórico de vários empréstimos).
+        *   Discutir a natureza do relacionamento: Se for um modelo onde o registro de empréstimo tem vida própria, geralmente modela-se como uma entidade associativa ou mantém-se a cardinalidade M:N entre Sócio e Livro resolvida através da tabela de associação (Empréstimo). *Nota para o professor: Abordar que em ER clássico, relacionamentos ternários ou entidades associativas são comuns aqui.*
+    5.  **Refinamento:** O professor corrige erros comuns dos alunos (ex: esquecer chave primária implícita nos relacionamentos).
+
+#### **Fase 3: Atividade Prática em Duplas (15 minutos)**
+*   **Instrução:** Dividir a sala em duplas. Distribuir folhas de papel e lápis.
+*   **Desafio:** As duplas devem desenhar o Diagrama ER completo do sistema de biblioteca descrito, incluindo:
+    *   Retângulos para Entidades.
+    *   Ovalos para Atributos (identificando a Chave Primária).
+    *   Losangos para Relacionamentos.
+    *   Números indicando as cardinalidades nas extremidades dos relacionamentos.
+*   **Papel do Professor:** Circular pela sala, auxiliando apenas quando necessário, verificando se eles estão aplicando a lógica discutida e não apenas copiando um modelo padrão sem entender o "porquê".
+
+#### **Fase 4: Encerramento e Avaliação (10 minutos)**
+*   **Apresentação Rápida:** Duas duplas voluntárias projetam (ou descrevem) seu diagrama no quadro. O professor valida a estrutura visual.
+*   **Avaliação Escrita (Entrega Imediata):** Cada dupla deve entregar uma folha contendo:
+    1.  O rascunho final do Diagrama ER.
+    2.  Uma justificativa escrita de **duas** cardinalidades escolhidas no diagrama, explicando a regra de negócio que as sustenta (ex: "Por que um sócio pode ter vários empréstimos? Porque a regra permite múltiplos livros emprestados simultaneamente ou ao longo do tempo").
+*   **Encerramento:** O professor reforça a importância da modelagem correta para evitar anomalias de dados no futuro e anuncia o feedback sobre as entregas.
+
+---
+
+### 3. Critérios de Avaliação
+A avaliação será qualitativa, baseada em:
+1.  **Correção Técnica:** O diagrama possui entidades, atributos e relacionamentos corretamente identificados? As chaves primárias estão indicadas?
+2.  **Justificativa Lógica:** A justificativa das duas cardinalidades escolhidas reflete fielmente as regras de negócio apresentadas na aula?
+3.  **Participação:** O aluno participou ativamente da discussão no quadro e da construção do diagrama em dupla.
+
+### 4. Dicas para o Professor
+*   **Gestão de Tempo:** Se a explicação teórica estiver muito longa, corte exemplos secundários e foque na construção visual no quadro.
+*   **Erro Comum Alerta:** Fique atento à confusão entre relacionamentos `1:N` diretos e quando é necessário criar uma entidade associativa (tabela de empréstimo). Para graduação inicial, enfatize que o "Empréstimo" muitas vezes vira uma tabela própria (entidade fraca ou associativa) dependendo da persistência dos dados, mas neste contexto simplificado de ER clássico, pode-se manter como relacionamento M:N resolvido. Escolha a abordagem mais didática para o nível do curso.
+*   **Interatividade:** Pergunte constantemente: "Se eu tiver um livro novo, ele entra na entidade Livro ou no relacionamento?" (Resposta: Na entidade).

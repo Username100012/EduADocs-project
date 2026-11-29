@@ -1,0 +1,104 @@
+**Plano de Aula – Computação – Graduação**  
+**Tema:** Funções com parâmetros e retorno em Python  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Metodologia:** Exposição dialogada + resolução de exercícios em duplas  
+**Materiais:** Computador com Python 3, editor de código (ex: IDLE, VS Code), conjuntos de notas de exemplo, quadro branco  
+
+---
+
+### **1. Introdução (5 min)**  
+**Objetivo:** Ativar o conhecimento prévio sobre funções em Python e introduzir o tema central da aula: funções com parâmetros e retorno.  
+
+**Atividade:**  
+- O professor apresenta o tema: “Como criar funções que recebem dados e devolvem resultados?”  
+- Pergunta inicial: *“Alguém já escreveu uma função que recebe números e devolve um valor?”*  
+- O professor responde com um exemplo simples:  
+  ```python
+  def calcular_maior(n1, n2):
+      return max(n1, n2)
+  ```  
+  → Mostra parâmetros e retorno.  
+
+---
+
+### **2. Exposição Guiada (15 min)**  
+**Objetivo:** Explicar os conceitos-chave:  
+- **Parâmetros** (variáveis que recebem valores na chamada da função).  
+- **Retorno** (valor que a função devolve).  
+
+**Conteúdo:**  
+- Exemplo de função com parâmetros:  
+  ```python
+  def calcular_media(n1, n2, n3):
+      return (n1 + n2 + n3) / 3
+  ```  
+- Explicar:  
+  - `n1`, `n2`, `n3` são parâmetros.  
+  - O retorno é a média aritmética.  
+- Mostrar no quadro:  
+  - Chamada: `calcular_media(8, 9, 10)`  
+  - Retorno: `9.0`  
+
+**Atividade:**  
+- O professor desenha um quadro com a função e pergunta:  
+  *“O que acontece se chamarmos com 5, 7, 6?”*  
+- Os alunos respondem: a média é `(5+7+6)/3 = 6.0`.  
+
+---
+
+### **3. Resolução de Exercícios em Duplas (20 min)**  
+**Objetivo:** Aplicar os conceitos em atividades colaborativas.  
+
+**Atividade:**  
+- Dividir a turma em duplas.  
+- Cada dupla recebe um conjunto de notas:  
+  - Exemplo 1: 8, 9, 10  
+  - Exemplo 2: 5, 7, 6  
+  - Exemplo 3: 9, 9, 9  
+- Tarefa:  
+  1. Escrever a função `calcular_media(n1, n2, n3)` que retorne a média.  
+  2. Fazer três chamadas com os conjuntos acima e imprimir os resultados.  
+
+**Sugestão de código (para apoio):**  
+```python
+def calcular_media(n1, n2, n3):
+    return (n1 + n2 + n3) / 3
+
+# Chamadas
+print(calcular_media(8, 9, 10))  # 9.0
+print(calcular_media(5, 7, 6))   # 6.0
+print(calcular_media(9, 9, 9))   # 9.0
+```
+
+**Monitoramento:**  
+- O professor circula entre as duplas, verificando que usaram parâmetros e retorno.  
+- Pergunta: *“Por que usamos `/ 3` e não `3 / (n1 + n2 + n3)`?”*  
+
+---
+
+### **4. Conclusão e Entrega (10 min)**  
+**Objetivo:** Consolidar o aprendizado e preparar a avaliação.  
+
+**Atividade:**  
+- Revisão rápida:  
+  - *“O que é um parâmetro?”* → Resposta: “É uma variável que recebe valor na função.”  
+  - *“Como a função devolve um valor?”* → Resposta: “Com a palavra `return`.”  
+- O professor pede que cada dupla apresente:  
+  1. A função escrita.  
+  2. Três chamadas com seus resultados.  
+
+**Entrega da avaliação:**  
+- Cada aluno entrega:  
+  - O código da função.  
+  - Três chamadas com seus argumentos e valores de retorno.  
+
+**Mensagem final:**  
+> “Funcões são como máquinas: você insere dados (parâmetros) e obtém um resultado (retorno). Hoje, você programou uma máquina que calcula médias!”
+
+---
+
+**Resumo da aula:**  
+✅ Conceitos: parâmetros e retorno  
+✅ Aplicação: escrita e execução de uma função  
+✅ Avaliação: código funcional + demonstração prática

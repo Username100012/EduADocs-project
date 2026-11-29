@@ -1,0 +1,102 @@
+**PLANO DE AULA EM PORTUGUÊS – GRADUAÇÃO EM COMPUTAÇÃO**  
+**Tema:** Funções com parâmetros e retorno em Python  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+
+---
+
+### **OBJETIVOS DA AULA**
+
+Ao final da aula, o estudante deverá:  
+1. Explicar o conceito de função com parâmetros e retorno em Python.  
+2. Implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.  
+3. Realizar três chamadas a essa função com argumentos diferentes e interpretar os resultados.  
+4. Trabalhar em duplas, utilizando o computador com Python 3 e o editor de código (ex: VS Code, IDLE).  
+
+---
+
+### **MATERIALS (MATÉRIAIS)**
+
+- Computador com Python 3 instalado  
+- Editor de código (ex: VS Code, IDLE, PyCharm)  
+- Quadro branco ou tela para demonstração  
+- Conjunto de notas de exemplo (ex: [7.5, 8.0, 9.0], [6.0, 7.5, 8.5])  
+- Folha de exercícios (impressa) com os três chamadas a ser implementadas  
+
+---
+
+### **DESENVOLVIMENTO DA AULA**
+
+#### **1. Exposição dialogada (10 minutos)**
+
+**Professor:**  
+"Vamos falar sobre funções com parâmetros e retorno. Uma função é um bloco de código que faz algo quando é chamada. Por exemplo, podemos criar uma função chamada 'calcular_media' que recebe três notas como parâmetros. Quando chamamos essa função, o Python executa o código dentro dela e devolve um valor — isso é o retorno.  
+
+Os parâmetros são os argumentos que a função recebe. No nosso caso, são três notas. O retorno será a média aritmética.  
+
+Vamos ver um exemplo rápido:  
+```python
+def calcular_media(a, b, c):
+    media = (a + b + c) / 3
+    return media
+```  
+Se chamarmos: `calcular_media(7.5, 8.0, 9.0)`, o retorno será 8.166666666666667.  
+
+Agora, vocês vão trabalhar em duplas para implementar essa função e testar com os conjuntos de notas que temos."  
+
+---
+
+#### **2. Resolução de exercícios em duplas (30 minutos)**
+
+- **Distribuição:** Cada dupla recebe um computador com Python 3 e acesso ao editor de código.  
+- **Tarefa:** Implementar a função `calcular_media(a, b, c)` com retorno da média aritmética.  
+- **Exercícios:** Cada dupla deve:  
+  1. Criar a função.  
+  2. Fazer três chamadas com diferentes conjuntos de notas.  
+  3. Escrever os resultados na tela.  
+- **Exemplo de código:**  
+  ```python
+  def calcular_media(a, b, c):
+      media = (a + b + c) / 3
+      return media
+
+  # Chamadas
+  print(calcular_media(7.5, 8.0, 9.0))
+  print(calcular_media(6.0, 7.5, 8.5))
+  print(calcular_media(8.0, 8.0, 8.0))
+  ```
+
+- **Suporte do professor:** Circula no quadro ou por grupo para ajudar na implementação.
+
+---
+
+#### **3. Apresentação e avaliação (10 minutos)**
+
+- Cada dupla apresenta seu código no final da aula.  
+- O professor verifica se:  
+  - A função recebe três parâmetros.  
+  - Retorna a média.  
+  - São feitas três chamadas com argumentos diferentes.  
+  - Os valores de retorno são exibidos.  
+
+---
+
+### **EFEITO ESPERADO**
+
+- O estudante implementa com sucesso a função `calcular_media` e demonstra três chamadas com resultados corretos.  
+- A capacidade de usar parâmetros e retorno é consolidada.  
+- Trabalho em duplas fomenta a colaboração e a resolução de problemas.
+
+---
+
+### **AVALIAÇÃO**
+
+Avaliação por:  
+- Implementação correta da função com parâmetros e retorno.  
+- Execução de três chamadas com argumentos diferentes.  
+- Correção dos valores de retorno.  
+- Participação no exercício em duplas.  
+
+---
+
+**FIM**

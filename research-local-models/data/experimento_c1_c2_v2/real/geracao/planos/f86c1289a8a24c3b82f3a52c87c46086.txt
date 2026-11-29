@@ -1,0 +1,67 @@
+**Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação**
+
+**Objetivos:**
+
+- Aprender a refatorar código Python para remover duplicações.
+- Entender a importância da refatoração em projetos de programação.
+- Aprender a identificar e remover duplicações em código.
+- Desenvolver habilidades de trabalho em duplas em projetos de programação.
+
+**Duração:** 50 minutos
+
+**Materiais Necessários:**
+
+- Computador com Python 3
+- Código duplicado (trecho de código a ser refatorado)
+- Quadro
+- Materiais de exibição (pasta de trabalho, papel, etc.)
+
+**Divisão do Tempo:**
+
+1. **Introdução e Exposição Dialogada (10 minutos):**
+   - Abertura da sala e apresentação do tema.
+   - Exposição da importância da refatoração em projetos de programação.
+   - Exposição de como será dividido o tempo e os materiais necessários.
+   - Acesso à pasta de trabalho e ao código duplicado.
+
+2. **Exposição Dialogada (5 minutos):**
+   - Divulgação dos objetivos do curso.
+   - Exposição das técnicas a serem aprendidas.
+   - Divulgação das regras para a execução do curso.
+
+3. **Desenvolvimento do Código (15 minutos):**
+   - Explicação dos passos que o estudante deve seguir para refatar o código duplicado.
+   - Exposição do código duplicado e da pasta de trabalho.
+   - Prática de refatorar o código em duplas.
+
+4. **Exercícios em Duplas (15 minutos):**
+   - Divulgação dos exercícios em duplas.
+   - Divulgação das regras para a execução dos exercícios.
+   - Início dos exercícios em duplas.
+
+5. **Aprendizado e Refatoração (10 minutos):**
+   - Exposição das soluções de duplicação e refatoração.
+   - Acompanhamento dos estudantes durante a refatoração.
+   - Encerramento da aula.
+
+**Exercícios em Duplas:**
+
+- Os estudantes se dividem em duplas e trabalham juntos para refatar o código duplicado.
+- Cada dupla deve trabalhar em conjunto para identificar e refatar a duplicação.
+- O estudante deve apresentar sua solução de dupla ao grupo.
+- Os professores avaliarão a solução apresentada.
+
+**Quadro de Avaliação:**
+
+- Os estudantes devem apresentar o código antes e depois da refatoração.
+- O código apresentado deve ser executado e testado para verificar a solução.
+- O estudante deve explicar qual duplicação foi removida e por quê.
+- A avaliação será feita por meio de um questionário que solicita que o estudante:
+ - Descreva o código duplicado.
+ - Explicar a solução de duplicação removida.
+ - Identifique a duplicação removida.
+
+**Conclusão:**
+
+- Conclusão da aula e discusão sobre os resultados.
+- Encerramento da aula com o objetivo de que os estudantes tenham aprendido e sejam preparados para o próximo nível de ensino.

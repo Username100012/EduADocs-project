@@ -1,0 +1,76 @@
+## Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Curso:** Graduação em Computação
+**Disciplina:** Programação / Estruturas de Controle
+**Tópico:** Estruturas de Repetição – Laço `for` em Python
+**Duração:** 50 minutos
+**Nível:** Graduação (Introdução a estruturas de controle)
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar os alunos a compreenderem, utilizarem e aplicarem a estrutura de repetição `for` em Python para automatizar tarefas que envolvem iteração sobre um intervalo definido.
+
+**Objetivos Específicos:**
+* Compreender o conceito de laços de repetição (loops) e sua importância na programação.
+* Entender a sintaxe e a estrutura do laço `for` em Python.
+* Implementar um laço `for` para calcular a soma de uma sequência de números inteiros.
+* Desenvolver habilidades de resolução de problemas por meio de colaboração em duplas.
+
+### 2. Recursos Necessários
+
+* **Tecnológicos:** Computadores com acesso ao Python 3 instalado.
+* **Software:** Editor de código Python (VS Code, PyCharm, ou similar).
+* **Materiais:** Quadro branco/Projetor, canetas/giz, material de apoio (slides, se houver).
+* **Documentação:** Enunciado do problema impresso ou projetado.
+
+### 3. Estrutura da Aula (50 Minutos)
+
+| Tempo (Minutos) | Etapa | Atividade do Professor | Atividade do Aluno | Método/Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-5 min** | **Introdução e Aquecimento (Contextualização)** | Apresentar o tema (necessidade de repetição) e revisar brevemente o que são laços de repetição em programação. | Participação na discussão inicial, lembrança de conceitos prévios. | Exposição Dialogada |
+| **5-15 min** | **Exposição Dialogada (Teoria)** | Apresentar a sintaxe do `for` em Python. Explicar a estrutura `for item in iterable:`. Focar em como iterar sobre um `range()`. | Anotações, perguntas de esclarecimento sobre a sintaxe e o conceito de *iterable*. | Exposição Dialogada, Quadro |
+| **15-25 min** | **Demonstração Prática (Modelagem)** | Desenvolver passo a passo o código para a tarefa: "Calcular a soma dos inteiros de 1 até um limite $N$". Mostrar a lógica por trás da inicialização da soma e da acumulação dentro do loop. | Observação atenta da codificação, acompanhamento da lógica no quadro. | Exposição Dialogada, Quadro, Computador |
+| **25-40 min** | **Resolução de Exercícios em Duplas (Prática)** | Distribuir o enunciado do problema. Orientar as duplas a implementarem o código. Circular pela sala, auxiliando na depuração e na compreensão da lógica. | Trabalho em duplas, codificação do laço `for`, testes iniciais. | Resolução de Exercícios em Duplas, Computador |
+| **40-45 min** | **Verificação e Discussão** | Solicitar que algumas duplas apresentem seus códigos. Focar na verificação da lógica e na análise da tabela de rastreamento. | Apresentação dos resultados, discussão sobre possíveis erros encontrados e otimizações. | Exposição Dialogada |
+| **45-50 min** | **Avaliação e Encerramento** | Solicitar a entrega final dos artefatos de avaliação. Resumir os pontos chave da aula (sintaxe do `for` e acumulação). | Entrega dos códigos e tabelas de rastreamento. Dúvidas finais. | Avaliação Formal, Feedback |
+
+### 4. Conteúdo Programático Detalhado
+
+**Conceitos Chave:**
+1. **O que são Laços de Repetição?** (Necessidade de automatizar tarefas repetitivas).
+2. **A Estrutura `for` em Python:**
+    * Sintaxe básica: `for variável in sequência:`.
+    * Uso da função `range()` para definir um intervalo de repetição.
+3. **Acumulação de Valores:** Como usar uma variável externa para manter o valor acumulado dentro do loop.
+
+**Problema a Ser Resolvido:**
+Implementar um laço `for` que receba um limite positivo $N$ e calcule a soma de todos os inteiros de 1 até $N$.
+
+### 5. Avaliação (Critérios de Sucesso)
+
+A avaliação será realizada com base na entrega dos seguintes itens, a serem submetidos ao final da aula:
+
+1. **Código Python:** O script funcional que implementa o laço `for` para calcular a soma dos inteiros de 1 até o limite.
+2. **Tabela de Rastreamento:** Uma tabela (ou estrutura de dados) que mostre o valor da soma acumulada a cada iteração do loop, especificamente para os limites $N=1$ e $N=5$.
+
+| Limite (N) | Iteração (i) | Valor Atual (i) | Soma Acumulada |
+| :---: | :---: | :---: | :---: |
+| 1 | 1 | 1 | 1 |
+| 5 | 1 | 1 | 1 |
+| 5 | 2 | 2 | 3 |
+| 5 | 3 | 3 | 6 |
+| 5 | 4 | 4 | 10 |
+| 5 | 5 | 5 | 15 |
+
+---
+
+### Notas do Professor (Checklist Pós-Aula)
+
+* [ ] Os alunos conseguiram escrever a sintaxe correta do `for`.
+* [ ] A lógica de acumulação (`soma = 0; for...; soma += i`) foi compreendida.
+* [ ] A maioria das duplas conseguiu implementar a solução correta.
+* [ ] A avaliação (código e tabela) foi entregue por todos.
+* [ ] Ajustar o tempo de discussão para a próxima aula, se necessário.

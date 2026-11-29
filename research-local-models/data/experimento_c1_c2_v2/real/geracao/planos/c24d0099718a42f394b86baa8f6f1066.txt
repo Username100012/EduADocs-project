@@ -1,0 +1,83 @@
+## Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas
+
+**Curso:** Graduação em Computação
+
+**Tópico:** Especificação Textual de Casos de Uso para Reserva de Salas
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante deverá ser capaz de:
+
+* **Compreender** os elementos fundamentais da especificação textual de um caso de uso (Ator, Pré-condição, Fluxo Principal e Fluxos Alternativos).
+* **Especificar** um caso de uso completo para um sistema de reserva de salas, detalhando todos os seus componentes.
+* **Desenvolver** a lógica de tratamento de exceções (Fluxo Alternativo) em um cenário prático de indisponibilidade de recursos.
+
+### 2. Conteúdo Programático
+
+1. Introdução à Especificação Textual de Casos de Uso.
+2. Componentes essenciais de um Caso de Uso:
+    * Ator (Quem interage).
+    * Pré-condições (Condições iniciais).
+    * Fluxo Principal (Caminho de sucesso).
+    * Fluxos Alternativos (Caminhos de exceção/opções).
+3. Estudo de Caso: Reserva de Salas.
+
+### 3. Metodologia
+
+A aula será estruturada em três fases principais: Exposição Dialogada, Análise Guiada e Resolução de Exercícios em Duplas.
+
+**Fase 1: Exposição Dialogada (15 minutos)**
+
+* **Introdução (5 min):** Apresentação do tema e da importância da especificação textual clara na engenharia de software.
+* **Explanação dos Conceitos (10 min):** O professor fará uma exposição dialogada, utilizando o quadro para desenhar um modelo básico de caso de uso. Será detalhado o papel de cada componente:
+    * **Ator:** Definição clara do agente.
+    * **Pré-condição:** O que deve ser verdade antes de iniciar o fluxo.
+    * **Fluxo Principal:** A sequência ideal de passos para a reserva.
+    * **Fluxos Alternativos:** Foco na necessidade de tratar a indisponibilidade (Ex: Sala já ocupada).
+
+**Fase 2: Análise Guiada (10 minutos)**
+
+* **Apresentação do Modelo (5 min):** O professor apresentará um modelo textual pré-formatado de um caso de uso de reserva de sala (Exemplo de *template*).
+* **Discussão (5 min):** Discussão sobre como preencher cada seção do modelo, focando na transição lógica entre o Fluxo Principal e o Fluxo Alternativo.
+
+**Fase 3: Resolução de Exercícios em Duplas (20 minutos)**
+
+* **Distribuição do Material (2 min):** Distribuição do material (modelo textual, papel e lápis).
+* **Execução (15 min):** Os estudantes serão divididos em duplas. Cada dupla deverá elaborar a especificação textual completa do Caso de Uso: **"Reservar uma Sala"**, garantindo que o Fluxo Alternativo trate explicitamente a situação em que a sala desejada já está indisponível.
+* **Verificação Rápida (3 min):** O professor circula pela sala, auxiliando e verificando a aplicação correta dos conceitos.
+
+### 4. Materiais Necessários
+
+* **Quadro/Projetor:** Para a exposição dos conceitos e do modelo.
+* **Descrição do Sistema:** Um cenário mental ou breve descrição textual do sistema de reserva de salas (ex: O sistema deve verificar a disponibilidade em tempo real).
+* **Modelo Textual de Caso de Uso:** Um *template* estruturado para auxiliar na escrita.
+* **Papel e Lápis:** Para a execução dos exercícios em dupla.
+
+### 5. Avaliação
+
+A avaliação será **formativa e processual**, focada na aplicação prática dos conceitos.
+
+**Critérios de Avaliação:**
+
+1. **Estrutura e Clareza (40%):** O caso de uso está bem estruturado, utilizando corretamente as seções de Ator, Pré-condição, Fluxo Principal e Fluxo Alternativo.
+2. **Correção da Lógica (40%):** A sequência do Fluxo Principal é lógica, e o Fluxo Alternativo trata adequadamente o cenário de indisponibilidade da sala (ex: mensagem de erro clara, retorno ao menu principal).
+3. **Demonstração (20%):** A capacidade de explicar oralmente (durante a checagem) como o Fluxo Alternativo resolve o problema da indisponibilidade.
+
+**Entrega Esperada:** A especificação textual completa do caso de uso, com ênfase na correta descrição do fluxo alternativo.
+
+---
+
+### Roteiro Sugerido para o Professor (Checklist)
+
+| Tempo (Minutos) | Atividade | Foco Principal |
+| :---: | :--- | :--- |
+| 0-15 | Exposição Dialogada | Definição dos 4 componentes e a importância do Fluxo Alternativo. |
+| 15-25 | Análise Guiada | Apresentação do *template* e discussão sobre a transição de estados (sucesso vs. falha). |
+| 25-45 | Resolução em Duplas | Desenvolvimento do Caso de Uso ("Reservar Sala"), monitorando a aplicação prática. |
+| 45-50 | Feedback e Conclusão | Recolhimento dos exercícios e reforço dos pontos-chave. |

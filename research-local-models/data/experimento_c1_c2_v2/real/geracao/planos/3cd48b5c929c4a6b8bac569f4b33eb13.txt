@@ -1,0 +1,65 @@
+**Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação**
+
+**Objetivo:**
+
+* Compreender a importância da refatoração em código Python
+* Aprender a extrair funções de código duplicado
+* Desenvolver habilidades de resolução de problemas em duplas
+
+**Materiais:**
+
+* Computador com Python 3
+* Código com duplicação
+* Testes de regressão fornecidos
+* Quadro
+
+**Duração:** 50 minutos
+
+**Estrutura da Aula:**
+
+I. Introdução (5 minutos)
+
+* Apresentação do tópico da aula: refatoração por extração de função em código Python com duplicação
+* Explicação do motivo da refatoração: melhorar a legibilidade e manutenção do código
+
+II. Exposição Dialogada (15 minutos)
+
+* Apresentação de exemplo de código com duplicação
+* Explicação do problema causado pela duplicação (dificuldade de manutenção, legibilidade reduzida)
+* Discussão sobre a solução: extração de função
+* Exemplo de como extrair uma função de um trecho de código duplicado
+
+III. Resolução de Exercícios em Duplas (20 minutos)
+
+* Distribuição de testes de regressão fornecidos
+* Estudantes devem extrair funções de código duplicado e preservar os resultados observados nos testes fornecidos
+* Apoio disponível para estudantes que precisam de ajuda
+* Estudantes devem explicar qual duplicação foi removida e o novo código com a função extraída
+
+IV. Avaliação (10 minutos)
+
+* Estudantes devem entregar o código antes e depois da refatoração
+* Execução dos testes fornecidos
+* Avaliação do trabalho realizado
+
+**Quadro:**
+
+| Tempo | Atividade |
+| --- | --- |
+| 5 minutos | Introdução |
+| 15 minutos | Exposição Dialogada |
+| 20 minutos | Resolução de Exercícios em Duplas |
+| 10 minutos | Avaliação |
+
+**Dicas para a Aula:**
+
+* Certifique-se de que os estudantes entendam o conceito de refatoração e a importância da extração de função.
+* Forneça apoio adequado para os estudantes que precisam de ajuda durante a resolução de exercícios.
+* Asegure-se de que os testes de regressão fornecidos sejam adequados para avaliar a refatoração realizada pelos estudantes.
+
+**Avaliação:**
+
+* Entrega do código antes e depois da refatoração
+* Execução dos testes fornecidos
+* Explicação clara e coerente da duplicação removida e do novo código com a função extraída
+* Legibilidade e manutenibilidade do código após a refatoração

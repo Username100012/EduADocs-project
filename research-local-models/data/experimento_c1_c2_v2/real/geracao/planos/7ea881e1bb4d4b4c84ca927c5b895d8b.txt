@@ -1,0 +1,78 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Objetivo:**
+
+* Compreender a sintaxe e o uso do comando SELECT e do filtro WHERE em SQL.
+* Aprender a escrever consultas SQL para selecionar registros com base em condições específicas.
+* Desenvolver habilidades de resolução de problemas e pensamento lógico.
+
+**Materiais:**
+
+* Computador com SQLite e tabela de produtos com dados de exemplo.
+* Quadro branco e lápis.
+* Aula de 50 minutos.
+
+**Conteúdo:**
+
+1. **Introdução ao SELECT**
+ * Explicar a sintaxe do comando SELECT: `SELECT colunas FROM tabela;`
+ * Exemplificar a seleção de registros com base em condições específicas.
+2. **O filtro WHERE**
+ * Explicar a sintaxe do filtro WHERE: `WHERE condição;`
+ * Exemplificar a utilização do filtro WHERE para selecionar registros com base em condições específicas.
+3. **Prática: Consultas SQL**
+ * Distribuir papel e lápis para as duplas.
+ * Pedir que as duplas escrevam uma consulta SQL para selecionar o nome e o preço dos produtos com preço superior a 100.
+ * Circulare pela sala para ajudar as duplas e responder a perguntas.
+4. **Resolução de Exercícios**
+ * Distribuir computadores com SQLite e tabela de produtos com dados de exemplo.
+ * Pedir que as duplas escrevam a consulta SQL e execute-a no banco de dados.
+ * Pedir que as duplas exibam a tabela resultante e expliquem quais registros foram excluídos pelo filtro.
+
+**Avaliação:**
+
+* Consulta SQL escrita corretamente.
+* Tabela resultante exibida corretamente.
+* Explicação clara e coerente sobre os registros excluídos pelo filtro.
+
+**Duração:**
+
+* Introdução ao SELECT (5 minutos)
+* O filtro WHERE (5 minutos)
+* Prática: Consultas SQL (20 minutos)
+* Resolução de Exercícios (15 minutos)
+* Avaliação (5 minutos)
+
+**Conclusão:**
+
+* Resumir os pontos principais da aula.
+* Pedir que os estudantes reflitam sobre o que aprenderam e como podem aplicar em seus projetos futuros.
+
+**Exemplo de Tabela de Produtos:**
+
+| nome | preço |
+| --- | --- |
+| Produto A | 50 |
+| Produto B | 120 |
+| Produto C | 80 |
+| Produto D | 150 |
+| Produto E | 40 |
+
+**Exemplo de Consulta SQL:**
+
+```sql
+SELECT nome, preço
+FROM produtos
+WHERE preço > 100;
+```
+
+**Tabela Resultante:**
+
+| nome | preço |
+| --- | --- |
+| Produto B | 120 |
+| Produto D | 150 |
+
+**Explicação:**
+
+Os registros de Produto C e Produto E foram excluídos pelo filtro porque o preço não é superior a 100.

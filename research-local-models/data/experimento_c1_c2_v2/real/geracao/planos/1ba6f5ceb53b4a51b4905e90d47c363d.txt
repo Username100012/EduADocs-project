@@ -1,0 +1,111 @@
+# Plano de Aula: Introdução ao SELECT e WHERE em SQL
+
+**Disciplina:** Bancos de Dados I (ou Sistemas de Informação)  
+**Curso:** Graduação em Computação  
+**Duração Total:** 50 minutos  
+**Tema:** Consulta básica com cláusulas `SELECT` e `WHERE`  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a sintaxe básica da cláusula `SELECT` para recuperação de dados específicos.
+*   Utilizar a cláusula `WHERE` para filtrar registros baseados em condições lógicas (valor numérico).
+*   Escrever uma consulta SQL que selecione o nome e o preço de produtos com preço superior a 100.
+*   Interpretar os resultados, identificando quais registros foram excluídos pelo filtro aplicado.
+
+---
+
+## 2. Materiais Necessários
+*   Computadores para todos os alunos (ou grupos) com ambiente **SQLite** instalado e configurado.
+*   Script de inicialização contendo a criação da tabela `Produtos` e dados de exemplo (fornecido pelo professor).
+*   Quadro branco/pincel ou projetor para demonstração.
+
+---
+
+## 3. Estrutura da Aula (Cronograma)
+
+### Fase 1: Introdução e Contextualização (10 minutos)
+**Metodologia:** Exposição Dialogada
+
+*   **Acolhida e Revisão Rápida (5 min):**
+    *   Breve menção sobre a importância do SQL na gestão de dados.
+    *   Pergunta disparadora: *"Se você precisa encontrar apenas os itens caros no estoque, como o banco de dados deve saber o que mostrar?"*
+    *   Conceito-chave: Diferença entre buscar *todos* os dados (`SELECT *`) e buscar *dados específicos*.
+
+*   **Sintaxe Teórica (5 min):**
+    *   Apresentação da estrutura geral:
+        ```sql
+        SELECT [colunas]
+        FROM [tabela]
+        WHERE [condicao];
+        ```
+    *   Explicação focada nas duas cláusulas do dia:
+        *   `SELECT`: Define quais colunas queremos ver (ex: `Nome`, `Preco`).
+        *   `WHERE`: Define o critério de filtro (ex: `Preco > 100`).
+    *   **Dica Prática:** Enfatizar que a cláusula `WHERE` é opcional, mas essencial para filtragem.
+
+### Fase 2: Demonstração no Quadro/Projetor (10 minutos)
+**Metodologia:** Exposição Dialogada com Interação
+
+*   O professor abre o ambiente SQLite na tela de um projetor ou quadro digital.
+*   **Passo a Passo Visual:**
+    1.  Execução do comando `SELECT * FROM Produtos;` para mostrar todos os dados iniciais.
+    2.  Construção da consulta passo a passo no editor SQL:
+        ```sql
+        SELECT Nome, Preco
+        FROM Produtos
+        WHERE Preco > 100;
+        ```
+*   **Análise Crítica:**
+    *   Executar o comando.
+    *   Discutir com a turma: *"Olhem para a tabela original. Quantos produtos tinham preço acima de 100? E quantos apareceram no resultado?"*
+    *   Explicar visualmente quais linhas foram "excluídas" da visualização devido ao filtro `WHERE`.
+
+### Fase 3: Atividade Prática em Duplas (25 minutos)
+**Metodologia:** Resolução de Exercícios
+
+*   **Organização:** Os alunos trabalham em pares. Cada dupla utiliza seu computador com o SQLite e a tabela `Produtos` carregada.
+*   **Tarefa:**
+    1.  Acessar o banco de dados fornecido.
+    2.  Escrever a consulta solicitada no plano objetivo: Selecionar `Nome` e `Preco` onde `Preco > 100`.
+    3.  Variar os exercícios (opcional, para加深 entendimento): Tentar mudar o operador (`>=`, `<`) e observar como o resultado muda.
+*   **Circulação do Professor:** O professor percorre a sala, auxiliando em dúvidas de sintaxe (pontos de vírgula, maiúsculas/minúsculas, nome das colunas) e verificando se as duplas estão identificando corretamente os registros filtrados.
+
+### Fase 4: Encerramento e Entrega (5 minutos)
+**Metodologia:** Avaliação Rápida
+
+*   **Instrução de Entrega:** As duplas devem salvar o arquivo do SQLite ou copiar o código SQL para um editor de texto, juntamente com uma captura de tela da tabela resultante.
+*   **Critérios de Avaliação (Entrega):**
+    1.  Código SQL correto executado no ambiente.
+    2.  Tabela resultante mostrando apenas os produtos acima de 100.
+    3.  Breve comentário explicando: *"O filtro `WHERE Preco > 100` excluiu todos os registros com preço igual ou inferior a 100, mantendo apenas os itens premium."*
+*   **Encerramento:** Recapitulação rápida dos erros mais comuns (ex: esquecer o ponto e vírgula ou usar o nome errado da coluna) antes de finalizar a aula.
+
+---
+
+## 4. Exemplo de Dados para a Aula (Script de Preparação)
+*Caso não existam dados, o professor deve executar este script no SQLite antes da aula:*
+
+```sql
+CREATE TABLE Produtos (
+    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+    Nome TEXT NOT NULL,
+    Preco REAL NOT NULL
+);
+
+INSERT INTO Produtos (Nome, Preco) VALUES 
+('Notebook Básico', 450.00),
+('Mouse Sem Fio', 25.00),
+('Monitor Curvo', 350.00),
+('Teclado Mecânico', 180.00),
+('Smartphone Pro', 1200.00),
+('Fone de Ouvido', 90.00),
+('Impressora Laser', 600.00);
+```
+
+## 5. Critérios de Sucesso
+O aluno considera-se bem sucedido se:
+*   Produzir uma sintaxe válida sem erros de compilação.
+*   Identificar corretamente que o filtro removeu registros não atendidos à condição numérica.
+*   Realizar a entrega dentro do tempo estipulado na fase final.

@@ -1,0 +1,99 @@
+# Plano de Aula: Modelagem Entidade-Relacionamento (ER) para Sistemas de Empréstimos
+
+**Curso:** Graduação em Computação  
+**Tópico:** Modelagem Entidade-Relacionamento (MER) – Sistema de Empréstimos de Biblioteca  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada e resolução de exercícios em duplas  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Identificar as entidades fundamentais em um sistema de empréstimos (Biblioteca, Usuário, Livro).
+*   Diferenciar atributos funcionais e não funcionais.
+*   Definir relacionamentos entre entidades com base nas regras de negócio.
+*   Estabelecer cardinalidades corretas (1:1, 1:N, M:N) justificando-as logicamente.
+
+---
+
+## 2. Estrutura da Aula (50 Minutos)
+
+### A. Introdução e Contextualização (7 min)
+*   **Atividade:** O professor projeta ou escreve no quadro a descrição textual de um sistema fictício ("Sistema BiblioBanco").
+*   **Desenvolvimento:**
+    *   Leitura da descrição em voz alta, pausada para perguntas de verificação imediata.
+    *   **Pergunta Chave:** "Quem são os atores principais e o que eles possuem?"
+    *   **Objetivo:** Estimular a identificação inicial das entidades sem entrar na modelagem formal ainda.
+
+### B. Exposição Dialogada: Conceitos Fundamentais (13 min)
+*   **Materiais:** Quadro, papel pardo ou post-its coloridos para os alunos.
+*   **Fluxo Didático:**
+    1.  **Definição de Entidade:** O professor escreve na tela o nome da entidade e pede aos alunos que listem atributos possíveis (ex: `Nome`, `CPF`, `ID_Livro`).
+    2.  **Discussão sobre Atributos:** Dialogar sobre a diferença entre atributos primários (único) e secundários. Perguntar: "Um livro pode ter um único ID, mas pode ter várias descrições?"
+    3.  **Definição de Relacionamento:** Explicar que o relacionamento é a ação que conecta as entidades (ex: `Tem`, `Empronta`, `Pertence`).
+    4.  **Cardinalidade Inicial:** Introduzir os símbolos básicos ($1..1$, $0..1$, $1..N$, $0..N$) no quadro sem detalhar regras complexas ainda, focando na intuição.
+
+### C. Atividade Prática: Construção do Diagrama em Duplas (22 min)
+*   **Distribuição:** Os alunos formam duplas e recebem um papel branco grande por grupo.
+*   **Material:** Lápis de cor (para diferenciar entidades, relacionamentos e atributos).
+*   **Passo a Passo da Tarefa:**
+    1.  Cada dupla recebe o mesmo texto descritivo do sistema.
+    2.  Desenhar as entidades principais identificadas anteriormente.
+    3.  Conectar as entidades através dos relacionamentos definidos no texto.
+    4.  **Desafio Crítico:** Atribuir cardinalidades numéricas (ex: $1..N$, $0..1$) nas linhas de conexão.
+    5.  Anotar brevemente a justificativa da escolha feita para cada cardinalidade escolhida (não precisa ser extenso, apenas o raciocínio lógico).
+*   **Circulação:** O professor circula pela sala fazendo perguntas pontuais: "Por que você escolheu $1..N$ aqui? E se o usuário não tiver nenhum empréstimo hoje?", "O relacionamento é obrigatório ou opcional?".
+
+### D. Socialização e Avaliação Formativa (8 min)
+*   **Apresentação:** Duas duplas diferentes apresentam seus diagramas no quadro principal.
+*   **Debate Guiado:**
+    *   O professor destaca as diferenças de abordagem entre os grupos.
+    *   Foca especificamente na **justificativa das cardinalidades** conforme solicitado na avaliação formal.
+    *   Exemplo de questionamento: "Na relação Livro-Emprestimo, é possível que um livro nunca seja emprestado? Isso muda a cardinalidade?"
+
+---
+
+## 3. Descrição do Sistema (Material para os Alunos)
+
+> **Nome do Sistema:** BiblioBanco  
+> O sistema gerencia o ciclo de vida dos empréstimos em uma biblioteca universitária. Ele registra quais usuários estão registrados, quais livros existem no acervo e quais são os registros históricos de empréstimo realizados. Uma pessoa pode ser usuário ou bibliotecário, mas neste módulo focamos apenas em **Usuários** e **Livros**.  
+> 
+> *   **Usuário:** Possui um nome, data de nascimento, CPF (para identificação única) e email.
+> *   **Livro:** Possui ISBN (identificação única), título, autor, gênero e ano de publicação.
+> *   **Registro de Empréstimo:** É uma ocorrência que conecta um usuário a um livro em um momento específico do tempo. Cada registro tem: data de empréstimo, estado (Ativo/Inativo) e ID da devolução (se houver).  
+> 
+> **Regras de Negócio:**
+> 1.  Um Usuário pode ter zero ou muitos registros de empréstimo ao longo do tempo.
+> 2.  Um Livro pode ser emprestado a zero ou muitos usuários simultaneamente ou sequencialmente.
+> 3.  Um Registro de Empréstimo envolve obrigatoriamente um Usuário e um Livro.
+
+---
+
+## 4. Critérios de Avaliação
+
+Para a avaliação, cada dupla deverá entregar:
+
+1.  **O Diagrama MER:** Deve conter:
+    *   Entidades representadas por retângulos.
+    *   Relacionamentos representados por linhas curvas com nomes (ex: `Realiza_Emprestimo`).
+    *   Atributos listados dentro das entidades.
+    *   Cardinalidades indicadas nos relacionamentos (usando notação $0..1$, $1..1$, $0..N$, $1..N$).
+
+2.  **Justificativa Escrita:** Uma breve explicação (máximo de 3 linhas por cardinalidade) respondendo:
+    *   Qual o domínio do relacionamento? (Ex: "Um usuário pode emprestar a vários livros, mas um livro não é emprestado para um único usuário no mesmo registro").
+    *   Por que a cardinalidade escolhida é correta ou incorreta?
+
+**Rubrica de Avaliação Rápida:**
+*   **Entidades corretas e atributos relevantes:** 2 pontos.
+*   **Relacionamentos definidos com nomes claros:** 1 ponto.
+*   **Cardinalidades lógicas (sem erros óbvios como M:M sem chave composta ou cardinalidade 0..N onde deveria ser obrigatório):** 3 pontos.
+*   **Justificativas coerentes com o texto:** 2 pontos.
+
+---
+
+## 5. Recursos e Materiais Necessários
+*   Projetor multimídia (para projeção do texto descritivo).
+*   Quadro branco e marcadores coloridos.
+*   Papel pardo ou folhas A3 grandes para cada dupla.
+*   Lápis de cor, apurador e caneta permanente.
+*   Timer visível na tela para gestão do tempo dos grupos.

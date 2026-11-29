@@ -1,0 +1,84 @@
+# Plano de Aula: Especificação Textual de Casos de Uso
+
+**Curso:** Graduação em Computação  
+**Disciplina:** Engenharia de Software / Análise e Projeto de Sistemas  
+**Tópico:** Especificação textual de casos de uso (Foco: Reserva de Salas)  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Identificar os atores e seus relacionamentos com o sistema.
+*   Definir pre-condições válidas para a operação do caso de uso.
+*   Elaborar um fluxo principal (happy path) para uma reserva bem-sucedida.
+*   Construir um fluxo alternativo lidando especificamente com a indisponibilidade da sala.
+*   Documentar essas informações em formato textual padrão.
+
+## 2. Materiais Necessários
+*   Descrição funcional de um sistema de reserva de salas (fornecido pelo professor).
+*   Modelo textual de caso de uso (template) projetado para preenchimento.
+*   Papel, lápis e canetas para os alunos.
+*   Quadro branco e marcadores para a exposição inicial.
+
+---
+
+## 3. Cronograma Detalhado (50 Minutos)
+
+### Parte 1: Introdução e Contextualização (10 minutos)
+*   **Ação:** O professor inicia com uma breve explicação sobre a importância da especificação textual na fase de análise de requisitos, destacando que ela serve como contrato entre o cliente e o sistema de desenvolvimento.
+*   **Diálogo:** Perguntar à turma: *"O que acontece se escrevermos 'o sistema reserva a sala' sem detalhar as regras? O que ocorre se a sala já estiver ocupada?"*. Isso introduz a necessidade dos fluxos alternativos e pre-condições.
+*   **Apresentação do Cenário:** O professor projeta ou distribui a descrição simplificada do sistema de reservas (ex: "O sistema permite que professores reservem salas para aulas futuras, mas deve impedir duplicidade").
+
+### Parte 2: Exposição Dialogada sobre Estrutura Textual (15 minutos)
+*   **Conteúdo:** O professor explica as seções obrigatórias do modelo textual:
+    1.  **Nome e Descrição:** Resumo claro da funcionalidade.
+    2.  **Atores:** Quem interage (ex: Professor, Secretário).
+    3.  **Pre-condições:** O que deve ser verdade antes de iniciar (ex: Usuário autenticado, Data futura).
+    4.  **Fluxo Principal:** Passo a passo lógico do sucesso (1 -> 2 -> 3...).
+    5.  **Fluxos Alternativos/Extensões:** O que acontece quando algo dá errado (ex: Sala ocupada -> Exibir mensagem de erro).
+*   **Interação:** Enquanto explica, o professor escreve no quadro um esboço de um caso de uso genérico e pede aos alunos para sugerirem possíveis erros comuns que exigiriam fluxos alternativos.
+
+### Parte 3: Atividade Prática em Duplas (20 minutos)
+*   **Instrução:** Os alunos são divididos em duplas. Recebem um "Modelo Textual de Caso de Uso" e a descrição do sistema.
+*   **Tarefa Específica:** Especificar o caso de uso **"Realizar Reserva de Sala"**. Eles devem incluir obrigatoriamente:
+    *   Definição dos Atores.
+    *   Lista de Pre-condições.
+    *   Flusso Principal (do clique no botão até a confirmação).
+    *   **Flusso Alternativo específico:** Lidar com a situação onde a sala selecionada já está indisponível na data/hora desejada.
+*   **Circulação:** O professor circula pela sala, auxiliando dúvidas pontuais e verificando se as duplas estão compreendendo como formatar o texto (uso de numeração sequencial, indentação para alternativas).
+
+### Parte 4: Encerramento e Avaliação (5 minutos)
+*   **Reunião Rápida:** Duas ou três duplas voluntárias compartilham brevemente como estruturaram o fluxo alternativo de indisponibilidade.
+*   **Instrução de Entrega:** Informar que a atividade será formalizada como avaliação imediata: cada dupla deve entregar o documento preenchido no próximo período ou digitalizar e enviar até a próxima aula, focando na clareza do tratamento da exceção (sala indisponível).
+
+---
+
+## 4. Critérios de Avaliação
+Para considerar o objetivo da aula atingido, a entrega das duplas será avaliada com base em:
+1.  **Completeness:** Presença dos campos solicitados (Atores, Pre-condições, Fluxos).
+2.  **Lógica do Fluxo Alternativo:** A especificação descreve corretamente a detecção da indisponibilidade da sala e a ação subsequente (ex: mostrar mensagem de erro ou sugerir outra sala), quebrando adequadamente o fluxo principal no ponto correto.
+3.  **Clareza Textual:** Uso de linguagem precisa, evitando ambiguidades.
+
+## 5. Recursos Didáticos Sugeridos (Modelo de Texto para Distribuição)
+
+*(Exemplo de estrutura que será entregue aos alunos)*
+
+> **Caso de Uso: Realizar Reserva de Sala**
+>
+> **Atores:** Professor(a), Sistema de Reservas.
+> **Pre-condições:**
+> 1. O usuário está logado no sistema.
+> 2. A data da aula é posterior à data atual.
+>
+> **Fluxo Principal:**
+> 1. O usuário seleciona uma sala disponível e um horário.
+> 2. O usuário clica em "Confirmar Reserva".
+> 3. O sistema verifica a disponibilidade do horário para a sala selecionada.
+> 4. Se o horário estiver livre, o sistema atualiza o status da sala para "Reservado" e exibe mensagem de confirmação ao usuário.
+>
+> **Fluxo Alternativo: A2 - Sala Indisponível**
+> *   (Interrompe passo 3)
+> 3a. O sistema detecta que a sala já possui uma reserva conflitante ou manutenção agendada.
+> 4a. O sistema exibe mensagem informando que a sala não está disponível e oferece opções (cancelar seleção ou escolher outra).

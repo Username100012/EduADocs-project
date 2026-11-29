@@ -1,0 +1,147 @@
+**Plano de Aula: O Tópico da Aula: LEFT JOIN entre Clientes e Pedidos**
+
+**Objetivo de Aprendizagem:**
+
+- Ao final da aula, o estudante deverá escrever uma consulta LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+- Utilizar exposição dialogada seguida de resolução de exercícios em duplas.
+- Utilizar computador com SQLite, tabelas de clientes e pedidos com dados de exemplo e quadro.
+
+**Etapas do Plano de Aula:**
+
+**Etapas 1: Exposição Dialogada (15 minutos)**
+
+- Iniciar a aula com apresentação do tópico da LEFT JOIN entre clientes e pedidos.
+- Explicar as propriedades da LEFT JOIN (SELECT * FROM tabela1 INNER JOIN tabela2 ON tabela1.id = tabela2.id) e suas propriedades.
+- Mostrar exemplos de uso da LEFT JOIN, como:
+
+  - Usando a LEFT JOIN para obter todos os clientes e os pedidos que não têm pedidos relacionados.
+  - Usando a LEFT JOIN para obter apenas os clientes sem pedidos.
+
+**Etapas 2: Exercícios em Duplas (25 minutos)**
+
+- Exercícios em duplas:
+  - 1. Escrever uma consulta SQL LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.
+  - 2. Exercícios de resolução em duplas:
+    - 1. Escrever uma consulta SQL LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.
+    - 2. Resolução em duplas:
+      - Escrever uma consulta SQL LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.
+      - Exercícios de resolução em duplas:
+        - Escrever uma consulta SQL LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.
+        - Resolução em duplas:
+          - Escrever uma consulta SQL LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.
+
+**Etapas 3: Avaliação (15 minutos)**
+
+- Avaliar a atenção e a capacidade do estudante em entender o conceito de LEFT JOIN e escrever uma consulta SQL correta.
+- Avaliar a capacidade do estudante em resolver problemas e resolver exercícios em duplas.
+
+**Exemplos de Consultas SQL:**
+
+- Consulta SQL LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos:
+
+  ```sql
+  SELECT clientes.id, clientes.nome, pedidos.id, pedidos.peso
+  FROM clientes
+  LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id;
+  ```
+
+- Consulta SQL LEFT JOIN que lista apenas os clientes sem pedidos:
+
+  ```sql
+  SELECT clientes.id, clientes.nome
+  FROM clientes
+  LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id
+  WHERE pedidos.id IS NULL;
+  ```
+
+- Consulta SQL LEFT JOIN que lista apenas os clientes com pedidos, mas não com pedidos sem pedidos:
+
+  ```sql
+  SELECT clientes.id, clientes.nome, pedidos.id, pedidos.peso
+  FROM clientes
+  LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id
+  WHERE pedidos.id IS NOT NULL;
+  ```
+
+- Consulta SQL LEFT JOIN que lista apenas os clientes sem pedidos e os pedidos com pedidos sem pedidos:
+
+  ```sql
+  SELECT clientes.id, clientes.nome
+  FROM clientes
+  LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id
+  WHERE pedidos.id IS NULL OR pedidos.id IS NULL;
+  ```
+
+- Consulta SQL LEFT JOIN que lista apenas os clientes com pedidos e com pedidos sem pedidos:
+
+  ```sql
+  SELECT clientes.id, clientes.nome, pedidos.id, pedidos.peso
+  FROM clientes
+  LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id
+  WHERE pedidos.id IS NOT NULL;
+  ```
+
+- Consulta SQL LEFT JOIN que lista apenas os clientes sem pedidos e os pedidos com pedidos sem pedidos, com o cliente sem pedidos especificado:
+
+  ```sql
+  SELECT clientes.id, clientes.nome
+  FROM clientes
+  LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id
+  WHERE pedidos.id IS NULL AND clientes.id = 1;
+  ```
+
+**Resultados:**
+
+- Consultas SQL:
+  - Selecionar todos os clientes e seus pedidos, preservando clientes sem pedidos:
+    ```sql
+    SELECT clientes.id, clientes.nome, pedidos.id, pedidos.peso
+    FROM clientes
+    LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id;
+    ```
+  - Selecionar apenas os clientes sem pedidos:
+    ```sql
+    SELECT clientes.id, clientes.nome
+    FROM clientes
+    LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id
+    WHERE pedidos.id IS NULL;
+    ```
+  - Selecionar apenas os clientes com pedidos, mas não com pedidos sem pedidos:
+    ```sql
+    SELECT clientes.id, clientes.nome, pedidos.id, pedidos.peso
+    FROM clientes
+    LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id
+    WHERE pedidos.id IS NOT NULL;
+    ```
+  - Selecionar apenas os clientes sem pedidos e os pedidos com pedidos sem pedidos:
+    ```sql
+    SELECT clientes.id, clientes.nome
+    FROM clientes
+    LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id
+    WHERE pedidos.id IS NULL OR pedidos.id IS NULL;
+    ```
+  - Selecionar apenas os clientes com pedidos e com pedidos sem pedidos:
+    ```sql
+    SELECT clientes.id, clientes.nome, pedidos.id, pedidos.peso
+    FROM clientes
+    LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id
+    WHERE pedidos.id IS NOT NULL;
+    ```
+  - Selecionar apenas os clientes sem pedidos e os pedidos com pedidos sem pedidos, com o cliente sem pedidos especificado:
+    ```sql
+    SELECT clientes.id, clientes.nome
+    FROM clientes
+    LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id
+    WHERE pedidos.id IS NULL AND clientes.id = 1;
+    ```
+
+**Conclusão:**
+
+- Este plano de aula visa ensinar os principais conceitos de LEFT JOIN e como aplicá-los em consultas SQL para resolver problemas de relacionamentos entre tabelas.
+- Os exercícios em duplas permitem que os alunos pratiquem escrever consultas SQL LEFT JOIN de forma independente, facilitando a aplicação do conceito em uma situação real.
+- A avaliação dos alunos permite que sejam identificados os pontos de força e fraco da aplicação do conceito de LEFT JOIN.

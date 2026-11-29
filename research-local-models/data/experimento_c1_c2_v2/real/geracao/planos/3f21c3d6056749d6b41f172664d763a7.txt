@@ -1,0 +1,100 @@
+# Plano de Aula: Especificação Textual de Casos de Uso (Reserva de Salas)
+
+**Disciplina:** Engenharia de Software / Análise de Requisitos  
+**Público-alvo:** Estudantes de Graduação em Computação (3º ou 4º período)  
+**Duração Total:** 50 minutos  
+**Recursos Necessários:** Quadro branco, marcadores de várias cores, pincéis, papel (ou folhas impressas com modelos base), lápis.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a estrutura padrão de especificação textual de um caso de uso (Ator, Pré-condição, Fluxo Principal, Fluxos Alternativos/Pós-condições).
+*   Aplicar essa estrutura ao domínio específico de "Sistema de Reserva de Salas".
+*   Identificar e descrever fluxos alternativos, focando no cenário de falha ou indisponibilidade.
+
+## 2. Estrutura da Aula (Cronograma de 50 min)
+
+| Etapa | Tempo | Atividade | Descrição Detalhada |
+| :--- | :--- | :--- | :--- |
+| **1** | 5 min | **Introdução e Contextualização** | Apresentação do problema e definição dos conceitos básicos. |
+| **2** | 10 min | **Aula Expositiva Dialogada** | Explicação da estrutura textual com exemplos simples e perguntas aos alunos. |
+| **3** | 25 min | **Resolução de Exercícios em Duplas** | Os alunos aplicam o conhecimento em uma situação prática no papel/quadro. |
+| **4** | 7 min | **Fechar e Avaliação Oral** | Socialização das soluções, correção focada no fluxo alternativo e entrega da tarefa. |
+
+---
+
+## 3. Desenvolvimento Detalhado
+
+### Etapa 1: Introdução (5 minutos)
+*   **O Professor:** Inicia a aula com uma pergunta retórica: *"Imagine que vocês tentaram reservar a sala de TI para amanhã, mas alguém já reservou ou a sala foi destruída por um vazamento. O sistema precisa saber o que responder. Como descrevemos isso tecnicamente?"*
+*   **O Aluno:** Respostas espontâneas (ex: "o sistema diz que está ocupado", "mostra erro").
+*   **O Professor:** Valida as respostas e introduz o conceito de **Caso de Uso** como uma unidade de interação entre um ator e o sistema. Explica brevemente que, para documentos formais de requisitos (como nos padrões UML ou ISEB), precisamos ser textuais e precisos.
+
+### Etapa 2: Aula Expositiva Dialogada (10 minutos)
+*   **O Professor:** Escreve no quadro a estrutura padrão de um caso de uso textual:
+    1.  **Nome do Caso de Uso**
+    2.  **Ator(s)** envolvidos
+    3.  **Pré-condição**: O que deve ser verdade antes da execução começar?
+    4.  **Fluxo Principal (Happy Path)**: O que acontece se tudo der certo, passo a passo?
+    5.  **Fluxos Alternativos/Extensões**: O que acontece quando algo dá errado ou o usuário escolhe outra opção?
+    6.  **Pós-condição** (opcional, mas bom mencionar): Estado final do sistema.
+
+*   **Diálogo:**
+    *   *Prof:* "Por que chamamos de 'Fluxo Principal' e não apenas 'Passos'? Porque existe um caminho ideal."
+    *   *Alunos:* Discutem a importância da ordem numérica nos passos (1, 2, 3...).
+    *   *Prof:* "Um fluxo alternativo sempre começa com uma decisão (ex: passo 3a) que desvia do fluxo principal ou o interrompe. Vamos focar na indisponibilidade."
+
+### Etapa 3: Exercício em Duplas (25 minutos)
+*   **Organização:** Os alunos formam duplas sentadas no auditório ou próximas ao quadro.
+*   **Distribuição de Material:** Cada dupla recebe uma folha em branco, papel e lápis. O professor escreve no quadro o **Cenário do Sistema**:
+    > *Sistema:* Software de Gestão Universitária para reserva de salas de aula.
+    > *Atores:* Professor (quem reserva), Sistema de Reservas.
+    > *Contexto:* O sistema verifica se a sala está livre, se existe um conflito de horário e se a sala possui recursos adequados (ex: projetor) para a disciplina solicitada.
+
+*   **Instruções para as Duplas:**
+    1.  Escrevam o título do Caso de Uso (ex: `ReservarSala`).
+    2.  Defina a Pré-condição.
+    3.  Descrevam o **Fluxo Principal** (reserva bem-sucedida).
+    4.  Criem pelo menos um **Fluxo Alternativo** específico para o cenário de **"Indisponibilidade da Sala"** (ex: sala já ocupada, manutenção pendente ou recursos insuficientes).
+    5.  O professor circula pela sala, observando a evolução e fazendo perguntas pontuais ("E se a data for no passado?", "O que escrever neste passo?").
+
+*   **Tempo de Escrita:** 20 minutos para as duplas finalizarem o exercício em suas folhas ou projetando no quadro (se houver tempo).
+
+### Etapa 4: Fechamento e Avaliação (7 minutos)
+*   **Seleção de Duplas:** O professor convida duas duplas diferentes a virem ao quadro.
+    *   *Dupla A:* Apresenta o Fluxo Principal.
+    *   *Dupla B:* Foca na explicação do Fluxo Alternativo de Indisponibilidade.
+*   **Avaliação Oral (Onde ocorre a nota):**
+    *   O professor pede à dupla que leia a especificação textual.
+    *   **Pergunta Crítica:** "Vocês explicaram claramente como o fluxo alternativo trata a tentativa de reserva falha? Onde o sistema avisa o ator?"
+    *   Se houver erros de lógica (ex: esquecer de reverter a reserva anterior no caso de erro), o professor corrige em tempo real no quadro.
+*   **Entrega Formal:** Os alunos devem entregar a folha com a especificação completa ao final da aula (ou já ter entregue durante a apresentação, conforme política da disciplina).
+*   **Conclusão:** O professor reforça que a clareza na escrita evita bugs de software futuros e melhora a comunicação entre desenvolvedores e clientes.
+
+---
+
+## 4. Sugestão de Conteúdo para o Exercício (Gabarito Mental do Professor)
+
+Para guiar os alunos caso eles travem, o professor deve ter em mente um modelo ideal:
+
+**Caso de Uso:** `ReservarSala`
+*   **Ator:** Professor (ou Aluno/Admin).
+*   **Pré-condição:** O usuário está logado no sistema; a disciplina para ser dada já foi cadastrada.
+*   **Fluxo Principal:**
+    1.  Usuário seleciona data, hora e sala desejada.
+    2.  Sistema verifica disponibilidade e recursos.
+    3.  Sistema cria registro de reserva no banco de dados.
+    4.  Sistema exibe mensagem de sucesso ("Reserva confirmada") e gera número do voucher.
+*   **Fluxo Alternativo (A0): Sala Indisponível**
+    *   *Decisão:* Se a verificação de disponibilidade retorna "FALHA" (devido a conflito horário ou manutenção).
+    *   *Ação:* Sistema cancela qualquer pré-reserva temporária.
+    *   *Resultado:* Sistema exibe mensagem detalhada ("Sala indisponível devido a X") e sugere outras salas disponíveis (opcional, mas bom para UX).
+
+---
+
+## 5. Critérios de Avaliação
+*   **Corretude Técnica:** Seguiram a estrutura padrão (Ator, Pré, Fluxo, Alternativo)?
+*   **Qualidade da Especificação:** O texto é claro, sem ambiguidades?
+*   **Tratamento da Falha:** O fluxo alternativo descreve corretamente o que acontece quando a sala está indisponível (bloqueio do erro, feedback ao usuário)?
+*   **Colaboração:** Ambas as partes da dupla participaram ativamente.

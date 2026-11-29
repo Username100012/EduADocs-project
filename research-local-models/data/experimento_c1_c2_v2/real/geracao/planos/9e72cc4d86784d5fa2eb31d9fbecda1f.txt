@@ -1,0 +1,83 @@
+## Plano de Aula: GROUP BY com COUNT em SQL
+
+**Curso:** Graduação em Computação
+
+**Disciplina:** Banco de Dados / SQL
+
+**Tópico:** GROUP BY com COUNT em SQL
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante deverá ser capaz de:
+
+* **Compreender** o propósito e a sintaxe das cláusulas `GROUP BY` e `COUNT()` em SQL.
+* **Escrever** consultas SQL que agrupam registros de uma tabela com base em um campo específico (ex: ID do Cliente).
+* **Calcular** a contagem de registros dentro de cada grupo formado.
+* **Aplicar** esses conceitos para resolver problemas práticos de análise de dados.
+
+### 2. Conteúdo Programático
+
+1. **Introdução ao Agrupamento de Dados:** Necessidade de resumir dados em vez de listar todos os registros.
+2. **A Cláusula `COUNT()`:** Como usar a função de agregação para contar linhas.
+3. **A Cláusula `GROUP BY`:** Como dividir o conjunto de dados em grupos com base em um ou mais campos.
+4. **Sintaxe Completa:** Estrutura da consulta `SELECT`, `FROM`, `GROUP BY`, e `COUNT()`.
+5. **Exemplo Prático:** Aplicação do conceito em um cenário real (Pedidos por Cliente).
+
+### 3. Metodologia
+
+A aula será estruturada em três fases principais: Exposição Dialogada, Demonstração Prática e Resolução de Exercícios em Duplas.
+
+**Fase 1: Exposição Dialogada (15 minutos)**
+
+* **Introdução (5 min):** Iniciar a aula perguntando aos alunos o que eles acham que é necessário fazer quando se tem uma lista muito longa de dados (ex: "Se eu tenho 1000 pedidos, como eu sei quantos pedidos cada cliente fez?").
+* **Conceituação Teórica (10 min):** Apresentar formalmente os conceitos de agregação (`COUNT`) e agrupamento (`GROUP BY`). Utilizar o quadro para desenhar um exemplo simples de dados brutos e como ele se transforma em um resultado agrupado.
+
+**Fase 2: Demonstração Prática (15 minutos)**
+
+* **Configuração (5 min):** O professor demonstra a criação da tabela de exemplo no SQLite e insere os dados de teste.
+* **Codificação (10 min):** O professor escreve a consulta SQL passo a passo, explicando cada parte da sintaxe (`SELECT ClienteID, COUNT(*) FROM Pedidos GROUP BY ClienteID;`). Demonstra a execução da consulta no SQLite e a interpretação do resultado.
+
+**Fase 3: Resolução de Exercícios em Duplas (15 minutos)**
+
+* **Atividade Prática (15 min):** Os alunos serão divididos em duplas. Será fornecido um novo conjunto de dados ou a mesma tabela e serão solicitados a escrever a consulta SQL para o objetivo de aprendizagem: *escrever uma consulta que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.*
+* O professor circula pela sala, auxiliando as duplas com dúvidas conceituais ou de sintaxe, mas incentivando-os a tentarem a resolução primeiro.
+
+### 4. Materiais Necessários
+
+* **Computador:** Com acesso ao ambiente SQLite (ou ferramenta similar de banco de dados).
+* **Banco de Dados:** Um arquivo SQLite pré-configurado com uma tabela de exemplo chamada `Pedidos` (contendo, no mínimo, colunas como `ID_Pedido`, `ClienteID`, `DataPedido`).
+* **Quadro/Projetor:** Para a exposição dos conceitos e da sintaxe SQL.
+* **Material Impresso (Opcional):** Folhas com o enunciado do exercício para as duplas.
+
+### 5. Avaliação
+
+A avaliação será formativa e somativa, baseada na entrega do trabalho prático realizado na Fase 3.
+
+**Critérios de Avaliação:**
+
+1. **Correção da Consulta SQL (Peso maior):** A consulta deve utilizar corretamente `GROUP BY` e `COUNT()` para agrupar pelo `ClienteID` e contar os pedidos.
+2. **Estrutura do Resultado:** A entrega deve mostrar claramente a tabela de contagens por cliente, evidenciando como os registros foram agrupados.
+3. **Compreensão Conceitual (Observação):** A capacidade de justificar por que o `GROUP BY` foi necessário para atingir o objetivo.
+
+**Entrega Esperada do Aluno:**
+
+1. **A Consulta SQL final** que resolve o problema.
+2. **A Tabela de Contagens por Cliente** gerada pela execução da consulta.
+
+---
+
+### Roteiro Sugerido (50 Minutos)
+
+| Tempo | Atividade | Fase | Detalhes |
+| :---: | :--- | :--- | :--- |
+| 0-5 min | Introdução e Sondagem | Fase 1 | Perguntas iniciais sobre agregação de dados. |
+| 5-20 min | Exposição Teórica | Fase 1 | Definição de COUNT e GROUP BY. Desenho no quadro. |
+| 20-35 min | Demonstração Prática | Fase 2 | Configuração do SQLite, inserção de dados e codificação da solução. |
+| 35-45 min | Resolução de Exercícios | Fase 3 | Formação das duplas e início da resolução do exercício prático. |
+| 45-50 min | Discussão e Encerramento | Fase 3/Final | Correção rápida dos exercícios, esclarecimento de dúvidas finais e definição da tarefa de casa (se houver). |

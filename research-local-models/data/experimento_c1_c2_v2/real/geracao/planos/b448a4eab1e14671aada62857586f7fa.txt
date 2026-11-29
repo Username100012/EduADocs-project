@@ -1,0 +1,83 @@
+# Plano de Aula: Requisitos Funcionais e Não Funciais em Sistemas de Biblioteca
+
+**Disciplina:** Engenharia de Software / Análise e Projeto de Sistemas  
+**Público-alvo:** Estudantes de Graduação em Computação (6º ao 8º semestre)  
+**Duração:** 50 minutos  
+**Tópico:** Especificação de Requisitos: Funcionais vs. Não Funcionais  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Diferenciar conceitualmente requisitos funcionais (o que o sistema faz) de requisitos não funcionais (como o sistema faz).
+*   Identificar características de mensurabilidade em requisitos não funcionais.
+*   Classificar corretamente requisitos propostos para um sistema de biblioteca.
+*   Formular critérios verificáveis (testes ou métricas) para cada requisito identificado.
+
+### 2. Recursos Necessários
+*   Quadro branco e marcadores de cores diferentes (ex: azul para funcionais, vermelho para não funcionais).
+*   Papel e lápis para os estudantes.
+*   Uma folha com a "Descrição do Cenário" (sistema de biblioteca simplificado) projetada ou escrita no quadro.
+*   Modelo de tabela de requisitos impresso ou desenhado no quadro.
+
+---
+
+### 3. Roteiro da Aula (Cronograma de 50 minutos)
+
+#### Parte 1: Introdução e Conceitos (10 minutos)
+**Atividade:** Exposição dialogada com o professor.
+
+*   **Aquecimento (2 min):** O professor escreve no quadro a frase: *"Um sistema de biblioteca permite que você empreste livros."*. Pergunta-se à turma: "Isso diz tudo sobre o sistema? Ou falta algo?"
+    *   *Discussão rápida:* Levanta-se questões como velocidade, segurança, número de usuários simultâneos.
+*   **Definição Conceitual (8 min):**
+    *   O professor explica a distinção usando analogias:
+        *   **Requisitos Funcionais (RF):** São as "ações" do sistema. Responder à pergunta: *"O que o sistema deve fazer?"* (Ex: Login, Empréstimo, Busca).
+        *   **Requisitos Não Funcionais (RNF):** São as "qualidades" do sistema. Responder à pergunta: *"Como o sistema deve se comportar?"* (Ex: Velocidade, Segurança, Disponibilidade).
+    *   **Foco na Mensurabilidade:** O professor enfatiza que, enquanto RFs podem ser qualitativos, RNFs precisam quase sempre de métricas numéricas para serem válidos (ex: "deve ser rápido" é fraco; "resposta em < 2s" é forte).
+
+#### Parte 2: Cenário e Exercício Prático (30 minutos)
+**Atividade:** Resolução de exercícios em duplas.
+
+*   **Contextualização (3 min):** O professor projeta ou escreve no quadro o cenário abaixo:
+    > *Sistema de Biblioteca "UniLib": Permite cadastro de alunos, busca por ISBN/Título, empréstimo e devolução de livros, e manutenção do estoque.*
+*   **Instruções para as Duplas (2 min):**
+    1.  Cada dupla recebe uma folha em branco e um modelo de tabela (com colunas: ID, Tipo, Descrição do Requisito, Critério Verificável).
+    2.  A tarefa é listar **4 requisitos** no total:
+        *   Pelo menos **2 Requisitos Funcionais**.
+        *   Pelo menos **2 Requisitos Não Funcionais**.
+    3.  Para cada um, escrever um **critério verificável/mensurável** (como seria testado?).
+*   **Execução e Circulação (20 min):**
+    *   Os estudantes trabalham em silêncio enquanto o professor circula pela sala, observando as discussões.
+    *   O professor intervém apenas para corrigir equívocos conceituais imediatos (ex: confundir "interface amigável" com funcionalidade de login).
+    *   Incentivo a debates rápidos nas duplas sobre como tornar um requisito mais mensurável.
+
+#### Parte 3: Encerramento e Entregáveis (10 minutos)
+**Atividade:** Socialização e Feedback.
+
+*   **Coleta (5 min):** As duplas recolhem suas tabelas para o professor.
+*   **Resumo Final (5 min):**
+    *   O professor projeta exemplos de respostas ideais no quadro ou slide final, comparando com a média das entregas da sala.
+    *   Reafirma que um RF ruim seria: *"O sistema deve permitir empréstimo."* vs. um RF bom: *"O sistema deve gerar um recibo digital ao finalizar o processo de empréstimo."*.
+    *   Reafirma que um RNF ruim seria: *"O sistema não pode travar."* vs. um RNF bom: *"O tempo médio de resposta na busca de livro deve ser inferior a 1 segundo para 95% das requisições."*.
+*   **Instrução de Entrega:** Os estudantes devem entregar suas tabelas preenchidas ao final da aula (ou no início da próxima, conforme política da disciplina), assinando o documento.
+
+---
+
+### 4. Modelo de Tabela para os Estudantes (Exemplo do que deve ser entregue)
+
+O quadro ou material impresso deve conter a seguinte estrutura para guiar a escrita:
+
+| ID | Tipo (F/NF) | Descrição do Requisito | Critério Verificável / Métrica de Atendimento |
+| :--- | :--- | :--- | :--- |
+| RF-01 | Funcional | [Ex: O sistema permite que um aluno busque livros por título] | O usuário pode inserir um título e o sistema retorna uma lista ordenada de resultados em menos de 2 segundos. |
+| RF-02 | Funcional | [Ex: O sistema registra a devolução de um livro] | Ao clicar em "Devolver", o registro do empréstimo é atualizado no banco de dados e o status do livro muda para "Disponível". |
+| NF-01 | Não Funcional | [Ex: O sistema deve ser seguro contra acesso não autorizado] | A aplicação deve exigir autenticação via token JWT válido; tentativas de acesso sem token devem retornar erro 401. |
+| NF-02 | Não Funcional | [Ex: O sistema deve ter alta disponibilidade] | O serviço deve manter uma taxa de uptime (tempo no ar) mínima de 99,5% durante a semana acadêmica. |
+
+---
+
+### 5. Critérios de Avaliação para o Professor
+Para considerar a atividade bem-sucedida, verifique se:
+1.  Os requisitos funcionais descrevem comportamentos específicos do sistema (entradas/saídas).
+2.  Os requisitos não funcionais possuem atributos qualitativos mensuráveis (tempo, precisão, segurança, capacidade).
+3.  O "Critério Verificável" está presente em todos os itens e é testável (passível de validação por teste ou monitoramento).

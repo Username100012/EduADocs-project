@@ -1,0 +1,153 @@
+# Plano de Aula: Refatoração em Python por Extração de Função
+
+**Disciplina:** Programação Orientada a Objetos / Engenharia de Software  
+**Público-alvo:** Graduação em Computação  
+**Tópico:** Refatoração – Extração de Função (Remoção de Duplicação de Código - DRY)  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição Dialogada e Resolução de Exercícios em Duplas  
+**Recursos Necessários:** Computadores com Python 3, Quadro Branco, Testes de Regressão (.py ou .txt).
+
+---
+
+## 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante será capaz de:
+1.  Identificar padrões de duplicação de código (DRY - *Don't Repeat Yourself*) em blocos de lógica simples dentro de um programa Python.
+2.  Analisar testes de regressão para determinar quais comportamentos devem ser mantidos após a refatoração.
+3.  Extrair uma função coerente, passando parâmetros apropriados, para encapsular o código duplicado.
+4.  Validar a correção da refatoração executando os testes originais e comparando a saída antes e depois da alteração.
+
+---
+
+## 2. Estrutura da Aula (50 minutos)
+
+### Fase 1: Exposição Dialogada (15 minutos)
+*Objetivo: Construir o conceito de extração de função através do diálogo com os alunos.*
+
+**Atividades:**
+1.  **Apresentação do Problema (3 min):**
+    *   O professor projeta um código Python simples no quadro contendo duplicação lógica (ex: cálculo de desconto ou manipulação de strings repetida em dois lugares).
+    *   Apresenta os testes de regressão fornecidos, explicando que eles representam o "contrato" do software.
+
+2.  **Diálogo Guiado (10 min):**
+    *   **Pergunta Chave:** *"Se mudarmos a lógica aqui, não queremos quequebre aquilo lá, como podemos organizar isso?"*
+    *   Discussão sobre os conceitos de:
+        *   Duplicação de Código (Duplication).
+        *   Coesão (quanto mais uma função se assemelha ao seu propósito, melhor).
+        *   O impacto da refatoração na manutenibilidade.
+    *   Os alunos sugerem ideias de como agrupar o código repetido em uma função única, discutindo quais variáveis precisam ser passadas como argumentos.
+
+### Fase 2: Resolução de Exercícios em Duplas (30 minutos)
+*Objetivo: Aplicação prática da teoria.*
+
+**Distribuição:** Os alunos formam duplas e trabalham em estações de computador.
+
+1.  **Contexto do Exercício (5 min):**
+    *   Cada dupla recebe um arquivo de entrada contendo um script Python com duplicação identificável e um arquivo separado com os casos de teste (`test_case_1.py`, etc.).
+    *   Instrução inicial: Analisar o código e os testes para identificar a duplicação.
+
+2.  **Execução da Refatoração (15 min):**
+    *   As duplas devem escrever a nova função que encapsula a lógica duplicada.
+    *   Devem ajustar as chamadas à função no resto do código para que o fluxo de execução permaneça igual.
+    *   *Dica:* Usar nomes de variáveis descritivos e docstrings explicando o propósito da função extraída.
+
+3.  **Validação dos Testes (5 min):**
+    *   As duplas devem rodar os testes originais no ambiente Python.
+    *   Verificar se todos os testes passam sem erros (`assert True` ou `return`).
+
+4.  **Comparação e Documentação (5 min):**
+    *   Comparar o código original com o refatorado no quadro ou em um documento compartilhado rápido para identificar exatamente qual bloco foi movido.
+    *   Preparar a explicação do que foi alterado.
+
+### Fase 3: Avaliação e Feedback (5 minutos)
+*Objetivo: Verificação formativa.*
+
+**Entrega:**
+Cada dupla deve entregar digitalmente ou no quadro físico:
+1.  **Código Antes:** O trecho original com duplicação.
+2.  **Código Depois:** O código refatorado com a função extraída.
+3.  **Execução dos Testes:** Output mostrando que os testes passam.
+4.  **Explicação Oral/escrita:** Breve descrição do que foi removido (ex: *"Removi a duplicação no cálculo de soma de listas, criando uma função `calcular_total` que recebe a lista e o valor fixo como argumentos"*).
+
+---
+
+## 3. Conteúdo Didático Sugerido para o Quadro
+
+Ao longo da aula, anote nas seguintes seções:
+
+1.  **Exemplo de Código Original (Código Antigo):**
+    ```python
+    # Exemplo hipotético
+    def processar(dados):
+        resultado = dados * 2
+        if isinstance(dados, list):
+            return sum(resultado)
+        
+        def calcular_bonus(valor):
+            return valor * 0.1
+        
+        total = calcular_bonus(resultado)
+        print(f"Total: {total}") # Chamada duplicada
+    
+    def processar(dados):
+        resultado = dados * 2
+        if isinstance(dados, list):
+            return sum(resultado)
+        
+        def calcular_bonus(valor):
+            return valor * 0.1
+        
+        total = calcular_bonus(resultado)
+        print(f"Total: {total}") # Chamada duplicada
+    
+    processar([1, 2, 3])
+    processar(10)
+    ```
+
+2.  **Análise dos Testes:**
+    *   `Teste A`: Input `[1, 2, 3]`, Expected Output: `6.0`
+    *   `Teste B`: Input `10`, Expected Output: `4.0`
+
+3.  **Código Refatorado (Código Novo):**
+    ```python
+    def calcular_bonus(valor):
+        return valor * 0.1
+    
+    def processar(dados):
+        resultado = dados * 2
+        if isinstance(dados, list):
+            return sum(resultado)
+        
+        total = calcular_bonus(resultado)
+        print(f"Total: {total}")
+    
+    # Chamada unificada
+    processar([1, 2, 3])
+    processar(10)
+    ```
+
+4.  **Resumo da Aula:**
+    *   Identificação de duplicação.
+    *   Definição do escopo da nova função.
+    *   Manutenção dos testes de regressão.
+
+---
+
+## 4. Critérios de Avaliação
+
+A avaliação será realizada com base na entrega das duplas e da explicação dada:
+
+| Critério | Descrição | Peso Sugerido |
+| :--- | :--- | :--- |
+| **Identificação da Duplicação** | Capacidade de apontar claramente qual bloco de código está sendo repetido. | 20% |
+| **Correção Sintática** | O código Python possui a sintaxe correta e as funções são invocadas adequadamente. | 30% |
+| **Preservação dos Testes** | Todos os testes de regressão fornecidos passam sem alteração no resultado final. | 25% |
+| **Clareza da Explicação** | Capacidade de descrever claramente qual duplicação foi removida e como a nova função funciona. | 15% |
+
+---
+
+## 5. Recursos Adicionais para o Professor
+
+*   **Dica para o Quadro:** Se houver dúvidas sobre "parametros", escreva no quadro: *"Qual informação é necessária apenas nesta parte específica do código?"*.
+*   **Variante de Dificuldade:** Para grupos avançados, forneça uma função interna (`helper`) que precisa ser extraída para duas funções públicas diferentes.
+*   **Gestão de Tempo:** Se o tempo acabar antes da entrega, encerre com uma discussão rápida sobre "Código Lixo" (Code Smell) e como a refatoração reduz esse ruído.

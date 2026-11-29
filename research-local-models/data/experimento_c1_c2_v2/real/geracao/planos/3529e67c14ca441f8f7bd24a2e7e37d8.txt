@@ -1,0 +1,106 @@
+**Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas**
+
+---
+
+**Tema:** Especificação textual de casos de uso para reserva de salas  
+**Nível de ensino:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Descrição de um sistema de reserva de salas, modelo textual de caso de uso, papel, lápis, quadro  
+**Avaliação:** Entrega da especificação textual e demonstração do fluxo alternativo para reserva de sala indisponível
+
+---
+
+### **Objetivo de Aprendizagem:**
+Ao final da aula, o estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+
+---
+
+### **Estrutura da Aula:**
+
+#### **1. Introdução (5 minutos)**
+- Apresentação do tema: Especificação textual de casos de uso.
+- Definição de caso de uso e seus elementos principais: ator, pré-condição, fluxo principal, fluxo alternativo.
+- Exemplo prático: Reserva de sala como caso de uso.
+- Explicação sobre a importância de documentar fluxos de negócios em sistemas de software.
+
+---
+
+#### **2. Explicação Teórica (10 minutos)**
+- **Definição de caso de uso:** Um caso de uso é uma descrição de um tipo de interação entre um ator e o sistema.
+- **Elementos de um caso de uso:**
+  - **Atores:** Usuários que interagem com o sistema (ex.: aluno, professor, administrador).
+  - **Pré-condição:** Condição que deve ser satisfeita antes que o caso de uso possa ser executado.
+  - **Fluxo principal:** Sequência de ações que ocorrem quando tudo funciona conforme esperado.
+  - **Fluxo alternativo:** Sequência de ações que ocorrem em situações excepcionais (ex.: sala indisponível).
+
+- Exemplo de fluxo alternativo: "Sala indisponível" – quando a sala solicitada não está disponível.
+
+---
+
+#### **3. Demonstração (10 minutos)**
+- Professor demonstra a especificação textual de um caso de uso para "Reservar Sala".
+- Exemplo:
+  - **Atores:** Aluno
+  - **Pré-condição:** O aluno está cadastrado no sistema e tem acesso ao sistema de reserva.
+  - **Fluxo principal:**
+    1. Aluno seleciona uma sala.
+    2. Aluno seleciona uma data e horário.
+    3. Sistema verifica a disponibilidade da sala.
+    4. Sistema confirma a reserva.
+    5. Sistema exibe mensagem de confirmação ao aluno.
+  - **Fluxo alternativo:**
+    1. Aluno seleciona uma sala.
+    2. Aluno seleciona uma data e horário.
+    3. Sistema verifica a disponibilidade da sala.
+    4. Sistema detecta que a sala está indisponível.
+    5. Sistema exibe mensagem informando que a sala não está disponível.
+    6. Aluno escolhe outra sala ou cancela a reserva.
+
+---
+
+#### **4. Exercício em Duplas (20 minutos)**
+- Os estudantes trabalham em duplas para especificar um caso de uso de "Reservar Sala".
+- Eles devem incluir:
+  - Atores
+  - Pré-condição
+  - Fluxo principal
+  - Fluxo alternativo para a situação de sala indisponível
+- O professor circula entre as duplas para orientar e corrigir eventuais dúvidas.
+
+---
+
+#### **5. Apresentação e Discussão (5 minutos)**
+- Duas duplas apresentam seus casos de uso.
+- O professor faz comentários e feedback sobre a estrutura e a clareza do fluxo.
+- Discussão sobre como tratar situações de erro ou exceção.
+
+---
+
+#### **6. Encerramento e Avaliação (5 minutos)**
+- Revisão dos objetivos da aula.
+- Distribuição de uma tarefa para ser entregue no próximo encontro: especificação textual do caso de uso de "Reservar Sala".
+- Avaliação: Entrega da especificação textual e demonstração do fluxo alternativo para a reserva de sala indisponível.
+
+---
+
+### **Avaliação:**
+- **Participação:** 20% do total
+- **Exercício em duplas:** 30%
+- **Entrega da especificação textual:** 50%
+
+---
+
+### **Referências (opcional)**
+- **Boehm, B.** *Software Engineering: Concepts and Applications* (para contextualização)
+- **Ghezzi, C.** *Software Engineering* (para revisão de casos de uso)
+
+---
+
+**Finalizações:**
+- Aula concluída com orientações para o próximo conteúdo (como desenhar diagramas de casos de uso).
+- Encerramento com feedback sobre o desempenho dos estudantes no exercício.
+
+--- 
+
+**Nota:** Este plano de aula é adaptado para ensino em ambiente presencial, mas pode ser ajustado para formato híbrido ou online, com adaptações nas atividades de interação.

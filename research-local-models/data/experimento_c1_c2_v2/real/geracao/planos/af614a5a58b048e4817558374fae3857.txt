@@ -1,0 +1,106 @@
+# Plano de Aula: Especificação Textual de Casos de Uso
+
+**Curso:** Graduação em Computação  
+**Disciplina:** Engenharia de Software ou Análise e Projeto de Sistemas  
+**Tópico:** Modelagem de Requisitos – Especificação Textual de Casos de Uso  
+**Tempo Duração:** 50 minutos  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Identificar os atores e seus relacionamentos com o sistema.
+*   Estruturar um caso de uso utilizando a notação textual padrão (Generalized System Specification).
+*   Definir claramente uma **Pré-condição** para iniciar o processo de reserva.
+*   Elaborar o **Fluxo Principal** (caminho feliz) da reserva de sala.
+*   Elaborar o **Fluxo Alternativo** específico para tratar a exceção de "sala indisponível".
+
+### 2. Metodologia
+A aula será dividida em três etapas dinâmicas:
+1.  **Exposição Dialogada (15 min):** O professor apresenta o contexto, define os elementos da especificação textual e faz perguntas guiadas para engajar a turma na definição do domínio.
+2.  **Atividade Prática em Duplas (25 min):** Os estudantes aplicam o conhecimento resolviendo um exercício proposto no quadro/papel, com mediação do professor.
+3.  **Fechamento e Avaliação (10 min):** Correção rápida dos exercícios, discussão dos pontos críticos e entrega simbólica da avaliação.
+
+### 3. Materiais Necessários
+*   Quadro branco e marcadores de várias cores.
+*   Papel pardo ou folhas A4 para os alunos.
+*   Lápis e canetas.
+*   Slides com exemplo de descrição do sistema "Reserva de Salas" (opcional, pode ser projetado).
+
+---
+
+### 4. Desenvolvimento da Aula (Cronograma)
+
+#### Etapa 1: Introdução e Conceitos (00:00 - 15:00)
+*   **Contextualização:** O professor inicia conversando sobre a importância de documentar requisitos antes de programar, evitando retrabalho. Apresenta o cenário: *"Sistema para uma universidade onde professores precisam reservar salas de aula."*
+*   **Estrutura Textual:** Explica brevemente as seções obrigatórias da especificação:
+    *   Título do Caso de Uso.
+    *   Atores envolvidos.
+    *   Pré-condições (o que deve estar verdadeiro antes).
+    *   Fluxo Principal (passos sequenciais 1, 2, 3...).
+    *   Fluxos Alternativos (<>, onde uma decisão desvia do caminho padrão).
+*   **Diálogo:** O professor pergunta: *"O que acontece se a sala já tem um evento marcado para aquela hora? Isso muda o fluxo?"* (Para introduzir o conceito de exceção).
+
+#### Etapa 2: Atividade Prática em Duplas (15:00 - 40:00)
+*   **Instrução:** Os alunos formam duplas. Cada dupla recebe uma folha e um lápis. O professor escreve no quadro a estrutura base para o exercício.
+*   **Desafio:** *"Especifiquem o caso de uso 'Realizar Reserva de Sala' seguindo rigorosamente a estrutura textual."*
+
+**Guia do Exercício (escrito no quadro):**
+1.  **Nome do Caso de Uso:** Realizar Reserva de Sala.
+2.  **Atores:** Professor, Sistema de Gestão.
+3.  **Pré-condição:** O professor está autenticado no sistema e a sala desejada não é permanentemente inexistente.
+4.  **Fluxo Principal:**
+    *   1a: O professor seleciona uma sala disponível.
+    *   1b: O professor seleciona um horário de início e fim.
+    *   2: O sistema verifica a disponibilidade da sala para o período solicitado.
+    *   3: Se disponível, o sistema cria o registro da reserva e notifica o usuário com sucesso.
+5.  **Fluxo Alternativo (Exceção):**
+    *   <2> Se a sala não estiver disponível:
+        *   2a: O sistema verifica se existe outro horário na mesma sala ou outra sala no mesmo horário.
+        *   2b: O sistema apresenta uma mensagem de erro detalhando o conflito e sugere opções alternativas (se configurado).
+        *   3: Caso contrário, a reserva não é criada e o usuário é encerrado do processo.
+
+*   **Mediação:** Enquanto os alunos escrevem, o professor circula pelas duplas, corrigindo erros de formatação e garantindo que eles incluam as setas de decisão (ou parênteses `< >`) corretamente nos fluxos alternativos.
+
+#### Etapa 3: Fechamento e Avaliação (40:00 - 50:00)
+*   **Apresentação:** Duas duplas voluntárias projetam ou leem em voz alta a especificação que criaram.
+*   **Foco na Avaliação:** O professor foca especificamente no item solicitado para avaliação:
+    *   *"Como o fluxo alternativo trata a indisponibilidade?"*
+*   **Debate Rápido:** Perguntar à turma se as soluções das duplas foram consistentes. Discutir brevemente a diferença entre um erro de sistema (falha) e uma condição de negócio (sala ocupada).
+*   **Entrega da Avaliação:** Os estudantes devem registrar formalmente sua especificação final no papel, assinando e entregando ao professor para conferência rápida. A nota será baseada na completude dos campos (atores, pré-condição, fluxo principal, fluxo alternativo com tratamento de exceção).
+
+---
+
+### 5. Critérios de Avaliação
+A entrega do trabalho individual em dupla será avaliada pelos seguintes pontos:
+1.  **Completeness:** Estão presentes todos os elementos obrigatórios (Título, Atores, Pré-condição, Fluxos)?
+2.  **Lógica do Fluxo Alternativo:** O texto descreve corretamente a lógica de "se a sala está ocupada -> mostrar erro/sugerir alternativa"? Não basta dizer "erro", deve explicar *como* o sistema reage.
+3.  **Clareza Textual:** A linguagem é precisa e evita ambiguidades?
+
+---
+
+### 6. Recursos Didáticos Sugeridos (Conteúdo do Quadro)
+
+Durante a explicação, o professor pode desenhar no quadro a seguinte estrutura visual para guiar os alunos:
+
+```text
+Nome: Reservar Sala de Aula
+
+Atores: Professor, Sistema
+
+Pré-condição: Professor autenticado.
+
+Fluxo Principal:
+1a. Professor escolhe a sala X.
+1b. Professor define horário H_inicio até H_fim.
+2. Sistema consulta banco de dados da disponibilidade.
+3. Se Disponível: Sistema confirma reserva e envia email.
+4. Fim do caso de uso.
+
+Fluxo Alternativo <2>: (Sala Indisponível)
+2a. Sistema detecta conflito de horário na Sala X.
+2b. Sistema consulta salas vizinhas ou outros horários no mesmo dia.
+   2b-i: Se houver opção alternativa -> Sistema sugere nova reserva.
+   2b-ii: Se não houver opção -> Sistema libera a sala temporariamente (rollback) e notifica o professor de que a reserva falhou.
+3. Fim do fluxo alternativo.
+```

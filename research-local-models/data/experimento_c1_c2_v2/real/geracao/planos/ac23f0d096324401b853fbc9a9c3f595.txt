@@ -1,0 +1,101 @@
+# Plano de Aula: Fundamentos de Consultas SQL (`SELECT` e `WHERE`)
+
+**Curso:** Graduação em Computação  
+**Disciplina:** Bases de Dados / Linguagens de Consulta  
+**Tópico:** Estrutura básica de consulta, cláusula `SELECT`, filtro com `WHERE`.  
+**Duração Total:** 50 minutos.  
+**Metodologia:** Exposição dialogada + Resolução prática em duplas.  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a sintaxe básica da instrução `SELECT`.
+*   Utilizar a cláusula `WHERE` para filtrar registros com base em condições lógicas.
+*   Escrever uma consulta SQL que retorne especificamente as colunas `nome` e `preco` de produtos onde o preço seja estritamente superior a 100.
+*   Interpretar os resultados, identificando quais linhas foram excluídas pelo filtro.
+
+### 2. Recursos Necessários
+*   Computadores com acesso à internet (para instalação/rotação de ambiente SQLite via navegador ou terminal).
+*   Ambiente **SQLite** configurado (recomenda-se usar uma extensão como o "SQLite Editor" no VS Code, ou um site como `sqlite-online.com` para garantir acesso rápido sem instalação complexa).
+*   Script SQL de exemplo criando a tabela `produtos` e inserindo dados (disponibilizado no quadro ou via código compartilhado).
+*   Quadro branco/pincel para anotações da sintaxe.
+
+---
+
+### 3. Cronograma Detalhado da Aula
+
+#### **Introdução e Contextualização (00:00 – 05:00)**
+*   **Acolhida e Revisão Rápida:** Breve menção ao modelo relacional e à importância da manipulação de dados.
+*   **Apresentação do Objetivo:** Explicar que hoje focaremos em "extrair" informações específicas (`SELECT`) e "escolher" apenas o que interessa (`WHERE`).
+*   **Definição de `SELECT`:**
+    *   Explicar que `SELECT` define *quais colunas* queremos ver.
+    *   Mostrar no quadro a sintaxe: `SELECT coluna1, coluna2 FROM tabela`.
+    *   Destacar o conceito de projeção (mostrar que podemos escolher apenas algumas colunas da tabela original).
+
+#### **Conceito Central: A Cláusula `WHERE` (05:00 – 15:00)**
+*   **Acolhida Interativa:** Perguntar à turma: *"Como filtramos resultados sem escrever uma consulta para cada item?"*
+*   **Definição de `WHERE`:**
+    *   Explicar que `WHERE` atua como um "peneirador" na memória antes da seleção final.
+    *   Sintaxe no quadro: `SELECT ... FROM ... WHERE condição`.
+    *   Comparação visual: A cláusula `WHERE` funciona como um filtro de rede social (ex: mostrar apenas posts onde "likes > 10").
+*   **Operadores Lógicos:** Breve revisão do operador maior que (`>`). Esclarecer a diferença entre `>=` e `>`.
+
+#### **Demonstração Prática pelo Professor (15:00 – 25:00)**
+*   **Configuração do Ambiente:** O professor abre o editor SQL (com SQLite) na tela.
+*   **Criação da Tabela e Dados:** Executa um script rápido para criar a tabela `produtos` com colunas `id`, `nome` e `preco`. Insere exemplos variados (ex: 50, 110, 99, 200).
+    *   *Dica:* Usar dados reais de produtos (ex: "Mouse", "Monitor", "Teclado") ajuda na compreensão.
+*   **Execução Passo a Passo:**
+    1.  Rodar `SELECT * FROM produtos;` para mostrar todos os dados.
+    2.  Perguntar à turma o que acontece se tentarmos `SELECT nome, preco WHERE preco > 100;` na ordem errada? (Discussão rápida sobre a ordem das cláusulas: `FROM` antes de `WHERE`).
+    3.  Executar a consulta alvo: `SELECT nome, preco FROM produtos WHERE preco > 100;`.
+*   **Análise dos Resultados:** O professor destaca no quadro e na tela quais linhas foram retornadas e faz uma lista visual das linhas que *não* apareceram (excluídas).
+
+#### **Atividade em Duplas (25:00 – 40:00)**
+*   **Instruções:** Os alunos se organizam em duplas. Cada dupla deve acessar o ambiente SQLite (ou usar um local compartilhado).
+*   **Desafio Prático:**
+    *   Criar a consulta que seleciona `nome` e `preco` de produtos com preço > 100.
+    *   Salvar o código SQL no bloco de notas ou editor.
+    *   Executar a consulta e capturar a tabela resultante (pode ser um print da tela).
+*   **Circulação do Professor:** O professor circula pela sala, ajudando aqueles que travam na sintaxe ou na execução do comando `CREATE TABLE` caso precisem recriar o banco.
+
+#### **Encerramento e Avaliação (40:00 – 50:00)**
+*   **Entrega Rápida:** As duplas devem enviar o arquivo contendo:
+    1.  O código SQL da consulta.
+    2.  Um print da tabela resultante.
+    3.  Uma breve anotação explicando quais registros (valores de exemplo) foram excluídos pelo filtro `preco > 100`.
+*   **Fechamento:** Recapitular a ordem das cláusulas (`SELECT` -> `FROM` -> `WHERE`).
+*   **Próxima Aula:** Avisar que o próximo tema será operadores lógicos (`AND`, `OR`) e condições complexas.
+
+---
+
+### 4. Exemplo de Script para os Alunos (Para o Quadro/Tela)
+
+O professor terá este script pronto para copiar/colar no ambiente dos alunos:
+
+```sql
+-- Criação da tabela (caso não exista)
+CREATE TABLE produtos (
+    id INTEGER PRIMARY KEY,
+    nome TEXT NOT NULL,
+    preco REAL NOT NULL
+);
+
+-- Inserção de dados de exemplo
+INSERT INTO produtos VALUES (1, 'Mouse Sem Fio', 45.90);
+INSERT INTO produtos VALUES (2, 'Monitor 24"', 850.00);
+INSERT INTO produtos VALUES (3, 'Teclado Mecânico', 150.00);
+INSERT INTO produtos VALUES (4, 'Cabo USB', 12.50);
+INSERT INTO produtos VALUES (5, 'Impressora Laser', 1200.00);
+
+-- A Consulta Alvo para ser executada pelos alunos
+SELECT nome, preco 
+FROM produtos 
+WHERE preco > 100;
+```
+
+### 5. Critérios de Avaliação da Atividade
+A entrega será considerada aprovada se:
+1.  A sintaxe SQL estiver correta (uso correto de vírgulas, pontos e maiúsculas/lowercase).
+2.  Apenas as colunas solicitadas (`nome`, `preco`) estejam presentes no resultado.
+3.  A explicação textual identifique corretamente os produtos que foram filtrados (ex: "O produto 'Mouse' e 'Cabo USB' foram excluídos porque seus preços são menores ou iguais a 100").

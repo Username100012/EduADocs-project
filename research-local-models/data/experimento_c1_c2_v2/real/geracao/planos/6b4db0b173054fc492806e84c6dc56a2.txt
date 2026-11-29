@@ -1,0 +1,123 @@
+**Plano de Aula – Computação (Graduação)**  
+**Título:** Refatoração por Extração de Função em Código Python com Duplicação  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:**  
+- Computador com Python 3 instalado  
+- Código com duplicação de trecho funcional (ex: `print("Olá")` repetido)  
+- Testes de regressão fornecidos (ex: usando `unittest`)  
+- Quadro branco ou projetor  
+- Folhas de anotação  
+
+---
+
+### **1. Introdução (10 minutos)**  
+**Objetivo:** Contextualizar o conceito de refatoração e a prática de extração de funções para melhorar a legibilidade e manutenibilidade do código.  
+
+**Desenvolvimento:**  
+- O professor exibe a figura do código com duplicação:  
+  ```python
+  print("Olá")
+  print("Olá")
+  print("Olá")
+  ```  
+- Pergunta ao grupo: *“Por que o código está repetido? Isso pode causar problemas?”*  
+- Resposta esperada: “Duplicação de código, difícil de manter, erros de digitação, difícil de testar.”  
+
+**Interatividade:**  
+- Discussão em grupo: *“O que significa refatoração?”*  
+- Definição coletiva: *“Refatoração é refinar o código sem alterar o comportamento, melhorando a estrutura.”*  
+
+---
+
+### **2. Explicação da Técnica (15 minutos)**  
+**Objetivo:** Explicar o processo de extração de função para eliminar duplicação.  
+
+**Desenvolvimento:**  
+- Mostra o código original (com duplicação):  
+  ```python
+  print("Olá")
+  print("Olá")
+  print("Olá")
+  ```  
+- Explica a extração de função:  
+  ```python
+  def imprimir():
+      print("Olá")
+  
+  imprimir()
+  imprimir()
+  imprimir()
+  ```  
+- Destaca que o comportamento permanece o mesmo (testes de regressão confirmam isso).  
+- Mostra o teste de regressão:  
+  ```python
+  def test_refatoracao():
+      assert print("Olá") == "Olá"
+      assert print("Olá") == "Olá"
+  ```  
+
+**Interatividade:**  
+- Pergunta: *“O que mudou? O que manteve?”*  
+- Reforça: *“A lógica é a mesma, só a estrutura foi melhorada.”*  
+
+---
+
+### **3. Exercício em Duplas (25 minutos)**  
+**Objetivo:** Aplicar a técnica de extração de função a um código fornecido.  
+
+**Desenvolvimento:**  
+- Distribua aos estudantes códigos com duplicação (ex: `calcular_soma()` repetido três vezes).  
+- Instruções:  
+  1. Extraia a função duplicada.  
+  2. Refatore o código.  
+  3. Execute os testes fornecidos.  
+  4. Anexe o código **antes** e **depois** da refatoração.  
+
+**Monitoramento:**  
+- Professora circula pelo grupo, verificando a correção dos testes e a clareza da explicação.  
+
+**Exemplo de código para refatoração:**  
+```python
+# Antes (duplicado)
+def calcular_soma(a, b):
+    return a + b
+
+calcular_soma(1, 2)
+calcular_soma(3, 4)
+calcular_soma(5, 6)
+
+# Depois (refatorado)
+def imprimir_resultado():
+    print(calcular_soma(1, 2))
+    print(calcular_soma(3, 4))
+    print(calcular_soma(5, 6))
+
+imprimir_resultado()
+```
+
+---
+
+### **4. Encerramento (5 minutos)**  
+**Objetivo:** Consolidar o aprendizado e avaliar a compreensão.  
+
+**Desenvolvimento:**  
+- Pergunta final: *“Por que a refatoração é importante em projetos reais?”*  
+- Resposta esperada: *“Para facilitar a manutenção, evitar erros e testar de forma eficiente.”*  
+
+**Entrega:**  
+- Cada dupla entrega:  
+  1. Código **antes** da refatoração (com duplicação).  
+  2. Código **depois** da refatoração (com função extraída).  
+  3. Resultado dos testes de regressão (ex: `test_refatoracao()` passando).  
+
+---
+
+**Avaliação:**  
+- **Critério 1:** Correção do código refatorado (passagem nos testes).  
+- **Critério 2:** Explicação clara da duplicação removida (no final da aula, 1 minuto por dupla).  
+- **Critério 3:** Entrega completa dos materiais (código antes/depois + testes).  
+
+---  
+**Observação:** O professor pode adaptar o código para cada dupla, mas deve manter a lógica de testes de regressão.

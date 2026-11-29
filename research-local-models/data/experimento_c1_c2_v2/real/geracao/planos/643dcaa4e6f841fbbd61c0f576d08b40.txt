@@ -1,0 +1,91 @@
+## Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação
+
+**Curso:** Graduação em Computação
+**Disciplina Sugerida:** Programação Orientada a Objetos, Estruturas de Dados, ou Engenharia de Software.
+**Tópico:** Refatoração por Extração de Função em Código Python com Duplicação.
+**Duração:** 50 minutos
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Informações Gerais
+
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá extrair uma função de um trecho de código duplicado, preservando os resultados observados nos testes fornecidos.
+
+**Pré-requisitos:** Conhecimento básico de sintaxe Python, compreensão de funções e lógica de programação.
+
+**Materiais Necessários:**
+* Computador com Python 3 instalado.
+* Código de exemplo com duplicação.
+* Conjunto de testes (casos de teste) para validação.
+* Quadro ou projetor para exposição dialogada.
+
+---
+
+### 2. Estrutura da Aula (50 Minutos)
+
+| Tempo (min) | Etapa | Atividades do Professor | Atividades do Aluno | Metodologia |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-5 min** | **Introdução e Aquecimento** | Apresentar o tópico: O problema da duplicação de código. Discutir por que a duplicação é prejudicial (manutenção, bugs, complexidade). Apresentar o objetivo da aula. | Participação na discussão inicial. Revisão dos conceitos de função. | Exposição Dialogada |
+| **5-15 min** | **Exposição Teórica: O Conceito de Refatoração** | Explicar o conceito de **Refatoração**. Focar especificamente na **Extração de Função** (ou *Extract Method*). Mostrar um exemplo prático (conceitual) de um bloco de código repetitivo e como ele pode ser encapsulado em uma função. | Anotações. Perguntas para esclarecer dúvidas sobre o que é refatoração. | Exposição Dialogada |
+| **15-30 min** | **Demonstração Prática Guiada** | Apresentar o **Código de Exemplo com Duplicação**. Guiar os alunos passo a passo na identificação da seção duplicada e na criação da nova função. Explicar como chamar a nova função no local original. | Observação atenta da demonstração. Tentativas guiadas de refatorar o código sob supervisão. | Exposição Dialogada e Modelagem |
+| **30-45 min** | **Resolução de Exercícios em Duplas** | Distribuir os testes de regressão. Pedir que os alunos trabalhem em duplas para aplicar o conceito aprendido (extrair a função) em um novo cenário ou refatorar um trecho fornecido. Circular pela sala, oferecendo *feedback* pontual. | Trabalho em duplas. Aplicação prática da extração de função. Discussão sobre as dificuldades encontradas. | Resolução de Exercícios em Duplas |
+| **45-50 min** | **Fechamento e Avaliação** | Solicitar que as duplas apresentem (ou um representante apresente) o código **Antes** e **Depois** da refatoração. Revisar os testes para confirmar se os resultados foram preservados. Reforçar a explicação da remoção da duplicação. | Apresentação dos resultados. Entrega do material solicitado para a avaliação. Dúvidas finais. | Avaliação Formativa e Fechamento |
+
+---
+
+### 3. Detalhamento do Conteúdo (Sugestão de Código Base)
+
+**Exemplo de Código a ser Utilizado:**
+
+```python
+# Código Original com Duplicação
+def processar_dados_A(lista):
+    """Processa e calcula a soma dos elementos da lista."""
+    resultado = 0
+    for item in lista:
+        resultado += item
+    return resultado
+
+def processar_dados_B(lista):
+    """Processa e calcula a soma dos elementos da lista (Duplicado!)."""
+    soma = 0
+    for item in lista:
+        soma += item
+    return soma
+
+def calcular_media(lista):
+    """Calcula a média de uma lista."""
+    soma_total = processar_dados_A(lista) # Chamada à função duplicada
+    return soma_total / len(lista)
+
+# --- Testes de Regressão ---
+testes = [
+    ([1, 2, 3], 6),  # Esperado: 6 (Teste 1)
+    ([10, 20], 30),  # Esperado: 30 (Teste 2)
+    ([5, 5, 5], 15.0) # Esperado: 15.0 (Teste 3)
+]
+
+print("--- Testes de Validação ---")
+for dados, esperado in testes:
+    resultado = calcular_media(dados)
+    status = "PASS" if resultado == esperado else "FAIL"
+    print(f"Dados: {dados} | Resultado Obtido: {resultado} | Esperado: {esperado} | Status: {status}")
+```
+
+**Meta da Refatoração Esperada:** Criar uma função única (ex: `somar_elementos(lista)`) e chamar essa função dentro de `calcular_media`.
+
+---
+
+### 4. Avaliação
+
+**Instrumento de Avaliação:** Entrega do trabalho prático em dupla.
+
+**Critérios de Avaliação (Checklist para o Professor):**
+
+1. **Código Original:** Apresentação do código com duplicação. (10%)
+2. **Código Refatorado:** Apresentação do código com a função extraída. (30%)
+3. **Validação dos Testes:** Execução correta de todos os testes de regressão, confirmando que os resultados são idênticos aos originais. (30%)
+4. **Justificativa:** Explicação clara e concisa sobre qual duplicação foi removida e como a nova função resolve o problema de código repetido. (30%)
+
+**Nota Esperada:** O estudante deve demonstrar a capacidade de aplicar o princípio DRY (Don't Repeat Yourself) e entender o impacto da refatoração na funcionalidade do programa.

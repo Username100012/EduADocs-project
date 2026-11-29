@@ -1,0 +1,85 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Listas em Python  
+**Duração:** 50 minutos  
+**Nível:** Pós-graduação  
+**Método:** Exposição dialogada + resolução de exercícios em duplas  
+**Ferramentas:** Python 3, editor de código (ex: IDLE, VS Code), quadro branco, lista de exemplo  
+
+---
+
+### **Objetivos da Aula**  
+Ao final da aula, o estudante deverá:  
+1. Utilizar a estrutura de listas em Python.  
+2. Filtrar elementos de uma lista para manter apenas os valores pares, preservando a ordem original.  
+3. Compreender que uma lista pode ser vazia, não conter elementos pares ou conter valores repetidos.  
+4. Desenvolver e testar um código que atenda a esses requisitos.
+
+---
+
+### **Conteúdo da Aula**  
+
+#### **1. Exposição (10 minutos)**  
+**Pergunta inicial (dialogada):**  
+- “Como podemos selecionar apenas os números pares de uma lista, sem alterar a ordem?”  
+- “O que acontece se a lista for vazia ou não tiver nenhum número par?”  
+- “É possível ter números pares repetidos na lista e manter isso?”  
+
+**Exposição (do professor):**  
+- Introdução ao conceito de **filtragem de listas** em Python.  
+- Exemplo: `lista = [1, 2, 3, 4, 5]` → filtrar pares → `[2, 4]`.  
+- Uso da **compreensão de listas**: `[x for x in lista se x % 2 == 0]`.  
+- Explicação de casos especiais:  
+  - Lista vazia: `[]` → resultado: `[]`.  
+  - Lista sem pares: `[1, 3, 5]` → resultado: `[]`.  
+  - Lista com pares repetidos: `[2, 4, 2, 6]` → resultado: `[2, 4, 2, 6]`.  
+- Importância de preservar a **ordem original**.
+
+---
+
+#### **2. Atividade em Duplas (30 minutos)**  
+**Tarefa:**  
+Desenvolver um programa em Python que:  
+- Receba uma lista de inteiros (fornecida pelo aluno ou lida com três casos: vazia, sem pares, com repetição).  
+- Filtre apenas os números pares, **preservando a ordem**.  
+- Imprima o resultado.  
+
+**Procedimento em duplas:**  
+- Cada dupla recebe uma lista de exemplo:  
+  1. `[]`  
+  2. `[1, 3, 5]`  
+  3. `[2, 4, 2, 6]`  
+- Elas devem escrever o código e testar com cada lista.  
+- Use o **editor de código** e o **quadro** para registrar os resultados.  
+
+**Exemplo de código esperado:**  
+```python
+def filtrar_pares(lista):
+    return [x for x in lista if x % 2 == 0]
+
+# Testes
+print(filtrar_pares([]))        # []
+print(filtrar_pares([1, 3, 5])) # []
+print(filtrar_pares([2, 4, 2, 6])) # [2, 4, 2, 6]
+```
+
+---
+
+#### **3. Encerramento (10 minutos)**  
+- Reunião: discutir os resultados das duplas.  
+- Confirmação do que foi aprendido: uso de compreensão de listas, tratamento de casos limites.  
+- Entrega: código do aluno (impresso ou salvo no editor) e demonstração dos três casos.  
+
+---
+
+### **Avaliação**  
+- **Entrega:** Código funcional com os três casos testados.  
+- **Demonstração oral:** Mostrar o resultado para:  
+  - Lista vazia: `[]`  
+  - Lista sem pares: `[1, 3, 5]` → `[]`  
+  - Lista com pares repetidos: `[2, 4, 2, 6]` → `[2, 4, 2, 6]`  
+- Critérios: correção do código, lógica de filtragem, preservação da ordem e tratamento de casos.
+
+---
+
+**Resumo da Aula:**  
+O estudante aprendeu a filtrar listas em Python usando compreensão de listas, compreendeu que listas podem ser vazias ou sem elementos pares e que valores repetidos podem ser mantidos. A atividade em duplas promove colaboração e prática.

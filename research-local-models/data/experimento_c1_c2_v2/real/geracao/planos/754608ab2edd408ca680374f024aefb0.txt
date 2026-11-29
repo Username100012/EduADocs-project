@@ -1,0 +1,103 @@
+# Plano de Aula: Especificação Textual de Casos de Uso (Reserva de Salas)
+
+**Disciplina:** Engenharia de Software / Modelagem de Sistemas  
+**Público-alvo:** Graduação em Computação  
+**Tópico:** Especificação textual detalhada de casos de uso  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada e Resolução colaborativa em duplas  
+**Materiais necessários:** Projetor (para descrição do sistema), Papel, Lápis, Quadro branco  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1.  Compreender a estrutura textual de um caso de uso (Precondições, Fluxo Principal, Flows Alternativos).
+2.  Aplicar esses conceitos para descrever uma interação específica entre um ator e um sistema.
+3.  Identificar cenários de falha (Fluxos Alternativos) e descrevê-los com clareza.
+
+## 2. Contexto do Sistema
+Para a aula, definiremos o contexto como: **"Sistema de Gestão de Salas Universitárias"**.
+*   **Atores Principais:** Professor, Estudante, Administrativo (se necessário para este caso). Focaremos no ator **Estudante**.
+*   **Objetivo do Caso de Uso:** Reservar uma sala para uma aula.
+
+---
+
+## 3. Roteiro da Aula
+
+### Etapa 1: Introdução e Contextualização (5 min)
+*   **Ação:** O professor inicia no quadro, escrevendo o título "Especificando Casos de Uso".
+*   **Diálogo:** O professor pergunta à turma: *"Quando desenhamos um diagrama de casos de uso (UML), sabemos quem faz o quê. Mas, na prática, para desenvolver a lógica do sistema ou escrever os testes, apenas ver a imagem não basta. Precisamos descrever passo a passo o que acontece."*
+*   **Conceito:** Apresentar que existem dois formatos de descrição: *Resumo* (o diagrama) e *Detalhado* (texto narrativo). Hoje focaremos no **detalhamento textual**.
+
+### Etapa 2: Exposição Dialogada e Estrutura do Texto (15 min)
+*   **Ação:** O professor desenha uma estrutura esquemática simples no quadro para guiar a explicação.
+    *   `[Precondições]` $\rightarrow$ `[Fluxo Principal]` $\rightarrow$ `[Flows Alternativos]`
+*   **Diálogo (Professor vs. Estudente A):**
+    *   *P:* "Vamos começar com as **Precondições**. Isso é o cenário ideal antes que a ação comece. Se não forem atendidas, o caso de uso nem começa."
+    *   *S:* "Então, para um estudante reservar uma sala, ele já precisa ter conta ativa?"
+    *   *P:* "Exato. E talvez a sala ainda esteja livre ou seja do horário certo."
+*   **Diálogo (Professor vs. Estudente B):**
+    *   *P:* "Agora, o **Fluxo Principal**. É a sequência de eventos que ocorre quando tudo vai conforme o planejado. Não há erros."
+    *   *S:* "Então: o aluno seleciona a sala, confirma o horário e recebe um email de confirmação?"
+    *   *P:* "Correto. Essa é a jornada 'sucesso'."
+*   **Diálogo (Professor vs. Estudente C):**
+    *   *P:* "E aqui está o ponto crucial para a sua avaliação: os **Flows Alternativos**. Eles descrevem o que acontece quando algo sai do caminho, seja um erro de sistema ou uma decisão do usuário."
+    *   *S:* "Um exemplo seria se a sala já estiver ocupada?"
+    *   *P:* "Sim. Nesse caso, não enviamos o email de sucesso; damos erro e pedimos tentar outro horário."
+
+### Etapa 3: Resolução de Exercícios em Duplas (20 min)
+*   **Organização:** A turma é dividida em duplas. Cada dupla recebe uma folha de papel e lápis.
+*   **Tarefa:** As duplas devem especificar o caso de uso **"Reservar Sala"** seguindo a estrutura aprendida.
+    *   *Desafio:* O professor deve circular pela sala respondendo dúvidas pontuais, mas sem entregar a resposta completa, apenas guiando o raciocínio sobre precondições lógicas e sequências temporais.
+*   **Exemplo de guia (para referência dos alunos):**
+    1.  Escreva as precondições em uma lista numerada.
+    2.  Descreva o Fluxo Principal usando frases como "O sistema...", "O usuário...".
+    3.  Crie um bloco para o fluxo de indisponibilidade da sala.
+
+### Etapa 4: Socialização e Avaliação (10 min)
+*   **Ação:** Cada dupla expõe suas especificações no quadro ou projeta a melhor versão em uma lousa digital/papel grande na frente da turma.
+*   **Critérios de Verificação pelo Professor:**
+    1.  Está claro *quem* faz o quê?
+    2.  As precondições impedem que o caso de uso inicie se não forem verdadeiras?
+    3.  O Fluxo Principal descreve a conclusão bem-sucedida?
+    4.  **Ponto Crítico:** O Fluxo Alternativo descreve explicitamente a situação de indisponibilidade, a ação do sistema (exibir erro) e o resultado (tenta novamente ou abandona).
+*   **Debriefing:** O professor seleciona duas duplas: uma com excelência e outra que teve dificuldade no fluxo alternativo.
+    *   *Feedback:* "Parabéns pela clareza. Para a segunda dupla, percebi que vocês descreveram o erro, mas não especificaram qual seria a ação do usuário após o erro (tenta novamente ou cancela). Isso é parte essencial da descrição textual."
+
+---
+
+## 4. Entrega e Avaliação Final
+Para ser considerado aprovado nesta sessão, cada estudante (ou dupla) deve entregar no final dos 50 minutos um documento curto contendo:
+
+1.  **Título:** Caso de Uso: Reservar Sala.
+2.  **Atores:** Listados claramente.
+3.  **Precondições:** Mínimo de duas precondições lógicas.
+4.  **Fluxo Principal:** Descrição sequencial da reserva bem-sucedida.
+5.  **Fluxo Alternativo (Indisponibilidade):** Descrição detalhada do que ocorre quando a sala não pode ser reservada.
+
+**Exemplo de estrutura esperada para a entrega:**
+
+> **Precondições:**
+> 1. O aluno possui uma conta ativa no sistema.
+> 2. Existe pelo menos uma sala disponível nos horários selecionados pelo aluno.
+>
+> **Fluxo Principal:**
+> 1. O aluno escolhe o tipo de aula e os horários desejados.
+> 2. O aluno seleciona a sala disponível na interface.
+> 3. O sistema verifica a disponibilidade em tempo real.
+> 4. Como as precondições foram atendidas, o sistema registra a reserva.
+> 5. O sistema exibe uma mensagem de sucesso e envia um email de confirmação ao aluno.
+>
+> **Fluxo Alternativo (Indisponibilidade da Sala):**
+> 1. O aluno seleciona uma sala que já tem eventos programados nos horários escolhidos.
+> 2. O sistema detecta o conflito de calendário.
+> 3. O sistema bloqueia a ação de confirmação e exibe uma mensagem de erro: "Sala indisponível".
+> 4. O aluno recebe um alerta sugerindo verificar outros horários ou salas.
+> 5. O fluxo termina sem que a reserva seja efetuada.
+
+---
+
+## 5. Recursos Didáticos Utilizados
+*   **Papel e Lápis:** Para o pensamento rápido e estruturação lógica dos fluxos durante a atividade em dupla.
+*   **Quadro:** Para visualizar a arquitetura do texto (Precondições -> Fluxo Principal -> Alternativos) e socializar as soluções da turma.
+*   **Exposição Dialogada:** Para garantir que os alunos compreendam não apenas o "como descrever", mas o "porquê" de cada elemento (ex: precondições como guardrail).

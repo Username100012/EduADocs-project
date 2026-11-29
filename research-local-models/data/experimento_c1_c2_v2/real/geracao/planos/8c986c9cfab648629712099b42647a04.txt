@@ -1,0 +1,107 @@
+## Plano de Aula: LEFT JOIN em SQL (Clientes e Pedidos)
+
+**Curso:** Graduação em Computação
+**Disciplina:** Banco de Dados / Sistemas de Informação
+**Tópico:** `LEFT JOIN` em SQL
+**Público-Alvo:** Estudantes de Graduação em Computação
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Geral:** Compreender o conceito e a aplicação prática do `LEFT JOIN` em SQL para combinar dados de duas tabelas relacionadas.
+
+**Específico:** Ao final da aula, o estudante deverá ser capaz de escrever uma consulta `LEFT JOIN` que liste **todos** os registros da tabela "Clientes" e, se existirem, os registros correspondentes da tabela "Pedidos", garantindo que clientes sem pedidos sejam listados (com valores nulos nos campos de pedidos).
+
+### 2. Recursos e Materiais
+
+* **Hardware:** Projetor, Computadores para os alunos.
+* **Software:** SQLite (ou outro SGBD acessível), Editor de SQL.
+* **Materiais de Apoio:** Quadro branco/Flipchart, Canetas.
+* **Dados de Exemplo (Pré-configurados no SQLite):**
+
+    **Tabela `Clientes`:**
+    | ClienteID | Nome | Cidade |
+    | :---: | :---: | :---: |
+    | 1 | Ana Silva | São Paulo |
+    | 2 | Bruno Costa | Rio de Janeiro |
+    | 3 | Carla Dias | Belo Horizonte |
+    | 4 | David Lima | Porto Alegre |
+
+    **Tabela `Pedidos`:**
+    | PedidoID | ClienteID | DataPedido | Valor |
+    | :---: | :---: | :---: | :---: |
+    | 101 | 1 | 2023-10-01 | 150.00 |
+    | 102 | 1 | 2023-10-15 | 300.50 |
+    | 103 | 2 | 2023-11-05 | 75.90 |
+    | 104 | 1 | 2023-12-01 | 200.00 |
+
+### 3. Estrutura da Aula (Cronograma Detalhado)
+
+| Tempo Estimado | Atividade | Metodologia | Foco Principal |
+| :---: | :---: | :---: | :---: |
+| 0-5 min | **Introdução e Contextualização** | Exposição Dialogada | Revisão de JOINs (INNER JOIN) e o problema da exclusão. |
+| 5-15 min | **Conceituação do LEFT JOIN** | Exposição Dialogada (Teoria) | Explicação detalhada do comportamento do `LEFT JOIN` (manter todos da esquerda). |
+| 15-25 min | **Demonstração Prática** | Demonstração no Projetor | Execução da consulta no SQLite com os dados de exemplo. |
+| 25-45 min | **Resolução de Exercícios** | Trabalho em Duplas | Aplicação do conceito em um cenário ligeiramente modificado. |
+| 45-50 min | **Conclusão e Avaliação** | Feedback e Entrega | Revisão dos pontos chave e instruções para a entrega. |
+
+---
+
+### 4. Detalhamento das Etapas
+
+#### 🟢 Fase 1: Introdução e Contextualização (5 minutos)
+
+1. **Revisão Rápida (Pergunta Geradora):** Inicie perguntando aos alunos: "Se eu usar um `INNER JOIN` entre Clientes e Pedidos, o que acontece se um cliente nunca fez nenhum pedido?" (Resposta esperada: Ele será excluído do resultado).
+2. **Problema de Negócio:** Apresente o cenário: "A gerência quer ter uma visão completa de *todos* os nossos clientes, mesmo aqueles que ainda não compraram nada. Como garantimos que eles apareçam na lista?"
+3. **Transição:** Introduza o `LEFT JOIN` como a solução para preservar todos os registros da tabela especificada à esquerda.
+
+#### 🟢 Fase 2: Conceituação do LEFT JOIN (10 minutos)
+
+1. **Definição Formal:** Explique que o `LEFT JOIN` (ou `LEFT OUTER JOIN`) retorna *todas* as linhas da **tabela da esquerda** (a primeira mencionada após o `FROM`) e as linhas correspondentes da tabela da direita.
+2. **Comportamento Crucial:** Reforce que se não houver correspondência na tabela da direita, os campos dessa tabela serão preenchidos com **`NULL`**.
+3. **Sintaxe:** Apresente a sintaxe no quadro:
+   ```sql
+   SELECT *
+   FROM TabelaEsquerda
+   LEFT JOIN TabelaDireita ON TabelaEsquerda.Chave = TabelaDireita.Chave;
+   ```
+4. **Aplicação ao Cenário:** Defina que, para listar todos os clientes, a tabela `Clientes` deve ser a tabela da esquerda.
+
+#### 🟢 Fase 3: Demonstração Prática (10 minutos)
+
+1. **Configuração no SQLite:** Execute no projetor a criação das tabelas e a inserção dos dados de exemplo.
+2. **Execução do Código:** Digite e execute a consulta no projetor:
+   ```sql
+   SELECT C.Nome, C.Cidade, P.PedidoID, P.Valor
+   FROM Clientes C
+   LEFT JOIN Pedidos P ON C.ClienteID = P.ClienteID;
+   ```
+3. **Análise do Resultado:** Discuta o resultado. Mostre como o ClienteID 3 (Carla Dias) e ClienteID 4 (David Lima) aparecem, e como os campos `PedidoID` e `Valor` são **NULL** para eles. Este é o ponto central da aprendizagem.
+
+#### 🟢 Fase 4: Resolução de Exercícios em Duplas (20 minutos)
+
+1. **Divisão de Grupos:** Divida a turma em duplas.
+2. **Desafio (Variação):** Proponha um pequeno desafio extra para solidificar o conceito (Exemplo: "Liste todos os pedidos, mas inclua o nome do cliente, mesmo que o pedido tenha sido inserido com um `ClienteID` inválido/inexistente.").
+   * *Dica:* Oriente as duplas a testarem o `LEFT JOIN` invertido (Clientes $\rightarrow$ Pedidos vs. Pedidos $\rightarrow$ Clientes).
+3. **Monitoramento:** Circule pela sala, auxiliando nas dúvidas de sintaxe e lógica.
+
+#### 🟢 Fase 5: Conclusão e Avaliação (5 minutos)
+
+1. **Síntese:** Peça a algumas duplas para resumirem em uma frase o que o `LEFT JOIN` faz.
+2. **Instruções de Entrega (Avaliação):** Explique claramente a tarefa final.
+
+---
+
+### 5. Avaliação
+
+**Formato:** Entrega individual (ou em duplas, conforme orientação do professor).
+
+**O que deve ser entregue:**
+
+1. **Consulta SQL:** O código exato do `LEFT JOIN` que lista todos os clientes e seus pedidos.
+2. **Tabela Resultante:** Um print ou descrição da tabela gerada pelo SQLite.
+3. **Identificação Crítica:** Uma breve observação (2-3 linhas) apontando quais clientes apareceram com valores **NULL** na coluna de pedidos e explicando por que isso ocorreu (conectando ao conceito de "não correspondência").
+
+**Critério de Sucesso:** A consulta deve ser correta, e o aluno deve demonstrar a compreensão do papel dos `NULL`s no resultado do `LEFT JOIN`.

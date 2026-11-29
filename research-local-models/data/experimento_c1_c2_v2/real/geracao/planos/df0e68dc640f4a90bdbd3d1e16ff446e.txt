@@ -1,0 +1,136 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** `GROUP BY` com `COUNT` em SQL  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Objetivo de Aprendizagem:**  
+Ao final da aula, o estudante deverá ser capaz de escrever uma consulta SQL que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+- **Objetivo da aula:**  
+  Introduzir a cláusula `GROUP BY` em SQL e demonstrar como utilizá-la em conjunto com a função `COUNT` para agrupar registros e contar quantidades.
+
+- **Contextualização:**  
+  Em sistemas de gerenciamento de banco de dados, muitas vezes precisamos analisar dados agrupados para obter insights, como o número de pedidos por cliente. Isso é essencial para relatórios, análise de dados e tomada de decisão.
+
+- **Pergunta inicial:**  
+  "Se tivermos uma tabela de pedidos, como poderíamos descobrir quantos pedidos cada cliente realizou?"
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+- **Cláusula `GROUP BY`:**  
+  Serve para agrupar registros com base em valores de uma ou mais colunas. É comum usá-la em conjunto com funções agregadas como `COUNT`, `SUM`, `AVG`, etc.
+
+- **Função `COUNT`:**  
+  Conta o número de registros em um grupo. Exemplo: `COUNT(*)` conta todos os registros do grupo; `COUNT(cliente_id)` conta os clientes únicos.
+
+- **Exemplo de consulta:**  
+  ```sql
+  SELECT cliente_id, COUNT(*) AS total_pedidos
+  FROM pedidos
+  GROUP BY cliente_id;
+  ```
+
+- **Explicação do exemplo:**  
+  - Agrupa todos os pedidos por `cliente_id`.
+  - Para cada grupo, conta quantos registros existem (total de pedidos).
+  - Resultado: uma linha por cliente com o número total de pedidos.
+
+- **Demonstração no quadro:**  
+  Escreva a consulta acima e explicar passo a passo.
+
+---
+
+### **3. Atividade Prática em Duplas (25 minutos)**
+
+- **Objetivo:**  
+  Aplicar o conceito de `GROUP BY` com `COUNT` em uma tabela de pedidos fictícia.
+
+- **Materiais necessários:**  
+  - Computadores com SQLite instalado.
+  - Tabela de pedidos com dados de exemplo (ex.: `cliente_id`, `data_pedido`, `valor_pedido`).
+
+- **Instruções para as duplas:**  
+  - Cada dupla receberá a estrutura da tabela `pedidos` com dados de exemplo.
+  - Elas devem:
+    1. Escrever uma consulta SQL que agrupe os pedidos por cliente.
+    2. Contar o número de pedidos por cliente.
+    3. Exibir a consulta e a tabela de contagens.
+
+- **Exemplo de dados da tabela `pedidos`:**
+  | cliente_id | data_pedido | valor_pedido |
+  |------------|-------------|--------------|
+  | 1          | 2023-01-01  | 150.00      |
+  | 2          | 2023-01-02  | 200.00      |
+  | 1          | 2023-01-03  | 100.00      |
+  | 3          | 2023-01-04  | 300.00      |
+  | 2          | 2023-01-05  | 150.00      |
+
+- **Exemplo de saída esperada:**
+  | cliente_id | total_pedidos |
+  |------------|----------------|
+  | 1          | 2              |
+  | 2          | 2              |
+  | 3          | 1              |
+
+---
+
+### **4. Discussão e Correção (10 minutos)**
+
+- **Recolher as respostas das duplas.**
+- **Comparar as consultas SQL e verificar se elas estão corretas.**
+- **Discutir possíveis erros comuns:**
+  - Esquecer de usar `GROUP BY`.
+  - Usar `COUNT(*)` em vez de `COUNT(cliente_id)`.
+  - Não agrupar corretamente.
+- **Reforçar a importância da cláusula `GROUP BY` em consultas de análise de dados.**
+
+---
+
+### **5. Avaliação (10 minutos)**
+
+- **Entrega:**  
+  Cada estudante deverá entregar:
+  - A consulta SQL correta que agrupa os pedidos por cliente e conta os registros.
+  - A tabela de contagens por cliente, mostrando os resultados da consulta.
+
+- **Critérios de avaliação:**
+  - Corretude da consulta SQL.
+  - Corretude da tabela de contagens.
+  - Clareza na apresentação e justificativa do resultado.
+
+---
+
+### **6. Encerramento (5 minutos)**
+
+- **Resumo da aula:**  
+  - `GROUP BY` é usado para agrupar dados.
+  - `COUNT` permite contar o número de registros em cada grupo.
+  - Combinados, eles são úteis para análise de dados.
+
+- **Pergunta para reflexão:**  
+  "Como você poderia adaptar essa consulta para contar apenas os pedidos feitos em um determinado período?"
+
+- **Avaliação da aula:**  
+  Verificar se os estudantes compreenderam o conceito e conseguiram aplicá-lo em uma consulta prática.
+
+---
+
+### **7. Recursos Adicionais (opcional)**
+
+- **Ferramentas sugeridas:**  
+  - SQLite (para execução das consultas).
+  - Ferramentas de visualização de dados (como DBeaver, MySQL Workbench, ou até Excel).
+
+- **Próxima aula:**  
+  Introdução à cláusula `HAVING` para filtrar grupos.
+
+---
+
+**Autor:** [Seu nome]  
+**Disciplina:** Banco de Dados ou Lógica de Programação  
+**Data da aula:** [Data]

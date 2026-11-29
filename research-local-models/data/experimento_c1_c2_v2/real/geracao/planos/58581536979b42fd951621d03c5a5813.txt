@@ -1,0 +1,66 @@
+## Plano de Aula: SELECT e WHERE em SQL
+
+**Curso:** Graduação em Computação
+**Disciplina:** Banco de Dados / Sistemas de Banco de Dados (Sugestão)
+**Tópico:** Seleção e Filtragem de Dados com `SELECT` e `WHERE` em SQL
+**Duração:** 50 minutos
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Objetivo Geral:** Ao final desta aula, o estudante deverá ser capaz de utilizar as cláusulas `SELECT` e `WHERE` em SQL para recuperar dados específicos de uma tabela, aplicando condições de filtragem.
+
+**Objetivo Específico (Alinhado à Avaliação):** Ao final da aula, o estudante deverá escrever uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100.
+
+### 2. Conteúdo Programático
+
+1. **Introdução ao SQL:** Revisão breve sobre o papel do SQL em sistemas de gerenciamento de banco de dados relacionais.
+2. **A Cláusula `SELECT`:** Sintaxe básica para especificar quais colunas devem ser retornadas.
+3. **A Cláusula `FROM`:** Indicação da tabela de onde os dados serão extraídos.
+4. **A Cláusula `WHERE`:** Introdução ao conceito de filtragem de registros com base em condições lógicas.
+5. **Operadores de Comparação:** Uso de operadores como `>`, `<`, `>=`, `<=`, `=`, `<>`, e o uso de `AND`/`OR` (foco no operador `>`).
+
+### 3. Metodologia
+
+A aula será estruturada em três fases principais: Exposição Dialogada, Demonstração Prática e Resolução de Exercícios em Duplas.
+
+* **Fase 1: Exposição Dialogada (15 minutos):** O professor fará uma breve introdução teórica sobre o propósito do `SELECT` e `WHERE`. Será utilizado um quadro (ou projetor) para escrever a sintaxe básica e explicar o fluxo de pensamento necessário para construir uma consulta.
+* **Fase 2: Demonstração Prática (15 minutos):** O professor demonstrará o processo passo a passo usando o software SQLite. Será criada uma tabela de exemplo (`Produtos`) com dados fictícios. O professor escreverá a consulta solicitada no objetivo de aprendizagem (`SELECT Nome, Preco FROM Produtos WHERE Preco > 100`) e executará, explicando cada parte da sintaxe.
+* **Fase 3: Resolução de Exercícios em Duplas (20 minutos):** Os estudantes trabalharão em duplas para aplicar o conhecimento. Serão propostos exercícios adicionais (variações do objetivo principal) para consolidar o aprendizado.
+
+### 4. Recursos e Materiais
+
+* **Hardware:** Computadores com acesso a um ambiente de banco de dados (preferencialmente SQLite instalado).
+* **Software:** Cliente SQLite (ou ferramenta de gerenciamento SQL).
+* **Material Didático:**
+    * **Quadro/Projetor:** Para anotações da sintaxe SQL.
+    * **Script de Dados:** Um arquivo SQL pré-carregado com a criação da tabela `Produtos` e a inserção de dados de exemplo (incluindo produtos com preços acima e abaixo de 100).
+
+### 5. Desenvolvimento da Aula (Cronograma Sugerido - 50 minutos)
+
+| Tempo (min) | Atividade | Metodologia | Foco |
+| :---: | :--- | :--- | :--- |
+| 0 - 5 | **Introdução e Contextualização** | Exposição Dialogada | O que é SQL? Por que precisamos de `SELECT` e `WHERE`? |
+| 5 - 15 | **Teoria: SELECT e WHERE** | Exposição Dialogada | Explicação da sintaxe: `SELECT coluna FROM tabela WHERE condição`. Foco nos operadores de comparação. |
+| 15 - 25 | **Demonstração Prática** | Demonstração | Criação da tabela de exemplo no SQLite. Execução da consulta alvo (`Preco > 100`). Análise da saída. |
+| 25 - 45 | **Prática em Duplas** | Resolução de Exercícios | Os alunos tentam escrever a consulta solicitada (Nome e Preço > 100). Incentivo a tentar variações (ex: preço menor que 50). |
+| 45 - 50 | **Discussão e Avaliação** | Debate/Coleta | Revisão das soluções. Instruções claras para a entrega da avaliação. Esclarecimento de dúvidas finais. |
+
+### 6. Avaliação
+
+A avaliação será realizada de forma **formativa** durante a resolução de exercícios e **somativa** através da entrega final.
+
+**Critérios de Avaliação:**
+
+1. **Entrega da Consulta SQL:** O estudante deve apresentar a consulta exata que atende ao objetivo de aprendizagem: *selecionar o nome e o preço dos produtos com preço superior a 100.*
+2. **Tabela Resultante:** Apresentação do *output* gerado pela consulta.
+3. **Análise Crítica (Item Chave):** O estudante deve **explicar em texto** quais registros foram **excluídos** pelo filtro (`WHERE Preco > 100`). (Isso força o aluno a pensar sobre o que *não* foi selecionado, aprimorando a compreensão do filtro).
+
+**Exemplo de Critério de Análise:** *"(Exemplo: Os produtos com preço de R$ 50,00 e R$ 99,99 foram excluídos, pois não satisfizeram a condição de preço superior a 100)."*
+
+---
+**Observações do Professor:**
+* *Monitorar ativamente as duplas durante a Fase 3 para identificar erros comuns (ex: esquecer o `FROM`, usar `SELECT *` incorretamente).*
+* *Reforçar que o `WHERE` é o ponto de controle da lógica de negócios na consulta.*

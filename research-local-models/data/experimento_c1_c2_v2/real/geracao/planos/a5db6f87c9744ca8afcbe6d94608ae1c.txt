@@ -1,0 +1,115 @@
+**Plano de Aula – Computação – Graduação**  
+**Tema:** Listas em Python  
+**Duração:** 50 minutos  
+**Nível:** Graduação  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Computador com Python 3, editor de código, listas de exemplo, quadro  
+
+---
+
+### **1. Introdução (5 minutos)**  
+**Objetivo:** Ativar o conhecimento prévio sobre listas e sua estrutura.  
+**Atividade:**  
+- Pergunta inicial: *"Quais são as principais operações que podemos realizar com listas em Python?"*  
+- O professor responde, destacando:  
+  - Criação de listas  
+  - Acesso a elementos (índices)  
+  - Modificação e remoção de elementos  
+- Exemplo rápido:  
+  ```python
+  lista = [1, 2, 3, 4, 5]
+  print(lista[0])  # 1
+  print(len(lista))  # 5
+  ```
+
+**Sugestão:** Animação com quadro: desenhar uma lista e mostrar como acessar elementos.
+
+---
+
+### **2. Conceito: Filtrar números pares (20 minutos)**  
+**Objetivo:** Explicar, de forma clara, como filtrar números pares preservando a ordem original.  
+**Conteúdo:**  
+- O que é um número par? (divisível por 2 sem resto)  
+- Como verificar: `num % 2 == 0`  
+- Estratégia: percorrer a lista e manter apenas os pares  
+
+**Exemplo em código (leitura do professor):**  
+```python
+lista_original = [1, 2, 3, 4, 5, 6]
+lista_pares = []
+for numero in lista_original:
+    if numero % 2 == 0:
+        lista_pares.append(numero)
+print(lista_pares)  # Saída: [2, 4, 6]
+```
+
+**Diálogo com o aluno:**  
+- "O que o símbolo `%` representa?" → Módulo  
+- "Por que usamos `append`? Porque queremos adicionar os elementos à nova lista."  
+
+**Variação:** Mostrar listas de exemplo com valores repetidos e lista vazia para estimular o pensamento.
+
+---
+
+### **3. Exercício em Duplas (15 minutos)**  
+**Objetivo:** Aplicar o conceito em prática.  
+**Atividade:**  
+- Dividir a turma em duplas.  
+- Distribuir lista de exemplo (escrever no quadro):  
+  ```python
+  lista = [7, 8, 9, 10, 11, 12]
+  ```  
+- Instrução:  
+  - Crie uma lista chamada `lista_pares` contendo apenas os números pares da lista original.  
+  - Preserve a ordem.  
+  - Mostre o resultado no editor.  
+
+**Feedback coletivo (5 minutos):**  
+- Perguntas no quadro:  
+  - "O que aconteceu se a lista for vazia?"  
+  - "O que acontece com valores repetidos?"  
+
+---
+
+### **4. Aplicação com listas especiais (10 minutos)**  
+**Objetivo:** Testar o entendimento com casos específicos.  
+**Atividade:**  
+- Em duplas, resolverem:  
+  1. Lista vazia: `[]` → resultado esperado: `[]`  
+  2. Lista sem números pares: `[1, 3, 5]` → resultado: `[]`  
+  3. Lista com valores repetidos: `[2, 4, 2, 6]` → resultado: `[2, 4, 2, 6]`  
+
+**Mostrar código final (no quadro):**  
+```python
+def filtrar_pares(lista):
+    return [numero for numero in lista if numero % 2 == 0]
+
+# Testes
+print(filtrar_pares([]))        # []
+print(filtrar_pares([1, 3, 5])) # []
+print(filtrar_pares([2, 4, 2, 6])) # [2, 4, 2, 6]
+```
+
+---
+
+### **5. Conclusão (5 minutos)**  
+**Objetivo:** Consolidar a aprendizagem.  
+- Resumo:  
+  - Listas são sequências ordenadas.  
+  - Para filtrar pares, usamos laços e condição `if`.  
+  - Preservamos a ordem ao percorrer a lista de forma sequencial.  
+- Dica final: "A condição `numero % 2 == 0` é o coração da filtragem."  
+
+**Encerramento:**  
+- "Hoje, você aprendeu a filtrar dados com lógica e Python. Próximo passo: combinar isso com funções."
+
+---
+
+**Avaliação:**  
+- Código entregue: ✅  
+- Demonstração em três casos:  
+  1. Lista vazia → `[]`  
+  2. Lista sem pares → `[]`  
+  3. Lista com valores repetidos → `[2, 4, 2, 6]`  
+
+**Aprovação:** Apresentação clara e correta dos resultados.

@@ -1,0 +1,105 @@
+# Plano de Aula: Refatoração por Extração de Função em Python
+
+**Disciplina:** Engenharia de Software / Desenvolvimento de Software Profissional  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Tópico:** Refatoração por Extração de Função (Focada na eliminação de duplicação)  
+**Ferramentas Necessárias:** Computadores com Python 3 instalado, IDE (ex: VS Code, PyCharm ou Jupyter), Quadro branco/pincel.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1.  Identificar trechos de código duplicado (*code smell*) que violam o princípio DRY (*Don't Repeat Yourself*).
+2.  Aplicar a técnica de **Extração de Função** para consolidar lógica repetida em uma única função reutilizável.
+3.  Preservar o comportamento original do software, garantindo que todos os testes de regressão continuem passando após a refatoração.
+4.  Justificar as decisões tomadas na refatoração e explicar como a duplicação foi removida.
+
+---
+
+## 2. Materiais de Suporte (Préparados pelo Professor)
+*   **Código-fonte Duplicado:** Um arquivo `calculadora_vetusta.py` contendo lógica repetida de cálculo de média ponderada em múltiplas funções diferentes.
+*   **Suite de Testes:** Arquivo `test_calculadora.py` com casos de uso variando pesos e notas para validar a correção.
+*   **Slides:** Breve resumo sobre Refatoração, Duplicação e o padrão Extração de Função.
+
+---
+
+## 3. Desenvolvimento da Aula (Cronograma de 50 min)
+
+### Fase 1: Introdução e Contextualização (10 minutos)
+**Metodologia:** Exposição Dialogada + Quadro.
+
+1.  **Abertura e Engajamento (2 min):**
+    *   O professor escreve no quadro um trecho artificialmente duplicado de código Python (ex: duas funções `nota_final` que calculam a mesma coisa com variáveis ligeiramente diferentes).
+    *   Pergunta à turma: *"Se quisermos alterar a fórmula de cálculo, quantas vezes precisamos editar o código? O que acontece se esquecermos de atualizar uma delas?"*
+    *   Discute-se os riscos: Bugs difíceis de encontrar, dificuldade de manutenção.
+
+2.  **Conceitos Teóricos (5 min):**
+    *   Definição de **Duplicação de Código** como um cheiro (*smell*).
+    *   Explicação da técnica de **Extração de Função**: Selecionar o trecho duplicado, definir um nome significativo para a nova função, e substituir as ocorrências por uma chamada a essa função.
+    *   Discussão sobre o desafio: Manter os mesmos parâmetros de entrada e saída (contrato) para não quebrar os testes existentes.
+
+3.  **Demonstração Rápida (3 min):**
+    *   O professor mostra, rapidamente no projetor/IDE, como uma refatoração mal feita pode fazer os testes falharem (ex: mudar a ordem de operações acidentalmente).
+    *   Enfatiza que a refatoração deve ser incremental e sempre acompanhada de teste.
+
+### Fase 2: Atividade Prática em Duplas (30 minutos)
+**Metodologia:** Resolução de Exercícios + Colaboração.
+
+1.  **Distribuição do Material (1 min):**
+    *   Os alunos sentam-se em duplas e recebem o computador com o ambiente configurado contendo:
+        *   `codigo_original.py`: Código com duplicação.
+        *   `testes.py`: Suite de testes para regressão.
+
+2.  **Análise e Refatoração (15 min):**
+    *   **Tarefa:** Analisar o código `codigo_original.py`. Identificar a lógica duplicada.
+    *   **Ação:** Criar uma nova função que encapsule essa lógica. Substituir as instâncias duplicadas pela chamada à nova função.
+    *   **Validação:** Executar os testes imediatamente após cada pequena alteração para garantir que nada quebrou (*fail fast*).
+
+3.  **Discussão em Dupla e Otimização (14 min):**
+    *   As duplas debatem: "Qual é a melhor forma de nomear essa nova função?", "Existe algum parâmetro que pode ser simplificado?".
+    *   Ajuste fino do código para melhorar a legibilidade sem alterar a lógica.
+
+### Fase 3: Fechamento e Avaliação (10 minutos)
+**Metodologia:** Apresentação Rápida + Feedback.
+
+1.  **Compromisso de Entrega (2 min):**
+    *   Instrução final: Antes de sair, cada dupla deve salvar o código refatorado e ter os resultados dos testes no console (`green`).
+
+2.  **Feedback Imediato (5 min):**
+    *   O professor circula entre as duplas, verificando se os testes estão passando e se a extração foi feita corretamente.
+    *   Para duas ou três duplas que concluíram rápido, o professor convida para uma breve demonstração no quadro/projetor: *"Mostrem como extrairam a função e expliquem qual duplicação removeram."*
+
+3.  **Encerramento e Próximos Passos (3 min):**
+    *   Recapitulação rápida dos benefícios obtidos (código mais curto, menos propenso a erros).
+    *   Aviso: No próximo encontro, abordaremos a extração de variável para lidar com expressões longas.
+
+---
+
+## 4. Critérios de Avaliação da Atividade
+Para considerar a atividade concluída com sucesso, a dupla deve submeter (ou demonstrar) o seguinte no final da aula:
+
+1.  **Código "Antes":** Trecho do código inicial contendo a duplicação.
+2.  **Código "Depois":** Código refatorado onde a nova função está presente e as duplicações foram removidas.
+3.  **Evidência de Teste:** Saída no terminal mostrando que todos os testes de regressão passaram (`OK` ou `PASS`).
+4.  **Explicação Oral/Escrita (Brevemente):** Identificação clara de *qual* trecho duplicado foi extraído e por que essa decisão melhora o design do software.
+
+---
+
+## 5. Exemplo Prático para a Aula (Sugestão de Conteúdo para o Quadro/Projector)
+
+**Cenário Inicial (Duplicação):**
+```python
+# codigo_original.py
+
+def calcular_media(aluno1, aluno2):
+    return (aluno1['nota'] + aluno2['nota']) / 2
+
+def calcular_media_geral(professor):
+    return (professor['nota'] + professor['nota_bonus']) / 2 # Lógica duplicada da soma e divisão
+
+# ... outras funções com lógica repetida de cálculo de média ...
+```
+
+**Objetivo da Refatoração:**
+Criar uma função `calcular_media_ponderada(a, b)` que lide com qualquer tipo de nota, removendo a repetição da operação matemática.

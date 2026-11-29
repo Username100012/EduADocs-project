@@ -1,0 +1,46 @@
+**Plano de Aula: Listas em Python**
+
+**Objetivo:** Ao final da aula, o estudante construirá uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duración:** 50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada** (10 minutos):
+ * Introdução ao conceito de listas em Python
+ * Exemplo de lista vazia
+ * Exemplo de lista com números pares
+ * Exemplo de lista com números impares
+ * Explicação dos conceitos de "lista", "iteração" e "condicionais"
+2. **Resolução de Exercícios em Duplas** (20 minutos):
+ * Estudantes trabalharão em duplas para resolver os seguintes exercícios:
+ + Construir uma lista com os números pares de uma lista de inteiros
+ + Utilizar um laço para iteração
+ + Utilizar um condicional para verificar se um número é par ou impar
+ + Demonstrar os resultados para uma lista vazia, uma lista sem números pares e uma lista com valores repetidos
+3. **Resumo e Discussão** (10 minutos):
+ * Resumo dos principais conceitos aprendidos
+ * Discussão sobre os desafios e dúvidas enfrentadas pelos estudantes
+4. **Avaliação** (10 minutos):
+ * Estudantes entregarão o código e demonstrarão os resultados para as listas mencionadas anteriormente
+
+**Materiais:**
+
+* Computador com Python 3
+* Editor de código (por exemplo, PyCharm, Visual Studio Code)
+* Listas de exemplo (por exemplo, `lista_vazia = []`, `lista_numeros_pares = [2, 4, 6]`, `lista_numeros_impares = [1, 3, 5]`)
+* Quadro para anotações
+
+**Avaliação:**
+
+* Estudantes entregarão o código e demonstrarão os resultados para as seguintes listas:
+ + Uma lista vazia (`lista_vazia = []`)
+ + Uma lista sem números pares (`lista_numeros_impares = [1, 3, 5]`)
+ + Uma lista com valores repetidos (`lista_numeros_repetidos = [1, 1, 1]`)
+* Demonstração dos resultados para cada lista
+
+**Conclusão:**
+
+Ao final da aula, os estudantes terão construído uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original. Eles também terão entendido os conceitos de listas, iteração e condicionais em Python.

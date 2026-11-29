@@ -1,0 +1,63 @@
+**Plano de Aula:**
+
+I. Introdução (5 minutos)
+
+- Breve apresentação sobre o tópico de SQL e SELECT
+- Explicação do objetivo da aula: escolher os produtos com preço superior a 100
+
+II. Explicação teórica (15 minutos)
+
+- Explicação sobre a sintaxe de SELECT e WHERE
+- Exemplos de como utilizar WHERE para filtrar dados
+- Explicação sobre a sintaxe de JOIN (não incluída na aula)
+
+III. Exemplo de aplicação (15 minutos)
+
+- Exemplo de como utilizar SELECT e WHERE em uma consulta real
+- Explicação sobre como a sintaxe está sendo aplicada
+
+IV. Tabela de produtos (10 minutos)
+
+- Introdução à tabela de produtos com dados de exemplo
+- Exemplos de como a tabela está sendo utilizada
+
+V. Prática (10 minutos)
+
+- Exemplo de como utilizar SELECT e WHERE em uma consulta real
+- Explicação sobre como a sintaxe está sendo aplicada
+
+VI. Avaliação (10 minutos)
+
+- Estudo das consultas e tabelas realizadas
+- Avaliação da compreensão do estudante
+
+**Exemplo de Tabela de Produtos:**
+
+| Código | Nome | Preço | Descrição |
+| --- | --- | --- | --- |
+| 1 | Acessório 1 | 50.00 | Equipamento de uso pessoal |
+| 2 | Acessório 2 | 30.00 | Equipamento de uso pessoal |
+| 3 | Acessório 3 | 80.00 | Equipamento de uso pessoal |
+| 4 | Borracha | 20.00 | Utensílio de escritório |
+| 5 | Borracha | 30.00 | Utensílio de escritório |
+| 6 | Alimentação | 100.00 | Alimento para bebês |
+
+**Exemplo de Consulta:**
+
+```sql
+SELECT nome, preço
+FROM produtos
+WHERE preço > 100;
+```
+
+**Exemplo de Consulta em Duplas:**
+
+```
+nome, preço
+Acessório 1, 50.00
+Acessório 2, 30.00
+Acessório 3, 80.00
+Borracha, 20.00
+Borracha, 30.00
+Alimentação, 100.00
+```

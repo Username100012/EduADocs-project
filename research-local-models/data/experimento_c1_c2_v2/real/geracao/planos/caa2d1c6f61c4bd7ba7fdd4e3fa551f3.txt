@@ -1,0 +1,91 @@
+**Plano de Aula – Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca**
+
+**Disciplina:** Computação  
+**Nível de Ensino:** Graduação  
+**Tema da Aula:** Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca  
+**Duração da Aula:** 50 minutos  
+**Método de Ensino:** Exposição dialogada + resolução de exercícios em duplas  
+**Recursos:** Papel, lápis, quadro, apresentação ou diagramas em branco (opcional)
+
+---
+
+### **1. Objetivos de Aprendizagem:**
+
+- Entender o conceito de modelagem entidade-relacionamento (ER).
+- Identificar e representar entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.
+- Construir um diagrama de modelagem ER com base em regras de negócio do sistema.
+- Justificar duas cardinalidades com base nas regras do sistema.
+
+---
+
+### **2. Ementa da Aula:**
+
+**Introdução (5 minutos):**  
+- Apresentar o conceito de modelagem ER e sua importância na modelagem de sistemas.
+- Explicar os elementos básicos: entidades, atributos, relacionamentos e cardinalidades.
+- Introduzir o sistema de empréstimo de biblioteca como exemplo prático.
+
+**Explicação do Sistema (10 minutos):**  
+- Descrever o sistema de empréstimo de biblioteca:
+  - Entidades: Usuário, Livro, Empréstimo, Autor.
+  - Atributos: 
+    - Usuário: código, nome, CPF, email.
+    - Livro: código, título, ano, editora, ISBN.
+    - Autor: código, nome, data_nascimento.
+    - Empréstimo: código, data_emprestimo, data_devolucao, status.
+  - Relacionamentos:
+    - Usuário empresta Livro.
+    - Livro é escrito por Autor.
+    - Empréstimo está relacionado a Usuário e Livro.
+
+**Exposição de Exemplo (10 minutos):**  
+- Mostrar no quadro ou em papel um exemplo de diagrama ER com as entidades e relacionamentos.
+- Apresentar as cardinalidades (1:N, N:1, 1:1, N:N) e justificar com base nas regras do sistema.
+  - Exemplo: Um usuário pode emprestar vários livros (1:N), um livro pode ser emprestado por um usuário (N:1).
+  - Um livro tem um único autor (1:1), um autor pode escrever vários livros (N:1).
+
+**Resolução de Exercícios em Duplas (20 minutos):**  
+- Os alunos trabalham em duplas para:
+  - Identificar as entidades, atributos, relacionamentos e cardinalidades do sistema.
+  - Construir um diagrama de modelagem ER com base nas regras do sistema.
+  - Justificar duas cardinalidades (ex: 1:N e 1:1) com base nas regras do sistema.
+
+**Conclusão e Avaliação (5 minutos):**  
+- Revisar os diagramas apresentados pelos alunos.
+- Avaliar a corretude dos diagramas e a justificativa das cardinalidades.
+- Entregar os diagramas de modelagem ER como parte da avaliação.
+- Relembrar os conceitos principais e preparar a próxima aula.
+
+---
+
+### **3. Recursos Necessários:**
+
+- Papel para desenho de diagramas.
+- Lápis e caneta.
+- Quadro para anotações.
+- Exemplo de diagrama ER (opcional – para apresentação inicial).
+- Fichas de atividade para os alunos (em duplas).
+
+---
+
+### **4. Avaliação:**
+
+- **Entrega:** Diagrama de modelagem ER com entidades, atributos, relacionamentos e cardinalidades.
+- **Justificação:** Justificar duas cardinalidades com base nas regras do sistema.
+- **Critérios de Avaliação:**
+  - Representação correta das entidades e atributos.
+  - Identificação e representação correta dos relacionamentos.
+  - Justificação clara e correta das cardinalidades.
+  - Apresentação limpa e organizada do diagrama.
+
+---
+
+### **5. Considerações Finais:**
+
+- O objetivo principal é que os alunos consigam modelar um sistema de empréstimo de biblioteca com base em regras de negócio.
+- A modelagem ER é uma habilidade essencial para o projeto de sistemas de informação.
+- A atividade em duplas promove a colaboração e o aprendizado coletivo.
+
+---
+
+**Aula finalizada com sucesso!**

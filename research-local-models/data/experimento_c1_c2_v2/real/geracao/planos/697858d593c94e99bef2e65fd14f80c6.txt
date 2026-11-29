@@ -1,0 +1,91 @@
+**PLANO DE AULA EM PORTUGUÊS**  
+**Título:** LEFT JOIN entre Clientes e Pedidos  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Objetivo:** Que o estudante escreva uma consulta SQL com LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos (com valores NULL nos campos dos pedidos).  
+
+---
+
+### **Materiais Necessários:**
+- Projetor ou tela compartilhada  
+- Computador com acesso a um banco de dados SQLite (ou simulado)  
+- Banco de dados pré-criado com tabelas: `Clientes` e `Pedidos`  
+- Quadro branco  
+- Fichas com dados de exemplo (opcional)  
+
+---
+
+### **Conteúdo da Aula:**
+
+#### **1. Exposição (15 minutos)**  
+**Pergunta inicial (ao professor):**  
+> "Como podemos listar todos os clientes, mesmo que alguns não tenham feito nenhum pedido?"  
+
+**Resposta guiada:**  
+- O problema envolve **LEFT JOIN**: queremos manter todos os registros da tabela **Clientes**, e associar os pedidos (quando existirem).  
+- Se um cliente não tem pedidos, os campos do pedidos virão como **NULL**.  
+- Exemplo de tabela resultante:  
+  | ClienteID | Nome       | PedidoID | Produto  | Quantidade |  
+  |-----------|------------|----------|----------|------------|  
+  | 1         | Ana        | 101      | Laptop   | 2          |  
+  | 2         | Bruno      | 102      | Mouse    | 1          |  
+  | 3         | Carla      | NULL     | NULL     | NULL       |  
+
+**Explicação do LEFT JOIN:**  
+> "LEFT significa 'esquerda'. Queremos manter todos os clientes (tabela esquerda), e trazer os pedidos como 'direita', mas sem excluir clientes sem pedidos."
+
+---
+
+#### **2. Resolução em Duplas (25 minutos)**  
+
+**Atividade:**  
+Cada dupla receberá um computador com o banco SQLite e as tabelas já criadas.  
+**Tarefa:**  
+> "Escreva uma consulta SQL com LEFT JOIN que liste todos os clientes e seus pedidos. Se um cliente não tem pedidos, os campos do pedidos devem aparecer como NULL."
+
+**Passo a passo (professor orienta):**  
+1. Crie as tabelas e insira os dados de exemplo:  
+   ```sql
+   CREATE TABLE Clientes (ClienteID INT PRIMARY KEY, Nome VARCHAR(50));
+   CREATE TABLE Pedidos (PedidoID INT PRIMARY KEY, ClienteID INT, Produto VARCHAR(50), Quantidade INT);
+   ```
+   Dados:  
+   - Clientes: (1, 'Ana'), (2, 'Bruno'), (3, 'Carla')  
+   - Pedidos: (101, 1, 'Laptop', 2), (102, 2, 'Mouse', 1)  
+
+2. Escreva a consulta:  
+   ```sql
+   SELECT Clientes.Nome, Pedidos.PedidoID, Pedidos.Produto, Pedidos.Quantidade
+   FROM Clientes
+   LEFT JOIN Pedidos ON Clientes.ClienteID = Pedidos.ClienteID;
+   ```
+
+**Verificação:**  
+- A tabela resultante deve ter 3 linhas (todos os clientes).  
+- Para Carla, os campos de pedidos são NULL.
+
+---
+
+#### **3. Apresentação e Avaliação (10 minutos)**  
+- Duplas leem em voz alta a consulta e a tabela resultante.  
+- Professor verifica se os valores NULL estão corretos.  
+- **Entrega final:**  
+  - Consulta SQL  
+  - Tabela resultante (imprimida ou em planilha)  
+  - Identificação dos valores NULL (ex: "Carla não tem pedidos")
+
+---
+
+### **Critérios de Aprovação:**  
+- Consulta correta com LEFT JOIN  
+- Tabela resultante com 3 linhas  
+- Valores NULL corretos para cliente sem pedidos  
+- Justificativa escrita (opcional)  
+
+---
+
+### **Observações:**  
+- O professor pode substituir o SQLite por outro banco ou usar um simulador online.  
+- O quadro pode ter o gráfico do LEFT JOIN com dados de exemplo.  
+
+**FIM DA AULA**

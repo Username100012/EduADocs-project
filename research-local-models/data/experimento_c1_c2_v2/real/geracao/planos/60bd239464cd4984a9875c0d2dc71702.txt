@@ -1,0 +1,85 @@
+## Plano de Aula: SELECT e WHERE em SQL
+
+**Curso:** Graduação em Computação
+**Disciplina:** Banco de Dados / Sistemas de Banco de Dados (ou similar)
+**Tópico:** Seleção de Dados com `SELECT` e Filtragem com `WHERE` em SQL
+**Duração:** 50 minutos
+**Público-Alvo:** Estudantes de Graduação em Computação
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante deverá ser capaz de:
+
+* **Compreender** a função das cláusulas `SELECT` e `WHERE` na linguagem SQL.
+* **Escrever** consultas SQL básicas para recuperar dados específicos de uma tabela.
+* **Aplicar** condições lógicas (`>`) na cláusula `WHERE` para filtrar registros.
+* **Analisar** o resultado de uma consulta, identificando quais registros foram selecionados e quais foram excluídos pelo filtro.
+
+### 2. Pré-requisitos
+
+* Conhecimento básico de estruturas de dados.
+* Familiaridade com o conceito de tabelas e registros.
+* Noções básicas de lógica de programação.
+
+### 3. Recursos Necessários
+
+* **Hardware:** Computador com acesso a um ambiente de banco de dados (SQLite instalado).
+* **Software:** Editor de texto/IDE (VS Code, Sublime Text, etc.) para escrita do SQL.
+* **Material Didático:**
+    * Quadro branco ou projetor.
+    * Script SQL pré-definido (para demonstração).
+    * Estrutura da tabela `Produtos` com dados de exemplo.
+
+### 4. Metodologia de Ensino
+
+A aula será estruturada em três fases: Exposição Dialogada, Demonstração Prática e Resolução de Exercícios em Duplas.
+
+#### **Fase 1: Exposição Dialogada (15 minutos)**
+
+1. **Introdução (5 min):** Apresentar o que é SQL (Structured Query Language) e sua função como linguagem de manipulação de dados. Contextualizar `SELECT` (o que queremos ver) e `WHERE` (como queremos filtrar).
+2. **Explicação Teórica (7 min):**
+    * **`SELECT`:** Explicar a sintaxe básica (`SELECT coluna1, coluna2 FROM tabela`).
+    * **`WHERE`:** Explicar a função de filtragem e a sintaxe com operadores de comparação (ex: `>`, `<`, `=`, `!=`).
+    * **Revisão de Sintaxe:** Focar na estrutura da consulta: `SELECT [colunas] FROM [tabela] WHERE [condição];`
+3. **Demonstração (3 min):** Abrir o SQLite e criar a tabela `Produtos` com dados de exemplo. Mostrar, passo a passo, a execução de uma consulta simples (ex: selecionar todos os produtos).
+
+#### **Fase 2: Resolução de Exercícios em Duplas (25 minutos)**
+
+1. **Definição do Desafio (5 min):** Apresentar o desafio final da aula:
+    > **Desafio:** Escrever uma consulta SQL que selecione o **nome** e o **preço** dos produtos que possuem um **preço superior a 100**.
+2. **Trabalho em Dupla (15 min):**
+    * Os alunos, em duplas, devem escrever a consulta SQL necessária.
+    * O professor circula pela sala, auxiliando na sintaxe e na lógica do `WHERE`.
+    * O professor deve orientar sobre a necessidade de selecionar apenas as colunas desejadas (`nome`, `preco`).
+3. **Verificação e Discussão (5 min):** Solicitar que algumas duplas apresentem suas consultas no quadro ou em um dispositivo. Discutir as variações possíveis (ex: o que aconteceria se usássemos `>= 100`?).
+
+#### **Fase 3: Avaliação e Fechamento (10 minutos)**
+
+1. **Entrega da Tarefa (5 min):** Solicitar que cada dupla entregue:
+    * A consulta SQL final.
+    * A tabela resultante (o *output* da consulta).
+    * Uma breve explicação escrita sobre **quais registros foram excluídos pelo filtro** (ou seja, quais produtos tiveram preço $\le 100$).
+2. **Feedback e Conclusão (5 min):** Revisar as respostas corretas. Reforçar a importância do `WHERE` para a eficiência das consultas e a clareza na comunicação das intenções ao banco de dados. Responder dúvidas finais.
+
+---
+
+### 5. Avaliação da Aprendizagem
+
+A avaliação será formativa e somativa, baseada na entrega da atividade prática final:
+
+| Critério de Avaliação | Pontuação Esperada | Descrição Detalhada |
+| :--- | :--- | :--- |
+| **Escrita da Consulta SQL** | 5 pontos | Correta utilização das cláusulas `SELECT` e `WHERE`, sintaxe válida. |
+| **Resultado da Consulta** | 3 pontos | A consulta retorna exatamente o nome e o preço dos produtos com preço > 100. |
+| **Análise do Filtro** | 2 pontos | Explicação clara sobre quais registros foram excluídos (aqueles com preço $\le 100$). |
+
+**Produto Final Esperado:**
+1. O código SQL completo.
+2. A tabela de resultados gerada pela execução do SQL.
+3. Um breve texto explicando a lógica de exclusão (o que o `WHERE` fez).
+
+### 6. Observações do Professor (Para o Registro Pós-Aula)
+
+*(Espaço reservado para o professor registrar dificuldades encontradas, tempo de duração das fases e ajustes necessários para a próxima aula.)*

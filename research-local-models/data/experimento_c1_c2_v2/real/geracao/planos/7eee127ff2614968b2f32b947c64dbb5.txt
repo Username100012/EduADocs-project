@@ -1,0 +1,49 @@
+**Plano de Aula:**
+
+### Tópico: O Tópico da Aula é LEFT JOIN entre Clientes e Pedidos
+
+**Objetivo de Aprendizagem:**
+
+*   Escrever uma consulta LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.
+*   Entender a diferença entre INNER JOIN e LEFT JOIN.
+*   Aplicar a Left JOIN em um exemplo de consulta SQL.
+
+### Duração: 50 minutos
+
+### Metodologia:
+
+*   Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+*   Utilize computador com SQLite, tabelas de clientes e pedidos com dados de exemplo e quadro.
+
+### Materiais:
+
+*   Computador com SQLite
+*   Tabelas de clientes e pedidos com dados de exemplo e quadro
+
+### Aprendizado Sobre o Tópico:
+
+#### Exposição Dialogada:
+
+1.  Explicar o que é um LEFT JOIN: left join, INNER JOIN, LEFT JOIN, DIRECIONAL, OBTENÇÃO, FATOR DE FERMENTO.
+2.  Explorar as diferenças entre INNER JOIN e LEFT JOIN: INNER JOIN, LEFT JOIN, INNER JOIN, LEFT JOIN, LEFT JOIN, LEFT JOIN.
+3.  Exibir exemplos de consultas INNER JOIN e LEFT JOIN para entender como elas funcionam.
+
+#### Resolução de Exercícios em Duplas:
+
+1.  Exibir exemplos de consultas INNER JOIN e LEFT JOIN com exemplos de dados de exemplo.
+2.  Solicitar que os alunos escrevam consultas INNER JOIN e LEFT JOIN com exemplos de dados de exemplo, em duplas.
+3.  Após a escrita, revisar as consultas e fornecer feedback.
+
+### Aprendizado Sobre a Aplicação da LEFT JOIN:
+
+#### Exemplo de Consulta SQL:
+
+1.  Utilizar SQLite para criar as tabelas de clientes e pedidos.
+2.  Criar um exemplo de consulta SQL que exiba os clientes e seus pedidos, preservando os clientes sem pedidos.
+3.  Exibir exemplos de consultas INNER JOIN e LEFT JOIN com exemplos de dados de exemplo.
+4.  Solicitar que os alunos escrevam consultas INNER JOIN e LEFT JOIN com exemplos de dados de exemplo, em duplas.
+
+### Avaliação:
+
+*   Na avaliação, o estudante deverá entregar a consulta SQL e a tabela resultante, identificando os valores NULL dos clientes sem pedidos.
+*   A avaliação também pode incluir a possibilidade de revisar a consulta escrita para garantir que ela esteja correta.

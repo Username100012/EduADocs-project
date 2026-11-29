@@ -1,0 +1,78 @@
+**PLANO DE AULA EM PORTUGUÊS**  
+**GRADE EM COMPUTAÇÃO**  
+**TÓPICO:** Reforço por extração de função em código Python com duplicação  
+**NÍVEL DE ENSOADO:** Graduação  
+**DURAÇÃO:** 50 minutos  
+**METODOLOGIA:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**MATERIAIS:** Computador com Python 3, código com duplicação, testes de regressão fornecidos, quadro  
+**AVALIAÇÃO:** Entrega do código antes e depois da refatoração, execução dos testes e explicação da duplicação removida  
+
+---
+
+### **1. OBJETIVO DE APENARMENTO**  
+Ao final da aula, o estudante deverá extrair uma função de um trecho de código duplicado, preservando os resultados observados nos testes fornecidos.
+
+---
+
+### **2. PREPARAÇÕES**  
+- Aula realizada com o professor responsável.  
+- Todos os alunos terão acesso a um computador com Python 3 instalado.  
+- O professor disponibilizou previamente o código com duplicação e os testes de regressão.  
+- O quadro foi usado para exposição dialogada e anotações.  
+- Os alunos foram organizados em duplas (pareiros de 2 pessoas).  
+
+---
+
+### **3. ESTRUTURA DA AULA (50 minutos)**
+
+| Tempo | Atividade | Detalhes |
+|-------|---------|---------|
+| **0 – 10 min** | **Abertura e explicação (exposição dialogada)** | O professor apresenta o problema: “Você está vendo código duplicado. Sua tarefa é extrair uma função para remover a duplicação, sem alterar o comportamento.” O professor explica o conceito de refatoração e a importância da reutilização de código. Os alunos podem perguntar sobre o que é duplicação e refatoração. |
+| **10 – 30 min** | **Resolução de exercício em duplas** | As duplas recebem o código com duplicação (exemplo: função `calcular_media()` escrita duas vezes com mesma lógica). Elas devem identificar a função duplicada, criar uma nova função única e substituir a duplicação. Elas devem salvar o código antes e depois da refatoração. |
+| **30 – 40 min** | **Execução dos testes** | As duplas executam os testes de regressão fornecidos. O professor circula para verificar se os resultados estão corretos. |
+| **40 – 48 min** | **Apresentação e explicação** | Cada dupla apresenta sua solução: o código antes e depois da refatoração, e explica qual duplicação foi removida. O professor corrige os casos de erro. |
+| **48 – 50 min** | **Encerramento** | Reforço do conceito e tarefa de casa (opcional): refatorar um trecho de código com duplicação. |
+
+---
+
+### **4. AVALIAÇÃO**  
+A avaliação será feita de forma formativa e somativa:  
+- **Formativa:** Durante a aula, o professor observará a participação das duplas, a correção do código e a execução dos testes.  
+- **Somativa:** A entrega do código antes e depois da refatoração, a correção dos testes (passando com 100% de acertos) e a explicação clara da duplicação removida.  
+- **Critérios de avaliação:**  
+  - Código refatorado com função única (10 pontos)  
+  - Execução correta de todos os testes (15 pontos)  
+  - Explicação clara do que foi refatorado (5 pontos)  
+  - Boa colaboração em duplas (5 pontos)  
+  - **Total: 35 pontos**
+
+---
+
+### **5. MATERIAIS UTILIZADOS**  
+- Quadro: para exposição dialogada e anotações.  
+- Computador com Python 3: para rodar o código e os testes.  
+- Código com duplicação: exemplo:  
+```python
+def calcular_media(nota1, nota2):
+    return (nota1 + nota2) / 2
+
+def calcular_media_altas(nota1, nota2):
+    return (nota1 + nota2) / 2
+```  
+- Teste de regressão:  
+```python
+assert calcular_media(10, 20) == 15
+assert calcular_media_altas(10, 20) == 15
+```
+
+---
+
+### **6. RESUMO DO TÉCNICO**  
+- **Exposição dialogada:** Estimula o engajamento e a participação ativa.  
+- **Resolução em duplas:** Promove o trabalho colaborativo e o compartilhamento de conhecimento.  
+- **Testes de regressão:** Garantem que a refatoração não altere o comportamento.  
+- **Entrega do código:** Avalia a compreensão técnica e a qualidade da refatoração.
+
+---
+
+**FIM DO PLANO DE AULA**

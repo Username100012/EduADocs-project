@@ -1,0 +1,79 @@
+**Plano de Aula: Testes Unitários em Python**
+
+**Título da Aula:** Testes Unitários para Cálculo de Desconto em Python
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+1. Compreender a importância dos testes unitários em desenvolvimento de software.
+2. Implementar testes unitários para uma função de cálculo de desconto em Python.
+3. Identificar casos regulares e valores de fronteira para testar a função.
+
+**Materiais:**
+
+* Computador com Python 3 instalado.
+* Biblioteca unittest.
+* Função de cálculo de desconto com contrato e quadro.
+
+**Estrutura da Aula:**
+
+**1. Introdução (5 minutos)**
+
+* Apresentar a importância dos testes unitários.
+* Explicar como os testes unitários ajudam a garantir a qualidade do código.
+
+**2. Exposição Dialogada (15 minutos)**
+
+* Apresentar o contrato da função de cálculo de desconto.
+* Explicar a importância de identificar casos regulares e valores de fronteira.
+* Exibir exemplos de casos regulares e valores de fronteira.
+
+**3. Resolução de Exercícios em Duplas (20 minutos)**
+
+* Distribuir a tarefa de implementar testes unitários para a função de cálculo de desconto.
+* Estudantes trabalhar em duplas para criar testes unitários para casos regulares e valores de fronteira.
+
+**4. Avaliação (10 minutos)**
+
+* Estudantes entregar e executar os testes.
+* Explicar os valores esperados e os resultados obtidos em um caso regular e em um caso de fronteira.
+
+**Exemplo de contrato para a função de cálculo de desconto:**
+
+```python
+def calcula_desconto(preco, desconto_porcentagem):
+    """
+    Calcula o desconto a ser aplicado a um preço.
+
+    Args:
+        preco (float): Preço do produto.
+        desconto_porcentagem (float): Desconto porcentual.
+
+    Returns:
+        float: Preço com desconto.
+
+    Exemplo:
+        calcula_desconto(100, 10) -> 90.0
+    """
+```
+
+**Exemplo de função de cálculo de desconto:**
+
+```python
+def calcula_desconto(preco, desconto_porcentagem):
+    return preco * (1 - desconto_porcentagem / 100)
+```
+
+**Quadro de Casos Regulares e Valores de Fronteira:**
+
+| Caso | Preco | Desconto Porcentagem |
+| --- | --- | --- |
+| Caso Regular 1 | 100.0 | 10.0 |
+| Caso Regular 2 | 50.0 | 20.0 |
+| Fronteira 1 | 0.0 | 10.0 |
+| Fronteira 2 | 100.0 | 100.0 |
+
+Lembre-se de adaptar os exemplos e o tempo de acordo com as necessidades da turma.

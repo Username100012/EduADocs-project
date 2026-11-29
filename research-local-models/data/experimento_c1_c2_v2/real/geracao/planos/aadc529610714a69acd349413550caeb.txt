@@ -1,0 +1,128 @@
+**Plano de Aula – Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca**
+
+**Disciplina:** Computação  
+**Nível:** Graduação  
+**Tema:** Modelagem Entidade-Relacionamento (ER) – Sistema de Empréstimos de Biblioteca  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada + Resolução de exercícios em duplas  
+**Recursos:** Papel, lápis, quadro, projetor (se disponível), exemplo de sistema de empréstimos de biblioteca
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Introduzir o conceito de modelagem entidade-relacionamento (ER) e sua aplicação em sistemas de informação.
+
+**Conteúdo:**
+
+- Definição de modelo ER: ferramenta de modelagem para representar dados de um sistema.
+- Componentes do modelo ER: entidades, atributos, relacionamentos, cardinalidades.
+- Aplicação: modelagem de sistemas como bibliotecas, sistemas de controle de empréstimos, etc.
+
+**Aprendizagem:**  
+- O professor apresenta uma breve descrição do sistema de empréstimos de biblioteca.  
+- O professor pergunta: “Que informações são necessárias para registrar um empréstimo?”  
+- O professor discute com os alunos as entidades envolvidas (ex.: leitor, livro, empréstimo, devolução).
+
+---
+
+### **2. Explicação do Sistema (10 minutos)**
+
+**Conteúdo:**
+
+- **Entidades:**  
+  - Leitor (nome, CPF, endereço, data de nascimento)  
+  - Livro (título, autor, ISBN, ano de publicação, categoria)  
+  - Empréstimo (data de empréstimo, data de devolução, status)  
+  - Devolução (data de devolução, multa, status)
+
+- **Relacionamentos:**  
+  - Leitor pode emprestar vários livros.  
+  - Livro pode ser emprestado por um leitor.  
+  - Empréstimo está relacionado a um leitor e a um livro.
+
+- **Cardinalidades:**  
+  - Um leitor pode emprestar vários livros.  
+  - Um livro pode ser emprestado por apenas um leitor por vez.
+
+**Aprendizagem:**  
+- O professor esboça no quadro o modelo ER com as entidades e relacionamentos.  
+- O professor explica o conceito de cardinalidade, mostrando com exemplos.
+
+---
+
+### **3. Resolução de Exercícios em Duplas (25 minutos)**
+
+**Objetivo:** Os alunos devem modelar o sistema de empréstimos de biblioteca, utilizando papel, lápis e diagrama ER.
+
+**Instruções para os alunos:**
+
+- Divididos em duplas, os alunos devem criar um diagrama ER com as entidades, atributos, relacionamentos e cardinalidades.
+- O diagrama deve conter:
+  - Entidades: Leitor, Livro, Empréstimo, Devolução
+  - Atributos: nome, CPF, título, ISBN, data de empréstimo, etc.
+  - Relacionamentos: emprestado por, devolvido por
+  - Cardinalidades: 1:N e N:1
+
+**Apoio do professor:**
+
+- O professor circula entre as duplas, respondendo dúvidas.
+- O professor ajuda a identificar as entidades e relacionamentos corretos.
+- O professor sugere exemplos de cardinalidades.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Os alunos apresentam seus diagramas e justificam duas cardinalidades.
+
+**Atividade:**
+
+- Cada dupla apresenta seu diagrama ER (em papel) ao professor.
+- O professor pede que justifiquem duas cardinalidades, por exemplo:
+  - “Por que a cardinalidade entre Leitor e Livro é 1:N?”
+  - “Por que a cardinalidade entre Livro e Empréstimo é N:1?”
+
+**Aprendizagem:**
+
+- Os alunos discutem as justificativas com base no sistema de empréstimos.
+- O professor complementa com exemplos reais de como o sistema funciona.
+
+---
+
+### **5. Conclusão e Avaliação (5 minutos)**
+
+**Objetivo:** Reforçar os conceitos e avaliar o trabalho dos alunos.
+
+**Conteúdo:**
+
+- O professor ressalta a importância da modelagem ER na criação de sistemas de informação.
+- O professor distribui uma tarefa de casa: entregar o diagrama ER com justificativas das cardinalidades.
+- O professor pede que os alunos revisem seu trabalho e coloquem os diagramas em um ambiente de compartilhamento (como Google Drive ou outro).
+
+**Avaliação:**
+
+- **Diagrama ER completo e correto** (10 pontos)
+- **Justificativas das cardinalidades** (10 pontos)
+- **Participação e colaboração em duplas** (5 pontos)
+
+---
+
+### **Material Complementar (opcional):**
+
+- Exemplo de diagrama ER para referência (em papel ou digital).
+- Guia de modelagem ER para os alunos (pode ser fornecido em papel ou digital).
+
+---
+
+**Observações:**
+
+- O professor deve garantir que os alunos entendam a diferença entre cardinalidade 1:N e N:1.
+- A atividade deve ser adaptada para o tempo disponível, com ênfase em conceitos essenciais.
+- O uso do papel e lápis ajuda a consolidar a compreensão visual e prática dos conceitos.
+
+---
+
+**Plano finalizado com sucesso!**  
+**Duração total: 50 minutos**  
+**Aprendizagem esperada:** Os alunos devem modelar um sistema de empréstimos de biblioteca com entidades, atributos, relacionamentos e cardinalidades.

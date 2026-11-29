@@ -1,0 +1,67 @@
+**Plano de Aula: Estruturas de Repetição em Python**
+
+**Título da Aula:** Estruturas de Repetição em Python - Laços For
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração da Aula:** 50 minutos
+
+**Objetivos do Ensino:**
+
+* Entender o conceito de laços for e suas aplicações em programação.
+* Conhecer como usar a estrutura de repetição for em Python para realizar tarefas repetitivas.
+* Implementar um laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo.
+
+**Materiais Necessários:**
+
+* Computador com Python 3 instalado.
+* Editor de código (por exemplo, PyCharm, VSCode).
+* Quadro branco e papel para anotações.
+
+**Avaliação:**
+
+* O estudante deverá entregar o código implementado e uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+
+**Plano da Aula:**
+
+**Parte 1: Introdução e Exposição Dialogada (10 minutos)**
+
+1. Apresente-se e apresente o tópico da aula: estruturas de repetição em Python.
+2. Explique o que são laços for e suas vantagens em relação a laços condicionais.
+3. Mostre um exemplo de laço for simples e explique como ele funciona.
+
+**Parte 2: Exposição Dialogada e Exemplos (15 minutos)**
+
+1. Mostre como utilizar a estrutura de repetição for em Python para realizar tarefas repetitivas.
+2. Mostre exemplos de laços for para calcular a soma de uma lista de números.
+3. Pergunte aos alunos se eles têm alguma dúvida ou se eles têm exemplos de laços for que eles gostariam de compartilhar.
+
+**Parte 3: Exercícios em Duplas (20 minutos)**
+
+1. Divida os alunos em duplas e forneça a tarefa de calcular a soma dos inteiros de 1 até um limite inteiro positivo usando um laço for.
+2. Os alunos devem implementar o código e discutir suas soluções em grupo.
+3. Circule pela sala e ofereça ajuda aos alunos que precisam.
+
+**Parte 4: Resolução de Exercícios e A avaliação (5 minutos)**
+
+1. Os alunos devem entregar o código implementado e uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+2. Circule pela sala e ajude os alunos que precisam.
+3. Certifique-se de que todos os alunos tenham entregado o código e a tabela de rastreamento.
+
+**Quadro:**
+
+| Limites | Soma Acumulada |
+| --- | --- |
+| 1 | 1 |
+| 2 | 3 |
+| 3 | 6 |
+| 4 | 10 |
+| 5 | 15 |
+
+**Conclusão:**
+
+1. Agradeça os alunos por sua participação e ajuda.
+2. Reafirme os objetivos do ensino e os conceitos aprendidos na aula.
+3. Informe os alunos sobre as próximas aulas e as tarefas que precisarão realizar.
+
+Espero que este plano de aula ajude a estruturar sua aula de estruturas de repetição em Python. Boa sorte!

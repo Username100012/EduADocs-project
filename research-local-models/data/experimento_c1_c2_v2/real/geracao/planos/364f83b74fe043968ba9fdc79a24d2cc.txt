@@ -1,0 +1,142 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** `GROUP BY` com `COUNT` em SQL  
+**Duração:** 50 minutos  
+**Objetivo Geral:**  
+Entender e aplicar a cláusula `GROUP BY` em conjunto com a função de agregação `COUNT` para agrupar registros e contar quantidades em SQL.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+Boa tarde, pessoal! Hoje vamos explorar uma das cláusulas mais úteis e frequentemente usadas em SQL: o `GROUP BY`, em conjunto com a função `COUNT`. Vamos ver como podemos agrupar registros de uma tabela e contar quantos registros existem em cada grupo.
+
+**Estudante (em duplas):**  
+- O que vocês já sabem sobre `GROUP BY`?
+- Quem já usou `COUNT` em consultas?
+
+**Professor:**  
+Muito bem! Vamos relembrar que `GROUP BY` é usado para agrupar linhas com valores iguais em uma ou mais colunas, e `COUNT` é uma função de agregação que conta o número de registros em cada grupo.
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Professor:**  
+Vamos entender com um exemplo. Imagine que temos uma tabela chamada `pedidos` com a seguinte estrutura:
+
+| id_pedido | id_cliente | data_pedido |
+|-----------|------------|-------------|
+| 1         | 1001       | 2023-01-01  |
+| 2         | 1002       | 2023-01-02  |
+| 3         | 1001       | 2023-01-03  |
+| 4         | 1003       | 2023-01-04  |
+| 5         | 1001       | 2023-01-05  |
+
+**Professor:**  
+Se queremos saber quantos pedidos cada cliente fez, usamos:
+
+```sql
+SELECT id_cliente, COUNT(*) AS total_pedidos
+FROM pedidos
+GROUP BY id_cliente;
+```
+
+**Professor:**  
+Vamos ver o resultado dessa consulta:
+
+| id_cliente | total_pedidos |
+|------------|----------------|
+| 1001       | 3              |
+| 1002       | 1              |
+| 1003       | 1              |
+
+Isso nos diz que o cliente 1001 fez 3 pedidos, enquanto os clientes 1002 e 1003 fizeram apenas 1 cada.
+
+**Pergunta para reflexão:**  
+- Por que usamos `GROUP BY` e não `ORDER BY`?
+- Qual a diferença entre `COUNT(*)` e `COUNT(id_pedido)`?
+
+---
+
+### **3. Exercício em Duplas (20 minutos)**
+
+**Professor:**  
+Agora, vamos trabalhar em duplas. Cada grupo terá acesso a um computador com SQLite e a tabela `pedidos` já preenchida com dados de exemplo.
+
+**Instruções para as duplas:**
+
+1. Abra o SQLite e execute a consulta para agrupar os pedidos por cliente e contar os registros.
+2. Verifique o resultado da consulta.
+3. Registre a consulta SQL utilizada e a tabela de contagens obtida.
+4. Compare com o resultado esperado (exemplo acima).
+
+**Professor:**  
+Estou à disposição para ajudar e verificar o progresso das duplas. Lembrem-se: a chave é usar `GROUP BY` com a coluna que deseja agrupar e `COUNT` para contar os registros de cada grupo.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Professor:**  
+Agora, vamos ouvir algumas duplas para compartilhar suas consultas e resultados.
+
+**Dupla 1:**  
+- Qual foi a consulta que vocês usaram?
+- O que vocês observaram no resultado?
+
+**Professor:**  
+Muito bem! Vamos analisar a consulta e o resultado. Alguém pode explicar como a agregação funcionou?
+
+**Professor:**  
+Vamos verificar se todos os grupos foram corretamente agrupados. Alguém pode dizer quantos clientes tiveram mais de um pedido?
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Professor:**  
+Ao final da aula, cada estudante deverá entregar:
+
+1. **A consulta SQL** utilizada para agrupar os pedidos por cliente e contar os registros.
+2. **A tabela de contagens por cliente**, demonstrando como os registros formam cada grupo.
+
+**Exemplo de resposta esperada:**
+
+**Consulta SQL:**
+```sql
+SELECT id_cliente, COUNT(*) AS total_pedidos
+FROM pedidos
+GROUP BY id_cliente;
+```
+
+**Tabela de contagens:**
+| id_cliente | total_pedidos |
+|------------|----------------|
+| 1001       | 3              |
+| 1002       | 1              |
+| 1003       | 1              |
+
+---
+
+### **6. Conclusão (5 minutos)**
+
+**Professor:**  
+Hoje aprendemos a usar `GROUP BY` com `COUNT` para agrupar e contar registros em SQL. Essa técnica é fundamental para análise de dados e é amplamente utilizada em sistemas de gestão, relatórios e dashboards. Lembrem-se: sempre use `GROUP BY` quando quiser agrupar dados e `COUNT` para contar os elementos de cada grupo.
+
+**Pergunta final para reflexão:**  
+- Em que situações vocês já usaram `GROUP BY` em seus projetos ou exercícios?
+
+---
+
+### **Materiais Necessários:**
+
+- Computadores com SQLite instalado
+- Tabela `pedidos` com dados de exemplo
+- Quadro branco ou lousa
+- Ficha de atividade para duplas
+
+---
+
+**Avaliação:**  
+Avaliação formativa por meio da entrega da consulta SQL e da tabela de contagens, bem como a participação nas atividades em dupla e discussão em sala.

@@ -1,0 +1,79 @@
+## Plano de Aula: Funções com Parâmetros e Retorno em Python
+
+**Curso:** Graduação em Computação
+**Disciplina:** Programação Orientada a Objetos / Estruturas de Dados (ou similar)
+**Tópico:** Funções com Parâmetros e Retorno em Python
+**Duração:** 50 minutos
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante deverá ser capaz de:
+
+* **Compreender** o conceito de função em Python.
+* **Utilizar** parâmetros (argumentos) para passar dados para uma função.
+* **Implementar** uma função que receba múltiplos parâmetros.
+* **Utilizar** a instrução `return` para devolver um valor calculado pela função.
+* **Aplicar** esses conceitos para calcular a média aritmética de três notas.
+
+### 2. Conteúdo Programático
+
+1. Revisão rápida sobre o que são funções em programação.
+2. Definição e sintaxe de funções em Python (`def`).
+3. Parâmetros (argumentos) e como eles recebem dados.
+4. Instrução `return`: Como a função devolve um valor.
+5. Estudo de caso: Implementação de uma função para calcular a média.
+
+### 3. Metodologia
+
+* **Exposição Dialogada (20 minutos):** Apresentação teórica dos conceitos, utilizando exemplos práticos e incentivando perguntas e discussões.
+* **Resolução de Exercícios em Duplas (25 minutos):** Os alunos trabalharão em pares para implementar a função proposta e testá-la.
+* **Fechamento e Avaliação (5 minutos):** Revisão rápida e solicitação da entrega final.
+
+### 4. Recursos e Materiais
+
+* **Tecnológicos:** Computador com ambiente Python 3 instalado.
+* **Software:** Editor de código (VS Code, PyCharm, ou IDLE).
+* **Materiais Impressos/Visuais:**
+    * Quadro branco/Projetor para anotações e exemplos.
+    * Conjuntos de notas de exemplo (ex: [7.0, 8.5, 6.0]).
+
+### 5. Desenvolvimento da Aula (Passo a Passo)
+
+| Tempo (Minutos) | Etapa | Atividade do Professor | Atividade do Aluno | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0 - 5** | **Introdução e Revisão** | Apresentar o objetivo da aula e relembrar o que é uma função. | Observação e participação na revisão. | Quadro/Projetor |
+| **5 - 15** | **Exposição Teórica** | Explicar a sintaxe (`def`), a passagem de parâmetros e a importância do `return`. Focar na lógica matemática da média. | Anotações e esclarecimento de dúvidas conceituais. | Slides/Quadro |
+| **15 - 25** | **Exemplo Guiado** | Implementar, passo a passo, a função `calcular_media(nota1, nota2, nota3)` no quadro, executando com exemplos numéricos. | Observação da implementação guiada. | Computador/Quadro |
+| **25 - 45** | **Resolução de Exercícios em Duplas** | Distribuir o cenário e os dados de exemplo. Circular pela sala, auxiliando nas dificuldades de sintaxe ou lógica. | Trabalho em duplas para codificar a função e testar. | Computador, Conjuntos de Notas |
+| **45 - 50** | **Fechamento e Avaliação** | Solicitar que as duplas preparem a demonstração final (três chamadas). Coletar ou solicitar a exibição dos resultados. Reforçar os pontos-chave. | Preparação da demonstração e entrega da avaliação. | Avaliação |
+
+### 6. Avaliação
+
+A avaliação será realizada de duas formas:
+
+1. **Avaliação Formativa (Durante a Aula):** Observação da participação dos alunos durante a resolução de exercícios em dupla e da capacidade de aplicação dos conceitos.
+2. **Avaliação Somativa (Entrega Final):** Cada dupla deverá entregar:
+    * **O código Python** contendo a função `calcular_media(n1, n2, n3)`.
+    * **Três chamadas (testes)** da função, mostrando claramente:
+        * Os argumentos (parâmetros) fornecidos em cada chamada.
+        * O valor de retorno esperado para cada chamada.
+
+**Exemplo de Chamada Esperada:**
+
+```python
+# Exemplo 1
+media1 = calcular_media(7.0, 8.5, 6.0)
+print(f"Média 1: {media1}") # Esperado: 7.1666...
+```
+
+---
+
+### Notas do Professor (Checklist)
+
+* [ ] A explicação sobre `return` foi clara?
+* [ ] Os alunos conseguiram diferenciar parâmetro de valor retornado?
+* [ ] O tempo de 25 minutos para a prática foi suficiente?
+* [ ] A avaliação cobre o objetivo de aprendizagem (implementar e demonstrar chamadas)?

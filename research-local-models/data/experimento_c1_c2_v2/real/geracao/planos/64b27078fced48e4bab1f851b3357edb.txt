@@ -1,0 +1,81 @@
+# Plano de Aula: Computação – Graduação
+
+**Disciplina:** Engenharia de Software / Análise e Projeto de Sistemas  
+**Tópico:** Especificação Textual de Casos de Uso (Foco: Reserva de Salas)  
+**Público-alvo:** Estudantes de graduação em Computação  
+**Duração:** 50 minutos  
+**Recursos necessários:** Quadro, giz/papel, lápis, folhas A4, material de escrita.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a estrutura textual básica de um Caso de Uso (Precondição, Fluxo Principal, Fluxos Alternativos).
+*   Identificar atores relevantes para um sistema de reserva de salas.
+*   Especificar um caso de uso completo, incluindo pelo menos um fluxo alternativo para lidar com falhas ou indisponibilidade.
+
+## 2. Estrutura da Aula (50 minutos)
+
+### I. Introdução e Contextualização (7 min)
+*   **Ação:** O professor aborda o quadro, desenhando dois retângulos conectados por linhas (estilo UML simplificado), mas escrevendo os conceitos acima deles: *Sistema de Reserva de Salas*, *Usuário/Professor*.
+*   **Explicação Dialogada:**
+    *   *Prof:* "Imaginemos que queremos criar um sistema onde o professor X reserva a sala Y para a aula Z. Como descrevemos isso formalmente?"
+    *   *Esg:* "Com uma lista de passos..."
+    *   *Prof:* "Exato, mas precisamos ser rigorosos. Se falhar no meio do caminho, como documentamos? Hoje vamos especificar textualmente um Caso de Uso: **'Realizar Reserva de Sala'**. Vamos definir quem faz (Atores), o que é necessário antes de começar e o que acontece se algo der errado."
+
+### II. Desenvolvimento do Tópico (15 min)
+*   **Ação:** O professor escreve no quadro o modelo textual padrão, destacando cada componente com uma cor diferente (ou usando setas).
+    1.  **Precondição:** Estado necessário para que o caso de uso seja invocado.
+    2.  **Fluxo Principal:** Sequência lógica de sucesso (Passo a passo).
+    3.  **Fluxo Alternativo (Exceções):** O que acontece quando ocorre um erro específico.
+*   **Explicação Detalhada:**
+    *   *Prof:* "Vejam, o fluxo principal é a história feliz. Se tudo correr bem, o usuário vai para qual passo? Vamos analisar juntos: 1. Selecionar sala; 2. Verificar horário; 3. Confirmar."
+    *   *Prof:* "Agora, imagine que a sala já está cheia naquele horário. Não paramos no passo 2, entramos em uma exceção. Essa é a hora do **Fluxo Alternativo**. Precisamos descrever isso textualmente: 'Se a sala estiver indisponível, o sistema avisa...'"
+
+### III. Atividade Prática em Duplas (20 min)
+*   **Distribuição:** Os estudantes são organizados em duplas. Cada dupla recebe uma folha A4 e um lápis/papel.
+*   **Desafio:** Especificar textualmente o Caso de Uso **"Realizar Reserva de Sala"** seguindo rigorosamente a estrutura vista no quadro.
+*   **Requisitos da Atividade:**
+    1.  Definir os atores (mínimo de um).
+    2.  Definir uma Precondição clara.
+    3.  Descrever o Fluxo Principal com pelo menos 4 passos verbais.
+    4.  **Crucial:** Criar um Fluxo Alternativo que trate especificamente da **"Indisponibilidade da Sala"**.
+*   **Dica do Professor (caminhando entre as duplas):** "Lembrem-se: o fluxo alternativo deve começar com 'Se [condição de erro]...' e terminar com a ação corretiva ou mensagem de erro enviada ao usuário."
+
+### IV. Avaliação e Fechamento (8 min)
+*   **Seleção de Exemplos:** O professor escolhe 2 duplas aleatórias para projetar ou ler em voz alta no quadro.
+*   **Análise Coletiva:**
+    *   *Prof:* "Vamos analisar a dupla A. Eles definiram bem a precondição? Sim, mencionaram que o usuário tem uma conta ativa."
+    *   *Prof:* "E seu fluxo alternativo? 'Se a sala não estiver disponível, mostrar alerta'. Isso está claro?"
+    *   *Refinamento:* O professor corrige pequenos equívocos em tempo real no quadro (ex: falta de detalhes sobre como o usuário é notificado).
+*   **Entrega Final:**
+    *   Os estudantes devem entregar a folha com a especificação textual completa na frente do professor.
+    *   Cada estudante deve apontar verbalmente, indicando onde está o tratamento da indisponibilidade da sala no seu texto.
+
+---
+
+## 3. Exemplo Esperado de Entrega dos Estudantes (Rascunho para referência)
+
+> **Caso de Uso: Realizar Reserva de Sala**
+>
+> **Atores:** Professor, Administrador de Salas
+>
+> **Precondição:** O ator tem conta registrada no sistema e a sala solicitada existe no banco de dados.
+>
+> **Fluxo Principal:**
+> 1. O professor seleciona o código da sala desejada na interface.
+> 2. O sistema exibe as vagas disponíveis para o horário escolhido pelo professor.
+> 3. O professor confirma a seleção clicando em "Reservar".
+> 4. O sistema salva a reserva e exibe uma mensagem de confirmação com o número do agendamento.
+>
+> **Fluxo Alternativo: Indisponibilidade da Sala**
+> 5. Se a sala selecionada já estiver ocupada no horário solicitado, o sistema bloqueia a ação de confirmar.
+> 6. O sistema exibe uma mensagem de erro informando que "A sala [Nome] está indisponível neste período".
+> 7. O professor pode alterar o horário ou escolher outra sala disponível antes de tentar novamente.
+
+---
+
+## 4. Recursos Didáticos Utilizados
+*   **Metodologia:** Exposição dialogada (para engajamento) + Resolução prática em duplas (para fixação).
+*   **Materiais:** Quadro branco, giz/lápis, folhas A4 para escrita individual/grupal.
+*   **Foco Cognitivo:** Aplicação de conceitos abstratos (caso de uso) em um contexto concreto e cotidiano (reserva de sala), essencial para futuros engenheiros de software.

@@ -1,0 +1,108 @@
+# Plano de Aula: SQL – `GROUP BY` e `COUNT()`
+
+**Instituição:** Curso de Graduação em Computação  
+**Tópico:** Agregação de Dados com `GROUP BY` e a função de agregação `COUNT()`  
+**Duração Total:** 50 minutos  
+**Público-alvo:** Estudantes de graduação em Ciência da Computação  
+**Recursos Didáticos:** Quadro branco/marcação, projetor multimídia (ou computador compartilhado), computadores com SQLite instalado.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1. Compreender conceitualmente a necessidade do comando `GROUP BY` para agrupar registros baseados em chaves primárias ou estrangeiras.
+2. Aplicar corretamente a função de agregação `COUNT()` dentro de uma cláusula `SELECT`.
+3. Escrever consultas SQL que retornam tanto os identificadores dos grupos quanto o número total de registros por grupo.
+4. Interpretar os resultados para verificar se a lógica de agrupamento está correta (ex: validar se o somatório ou contagem corresponde ao esperado).
+
+---
+
+## 2. Estrutura da Aula (50 minutos)
+
+### A. Introdução e Conceitos Fundamentais (10 min)
+*Atividade: Exposição dialogada com uso do quadro.*
+
+1.  **Abertura:** O professor inicia perguntando: *"Como podemos saber quantos clientes diferentes têm pedidos na nossa tabela, sem listar todos os pedidos um por um?"*
+2.  **Revisão Rápida:** Relembrar brevemente sobre cláusulas `SELECT`, `FROM` e `WHERE`.
+3.  **O Problema do Agrupamento:** Explicar que ao tentar agrupar linhas distintas em uma única linha (por cliente), o SQL precisa de ajuda para saber o que fazer com os outros campos (valores repetidos ou diferentes).
+4.  **Introdução ao `GROUP BY`:**
+    *   Definir: É a cláusula que instrui o banco de dados a organizar os resultados em grupos baseados em valores comuns em uma coluna específica.
+    *   Analogia com a sala de aula: "Pegar todos os alunos que estão no grupo 'A' e contar quantos há."
+5.  **Introdução ao `COUNT()`:**
+    *   Apresentar como operador de agregação que conta o número de linhas em cada grupo.
+    *   Diferenciar `COUNT(*)` (conta todas as linhas do grupo) vs `COUNT(coluna)` (conta apenas linhas não nulas na coluna). Decidir focar no uso geral para contagem total por grupo.
+
+### B. Demonstração Prática ao Vivo (15 min)
+*Atividade: Resolução de exercício guiado em computador.*
+
+1.  **Configuração:** O professor abre o SQLite Shell (`sqlite3`).
+2.  **Criação da Tabela e Inserção de Dados:**
+    *   Criar a tabela `pedidos` com colunas: `id_pedido`, `cliente_id`, `data`.
+    *   Inserir dados de exemplo que contenham clientes repetidos (ex: Cliente 10 tem 3 pedidos, Cliente 20 tem 2 pedidos).
+3.  **Execução da Consulta Básica:** Mostrar a tabela inteira (`SELECT * FROM pedidos`).
+4.  **Aplicação do `GROUP BY`:**
+    *   Escrever no quadro e no computador: `SELECT cliente_id, COUNT(*) AS total_pedidos FROM pedidos GROUP BY cliente_id;`
+5.  **Explicação Passo a Passo:**
+    *   Analisar o resultado gerado na tela.
+    *   Destacar que cada linha do resultado representa um grupo distinto de `cliente_id`.
+    *   Mostrar como o campo `total_pedidos` reflete exatamente quantos registros (`*`) caíram nesse grupo específico.
+6.  **Interatividade:** Pedir para os estudantes observarem se a contagem faz sentido ao visualizarem os dados brutos anteriores.
+
+### C. Prática em Duplas (15 min)
+*Atividade: Resolução de exercícios autônomos.*
+
+1.  **Formação:** Os estudantes montam-se em duplas.
+2.  **Desafio:**
+    *   Cada dupla recebe um script SQL predefinido com uma tabela `pedidos` idêntica à da demonstração (ou ligeiramente modificada para testar robustez).
+    *   Tarefa: Escrever a consulta que agrupe pelos `cliente_id` e conte os pedidos.
+    *   Tarefa Secundária (opcional): Modificar a consulta para ordenar o resultado do maior número de pedidos para o menor (`ORDER BY total_pedidos DESC`).
+3.  **Circulação:** O professor circula entre as duplas, verificando a sintaxe, discutindo erros comuns (como esquecer o `AS` para nomear uma coluna aliada ou o uso incorreto do `GROUP BY`) e auxiliando apenas quando necessário.
+
+### D. Avaliação e Encerramento (10 min)
+*Atividade: Entrega de artefatos e feedback imediato.*
+
+1.  **Entrega:** Cada estudante deve entregar, em um arquivo texto simples ou diretamente no terminal, o código da consulta que produziu a tabela de contagens.
+2.  **Critérios de Avaliação:**
+    *   Correta sintaxe da cláusula `GROUP BY`.
+    *   Uso adequado da função `COUNT()`.
+    *   Inclusão do campo de agrupamento na cláusula `SELECT`.
+3.  **Validação dos Resultados:** O professor pede para que os estudantes executem suas consultas e copiem a tabela de resultados (output). A validação não é apenas sobre o código funcionar, mas sobre a *interpretação*: *"Veja aqui que o Cliente 5 aparece com 4 linhas na sua saída, isso significa que ele fez 4 pedidos. Correto?"*
+4.  **Resumo Final:** O professor fecha reforçando que `GROUP BY` transforma um conjunto de linhas em grupos, e `COUNT()` é a ferramenta para quantificar esses grupos, sendo fundamental para relatórios executivos e análises de dados (BI).
+
+---
+
+## 3. Recursos Necessários
+*   Computadores com SQLite instalado e rodando no terminal.
+*   Quadro branco/marco para anotações manuais importantes.
+*   Script SQL de exemplo pronto com dados fictícios.
+
+## 4. Roteiro de Código para Demonstração (Exemplo)
+
+```sql
+-- Criar tabela e inserir dados
+CREATE TABLE pedidos (
+    id_pedido INTEGER PRIMARY KEY,
+    cliente_id INTEGER,
+    data TEXT
+);
+
+INSERT INTO pedidos VALUES 
+(1, 10, '2023-01-01'),
+(2, 20, '2023-01-05'),
+(3, 10, '2023-01-10'),
+(4, 30, '2023-01-15'),
+(5, 20, '2023-01-20'),
+(6, 10, '2023-01-25');
+
+-- Consulta Demonstrada
+SELECT cliente_id, COUNT(*) AS numero_de_pedidos 
+FROM pedidos 
+GROUP BY cliente_id;
+
+-- Resultado Esperado:
+-- cliente_id | numero_de_pedidos
+-- ---------- | -----------------
+-- 10         | 3                 (Clientes 10 tem 3 registros)
+-- 20         | 2                 (Clientes 20 tem 2 registros)
+-- 30         | 1                 (Cliente 30 tem 1 registro)
+```

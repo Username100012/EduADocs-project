@@ -1,0 +1,50 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Duração:** 50 minutos
+
+**Objetivo:** O estudante deverá saber como utilizar o comando SELECT e WHERE em SQL para realizar consultas em bancos de dados.
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabela de produtos com dados de exemplo
+* Quadro
+
+**Aula:**
+
+**Exposição Dialogada (15 minutos)**
+
+* Inicie a aula apresentando o comando SELECT e WHERE em SQL.
+* Explique o que é o SELECT e como ele é utilizado para selecionar dados de uma tabela.
+* Forneça exemplos de consultas simples utilizando o SELECT.
+* Expanda a explicação para o comando WHERE, mostrando como ele é utilizado para filtrar dados.
+* Mostre como combinar o SELECT e o WHERE para realizar consultas mais complexas.
+
+**Exercícios em Duplas (20 minutos)**
+
+* Distribua os estudantes em duplas e forneça o seguinte cenário:
+ + Tabela de produtos com dados de exemplo (ID, Nome, Preço).
+ + Os produtos têm preços variados.
+* Peça que cada dupla crie uma consulta que selecione o nome e o preço dos produtos com preço superior a 100.
+* Deixe as duplas trabalhar por cerca de 15 minutos.
+* Em seguida, peça que cada dupla apresente a consulta e a tabela resultante para a turma.
+
+**Discussão e Avaliação (15 minutos)**
+
+* Peça que cada dupla explique a consulta SQL e a tabela resultante.
+* Avalie a consulta e a tabela resultante de cada dupla, destacando os erros e as correções necessárias.
+* Certifique-se de que cada dupla entenda como funciona o filtro utilizado no WHERE.
+
+**Avaliação (10 minutos)**
+
+* Faça com que cada estudante entregue a consulta SQL e a tabela resultante.
+* Peça que cada estudante explique quais registros foram excluídos pelo filtro.
+* Avalie a consulta e a tabela resultante de cada estudante, destacando os erros e as correções necessárias.
+
+**Observações:**
+
+* Certifique-se de que os estudantes estejam familiarizados com o SQLite antes de iniciar a aula.
+* Use exemplos de dados de exemplo para facilitar a compreensão.
+* Deixe espaço para discussão e perguntas em toda a aula.
+
+Com essa estrutura, o estudante aprenderá a utilizar o comando SELECT e WHERE em SQL para realizar consultas em bancos de dados, e será avaliado na capacidade de criar e explicar uma consulta que selecione dados com filtro.

@@ -1,0 +1,109 @@
+**PLANO DE AULA**  
+**Título:** Refatoração por Extração de Função em Código Python com Duplicação  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Objetivo:** O estudante deverá identificar e remover uma duplicação de código por meio da extração de função, preservando os resultados nos testes de regressão fornecidos.
+
+---
+
+### **1. Introdução (10 minutos)**  
+**Professor:**  
+"Hoje vamos falar sobre refatoração de código – mudar a estrutura do código sem alterar o comportamento. Um ponto comum que ocorre em códigos Python é a duplicação de blocos de código, o que torna o código mais difícil de manter. Por exemplo, se o mesmo bloco de código aparece em dois lugares, isso é um sinal de duplicação.  
+
+Nossa tarefa hoje é: extrair uma função do código duplicado, preservando os resultados. O objetivo é remover a duplicação e deixar o código mais limpo e reutilizável."
+
+**Pergunta de abertura (interativa):**  
+"Vocês já viram código com blocos repetidos? O que isso pode causar em um programa?"
+
+---
+
+### **2. Exposição Dialogada (15 minutos)**  
+**Professor:**  
+- Mostra um trecho de código Python com duplicação:  
+  ```python
+  def calcular_media(nota1, nota2):
+      media = (nota1 + nota2) / 2
+      return media
+
+  nota = calcular_media(8, 9)
+  print(nota)
+  
+  nota = calcular_media(10, 11)
+  print(nota)
+  ```
+  "Veja que o bloco de cálculo da média está duplicado. Isso pode ser refatorado extraindo a função `calcular_media` para um lugar mais centralizado."
+
+- Explica o conceito de **duplicação**:  
+  "Duplicação ocorre quando o mesmo código aparece em múltiplas partes do programa, mesmo com parâmetros diferentes. Isso pode causar erros, falhas de manutenção e dificuldade de testes."
+
+- Mostra o código refatorado:  
+  ```python
+  def calcular_media(nota1, nota2):
+      return (nota1 + nota2) / 2
+
+  nota = calcular_media(8, 9)
+  print(nota)
+  
+  nota = calcular_media(10, 11)
+  print(nota)
+  ```
+
+**Objetivo da explicação:**  
+- Identificar duplicação.  
+- Extrair função para evitar repetição.  
+- Garantir que os testes de regressão continuem passando.
+
+---
+
+### **3. Exercício em Duplas (15 minutos)**  
+**Atividade:**  
+"Em duplas, vocês receberão um código com uma duplicação (ex: cálculo de média de duas notas em dois lugares). O objetivo é refatorar extraindo uma função, sem alterar o comportamento.  
+
+**Passos:**  
+1. Analisem o código e identifiquem a duplicação.  
+2. Extraiam a função (ex: `calcular_media`).  
+3. Execute os testes fornecidos (regressão).  
+4. Entreguem o código antes e depois da refatoração."
+
+**Exemplo de código duplicado (para o exercício):**  
+```python
+def calcular_media(nota1, nota2):
+    media = (nota1 + nota2) / 2
+    return media
+
+nota = calcular_media(8, 9)
+print(nota)
+nota = calcular_media(10, 11)
+print(nota)
+```
+
+**Teste de regressão (fornecido):**  
+```python
+assert calcular_media(8, 9) == 8.5
+assert calcular_media(10, 11) == 10.5
+```
+
+**Entrega:**  
+- Código antes da refatoração (duplicado).  
+- Código após refatoração (com função extraída).  
+- Explicação: qual duplicação foi removida?
+
+---
+
+### **4. Conclusão (10 minutos)**  
+**Professor:**  
+"Hoje, refatoramos o código extraíndo a função `calcular_media`, eliminando a duplicação. Isso melhora a legibilidade, facilita manutenção e evita erros. A refatoração não alterou os resultados, como confirmado nos testes de regressão.  
+
+A próxima aula será sobre boas práticas de refatoração e uso de funções no Python."
+
+---
+
+### **Critérios de Avaliação:**  
+1. Código antes e depois da refatoração entregues.  
+2. Execução dos testes de regressão com sucesso.  
+3. Explicação clara da duplicação removida (qual e como foi extraída a função).  
+4. Código limpo, sem duplicação.  
+
+---  
+**Professora:**  
+"Obrigado por participar! Lembre-se: código limpo é código eficiente."

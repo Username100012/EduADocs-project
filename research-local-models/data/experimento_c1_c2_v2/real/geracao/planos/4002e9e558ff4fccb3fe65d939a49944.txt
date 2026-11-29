@@ -1,0 +1,137 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** Estruturas de repetição em Python  
+**Duração:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá implementar um laço `for` que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas.  
+**Materiais:** Computador com Python 3, editor de código, enunciado do problema e quadro.  
+**Avaliação:** Entrega de código e tabela de rastreamento da soma acumulada para os limites 1 e 5.
+
+---
+
+### **1. Introdução (10 minutos)**
+
+**Objetivo:** Relembrar o conceito de estruturas de repetição e apresentar o laço `for` em Python.
+
+**Atividade:**
+- Iniciar com uma pergunta: *“Como você calcularia a soma dos números de 1 até 10 sem usar um laço?”*
+- Discutir as limitações de métodos manuais e a necessidade de automatizar tarefas repetitivas.
+- Introduzir a estrutura de repetição `for` como uma forma de iterar sobre uma sequência de números.
+- Explicar sintaxe básica do `for`:
+  
+  ```python
+  for i in range(início, fim, passo):
+      # bloco de código
+  ```
+
+- Apresentar o exemplo:
+  
+  ```python
+  for i in range(1, 6):
+      print(i)
+  ```
+
+- Convidar os alunos a comentarem sobre o que o código acima faz.
+
+---
+
+### **2. Exposição do Problema (5 minutos)**
+
+**Objetivo:** Definir o problema que os alunos deverão resolver.
+
+**Descrição do Problema:**
+- O estudante deve implementar um programa que leia um número inteiro positivo `n` e calcule a soma dos inteiros de 1 até `n`.
+- O programa deve utilizar o laço `for` para realizar a soma.
+
+**Exemplo de entrada/saída:**
+- **Entrada:** 5  
+- **Saída:** 15 (1 + 2 + 3 + 4 + 5 = 15)
+
+---
+
+### **3. Resolução em Duplas (25 minutos)**
+
+**Objetivo:** Aprendizado ativo por meio da resolução de problemas em duplas.
+
+**Atividade:**
+- Dividir a turma em duplas.
+- Entregar o enunciado do problema e o código inicial (opcional).
+- Incentivar os alunos a discutir as etapas do algoritmo:
+  1. Solicitar o valor de `n`.
+  2. Inicializar uma variável para armazenar a soma.
+  3. Utilizar um laço `for` para somar os números de 1 até `n`.
+  4. Imprimir o resultado.
+
+**Exemplo de código inicial (opcional):**
+
+```python
+n = int(input("Informe o limite: "))
+soma = 0
+for i in range(1, n + 1):
+    soma += i
+print("A soma é:", soma)
+```
+
+**Orientações:**
+- Incentivar a elaboração de uma tabela de rastreamento da soma acumulada para os valores 1 e 5.
+- Monitorar as duplas e oferecer suporte quando necessário.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Reforçar os conceitos e validar a solução.
+
+**Atividade:**
+- Convidar algumas duplas para apresentar seus códigos.
+- Analisar as soluções e discutir possíveis erros.
+- Comentar sobre a importância de testar o código com diferentes valores de `n`.
+- Mostrar como preencher a tabela de rastreamento:
+  
+  | Número | Soma Acumulada |
+  |--------|----------------|
+  | 1      | 1              |
+  | 2      | 3              |
+  | 3      | 6              |
+  | 4      | 10             |
+  | 5      | 15             |
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Objetivo:** Verificar se os alunos atingiram o objetivo de aprendizagem.
+
+**Tarefa Final:**
+- Os alunos devem entregar:
+  1. O código que calcula a soma dos inteiros de 1 até `n` usando um laço `for`.
+  2. Uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+
+**Critérios de Avaliação:**
+- Correto uso da estrutura `for`.
+- Funcionamento do programa com diferentes entradas.
+- Completação da tabela de rastreamento.
+
+---
+
+### **6. Encerramento (5 minutos)**
+
+**Objetivo:** Resumir o conteúdo e orientar a próxima aula.
+
+**Resumo:**
+- A estrutura `for` é útil para iterar sobre uma sequência de números.
+- A soma de números consecutivos pode ser feita de forma eficiente com `for`.
+- A prática em duplas e o uso de tabelas de rastreamento ajudam a compreender o funcionamento do algoritmo.
+
+**Próxima Aula:**
+- Introdução às estruturas de repetição `while` e comparação com `for`.
+
+---
+
+**Anotações Adicionais:**
+- Recomenda-se que os alunos pratiquem com outros limites (ex: 10, 20) para reforçar o conceito.
+- A tabela de rastreamento é importante para compreender o funcionamento interno do laço.
+
+--- 
+
+**Fim da aula.**

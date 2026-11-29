@@ -1,0 +1,85 @@
+## Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+
+**Curso:** Graduação em Ciência da Computação
+**Disciplina:** Engenharia de Software / Análise de Requisitos (Sugestão)
+**Tópico:** Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+**Duração:** 50 minutos
+**Público-Alvo:** Estudantes de Graduação em Computação
+**Objetivo Geral da Aula:** Capacitar os estudantes a identificar, diferenciar, classificar e especificar requisitos funcionais e não funcionais para um sistema de software específico (Sistema de Biblioteca).
+**Objetivo Específico (Ao final da aula):** O estudante deverá redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca, apresentando um critério verificável de atendimento para cada um.
+
+---
+
+### 1. Recursos Necessários
+
+* **Material Didático:** Apresentação de slides (opcional, mas recomendado), Quadro branco/Lousa, Pincel/Giz.
+* **Material do Aluno:** Papel, Lápis/Caneta.
+* **Dinâmica:** Trabalho em Duplas.
+
+### 2. Estrutura da Aula (Cronograma Detalhado)
+
+| Tempo (Minutos) | Etapa | Atividade do Professor | Atividade do Aluno | Metodologia |
+| :---: | :--- | :--- | :--- | :--- |
+| 0-5 | **Introdução e Aquecimento** | Apresentação do tema e contextualização. Pergunta geradora: "O que faz um sistema ser 'bom' além de fazer o que foi pedido?" | Respostas rápidas e levantamento de conhecimento prévio. | Exposição Dialogada (Discussão) |
+| 5-15 | **Desenvolvimento Conceitual (RFs)** | Definição de Requisitos Funcionais (O que o sistema *deve fazer*). Exemplos práticos no contexto de um Sistema de Biblioteca (Ex: Registrar empréstimo, Buscar livro). | Anotações e participação na discussão dos exemplos. | Exposição Dialogada |
+| 15-25 | **Desenvolvimento Conceitual (RNFs)** | Definição de Requisitos Não Funcionais (Como o sistema *deve ser*). Ênfase em atributos de qualidade (Desempenho, Segurança, Usabilidade, Confiabilidade). Apresentação da importância da **mensurabilidade**. | Anotações. Comparação e diferenciação entre RF e RNF. | Exposição Dialogada |
+| 25-30 | **Modelagem e Estrutura** | Apresentação do **Modelo de Tabela de Requisitos** (Estrutura esperada para a atividade final: ID, Descrição, Tipo, Critério de Verificação). | Anotação do modelo de tabela. | Demonstração (Exposição) |
+| 30-45 | **Resolução de Exercícios em Duplas** | Distribuição do enunciado do exercício. Circulação pela sala para sanar dúvidas conceituais e guiar a aplicação do modelo. | Trabalho em dupla para identificar, redigir e estruturar 2 RFs e 2 RNFs para o Sistema de Biblioteca, seguindo o modelo de tabela. | Resolução de Exercício (Prática) |
+| 45-50 | **Conclusão e Entrega** | Coleta dos materiais. Revisão rápida dos conceitos-chave (diferença entre "funcional" e "qualidade"). Instrução clara sobre a entrega final. | Finalização da tabela e entrega do material. | Síntese e Avaliação |
+
+---
+
+### 3. Detalhamento das Atividades
+
+#### A. Exposição Dialogada (30 minutos)
+
+**1. Cenário de Estudo (Introdução):**
+* **Descrição do Sistema de Biblioteca:** O professor descreve um sistema fictício de biblioteca digital/física. Ele deve gerenciar acervo, usuários, empréstimos, devoluções e reservas.
+* **Pergunta de Engajamento:** "Se eu pedisse um sistema para gerenciar livros, o que vocês acham que ele *precisa fazer*? (Ex: Cadastrar livro, permitir busca)." $\rightarrow$ **RFs**.
+* **Transição:** "Mas e se o sistema for lento? Ou se ele travar quando muitos usuários acessarem ao mesmo tempo? Isso é sobre *como* ele funciona, e não *o que* ele faz. $\rightarrow$ **RNFs**."
+
+**2. Conceituação e Exemplos:**
+* **Requisitos Funcionais (RF):** Foco na funcionalidade de negócio.
+    * *Exemplo Biblioteca (RF):* O sistema *deve permitir* ao usuário realizar a busca por título ou ISBN.
+* **Requisitos Não Funcionais (RNF):** Foco na qualidade e restrições.
+    * *Exemplo Biblioteca (RNF - Desempenho):* O tempo de resposta da busca de livros *não deve exceder* 2 segundos sob carga de 50 usuários simultâneos.
+    * *Exemplo Biblioteca (RNF - Segurança):* O sistema *deve criptografar* todas as senhas de usuários.
+
+**3. A Importância da Mensurabilidade:**
+* Enfatizar que um bom requisito RNF deve ser **mensurável** (quantificável). Diferenciar:
+    * *Ruim:* "O sistema deve ser rápido." (Vago)
+    * *Bom:* "O sistema deve processar 100 transações por minuto." (Mensurável)
+
+#### B. Resolução de Exercícios em Duplas (15 minutos)
+
+**Enunciado da Atividade:**
+"Considerando o Sistema de Biblioteca que estamos discutindo, sua dupla deve identificar e formalizar:
+1. Dois Requisitos Funcionais (RFs).
+2. Dois Requisitos Não Funcionais (RNFs).
+
+**Modelo de Entrega (Obrigatório):**
+Cada requisito deve ser apresentado em uma tabela seguindo o formato abaixo, garantindo que o RNF contenha um critério de verificação claro."
+
+| ID | Descrição do Requisito | Tipo (RF/RNF) | Critério Verificável de Atendimento |
+| :---: | :--- | :---: | :--- |
+| R01 | [Descrição clara e completa] | RF | [Como testar/medir se foi atendido?] |
+| R02 | [Descrição clara e completa] | RNF | [Como testar/medir se foi atendido?] |
+| ... | ... | ... | ... |
+
+---
+
+### 4. Avaliação (Entrega ao final da aula)
+
+**Critério de Sucesso do Aluno:** O aluno deve entregar uma tabela contendo:
+1. **2 Requisitos Funcionais (RFs)** bem redigidos.
+2. **2 Requisitos Não Funcionais (RNFs)** bem redigidos e **mensuráveis**.
+3. **Classificação** correta (RF ou RNF) para cada um.
+4. Um **Critério Verificável de Atendimento** claro para cada requisito, que permita ao engenheiro de testes saber se o requisito foi cumprido ou não.
+
+**Exemplo de Expectativa de Saída (Para o professor checar):**
+
+| ID | Descrição do Requisito | Tipo (RF/RNF) | Critério Verificável de Atendimento |
+| :---: | :--- | :---: | :--- |
+| RF01 | O sistema deve permitir que o bibliotecário registre um livro novo no acervo. | RF | O cadastro deve ser concluído em menos de 5 segundos após o preenchimento de todos os campos obrigatórios. |
+| RNF01 | O tempo de resposta da tela de busca de catálogo não deve ultrapassar 2 segundos sob carga de 50 usuários simultâneos. | RNF | Teste de carga realizado com 50 conexões ativas deve manter o tempo de resposta médio abaixo de 2s. |
+| ... | ... | ... | ... |

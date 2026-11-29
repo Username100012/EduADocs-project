@@ -1,0 +1,95 @@
+# Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Disciplina:** Fundamentos de Programação  
+**Público-alvo:** Graduação em Computação  
+**Tópico:** Estruturas de repetição – Laço `for`  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada e resolução colaborativa (duplas)
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Definir corretamente um laço `for` utilizando uma sequência numérica gerada pelo intervalo (`range`).
+*   Implementar lógica de acumulação variável dentro de um bloco de repetição.
+*   Diagnosticar erros comuns relacionados à inicialização e atualização de variáveis acumuladoras.
+
+## 2. Estrutura da Aula (Cronograma)
+
+### A. Apresentação e Exposição Dialogada (15 minutos)
+*   **Contextualização:** O professor inicia revisando brevemente o conceito de iteração, conectando-o ao problema real de somar sequências numéricas (uma tarefa frequente em algoritmos).
+*   **Introdução do Laço `for`:** Explicação teórica sobre a sintaxe `for variavel in iteravel:`.
+    *   Foco específico no uso da função `range(start, stop, step)`.
+    *   Destaque crucial: O intervalo em Python é **aberto à direita** (não inclui o último valor). Para somar até $N$, deve-se usar `range(1, N + 1)`.
+*   **Exemplo Interativo no Quadro/Projetor:**
+    *   O professor apresenta um problema simulado: "Calcular a soma de números de 1 a 5".
+    *   **Desafio Rápido (Dialogo):** "Como fazemos para guardar o resultado parcial? Qual é o erro se iniciarmos a soma com 0 e esquecermos atualizá-la no final do bloco?".
+    *   Demonstra-se um código incorreto (variável não inicializada ou lógica de atualização falha) e sua correção imediata.
+
+### B. Resolução de Exercícios em Duplas (25 minutos)
+*   **Organização:** Os estudantes formam duplas. Cada dupla recebe:
+    1.  Um editor de código Python 3 aberto.
+    2.  O enunciado do problema impresso ou projetado.
+    3.  Uma folha de "Tabela de Rastreamento" em branco.
+*   **Desafio:** Escrever um programa que:
+    1.  Peça ao usuário para informar um limite inteiro positivo ($N$).
+    2.  Calcule a soma dos inteiros de 1 até $N$.
+    3.  Imprima o resultado final.
+*   **Monitoramento:** O professor circula pela sala, atuando como facilitador.
+    *   *Intervenção:* Se um grupo tiver dificuldade com `range`, o professor faz perguntas diretas ("O que acontece se tentarmos usar `range(1, 5)` para somar até o 5?") em vez de dar a resposta pronta.
+    *   Foco na lógica da variável acumuladora (`soma = soma + i`).
+
+### C. Avaliação e Encerramento (10 minutos)
+*   **Entrega:** As duplas entregam seu código completo e preenchida a Tabela de Rastreamento solicitada.
+*   **Análise da Tabela de Rastreamento:** Os alunos devem justificar manualmente, passo a passo, como a variável `soma` evolui para os casos limite 1 e 5. Isso reforça a compreensão do mecanismo interno do laço.
+*   **Feedback Imediato:** Retorno dos códigos selecionados (se houver erros comuns identificados) e correção da tabela de rastreamento se necessário.
+
+---
+
+## 3. Materiais Didáticos
+
+*   **Hardware:** Computadores com ambiente virtual ou instalador Python 3 configurado.
+*   **Software:** Editor de código (VS Code, PyCharm ou Thonny).
+*   **Documentação:** Enunciado do problema impresso e modelo da Tabela de Rastreamento.
+
+---
+
+## 4. Desenvolvimento do Exercício (Roteiro Prático)
+
+**Enunciado:**
+> Escreva um programa que leia um número inteiro positivo $N$ digitado pelo usuário. O programa deverá calcular a soma dos inteiros contidos no intervalo $[1, N]$. Ao final, exibir o valor da soma calculada.
+
+**Requisitos de Entrega:**
+1.  **Código Python:** Deve conter leitura de entrada, estrutura `for` com `range`, inicialização da variável e impressão de saída.
+2.  **Tabela de Rastreamento:** Para os casos $N=1$ e $N=5$, criar uma tabela mostrando: *Passo*, *Valor atual ($i$)*, *Soma Acumulada*.
+
+### Exemplo Esperado de Tabela de Rastreamento (Para N = 5)
+
+| Passo | Valor da variável $i$ | Ação realizada | Valor da variável `soma` (Acumulado) |
+| :--- | :---: | :--- | :---: |
+| Início | - | Inicialização (`soma = 0`) | 0 |
+| 1 | 1 | Adicionar 1 à soma ($0+1$) | 1 |
+| 2 | 2 | Adicionar 2 à soma ($1+2$) | 3 |
+| 3 | 3 | Adicionar 3 à soma ($3+3$) | 6 |
+| 4 | 4 | Adicionar 4 à soma ($6+4$) | 10 |
+| 5 | 5 | Adicionar 5 à soma ($10+5$) | 15 |
+| Fim | - | Finalização do laço | **15** |
+
+---
+
+## 5. Critérios de Avaliação
+
+A avaliação será realizada com base na entrega dos dois elementos abaixo:
+
+1.  **Correção do Código (40%):**
+    *   Uso correto da sintaxe `for`.
+    *   Utilização adequada de `input()` e `int()`.
+    *   Lógica correta de inicialização e atualização da variável acumuladora.
+    *   Ausência de erros de sintaxe que impeçam a execução.
+
+2.  **Análise na Tabela de Rastreamento (60%):**
+    *   A tabela deve conter exatamente os passos correspondentes à execução do laço para $N=5$.
+    *   Os valores da coluna "Soma Acumulada" devem ser matematicamente corretos em cada iteração.
+    *   Justificativa clara de como a variável muda a cada passo.
+
+*Observação: O professor pode solicitar uma execução do código em tempo real para verificar se o resultado final impresso corresponde ao cálculo manual da tabela.*

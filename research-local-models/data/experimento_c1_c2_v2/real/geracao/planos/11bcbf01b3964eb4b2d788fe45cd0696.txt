@@ -1,0 +1,75 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+- Entender a estrutura condicional em Python.
+- Implementar estruturas if/elif/else para classificar números inteiros.
+- Desenvolver habilidades de escrita de código em Python.
+- Praticar a resolução de exercícios em duplas.
+
+**Enunciado do Problema:**
+
+Aqui está um exemplo de um problema que o estudante deverá resolver:
+
+Suponha que você está programando um sistema de gerenciamento de estoque em um supermercado. O sistema deve classificar se um produto é: 
+
+- Positivo (pelo valor do produto);
+- Negativo (se o produto for descartado);
+- Zero (se o produto não for descartado).
+
+Aqui está um exemplo de como o programa deve ser implementado:
+
+```
+def classificar_produto(produto):
+    if produto > 0:
+        return "Positivo"
+    elif produto < 0:
+        return "Negativo"
+    else:
+        return "Zero"
+```
+
+**Quadro:**
+
+| Enunciado do Problema | Exemplo de Implementação | Exemplo de Erro |
+| --- | --- | --- |
+| Se o produto for positivo, classifique-o como: | classificar_produto(20) | classificar_produto(-2) |
+| Se o produto for negativo, classifique-o como: | classificar_produto(-10) | classificar_produto(0) |
+| Se o produto for zero, classifique-o como: | classificar_produto(0) | classificar_produto(10) |
+
+**Exercícios em Duplas:**
+
+1. **Conversão de temperatura**:
+ * Implemente uma função em Python para converter uma temperatura de Fahrenheit para Celsius. 
+ * Verifique se a temperatura é positiva, negativa ou zero.
+2. **Exemplo de estrutura if/elif/else**:
+ * Implemente uma função em Python que aceite como entrada uma mensagem e o exiba a mensagem corretamente.
+ * Use uma estrutura if/elif/else para classificar a mensagem:
+ * "Olá, meu nome é [nome]" se a mensagem for positiva;
+ * "Olá, meu nome é [nome]" se a mensagem for negativa;
+ * "Olá, meu nome é [nome]" se a mensagem for zero;
+ * Resolva o exercício em duplas.
+3. **Calculadora**:
+ * Implemente uma função em Python para calcular a soma de dois números. 
+ * Use uma estrutura if/elif/else para classificar se o usuário deseja realizar a operação "soma", "subtração", "multiplicação" ou "divisão".
+ * Resolva o exercício em duplas.
+
+**Assistência:**
+
+* O professor pode fornecer ajuda e orientação nos exercícios em duplas.
+* O professor pode fornecer exemplos de código e docés para ilustrar a estrutura condicional em Python.
+* O professor pode realizar exercícios em duplas para testar a habilidade do estudante em resolução de problemas.
+
+**Assunto de Análise:**
+
+* A estrutura condicional em Python é uma ferramenta fundamental para realizar tarefas lógicas em Python.
+* A implementação de uma função em Python para classificar números pode ser útil em diversas aplicações.
+* O uso de estrutura if/elif/else para classificar mensagens pode ser útil em diversas situações.
+
+**Recursos:**
+
+* Documentação oficial de Python (https://docs.python.org/3/)
+* Tutoriais online (https://www.youtube.com/playlist?list=PLjg5z0JzXZJN4KJy4qWv0QqZcP5fTm8d9)
+* Ferramentas de desenvolvimento de código online (https://www.codecademy.com/learn/learn-python)

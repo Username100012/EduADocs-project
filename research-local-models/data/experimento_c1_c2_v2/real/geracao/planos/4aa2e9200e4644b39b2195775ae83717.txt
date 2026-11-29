@@ -1,0 +1,45 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Introdução** (5 minutos):
+ - Inicie a aula introduzindo a concepção de Consultas SQL e a importância do uso de WHERE em consultas.
+ - Explique a diferença entre SELECT e WHERE e como eles são usados juntos.
+ - Discuta os fundamentos básicos de consultas SQL, incluindo como as consultas são feitas e como as variáveis são utilizadas.
+
+2. **Exposição Dialogada** (15 minutos):
+ - Use a ferramenta de SQLite para criar uma tabela de produtos com dados de exemplo.
+ - Exponha os conceitos de WHERE e como ele pode ser utilizado para selecionar registros com critérios específicos.
+ - Mostre como o WHERE pode ser combinado com outros filtros, como ORDER BY e LIMIT.
+
+3. **Exercícios em Duplas** (25 minutos):
+ - Divida os alunos em duplas.
+ - Estabeleça um critério para a exclusão de produtos com preços inferiores a 100.
+ - Os alunos devem escrever uma consulta SQL que selecione o nome e o preço dos produtos com preços superiores a 100.
+ - Os alunos devem explicar as razões pelas quais escolheram o critério de exclusão e como ele foi combinado com outros filtros.
+
+4. **Avaliação** (10 minutos):
+ - Os alunos devem entregar a consulta SQL e a tabela resultante, explicando quais registros foram excluídos pelo filtro.
+ - A avaliação será feita por um professor ou colega dos alunos.
+
+**Estrutura do Plano de Aula:**
+
+| Nível de Enseino | Duração | Metodologia | Exemplos |
+| --- | --- | --- | --- |
+| Introdução | 5 minutos | Exploração dialogada | Introdução à Consultas SQL |
+| Exposição Dialogada | 15 minutos | Exposição dialogada | Fundamentos de Consultas SQL |
+| Exercícios em Duplas | 25 minutos | Exercícios em duplas | Seleção de Produtos com Preços Superiores a 100 |
+| Avaliação | 10 minutos | Avaliação | Entrega da Consulta SQL e Tabela Resultante |
+
+**Dicas para a Aprendizagem:**
+
+* Use a ferramenta de SQLite para criar uma tabela de produtos com dados de exemplo.
+* Escolha um critério para a exclusão de produtos com preços inferiores a 100.
+* Use os exemplos para entender melhor a estrutura de consulta.
+* Aprenda a explicar as razões pelas quais escolheram o critério de exclusão e como ele foi combinado com outros filtros.

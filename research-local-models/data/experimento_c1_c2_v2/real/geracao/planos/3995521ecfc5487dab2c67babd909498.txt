@@ -1,0 +1,93 @@
+# Plano de Aula: Fundamentos de Bases de Dados I
+**Curso:** Graduação em Computação  
+**Tópico:** Agrupamento de Registros (`GROUP BY`) e Contagem (`COUNT`) no SQL  
+**Duração:** 50 minutos  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a lógica de agrupamento de registros por um campo específico (chave primária ou secundária).
+*   Utilizar corretamente a cláusula `GROUP BY` em conjunção com agregadores (`COUNT`, `SUM`, etc.).
+*   Escrever e executar uma consulta SQL que agrupe pedidos pelo cliente e conte o total de pedidos por pessoa.
+*   Interpretar visualmente como os dados brutos são transformados em resumos estatísticos.
+
+## 2. Contextualização e Preparação
+*   **Ambiente:** Computadores com SQLite instalado (ou acesso remoto via ferramenta como DB Browser for SQLite).
+*   **Tabela de Referência:** `pedidos` (colunas sugeridas: `id_pedido`, `cliente_id`, `valor_total`, `data`).
+*   **Dados de Exemplo:** Uma base contendo registros espalhados entre diferentes clientes fictícios (ex: "João Silva", "Maria Oliveira").
+
+---
+
+## 3. Roteiro da Aula (50 Minutos)
+
+### Fase 1: Introdução e Exposição Dialogada (10 minutos)
+*   **Ativação Prévia:** O professor exibe no quadro uma tabela de pedidos desordenada com múltiplos clientes repetidos.
+    *   *Pergunta para a turma:* "Se eu quiser saber quantos pedidos cada cliente fez, mas não tenho o valor total e apenas o ID do pedido, qual seria a melhor abordagem?"
+*   **Conceito Chave (`GROUP BY`):**
+    *   Explicação dialogada sobre a necessidade de agrupar linhas idênticas para realizar cálculos.
+    *   Comparação entre uma `SELECT` simples (lista tudo) e uma `SELECT` com `COUNT` sem `GROUP BY` (erro comum: tentar contar antes de filtrar).
+    *   Regra de Ouro: **Qualquer coluna não agregada na cláusula SELECT deve estar presente na cláusula GROUP BY.**
+*   **Exibição no Quadro:**
+    1.  Tabela original (`pedidos`).
+    2.  Estrutura alvo: `cliente_id` (Grupo) -> `COUNT(*)` (Valor).
+
+### Fase 2: Demonstração Prática (10 minutos)
+*   O professor conecta a ferramenta SQLite no projetor.
+*   **Execução do Código:**
+    ```sql
+    SELECT cliente_id, COUNT(id_pedido) as total_pedidos
+    FROM pedidos
+    GROUP BY cliente_id;
+    ORDER BY total_pedidos DESC; -- Ordenar para ver os mais ativos primeiro
+    ```
+*   **Análise Colaborativa:** O professor faz comentários sobre o resultado:
+    *   "Note que o `COUNT` funcionou porque todos os campos selecionados foram agrupados."
+    *   "Se eu tentasse contar o `valor_total` aqui, teria erro. Precisamos usar uma função de agregação para o valor também, ou usar `SUM`."
+*   **Discussão Curta:** Por que ordenarmos por resultado (`ORDER BY`) e não por ID? (Para priorizar clientes mais ativos).
+
+### Fase 3: Resolução de Exercícios em Duplas (25 minutos)
+*   **Divisão:** Turma dividida em duplas. Cada dupla recebe um cenário ligeiramente diferente (opcional, ou todas resolvem o mesmo caso para comparar abordagens).
+*   **Tarefa:**
+    1.  Criar a consulta SQL correta para contar pedidos por cliente.
+    2.  Adicionar um segundo pedido de agregação: Somar o `valor_total` do grupo (ex: `SUM(valor_total)`).
+    3.  Filtrar apenas clientes que fizeram mais de 2 pedidos (`HAVING COUNT(...) > 2`). *Nota: Introduzir HAVING como conceito complementar.*
+*   **Circulação:** O professor circula pela sala, corrigindo erros comuns (como esquecer o `GROUP BY` ou tentar agrupar por colunas não agregadas) e auxiliando na sintaxe.
+
+### Fase 4: Encerramento e Avaliação (5 minutos)
+*   **Retomada da Avaliação:** Explicação clara dos critérios de entrega esperados no final da aula.
+    *   Entregar o código SQL executado.
+    *   Entregar uma pequena representação visual (pode ser um print do resultado ou desenhado à mão no papel) mostrando como os registros originais se juntaram para formar cada grupo e o número correspondente.
+*   **Feedback Rápido:** Perguntas finais rápidas: "Qual seria o erro se eu usasse `WHERE` aqui em vez de `HAVING`?" (Reforçar a diferença entre filtrar antes do agrupamento e depois).
+
+---
+
+## 4. Avaliação e Entrega
+
+### Critérios de Sucesso
+Para que a turma seja considerada concluída, cada estudante deve entregar:
+1.  **O Código SQL:** Deve conter `SELECT`, `GROUP BY`, o agregador `COUNT` (e opcionalmente `SUM`), e estar livre de erros de sintaxe.
+2.  **A Tabela de Contagens (Resultado):** Um print da tela do SQLite mostrando a tabela final com colunas `cliente_id` e `total_pedidos`.
+3.  **Justificativa Visual:** Um diagrama simples desenhado no papel ou anotado digitalmente que mostra:
+    *   As linhas originais do banco de dados.
+    *   A seta unindo as linhas do mesmo cliente.
+    *   O número total gerado para aquele grupo.
+
+### Gabarito Esperado (Exemplo)
+```sql
+SELECT 
+    cliente_id, 
+    COUNT(id_pedido) as qtde_pedidos, 
+    SUM(valor_total) as valor_total
+FROM pedidos
+GROUP BY 
+    cliente_id;
+```
+
+*Resultado esperado:* Uma tabela onde a coluna `qtde_pedidos` indica quantas vezes o ID do cliente apareceu na tabela original.
+
+---
+
+## 5. Recursos Didáticos Adicionais (Para material de apoio)
+*   **Dica de Ouro:** "O `GROUP BY` é como um contador que soma linhas iguais para você."
+*   **Analogia:** Comparar com organizar livros numa estante por autor; o `COUNT` diz quantos livros há sob cada capa de autor.

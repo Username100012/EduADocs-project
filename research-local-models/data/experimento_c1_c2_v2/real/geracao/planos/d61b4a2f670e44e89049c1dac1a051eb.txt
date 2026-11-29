@@ -1,0 +1,46 @@
+**Plano de Aula: Testes Unitários em Python**
+
+**Objetivo de Aprendizagem:**
+
+* Implementar testes unitários que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto em Python.
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+* Exposição dialogada (20 minutos)
+* Resolução de exercícios em duplas (30 minutos)
+
+**Materiais:**
+
+* Computador com Python 3 e unittest
+* Função de cálculo de desconto com contrato
+* Quadro
+
+**Conteúdo:**
+
+1. **Introdução** (5 minutos)
+	* Apresentação do tema: testes unitários em Python
+	* Importância da automatização de testes para garantir a qualidade do código
+2. **Fundamentos de Testes Unitários** (10 minutos)
+	* Definição de testes unitários
+	* Tipos de testes: casos regulares e valores de fronteira
+	* Exemplos de testes unitários em Python utilizando unittest
+3. **Implementação de Testes para Cálculo de Desconto** (15 minutos)
+	* Análise do contrato da função de cálculo de desconto
+	* Identificação de casos regulares e valores de fronteira para testar
+	* Implementação de testes unitários utilizando unittest
+4. **Resolução de Exercícios em Duplas** (20 minutos)
+	* Os estudantes trabalharão em duplas para implementar testes unitários para a função de cálculo de desconto
+	* O professor estará disponível para orientar e esclarecer dúvidas
+5. **Avaliação** (10 minutos)
+	* Os estudantes entregarão e executarão os testes, explicando os valores esperados e os resultados obtidos em um caso regular e em um caso de fronteira
+	* O professor avaliará a implementação dos testes e a capacidade dos estudantes em explicar os resultados
+
+**Observações:**
+
+* É importante que os estudantes tenham conhecimento prévio de Python e unittest.
+* O professor deve estar preparado para orientar e esclarecer dúvidas durante a resolução de exercícios em duplas.
+* A avaliação deve ser feita de forma objetiva, com foco na implementação dos testes e na capacidade dos estudantes em explicar os resultados.

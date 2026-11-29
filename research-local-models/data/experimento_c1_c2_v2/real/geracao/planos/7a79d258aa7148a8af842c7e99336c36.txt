@@ -1,0 +1,39 @@
+**Plano de Aula: Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca**
+
+**Duração:** 50 minutos
+
+**Objetivo de Aprendizagem:**
+
+* Conhecer e aplicar as técnicas de modelagem entidade-relacionamento para representar sistemas de empréstimos de biblioteca.
+* Identificar e descrever as entidades, atributos, relacionamentos e cardinalidades envolvidos em um sistema de empréstimos de biblioteca.
+
+**Materiais:**
+
+* Descrição de um sistema de empréstimos de biblioteca
+* Papel
+* Lápis
+* Quadro
+
+**Metodologia:**
+
+1. **Introdução (5 minutos)**
+   - Apresentar o objetivo da aula e o contexto do sistema de empréstimos de biblioteca.
+   - Estimular a discussão sobre como os sistemas de empréstimos de biblioteca são gerenciados e o que é necessário para gerenciar esses sistemas.
+
+2. **Exposição Dialogada (15 minutos)**
+   - Descrever o sistema de empréstimos de biblioteca utilizando a linguagem de modelagem entidade-relacionamento. Abrir espaço para discussão sobre as entidades principais (usuário, livro, empréstimo) e como elas estão relacionadas.
+   - Discutir sobre os atributos necessários para cada entidade (por exemplo, título do livro, nome do usuário, data de empréstimo) e como esses atributos são usados no sistema.
+   - Abordar os relacionamentos entre as entidades (por exemplo, um usuário empresta um livro) e as cardinalidades envolvidas (por exemplo, um usuário pode emprestar vários livros, mas um livro é emprestado por apenas um usuário).
+
+3. **Exercícios em Duplas (20 minutos)**
+   - Distribuir a descrição do sistema de empréstimos de biblioteca para os estudantes, pedindo que eles trabalhem em duplas para criar um diagrama entidade-relacionamento detalhado.
+   - Encaminhar os estudantes a identificar e descrever as entidades, atributos, relacionamentos e cardinalidades, garantindo que eles entendam a modelagem entidade-relacionamento e suas aplicações práticas no contexto do sistema.
+
+4. **Avaliação (10 minutos)**
+   - Solicitar que os estudantes entreguem seus diagramas entidade-relacionamento, acompanhados de justificativas para ao menos duas cardinalidades que eles escolherem.
+   - Avaliar a compreensão dos estudantes sobre a modelagem entidade-relacionamento e a capacidade de aplicá-la em um contexto prático.
+
+**Considerações Finais:**
+
+- Aclamaria a importância da modelagem entidade-relacionamento em projetos de sistemas de informação e como ela é fundamental para garantir a consistência e a integridade dos dados.
+- Convidar os estudantes a praticar a modelagem entidade-relacionamento em outros contextos, aprimorando suas habilidades em modelagem e design de sistemas de informação.

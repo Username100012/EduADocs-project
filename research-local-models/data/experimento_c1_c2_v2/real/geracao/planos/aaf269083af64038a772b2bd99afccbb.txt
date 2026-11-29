@@ -1,0 +1,70 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**
+
+**Duração:** 50 minutos
+
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá escrever uma consulta que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+
+**Materiais:**
+
+- Computador com SQLite
+- Tabela de pedidos com dados de exemplo
+- Quadro
+
+**Aula:**
+
+**1. Introdução (5 minutos)**
+
+- Apresentar o conceito de GROUP BY e COUNT em SQL.
+- Explicar a necessidade de agrupar registros e contar elementos em um grupo.
+
+**2. Exposição Dialogada (15 minutos)**
+
+- Mostrar exemplos de tabelas de pedidos com dados de exemplo.
+- Explicar como agrupar os registros por identificador do cliente usando GROUP BY.
+- Apresentar como contar os pedidos de cada grupo com COUNT.
+- Utilizar o quadro para ilustrar a estrutura da tabela e a consulta.
+
+**Exemplo:**
+
+Suponha uma tabela de pedidos com os seguintes dados:
+
+| Pedido ID | Cliente ID | Data do Pedido |
+| --- | --- | --- |
+| 1 | 1 | 2022-01-01 |
+| 2 | 1 | 2022-01-15 |
+| 3 | 2 | 2022-02-01 |
+| 4 | 1 | 2022-03-01 |
+| 5 | 3 | 2022-04-01 |
+
+Para agrupar os pedidos pelo Cliente ID e contar o número de pedidos de cada cliente, a consulta SQL seria:
+
+```sql
+SELECT Cliente_ID, COUNT(Pedido_ID) AS Numero_Pedidos
+FROM Pedidos
+GROUP BY Cliente_ID;
+```
+
+**3. Resolução de Exercícios em Duplas (20 minutos)**
+
+- Distribuir os estudantes em duplas.
+- Prover exercícios que requeram a aplicação do GROUP BY e COUNT, como:
+  - Agrupar os pedidos por data do pedido e contar o número de pedidos de cada data.
+  - Agrupar os pedidos pelo valor total da compra e contar o número de compras em cada grupo.
+- Encorajar as duplas a utilizar o SQLite e a tabela de pedidos para realizar as consultas.
+
+**4. Avaliação (10 minutos)**
+
+- Peça que os estudantes entreguem a consulta SQL e a tabela de contagens por cliente.
+- A tabela deve incluir o identificador do cliente e o número de pedidos para cada grupo.
+- Na avaliação, requerer que os estudantes demonstrem como os registros formam cada grupo, justificando a contagem de pedidos.
+
+**5. Conclusão (5 minutos)**
+
+- Resumir os principais conceitos abordados na aula.
+- Incentivar os estudantes a praticar mais com consultas avançadas em SQL.
+
+**Dicas para a Avaliação:**
+
+- Certifique-se de que os estudantes entendem como a consulta SQL agrupa os registros e conta os pedidos em cada grupo.
+- Atenha-se ao formato de entrega da consulta SQL e da tabela de contagens, garantindo que seja clara e fácil de entender.
+- No caso de dúvidas, esteja disponível para esclarecimentos adicionais.

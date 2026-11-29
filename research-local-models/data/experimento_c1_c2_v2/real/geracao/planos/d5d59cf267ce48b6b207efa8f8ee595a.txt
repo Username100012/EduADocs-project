@@ -1,0 +1,62 @@
+**Plano de Aula: Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+**Objetivo:** Implementar testes unitários que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto em Python.
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Metodologia:**
+
+1. **Introdução** (5 minutos):
+ * Apresentar o tópico dos testes unitários e sua importância na programação.
+ * Fazer uma breve apresentação sobre a função de cálculo de desconto e seu contrato.
+2. **Exposição Dialogada** (15 minutos):
+ * Explicar os conceitos básicos de testes unitários e como eles ajudam a garantir a qualidade do código.
+ * Discutir os principais casos de testes: casos regulares, casos de fronteira e casos de falha.
+ * Mostrar exemplos de testes unitários para a função de cálculo de desconto.
+3. **Resolução de Exercícios em Duplas** (20 minutos):
+ * Distribuir os participantes em duplas e fornecer os exercícios:
+ + Implementar testes unitários para a função de cálculo de desconto, incluindo:
+ - Casos regulares (ex: 10% de desconto para 100,00)
+ - Casos de fronteira (ex: 0% de desconto para 0,00)
+ - Casos de falha (ex: desconto negativo)
+ * Fornecer o código-fonte da função de cálculo de desconto e o módulo unittest.
+ * As duplas devem implementar os testes unitários e discutir os resultados.
+4. **Apresentação dos Resultados** (5 minutos):
+ * As duplas devem apresentar os resultados dos testes unitários, incluindo:
+ - Casos regulares
+ - Casos de fronteira
+ - Casos de falha
+ * Discutir os valores esperados e os resultados obtidos.
+5. **Avaliação** (5 minutos):
+ * A avaliação será baseada nos testes unitários implementados e nos resultados obtidos.
+ * O estudante deverá entregar e executar os testes, explicando os valores esperados e os resultados obtidos em um caso regular e em um caso de fronteira.
+
+**Materiais:**
+
+* Computador com Python 3
+* Módulo unittest
+* Função de cálculo de desconto com contrato
+* Quadro
+
+**Quadro de Exercícios:**
+
+* Implementar testes unitários para a função de cálculo de desconto, incluindo:
+ + Casos regulares
+ + Casos de fronteira
+ + Casos de falha
+
+**Estrutura de Exercícios:**
+
+1. Importar o módulo unittest e a função de cálculo de desconto.
+2. Criar uma classe de teste para a função de cálculo de desconto.
+3. Implementar os testes unitários para os casos regulares, casos de fronteira e casos de falha.
+4. Discutir os resultados dos testes unitários e explicar os valores esperados e os resultados obtidos.
+
+**Dicas e Recomendações:**
+
+* Use o módulo unittest para criar testes unitários.
+* Implemente testes unitários para os casos regulares, casos de fronteira e casos de falha.
+* Discuta os resultados dos testes unitários e explicar os valores esperados e os resultados obtidos.
+* Use o quadro para anotar os resultados e discutir os valores esperados e os resultados obtidos.

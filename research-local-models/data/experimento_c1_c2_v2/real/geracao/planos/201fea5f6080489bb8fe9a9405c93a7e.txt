@@ -1,0 +1,152 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**
+
+---
+
+### **Disciplina:** Programação de Computadores  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Objetivo da Aula:**  
+Compreender o conceito de funções com parâmetros e retorno em Python, e aplicar esse conhecimento na criação de uma função que calcule a média aritmética de três notas.
+
+---
+
+## **1. Introdução (5 minutos)**
+
+**Professor:**  
+Boa tarde, pessoal! Hoje vamos abordar um conceito essencial em programação: **funções com parâmetros e retorno**. Vamos entender como definir funções que recebem valores externos (parâmetros) e retornam resultados para serem utilizados em outros trechos do programa.
+
+**Pergunta para os alunos:**  
+Você já utilizou funções em Python? Quais são os tipos de funções que você conhece?  
+*Espera-se que os alunos respondam que já usaram funções como `print()`, `len()`, etc.*
+
+**Professor:**  
+Agora vamos falar sobre funções que podem ser definidas pelo aluno, com parâmetros e retorno. Isso é muito útil para modularizar o código e reutilizar partes do programa.
+
+---
+
+## **2. Explicação Teórica (10 minutos)**
+
+### **2.1. Funções com Parâmetros**
+
+**Professor:**  
+Uma função pode receber valores externos chamados de **parâmetros**. Esses valores podem ser usados dentro da função para realizar cálculos ou operações.
+
+**Exemplo:**
+```python
+def saudacao(nome):
+    print(f"Olá, {nome}!")
+```
+
+**Professor:**  
+Aqui, `nome` é um parâmetro. Podemos chamar a função passando um valor para `nome`.
+
+### **2.2. Funções com Retorno**
+
+**Professor:**  
+Uma função também pode **retornar** um valor para o programa que a chamou. Isso é feito usando a palavra-chave `return`.
+
+**Exemplo:**
+```python
+def soma(a, b):
+    return a + b
+```
+
+**Professor:**  
+A função `soma` recebe dois parâmetros `a` e `b` e retorna a soma desses valores.
+
+### **2.3. Funções com Parâmetros e Retorno**
+
+**Professor:**  
+Vamos juntar as duas ideias. Uma função pode ter **parâmetros** e **retornar** algum valor.
+
+**Exemplo:**
+```python
+def media(nota1, nota2, nota3):
+    return (nota1 + nota2 + nota3) / 3
+```
+
+**Professor:**  
+A função `media` recebe três notas e retorna a média aritmética delas. Vamos usar essa função para o nosso exercício final.
+
+---
+
+## **3. Resolução em Duplas (20 minutos)**
+
+**Professor:**  
+Agora, em duplas, vocês vão implementar a função `media` que recebe três notas e retorna a média aritmética. Depois, vocês devem fazer **três chamadas** da função com valores de suas escolhas e mostrar os resultados.
+
+**Instruções:**
+
+1. Crie uma função chamada `media` que recebe três parâmetros (ex: `nota1`, `nota2`, `nota3`).
+2. Retorne a média aritmética dessas notas.
+3. Faça três chamadas da função com valores de sua escolha.
+4. Imprima os resultados.
+
+**Exemplo de saída esperada:**
+```python
+media(7.5, 8.0, 9.0)  # Resultado: 8.166666666666666
+media(5.0, 6.0, 7.0)  # Resultado: 6.0
+media(4.0, 5.0, 6.0)  # Resultado: 5.0
+```
+
+**Professor:**  
+Durante o trabalho em duplas, passe pela sala para orientar e ajudar os alunos que tiverem dúvidas.
+
+---
+
+## **4. Apresentação e Discussão (10 minutos)**
+
+**Professor:**  
+Agora, vamos ver as soluções das duplas. Cada dupla vai apresentar a função `media` e as três chamadas que fizeram.
+
+**Perguntas para os alunos:**  
+- Qual foi a lógica usada na função?
+- Como vocês testaram a função?
+- O que acontece se os parâmetros forem números negativos ou maiores que 10?
+
+**Professor:**  
+Vamos discutir os resultados e corrigir quaisquer erros ou dúvidas.
+
+---
+
+## **5. Avaliação e Entrega (5 minutos)**
+
+**Professor:**  
+Ao final da aula, cada aluno deverá entregar:
+
+1. A função `media` com parâmetros e retorno.
+2. Três chamadas da função com seus argumentos e os valores de retorno.
+
+**Exemplo de entrega:**
+```python
+def media(nota1, nota2, nota3):
+    return (nota1 + nota2 + nota3) / 3
+
+print(media(7.5, 8.0, 9.0))  # Resultado: 8.166666666666666
+print(media(5.0, 6.0, 7.0))  # Resultado: 6.0
+print(media(4.0, 5.0, 6.0))  # Resultado: 5.0
+```
+
+**Professor:**  
+Agora, é hora de vocês fazerem a entrega. Pode utilizar o editor de código e enviar o arquivo ou copiar o código para a plataforma de avaliação.
+
+---
+
+## **6. Recursos Necessários**
+
+- **Computadores com Python 3 instalado**
+- **Editor de código** (ex: VS Code, PyCharm, Thonny, etc.)
+- **Conjunto de notas de exemplo** para uso em exercícios
+- **Quadro branco** para ilustrar exemplos e explicações
+
+---
+
+## **7. Observações Finais**
+
+- A aula é focada em **exposição dialogada**, para envolver os alunos e promover a participação ativa.
+- A **resolução em duplas** estimula a colaboração e o aprendizado em grupo.
+- A **avaliação por entrega** permite que os alunos demonstrem o domínio do conteúdo.
+
+---
+
+**Fim da aula. Parabéns a todos! 😊**

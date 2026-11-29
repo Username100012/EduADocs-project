@@ -1,0 +1,85 @@
+## Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas
+
+**Disciplina:** Engenharia de Software / Análise e Projeto de Software (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Especificação Textual de Casos de Uso para Reserva de Salas
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral:** Capacitar os estudantes a modelar requisitos funcionais de um sistema de reserva de salas utilizando a notação textual de Casos de Uso.
+
+**Objetivo Específico (Ao final da aula):** O estudante deverá ser capaz de especificar um caso de uso de reserva de sala, detalhando claramente o ator, pré-condição, fluxo principal e o fluxo alternativo para a indisponibilidade da sala.
+
+### 2. Metodologia e Recursos
+
+**Metodologia:** Exposição Dialogada (Teoria e Discussão) $\rightarrow$ Resolução de Exercícios em Duplas (Prática Guiada).
+
+**Recursos/Materiais:**
+* Quadro branco ou projetor.
+* Pincel/Canetas para quadro.
+* Cópias ou projeção do "Modelo Textual de Caso de Uso" (template).
+* Papel e lápis para os alunos.
+
+### 3. Cronograma Detalhado (50 Minutos)
+
+| Tempo Estimado | Atividade | Descrição Detalhada | Metodologia |
+| :---: | :--- | :--- | :--- |
+| **0-5 min** | **Introdução e Aquecimento (Icebreaker)** | Apresentação do tema (Casos de Uso como ponte entre requisitos e código). Pergunta disparadora: "Quais são os principais requisitos de um sistema de reserva de sala?" | Exposição Dialogada |
+| **5-15 min** | **Fundamentação Teórica (Exposição Dialogada)** | Revisão dos conceitos de Caso de Uso: **Ator**, **Objetivo**, **Pré-condição**, **Fluxo Principal (Sucesso)** e **Fluxo Alternativo/Exceção**. Foco na estrutura textual. | Exposição Dialogada |
+| **15-25 min** | **Estudo de Caso (Demonstração)** | Apresentação do cenário: **Sistema de Reserva de Salas**. Demonstração passo a passo de como descrever o caso de uso **"Realizar Reserva de Sala"**, focando especialmente em como o fluxo alternativo da "Sala Indisponível" é escrito. | Exposição Dialogada |
+| **25-35 min** | **Atividade em Duplas (Prática Guiada)** | Distribuição do exercício. Os alunos trabalham em duplas para refinar ou expandir o caso de uso demonstrado, ou criar um caso de uso relacionado (ex: Cancelar Reserva). O professor circula, auxiliando. | Resolução em Duplas |
+| **35-45 min** | **Discussão e Correção** | Escolha de 1 ou 2 duplas para apresentarem suas especificações ao restante da turma. O professor corrige e consolida os pontos chave, reforçando a clareza do fluxo alternativo. | Exposição Dialogada / Debate |
+| **45-50 min** | **Conclusão e Avaliação (Recapitulação)** | Revisão rápida dos conceitos. Entrega da tarefa de avaliação (para casa ou como fechamento imediato). | Fechamento |
+
+---
+
+### 4. Detalhamento do Conteúdo (Para o Professor)
+
+#### 4.1. Cenário Base (Sistema de Reserva de Salas)
+
+**Contexto:** Um sistema web/mobile que permite a usuários (Alunos, Professores) consultar a disponibilidade de salas e agendar reservas.
+
+**Caso de Uso Foco:** Realizar Reserva de Sala.
+
+**Ator Principal:** Usuário do Sistema.
+
+#### 4.2. Estrutura Textual de Caso de Uso (Template a ser usado)
+
+**Nome do Caso de Uso:** Realizar Reserva de Sala
+**Ator:** Usuário do Sistema
+**Objetivo:** Permitir que o usuário agende um horário em uma sala disponível.
+
+**Pré-Condição:**
+1. O Usuário deve estar logado no sistema.
+2. O Usuário deve ter permissão para realizar reservas.
+
+**Fluxo Principal (Caminho de Sucesso):**
+1. O Usuário solicita a visualização do calendário de salas.
+2. O Sistema exibe a lista de salas com seus horários disponíveis.
+3. O Usuário seleciona a Sala X e o Horário Y.
+4. O Usuário confirma a reserva.
+5. O Sistema registra a reserva e exibe uma confirmação de sucesso ao Usuário.
+
+**Fluxos Alternativos/Exceções (Foco da Aula):**
+**A1: Sala Indisponível no Momento da Confirmação**
+1. (Passo 3 do Fluxo Principal) O Usuário seleciona a Sala X e o Horário Y.
+2. O Sistema verifica a disponibilidade da Sala X no Horário Y.
+3. **[Condição de Exceção]** Se a sala estiver ocupada (conflito de agendamento):
+    a. O Sistema informa ao Usuário que a Sala X está indisponível naquele horário.
+    b. O Sistema retorna ao Passo 2 do Fluxo Principal (permitindo que o Usuário escolha outro horário/sala).
+
+### 5. Avaliação
+
+**Forma:** Entrega de um documento (ou resolução no papel) após a aula.
+
+**Critérios de Sucesso:** O estudante deve entregar a especificação textual do caso de uso **"Realizar Reserva de Sala"** e deve demonstrar, de forma clara, como o **Fluxo Alternativo** trata o cenário de **tentativa de reserva de sala indisponível**, garantindo que o fluxo retorne o usuário a uma ação válida no sistema.
+
+---
+### Observações para o Professor:
+
+* **Gerenciamento do Tempo:** O tempo de exposição teórica deve ser conciso. O sucesso desta aula depende de transformar a teoria em prática rapidamente (atividade em duplas).
+* **Ênfase:** Reforce que os Fluxos Alternativos não são "erros" no sistema, mas sim **caminhos esperados** que o sistema deve saber tratar (ex: usuário tenta reservar algo que já foi reservado por outro).
+* **Conexão com Código:** Ao final, mencione que cada fluxo (principal e alternativo) se traduz em caminhos de código diferentes (e.g., `if (sala_disponivel) { ... } else { tratar_indisponibilidade() }`).

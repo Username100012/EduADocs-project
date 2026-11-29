@@ -1,0 +1,93 @@
+**PLANO DE AULA**  
+**Disciplina:** Computação  
+**Turma:** Graduação em Computação  
+**Tema:** LEFT JOIN entre clientes e pedidos  
+**Duração:** 50 minutos  
+**Objetivo:** O aluno será capaz de escrever uma consulta SQL com LEFT JOIN que liste todos os clientes e seus pedidos, preservando os clientes que não têm nenhum pedido. A avaliação será feita com a consulta SQL e a tabela resultante, destacando os valores NULL dos clientes sem pedidos.
+
+---
+
+### **1. Exposição (10 minutos)**  
+- **Objetivo:** Introduzir o conceito de JOIN, especialmente o **LEFT JOIN**.  
+- **Exposição dialogada:**  
+  - O professor explica:  
+    > "O LEFT JOIN (ou JOIN à esquerda) traz todos os registros de uma tabela (clientes) e, ao mesmo tempo, traz os registros correspondentes da outra tabela (pedidos) quando houver coincidência. Caso não haja correspondência, os campos da segunda tabela são preenchidos com NULL."  
+  - Exemplo visual no quadro:  
+    ```
+    Tabela Clientes:  
+    | cliente_id | nome          |  
+    |------------|---------------|  
+    | 1          | Ana           |  
+    | 2          | Bruno         |  
+
+    Tabela Pedidos:  
+    | pedido_id | cliente_id |  
+    |-----------|------------|  
+    | 101       | 1          |  
+    | 102       | 1          |  
+
+    Resultado do LEFT JOIN:  
+    | cliente_id | nome   | pedido_id |  
+    |------------|--------|-----------|  
+    | 1          | Ana    | 101       |  
+    | 1          | Ana    | 102       |  
+    | 2          | Bruno  | NULL      |  
+    ```  
+  - Pergunta ao aluno: "O que acontece com o cliente Bruno? Por que o pedido_id é NULL?"  
+  - Alunos respondem: "Porque ele não tem nenhum pedido, então o LEFT JOIN não traz pedidos e preenche com NULL."
+
+---
+
+### **2. Exercício em Duplas (30 minutos)**  
+- **Objetivo:** Aplicar o conceito do LEFT JOIN em duplas usando o SQLite.  
+- **Divisão:** 5 duplas (10 alunos). Cada dupla recebe um computador com acesso ao SQLite.  
+- **Tarefa:**  
+  1. O aluno deve abrir o banco SQLite (ex: `clientes_pedidos.db`).  
+  2. Executar a consulta:  
+     ```sql
+     SELECT c.cliente_id, c.nome, p.pedido_id 
+     FROM clientes c 
+     LEFT JOIN pedidos p ON c.cliente_id = p.cliente_id;
+     ```  
+  3. Observar o resultado e identificar os valores NULL (ex: `pedido_id` = NULL para cliente sem pedidos).  
+  4. Registrar no quadro da sala:  
+     - Cliente sem pedidos: **_________**  
+     - Sua consulta: **_________**  
+
+- **Exemplo de quadro:**  
+  | Cliente sem pedidos | Consulta SQL | Tabela resultante |  
+  |----------------------|--------------|-------------------|  
+  | Bruno                | SELECT c.cliente_id, c.nome, p.pedido_id ... | cliente_id | nome   | pedido_id |  
+  |                      |              |                  | 1        | Ana       | 101        |  
+  |                      |              |                  | 1        | Ana       | 102        |  
+  |                      |              |                  | 2        | Bruno     | NULL       |  
+
+---
+
+### **3. Reunião e Apresentação (10 minutos)**  
+- Cada dupla apresenta sua consulta e a tabela resultante.  
+- O professor verifica:  
+  - A consulta foi escrita corretamente (com `LEFT JOIN` e `ON c.cliente_id = p.cliente_id`).  
+  - Os valores NULL estão presentes para clientes sem pedidos.  
+
+---
+
+### **4. Avaliação (10 minutos)**  
+- **Entrega:**  
+  - Consulta SQL (em formato de código).  
+  - Tabela resultante (em formato de tabela, com identificação clara dos NULL).  
+- **Critérios:**  
+  - Correção da consulta (LEFT JOIN, ON, campos selecionados).  
+  - Identificação correta dos clientes sem pedidos (valores NULL).  
+  - Clareza na apresentação (quadro com cliente, consulta e tabela).  
+
+---
+
+### **5. Dicas para o Professor**  
+- Garantir que os bancos SQLite estejam configurados com as tabelas e dados de exemplo.  
+- Verificar que as duplas tenham acesso a computadores com SQLite instalado.  
+- Usar o quadro para registrar respostas em tempo real.  
+- Corrigir imediatamente dúvidas durante o exercício.  
+
+**Fim da aula.**  
+*Aluno: ___________________ | Data: __________ | Horário: __________*

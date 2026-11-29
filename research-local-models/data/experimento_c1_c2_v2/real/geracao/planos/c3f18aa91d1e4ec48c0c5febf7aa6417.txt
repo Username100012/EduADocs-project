@@ -1,0 +1,69 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**
+
+**Objetivo de Aprendizagem:**
+
+* Implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+
+**Duração:**
+
+* 50 minutos
+
+**Metodologia:**
+
+1. Exposição dialogada (15 minutos)
+2. Resolução de exercícios em duplas (30 minutos)
+3. Avaliação (5 minutos)
+
+**Materiais:**
+
+* Computador com Python 3
+* Editor de código (ex: PyCharm, VSCode)
+* Conjuntos de notas de exemplo
+* Quadro para exposição
+
+**Conteúdo da Aula:**
+
+**Exposição Dialogada (15 minutos)**
+
+1. Introdução às funções em Python:
+ * Definição de funções
+ * Parâmetros e argumentos
+ * Retorno de valores
+2. Exemplos de funções simples em Python
+3. Discussão sobre a importância das funções em programação
+4. Introdução ao problema do dia: calcular a média aritmética de três notas
+
+**Resolução de Exercícios em Duplas (30 minutos)**
+
+1. Distribua os conjuntos de notas de exemplo para os alunos trabalharem em duplas.
+2. Peça que eles implementem uma função que receba três notas como parâmetros e retorne sua média aritmética.
+3. Encoraje-os a testar a função com diferentes conjuntos de notas.
+4. Circule entre as duplas para auxiliar e fornecer feedback.
+
+**Avaliação (5 minutos)**
+
+1. Peça que os alunos entreguem a função implementada.
+2. Verifique se a função está correta e retorne a média aritmética correta.
+3. Peça que os alunos demonstrem três chamadas da função com seus argumentos e respectivos valores de retorno.
+
+**Exemplo de Código:**
+
+```python
+def media_aritimetica(nota1, nota2, nota3):
+    return (nota1 + nota2 + nota3) / 3
+
+# Testes
+print(media_aritimetica(8, 6, 7))  # Retorno: 7.0
+print(media_aritimetica(9, 8, 9))  # Retorno: 9.0
+```
+
+**Atividades Complementares:**
+
+* Peça que os alunos criem outras funções que recebam diferentes conjuntos de parâmetros e retorne valores diferentes.
+* Desafie-os a encontrar erros em funções implementadas por outros alunos.
+
+**Observações:**
+
+* Certifique-se de que os alunos entendam o conceito de parâmetros e retorno de funções em Python.
+* Encoraje-os a testar as funções com diferentes conjuntos de dados.
+* Peça que os alunos criem exemplos de funções que recebam diferentes conjuntos de parâmetros e retorne valores diferentes.

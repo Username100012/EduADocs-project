@@ -1,0 +1,107 @@
+## Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Disciplina:** Algoritmos e Estruturas de Dados / Programação em Python
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Estruturas de Repetição em Python – Foco no Laço `for`
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Objetivo Geral:** Capacitar o estudante a utilizar estruturas de repetição em Python para automatizar tarefas de iteração.
+
+**Objetivo Específico (Alcançável na aula):** Ao final da aula, o estudante deverá ser capaz de implementar um laço `for` em Python que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado pelo usuário.
+
+### 2. Conteúdo Programático
+
+* Revisão breve sobre variáveis e entrada/saída em Python.
+* Conceito de iteração e repetição em programação.
+* Sintaxe e funcionamento do laço `for` em Python (uso de `range()`).
+* Acumulação de valores dentro de um laço (uso de variáveis acumuladoras).
+* Implementação prática: Soma dos números de 1 até $N$.
+
+### 3. Metodologia de Ensino
+
+A aula será conduzida em duas fases principais:
+
+1. **Exposição Dialogada (Teoria e Conceito):** Apresentação do conceito de repetição, sintaxe do `for` e exemplos simples.
+2. **Resolução de Exercícios em Duplas (Prática Guiada):** Aplicação imediata do conceito no problema proposto, promovendo a colaboração e a resolução de problemas.
+
+### 4. Recursos e Materiais
+
+* **Tecnológicos:** Computador com ambiente Python 3 instalado, editor de código (VS Code, PyCharm, ou Jupyter Notebook).
+* **Didáticos:** Quadro branco/Projetor para anotações e demonstração de código.
+* **Material Impresso/Digital:** Enunciado do problema e guias de acompanhamento (para a avaliação).
+
+---
+
+### 5. Cronograma Detalhado (50 Minutos)
+
+| Tempo (min) | Fase da Aula | Atividade do Professor | Atividade do Aluno | Metodologia |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-5** | **Introdução e Revisão** | Apresentação do tópico. Breve revisão sobre o que é um algoritmo e a necessidade de repetição (Ex: Contar de 1 a 100). | Participação ativa, respondendo a perguntas básicas sobre programação. | Exposição Dialogada |
+| **5-15** | **Fundamentação Teórica (Laço `for`)** | Explanação detalhada da sintaxe `for item in iteravel:`. Demonstração do uso de `range(inicio, fim, passo)`. Explicação do conceito de **acumulador** (variável de soma). | Anotações, observação da demonstração no quadro/projetor. | Exposição Dialogada |
+| **15-20** | **Exemplo Piloto** | Demonstração guiada de um exemplo simples (Ex: Somar de 1 a 5) no editor de código, explicando linha por linha o papel do `for` e do acumulador. | Acompanhamento da execução do código, identificando o fluxo de controle. | Exposição Dialogada |
+| **20-45** | **Prática em Duplas (Desenvolvimento)** | Divisão da turma em duplas. Apresentação formal do enunciado do problema: *Implementar o laço `for` para calcular a soma dos inteiros de 1 até um limite $N$ informado pelo usuário.* Circulação pela sala para tirar dúvidas e monitorar o progresso. | Trabalho colaborativo em duplas. Implementação do código em Python, focando na leitura do input e na lógica de soma. | Resolução de Exercícios em Duplas |
+| **45-50** | **Conclusão e Entrega da Avaliação** | Solicitar que as duplas finalizem o código e preparem a tabela de rastreamento. Esclarecer os critérios de entrega. | Finalização do código e preenchimento da tabela de rastreamento. | Avaliação (Entrega) |
+
+---
+
+### 6. Detalhamento da Avaliação
+
+A avaliação será **formativa e somativa** (baseada na entrega do trabalho).
+
+**Critérios de Entrega (Por Dupla):**
+
+1. **Código Fonte:** O arquivo `.py` funcional que solicita um limite $N$ e exibe a soma correta.
+2. **Tabela de Rastreamento:** Uma tabela clara que demonstre o estado da variável acumuladora ($S$) para os seguintes casos de teste:
+    * **Limite $N = 1$**
+    * **Limite $N = 5$**
+
+**Exemplo de Tabela Esperada (para $N=5$):**
+
+| Iteração ($i$) | Valor de $i$ | Soma Acumulada ($S$) |
+| :---: | :---: | :---: |
+| Inicial | - | 0 |
+| 1 | 1 | 1 |
+| 2 | 2 | 3 |
+| 3 | 3 | 6 |
+| 4 | 4 | 10 |
+| 5 | 5 | 15 |
+
+---
+
+### Anexos Sugeridos para o Professor
+
+**Enunciado do Problema (Para os Alunos):**
+
+> **Título:** Calculadora de Soma Iterativa
+>
+> **Descrição:** Desenvolva um programa em Python que solicite ao usuário um número inteiro positivo ($N$) como limite. O programa deve, em seguida, utilizar um laço de repetição (`for`) para calcular e exibir a soma de todos os números inteiros começando em 1 até o limite $N$ fornecido.
+>
+> **Requisitos Adicionais:** O código deve ser robusto o suficiente para lidar com a entrada do usuário e deve ser acompanhado de uma tabela de rastreamento para a avaliação.
+
+**Rascunho de Solução (Para Referência do Professor):**
+
+```python
+# 1. Solicitar o limite
+try:
+    limite = int(input("Digite um número inteiro positivo (N): "))
+except ValueError:
+    print("Entrada inválida.")
+    exit()
+
+# 2. Inicializar o acumulador
+soma = 0
+
+# 3. Implementar o laço for
+# range(1, limite + 1) garante que o loop inclua o 'limite'
+for i in range(1, limite + 1):
+    soma = soma + i  # ou soma += i
+
+# 4. Exibir o resultado
+print(f"A soma dos inteiros de 1 até {limite} é: {soma}")
+
+# --- (A tabela de rastreamento deve ser feita à parte, manualmente ou em um print auxiliar) ---
+```

@@ -1,0 +1,41 @@
+**Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas**
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante será capaz de especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala, utilizando o modelo textual de caso de uso.
+
+**Duração:**
+
+50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada (10 minutos):**
+   - Introduzir o conceito de casos de uso em sistemas de reserva de salas.
+   - Explorar a estrutura de um caso de uso: ator, pré-condição, fluxo principal e fluxo alternativo.
+   - Utilizar um exemplo simples para ilustrar a aplicação prática.
+
+2. **Resolução de Exercícios em Duplas (30 minutos):**
+   - Distribuir a descrição de um sistema de reserva de salas e o modelo textual de caso de uso entre os estudantes.
+   - Peça que eles trabalhem em duplas para especificar um caso de uso de reserva de sala, considerando ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+   - Encoraje-os a discutir e questionar entre si, caso necessário.
+
+3. **Consolidação e Avaliação (10 minutos):**
+   - Peça que os estudantes apresentem suas especificações textuais.
+   - Avalie a compreensão dos conceitos e a capacidade de aplicá-los prática.
+   - Pergunte como o fluxo alternativo trata uma tentativa de reserva de sala indisponível para entender a profundidade de compreensão dos estudantes.
+
+**Materiais:**
+
+- Descrição de um sistema de reserva de salas.
+- Modelo textual de caso de uso.
+- Papel.
+- Lápis.
+- Quadro para exposição.
+
+**Avaliação:**
+
+- **Entrega da Especificação Textual:** O estudante deve entregar a especificação textual de um caso de uso de reserva de sala, seguida do fluxo alternativo para indisponibilidade da sala.
+- **Demonstração do Fluxo Alternativo:** O estudante deve demonstrar como o fluxo alternativo trata uma tentativa de reserva de sala indisponível.
+
+Esse plano de aula visa não apenas transmitir conhecimentos teóricos, mas também promover a prática da especificação textual de casos de uso, uma habilidade crucial na engenharia de software. Ao permitir a resolução de exercícios em duplas, o plano também estimula a interação e o pensamento crítico, aspectos fundamentais para o sucesso em cursos de graduação em Computação.

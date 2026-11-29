@@ -1,0 +1,115 @@
+**PLANO DE AULA**  
+**Disciplina:** Computação  
+**Turma:** Graduação em Computação  
+**Ano:** 2025  
+**Professor:** [Nome do Professor]  
+**Data:** 5 de abril de 2025  
+**Duração:** 50 minutos  
+**Tema:** GROUP BY com COUNT em SQL  
+
+---
+
+### **1. Objetivos da Aula**
+
+Ao final da aula, o estudante deverá ser capaz de:  
+- Explicar o que é o operador **GROUP BY** no SQL e seu uso principal.  
+- Utilizar o operador **COUNT** em conjunto com **GROUP BY** para obter contagens por grupo.  
+- Escrever uma consulta SQL que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.  
+- Interpretar os resultados da consulta e apresentar uma tabela com o número de pedidos por cliente.  
+
+---
+
+### **2. Conteúdo da Aula**
+
+#### **2.1 Exposição Dialogada (15 minutos)**
+
+O professor iniciará a aula com uma pergunta:  
+> "Quantas pessoas no Brasil já pediram um produto online? Vamos descobrir com base nos pedidos que fizemos no sistema."
+
+O professor explicará brevemente:  
+- O que é um **grupo** (em grupos semelhantes ou por critério).  
+- O que é **contagem** (quantos itens existem em cada grupo).  
+- O que é **GROUP BY** e por que é usado.  
+- O que é **COUNT** em SQL (função que conta elementos em um grupo).  
+
+Exemplo prático:  
+> "Se tivermos uma lista de pedidos, cada pedido é um registro. Se agrupar por cliente, todos os pedidos do mesmo cliente formam um grupo. E o COUNT nos diz quantos pedidos há em cada grupo."
+
+---
+
+#### **2.2 Resolução de Exercícios em Duplas (25 minutos)**
+
+**Tarefa em duplas:**  
+> "Escreva uma consulta SQL que agrupe os pedidos por cliente (campo `cliente_id`) e conte o número de pedidos de cada cliente."
+
+**Tabela de exemplo (fornecida no computador):**  
+| pedido_id | cliente_id | produto       | data       |
+|-----------|------------|---------------|------------|
+| 1         | 101        | Laptop        | 2025-04-01 |
+| 2         | 102        | Mouse         | 2025-04-01 |
+| 3         | 101        | Mouse         | 2025-04-02 |
+| 4         | 103        | Keyboard      | 2025-04-03 |
+| 5         | 102        | Mouse         | 2025-04-04 |
+| 6         | 104        | Laptop        | 2025-04-05 |
+
+**Solução esperada:**  
+```sql
+SELECT cliente_id, COUNT(*) AS quantidade_pedidos
+FROM pedidos
+GROUP BY cliente_id
+ORDER BY cliente_id;
+```
+
+**Resultado esperado na tabela de contagem:**  
+| cliente_id | quantidade_pedidos |
+|------------|---------------------|
+| 101        | 2                   |
+| 102        | 3                   |
+| 103        | 1                   |
+| 104        | 1                   |
+
+**Monitoramento:**  
+O professor circula pela sala, ajuda nas dúvidas e verifica se as duplas estão usando a sintaxe correta e se estão agrupando por `cliente_id`.
+
+---
+
+#### **2.3 Conclusão (5 minutos)**
+
+- Repetir a importância do `GROUP BY` para organizar dados.  
+- Enfatizar que `COUNT(*)` conta o número de linhas em cada grupo.  
+- Aconselhar a prática de usar consultas para análise de dados.  
+
+---
+
+### **3. Avaliação**
+
+- **Entrega:**  
+  - Consulta SQL corretamente escrita.  
+  - Tabela de contagem (resultado da consulta) apresentada.  
+  - Explicação breve (em texto) de como os registros formam cada grupo.  
+
+- **Critérios de avaliação:**  
+  - Correção da sintaxe da consulta (`SELECT`, `GROUP BY`, `COUNT`, `FROM`).  
+  - Correta identificação do campo de agrupamento (`cliente_id`).  
+  - Apresentação clara da tabela de contagem.  
+  - Explicação correta dos grupos formados pelos pedidos.
+
+---
+
+### **4. Materiais Necessários**
+
+- Computador com SQLite instalado.  
+- Tabela `pedidos` com os dados de exemplo preenchida.  
+- Quadro branco ou projeção.  
+- Projetor (para exibir a tabela e a solução).  
+
+---
+
+### **5. Observações**
+
+- As duplas devem colaborar para resolver o exercício.  
+- O professor pode usar um exemplo mais realista ou adaptar os dados conforme necessário.  
+- A aula pode ser ampliada para incluir `ORDER BY` ou `HAVING` em aulas futuras.
+
+---  
+**Fim do plano de aula.**

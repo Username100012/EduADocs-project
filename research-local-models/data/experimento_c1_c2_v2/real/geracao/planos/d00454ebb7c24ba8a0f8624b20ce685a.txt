@@ -1,0 +1,71 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+**Título:** Classificação de Números com Estruturas Condicionais
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração:** 50 minutos
+
+**Objetivo:**
+
+* Entender as estruturas condicionais if, elif e else em Python.
+* Aplicar a estrutura if/elif/else para classificar um número inteiro como positivo, negativo ou zero.
+
+**Materiais:**
+
+* Computador com Python 3 instalado
+* Editor de código (por exemplo, PyCharm, VS Code)
+* Quadro para anotações
+
+**Agenda:**
+
+**Parte 1: Introdução às Estruturas Condicionais (5 minutos)**
+
+* Apresentação geral das estruturas condicionais em Python.
+* Exemplo de uso da estrutura if para comparar valores.
+
+**Parte 2: Implementação da Estrutura if/elif/else (15 minutos)**
+
+* Exemplo de código que utiliza a estrutura if/elif/else para classificar um número inteiro.
+* Explicação passo a passo da implementação da estrutura.
+* Anotações no quadro.
+
+**Parte 3: Exercícios em Duplas (20 minutos)**
+
+* Divisão das aulas em duplas de 10 minutos cada.
+* Estudantes trabalhar em duplas para resolver os exercícios abaixo:
+
+**Exercício 1:** Implemente a estrutura if/elif/else para classificar um número inteiro como positivo, negativo ou zero.
+
+**Exercício 2:** Modifique o código anterior para que ele também considere números nulos.
+
+**Exercício 3:** Adicione mais um caso de teste para a estrutura if/elif/else.
+
+**Parte 4: Avaliação (10 minutos)**
+
+* Estudantes apresentar o código implementado e demonstrar sua execução com um número positivo, um negativo e zero.
+
+**Avaliação:**
+
+* Estudantes entregar o código implementado.
+* Estudantes demonstrar sua execução com um número positivo, um negativo e zero.
+
+**Quadro:**
+
+| Tabela | Descrição |
+| --- | --- |
+| | Estruturas Condicionais em Python |
+| | if, elif, else |
+| | Classificação de Números Inteiros |
+| | Positivo, Negativo, Zero |
+| | | |
+
+**Dicas para o Estudante:**
+
+* Leia atentamente as instruções do exercício antes de começar a escrever o código.
+* Verifique o código implementado para garantir que ele esteja correto e completo.
+* Não hesite em pedir ajuda às suas colegas ou ao professor se tiver dúvidas.
+
+**Duração da Aula:**
+
+* 50 minutos.

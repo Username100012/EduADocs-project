@@ -1,0 +1,72 @@
+# Plano de Aula: Funções com Parâmetros e Retorno em Python
+
+**Disciplina:** Programação I / Algoritmos e Estrutura de Dados  
+**Público-alvo:** Estudantes do curso de Graduação em Computação  
+**Duração:** 50 minutos  
+**Tópico:** Funções, parâmetros formais, argumentos reais e retorno de valores.  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante será capaz de definir uma função que receba múltiplos parâmetros (três notas) e retorne um valor calculado (média aritmética), compreendendo a diferença entre variáveis locais e globais.
+
+---
+
+## Recursos Necessários
+*   Computadores com Python 3 instalado (ou ambiente Jupyter Notebook/Google Colab).
+*   Editor de código (VS Code, PyCharm ou Terminal padrão).
+*   Quadro branco ou digital para exposição inicial.
+*   Projetor para exibir exemplos de código e testes.
+
+---
+
+## Estrutura da Aula (50 minutos)
+
+### 1. Introdução e Contextualização (5 min)
+*   **Atividade:** O professor inicia com uma breve revisão oral sobre a sintaxe básica de definição de funções em Python (`def`).
+*   **Diálogo:** Pergunta-se à turma: *"Como podemos reutilizar um cálculo sem repetir o código?"* e *"O que acontece com as variáveis definidas dentro de uma função se chamarmos essa função várias vezes com dados diferentes?"*
+*   **Conceito Chave:** Explicar a diferença entre **parâmetros** (variáveis na definição da função) e **argumentos** (valores passados na chamada). Introduzir o uso de `return` para enviar dados de volta ao local onde a função foi chamada, contrastando com `print()` que apenas exibe no console.
+
+### 2. Exposição Dialogada: Sintaxe e Lógica (10 min)
+*   **No Quadro/Projetor:** O professor escreve a estrutura básica de uma função e descreve seu funcionamento passo a passo.
+    ```python
+    def calcular_media(nota1, nota2, nota3):
+        # Parâmetros
+        media = (nota1 + nota2 + nota3) / 3
+        return media # Retorno do valor
+    ```
+*   **Discussão:**
+    *   Analisar como o Python cria um novo escopo de variáveis ao entrar na função.
+    *   Demonstrar que, sem o comando `return`, a função retornaria implicitamente `None`.
+    *   Mostrar no console:
+        ```python
+        resultado = calcular_media(7.0, 8.5, 9.0)
+        print(f"A média é {resultado}") # Saída correta
+        print(calcular_media(10, 20, 30)) # Retorna o número, não imprime diretamente no return
+        ```
+
+### 3. Atividade Prática em Duplas (30 min)
+*   **Organização:** Os estudantes formam duplas. Uma pessoa digita, a outra revisa e propõe alterações (rodízio de papéis).
+*   **Entrega do Desafio:** Cada dupla deve implementar a função solicitada no objetivo da aula.
+    *   **Requisitos da Função:**
+        1.  Nomear a função apropriadamente (ex: `media_notas`).
+        2.  Receber exatamente três parâmetros correspondentes às notas.
+        3.  Calcular a média aritmética.
+        4.  Utilizar a palavra-chave `return`.
+    *   **Testes Obrigatórios:** As duplas devem testar a função com pelo menos três cenários diferentes:
+        1.  Notas perfeitas (7, 8, 9).
+        2.  Notas com zeros ou baixas (0, 5, 10).
+        3.  Notas decimais complexas (6.4, 8.9, 7.1).
+*   **Circulação do Professor:** O professor percorre as duplas, auxiliando na sintaxe, verificando se estão utilizando `return` e corrigindo erros de lógica (ex: esquecer de fechar parênteses ou usar variáveis globais incorretamente).
+
+### 4. Fechamento e Entrega da Avaliação (5 min)
+*   **Consolidação:** O professor pede a uma ou duas duplas para projetarem seu código no computador e executarem as três chamadas de teste na tela, comentando o que ocorreu em cada caso.
+*   **Instrução de Entrega:** Para considerar o objetivo atingido, cada dupla deve:
+    1.  Salvar o arquivo do código fonte contendo a definição da função.
+    2.  Manter no terminal ou console a evidência das três chamadas de função executadas com sucesso e seus respectivos valores retornados.
+*   **Encerramento:** Breve resumo reforçando que funções são blocos modulares que encapsulam lógica e permitem reutilização segura de código.
+
+---
+
+## Critérios de Avaliação (Checklist Rápido)
+Para finalizar a aula, o professor verifica:
+- [ ] A função possui três parâmetros definidos no cabeçalho (`def`).
+- [ ] A fórmula da média aritmética está correta.
+- [ ] O comando `return` está presente e retorna o valor numérico.
+- [ ] Foram realizadas três chamadas de função distintas na sessão atual, demonstrando que a mesma lógica serve para diferentes entradas.

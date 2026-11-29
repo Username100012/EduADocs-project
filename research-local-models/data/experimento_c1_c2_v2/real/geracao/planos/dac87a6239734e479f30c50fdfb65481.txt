@@ -1,0 +1,83 @@
+## Plano de Aula: Modelagem Entidade-Relacionamento (MER) para Sistema de Empréstimos de Biblioteca
+
+**Curso:** Graduação em Computação
+**Disciplina:** Modelagem de Dados / Banco de Dados (ou similar)
+**Tópico:** Modelagem Entidade-Relacionamento (MER)
+**Duração:** 50 minutos
+**Público-Alvo:** Estudantes de Graduação em Computação
+**Recursos Necessários:** Papel, Lápis, Quadro (ou projetor para slides, se disponível).
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar os alunos a modelar um sistema de informação utilizando o Modelo Entidade-Relacionamento (MER), identificando entidades, atributos, relacionamentos e cardinalidades.
+
+**Objetivos Específicos:**
+* Compreender o conceito e a importância do MER no projeto de sistemas de banco de dados.
+* Identificar as entidades, seus atributos e os relacionamentos que existem em um cenário específico.
+* Aplicar as regras de cardinalidade para representar corretamente as associações entre as entidades.
+* Desenvolver a habilidade de construir um Diagrama Entidade-Relacionamento (DER) a partir de um cenário textual.
+
+### 2. Conteúdo Programático
+
+1. **Introdução ao MER:** O que é e por que é fundamental.
+2. **Componentes do MER:** Entidades, Atributos, Relacionamentos e Cardinalidades.
+3. **Estudo de Caso:** Sistema de Empréstimos de Biblioteca.
+4. **Prática:** Construção do DER e justificativa de cardinalidades.
+
+### 3. Metodologia (Duração: 50 minutos)
+
+| Tempo (min) | Etapa | Atividades do Professor | Atividades dos Alunos | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-10 min** | **Introdução e Exposição Dialogada (Teoria)** | Apresentar o cenário do sistema de empréstimos de biblioteca. Definir e explicar os conceitos fundamentais de Entidade, Atributo, Relacionamento e Cardinalidade (1:1, 1:N, N:M). Promover perguntas para verificar a compreensão inicial. | Participação ativa na discussão, anotações nos cadernos. | Quadro, Lápis |
+| **10-25 min** | **Exposição Dialogada (Aplicação ao Caso)** | Guiar a turma na identificação das entidades principais (ex: Livro, Usuário, Empréstimo). Discutir os atributos de cada entidade e os relacionamentos entre elas (ex: Usuário *faz* Empréstimo, Livro *é parte de* Empréstimo). Focar na definição das cardinalidades. | Análise conjunta do cenário, sugestão de entidades e relacionamentos, discussão sobre as regras de cardinalidade aplicáveis. | Quadro, Papel |
+| **25-40 min** | **Resolução de Exercícios em Duplas (Prática)** | Distribuir o desafio prático (construir o DER). Orientar as duplas, circulando pela sala para tirar dúvidas pontuais e garantir que a aplicação das regras esteja correta. | Trabalho em duplas para desenhar o Diagrama Entidade-Relacionamento (DER) no papel, definindo as entidades, atributos, relacionamentos e suas cardinalidades. | Papel, Lápis |
+| **40-50 min** | **Socialização e Avaliação** | Solicitar a apresentação de 1 ou 2 diagramas (ou pedir que um representante de cada dupla explique sua escolha de cardinalidades). **Definir a atividade de avaliação final.** | Apresentação dos resultados e justificativa das escolhas de cardinalidade. | Papel |
+
+### 4. Descrição do Sistema (Cenário para a Aula)
+
+**Sistema:** Sistema de Empréstimos de Biblioteca.
+
+**Descrição:** A biblioteca precisa de um sistema para gerenciar o acervo de livros, os usuários cadastrados e o processo de empréstimo e devolução desses livros.
+
+**Elementos Chave a Serem Modelados:**
+
+1. **Livros:** Cada livro possui um ISBN, título, autor e ano de publicação.
+2. **Usuários:** Cada usuário possui um ID, nome, e contato (e-mail/telefone).
+3. **Empréstimos:** Registra a transação de empréstimo, incluindo a data de empréstimo e a data de devolução prevista.
+
+**Regras de Negócio (para guiar a modelagem):**
+
+* Um **Usuário** pode realizar **vários** empréstimos ao longo do tempo.
+* Um **Livro** pode estar em vários **Empréstimos** diferentes ao mesmo tempo (se estiver disponível).
+* Cada **Empréstimo** está associado exatamente a um **Usuário** e a um **Livro**.
+
+### 5. Avaliação
+
+A avaliação será realizada de duas formas:
+
+1. **Entrega do Diagrama (Formativa):** Os estudantes deverão entregar o Diagrama Entidade-Relacionamento completo no papel.
+2. **Justificativa das Cardinalidades (Somativa):** Cada dupla deverá selecionar **duas** relações (relacionamentos) identificadas no diagrama e **justificar detalhadamente** a cardinalidade escolhida (ex: 1:N, N:M, 1:1) com base nas regras de negócio do sistema de empréstimos de biblioteca.
+
+**Critérios de Sucesso:**
+* Correta identificação das entidades e atributos.
+* Representação correta dos relacionamentos.
+* Justificativa lógica e fundamentada das cardinalidades escolhidas.
+
+---
+
+### Roteiro Detalhado do Professor (Sugestões de Diálogo)
+
+**[Início - 10 min: Introdução]**
+"Bom dia. Hoje vamos aprender a traduzir um problema do mundo real – um sistema de empréstimos de biblioteca – em um modelo lógico de dados, utilizando o Modelo Entidade-Relacionamento. O MER é a base de qualquer banco de dados relacional. Para isso, precisamos entender três coisas: Entidades (as coisas importantes), Atributos (as características), e Relacionamentos (como as coisas interagem)."
+
+**[Meio - 15 min: Aplicação ao Caso]**
+"Olhem o cenário: Livros, Usuários e Empréstimos. Quais são as coisas principais? (Esperar respostas: Livro, Usuário, Empréstimo). Agora, como o Usuário se relaciona com o Empréstimo? Um usuário faz um empréstimo. E um Livro está ligado a um Empréstimo. Precisamos definir: Quantos usuários podem ter empréstimos? Quantos empréstimos um livro pode ter?"
+
+**[Prática - 15 min: Resolução em Dupla]**
+*(Circule e pergunte: "Por que vocês escolheram N:M entre Livro e Empréstimo? Qual é a regra de negócio que suporta isso?")*
+
+**[Final - 10 min: Socialização e Feedback]**
+"Vamos ver o diagrama da dupla X. Vocês justificaram a relação entre Usuário e Empréstimo como 1:N. Isso está correto porque..." (Feedback construtivo focado na aplicação das regras, não apenas no desenho). "Para a relação entre Livro e Empréstimo, vocês escolheram N:M. Justifiquem agora."

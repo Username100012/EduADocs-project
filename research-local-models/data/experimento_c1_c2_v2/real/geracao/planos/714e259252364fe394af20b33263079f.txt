@@ -1,0 +1,60 @@
+**Plano de Aula: Testes Unitários de Função de Cálculo de Desconto em Python**
+
+**Objetivo de Aprendizagem:**
+
+* Implementar testes unitários que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto conforme seu contrato.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+* Exposição dialogada (10 minutos)
+* Resolução de exercícios em duplas (30 minutos)
+* Avaliação (10 minutos)
+
+**Materiais:**
+
+* Computador com Python 3 e unittest
+* Função de cálculo de desconto com contrato
+* Quadro
+
+**Conteúdo:**
+
+1. **Introdução** (5 minutos)
+	* Apresentação do tópico: testes unitários
+	* Motivação: importância de testes unitários para garantir a correção e estabilidade do código
+2. **Exposição Dialogada** (10 minutos)
+	* Explicação sobre:
+		+ Função de cálculo de desconto com contrato
+		+ Tipos de testes unitários: casos regulares e valores de fronteira
+		+ Exemplos de testes unitários em Python com unittest
+	* Discussão sobre:
+		+ Importância de testar casos de fronteira
+		+ Como estruturar testes unitários para uma função específica
+3. **Resolução de Exercícios em Duplas** (30 minutos)
+	* Distribuição de exercícios para os estudantes:
+		+ Implementar testes unitários para casos regulares e valores de fronteira da função de cálculo de desconto
+		+ Executar os testes e verificar se os resultados são corretos
+	* Orientação e apoio dos professores durante a resolução dos exercícios
+4. **Avaliação** (10 minutos)
+	* Entrega e execução dos testes pelos estudantes
+	* Explicação dos valores esperados e resultados obtidos em um caso regular e em um caso de fronteira
+
+**Estratégias de Ensino:**
+
+* Utilizar exemplos concretos e passíveis de serem modificados
+* Promover a discussão e a reflexão sobre a importância dos testes unitários
+* Fornecer orientação e apoio durante a resolução dos exercícios
+
+**Critérios de Avaliação:**
+
+* Implementação correta dos testes unitários
+* Execução correta dos testes e apresentação dos resultados
+* Explicação clara dos valores esperados e resultados obtidos em um caso regular e em um caso de fronteira
+
+**Previsão de Tempo:** 50 minutos
+
+**Observações:**
+
+* Certifique-se de que os estudantes tenham acesso a computadores com Python 3 e unittest.
+* Se necessário, forneça exemplos adicionais ou orientação adicional durante a aula.

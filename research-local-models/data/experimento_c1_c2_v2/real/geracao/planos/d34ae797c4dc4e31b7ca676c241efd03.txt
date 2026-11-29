@@ -1,0 +1,73 @@
+## Plano de Aula: Manipulação de Listas em Python (Filtragem de Pares)
+
+**Disciplina:** Estruturas de Dados / Programação Orientada a Objetos (ou similar)
+**Tópico:** Listas em Python – Filtragem de Elementos
+**Nível de Ensino:** Graduação em Computação
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral:** Capacitar os estudantes a utilizar estruturas de dados nativas do Python (listas) para realizar manipulações eficientes de coleções de dados.
+
+**Objetivo Específico (Principal):** Ao final da aula, o estudante deverá ser capaz de construir uma nova lista contendo **apenas os números pares** de uma lista de inteiros fornecida, **preservando a ordem original** dos elementos.
+
+### 2. Metodologia
+
+A aula será estruturada em duas fases principais:
+
+1. **Exposição Dialogada (Teoria e Conceitos):** Apresentação dos conceitos de listas, iteração e condicionais em Python, focando na lógica necessária para o filtro.
+2. **Resolução de Exercícios em Duplas (Prática):** Aplicação imediata do conhecimento adquirido em cenários práticos, promovendo a colaboração e a resolução de problemas.
+
+### 3. Recursos e Materiais
+
+* **Tecnológicos:** Computadores com Python 3 instalado e um editor de código (VS Code, PyCharm, Jupyter Notebook, etc.).
+* **Didáticos:** Quadro branco/projetor, canetas/giz.
+* **Conteúdo:** Listas de exemplo pré-definidas.
+
+### 4. Estrutura da Aula (Cronograma Detalhado)
+
+| Tempo Estimado | Atividade | Detalhamento / Metodologia | Foco de Aprendizagem |
+| :---: | :--- | :--- | :--- |
+| **0 - 5 min** | **Introdução e Revisão (Quebra-gelo)** | Apresentação do tema (Listas em Python). Breve revisão: O que é uma lista? (Mutabilidade, indexação). | Conexão com conhecimentos prévios. |
+| **5 - 20 min** | **Exposição Dialogada (O Conceito do Filtro)** | **Conceito:** Apresentar o desafio: "Como pegar só os pares de uma lista?". **Abordagem 1 (Iteração Clássica):** Mostrar o uso de `for` loop e `if` para construir uma nova lista passo a passo. **Abordagem 2 (List Comprehension):** Apresentar a forma mais "Pythonica" e concisa (`[x for x in lista if x % 2 == 0]`). Comparar as duas abordagens. | Entendimento da lógica de iteração e aplicação do operador Módulo (`%`). |
+| **20 - 25 min** | **Discussão Guiada e Exemplos** | Executar os códigos de exemplo no projetor. Discutir: Por que a ordem é preservada? Qual a eficiência da *list comprehension*? | Consolidação teórica e visualização do código em funcionamento. |
+| **25 - 45 min** | **Resolução de Exercícios em Duplas (Mão na Massa)** | Dividir a turma em duplas. Propor exercícios de complexidade crescente (ver Seção 5). As duplas devem codificar e testar as soluções em seus computadores. O professor circula, orientando e corrigindo erros conceituais. | Aplicação prática, colaboração e desenvolvimento de *debugging*. |
+| **45 - 50 min** | **Conclusão e Avaliação (Check-out)** | Solicitar que as duplas preparem os códigos para a entrega (Avaliação). Reforçar o conceito chave: **Iterar + Condicionar + Acumular.** | Sumarização do aprendizado e preparação para a entrega formal. |
+
+---
+
+### 5. Detalhamento dos Exercícios (Para a Fase de Duplas)
+
+As duplas deverão implementar a lógica de filtragem para os seguintes cenários, usando a abordagem de sua preferência (loop tradicional ou *list comprehension*).
+
+**Lista Base de Testes:**
+1. `lista_a = [1, 2, 3, 4, 5, 6, 7, 8]`
+2. `lista_b = [1, 3, 5, 7, 9]`
+3. `lista_c = [2, 4, 6, 8, 10]`
+4. `lista_d = []` (Lista vazia)
+5. `lista_e = [2, 4, 2, 8]` (Lista com valores repetidos)
+
+**Instrução para as Duplas:**
+"Implemente uma função chamada `filtrar_pares(lista_de_inteiros)` que receba uma lista e retorne uma **nova lista** contendo apenas os números pares, mantendo a ordem original. Teste sua função com as listas `a`, `b`, `c`, `d` e `e`."
+
+### 6. Avaliação
+
+A avaliação será **processual e baseada na entrega do código**, garantindo que o aluno demonstre o domínio do objetivo específico.
+
+**Critérios de Avaliação (Entrega):**
+1. **Entrega do Código Funcional:** O código deve ser entregue em um arquivo `.py`.
+2. **Demonstração de Resultados:** O estudante deverá apresentar a saída (print) do código para os cinco casos de teste definidos (Listas $A$ a $E$).
+
+**Pontos de Verificação Específicos:**
+* **Lista Vazia (`lista_d`):** Deve retornar `[]`.
+* **Sem Pares (`lista_b`):** Deve retornar `[]`.
+* **Valores Repetidos (`lista_e`):** Deve retornar `[2, 4, 2, 8]`, provando que a ordem e a contagem foram preservadas.
+
+---
+### Notas do Professor para Reflexão
+
+* **Diferenciação:** Se a turma dominar rapidamente, introduza um desafio bônus: Filtrar números maiores que 5 E que sejam pares.
+* **Risco Comum:** Os alunos podem tentar modificar a lista original *in-place* (o que é desaconselhado para este exercício). Reforce que o objetivo é **construir uma nova lista**.
+* **Conexão:** Mencione que esta lógica de filtragem é o princípio básico de muitas operações em bancos de dados e processamento de dados em Big Data.

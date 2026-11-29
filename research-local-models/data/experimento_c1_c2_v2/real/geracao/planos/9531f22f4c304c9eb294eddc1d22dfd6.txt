@@ -1,0 +1,143 @@
+**PLANO DE AULA**  
+**Disciplina:** Computação (Graduação)  
+**Tema:** SELECT e WHERE em SQL  
+**Duração:** 50 minutos  
+**Avaliação:** Conclusão da consulta SQL, tabela resultante e explicação dos registros excluídos  
+
+---
+
+### **1. Objetivos da Aula**
+
+- Compreender os conceitos de **SELECT** e **WHERE** em consultas SQL.  
+- Utilizar a sintaxe correta para selecionar colunas específicas com condições.  
+- Aplicar o filtro `WHERE preço > 100` em uma tabela SQLite.  
+- Escrever uma consulta que selecione o **nome** e o **preço** dos produtos com preço superior a 100.  
+- Explicar quais registros foram excluídos pelo filtro `WHERE`.  
+
+---
+
+### **2. Materiais Necessários**
+
+- Computadores com SQLite instalado  
+- Tela interativa (quadro branco ou projetor)  
+- Quadro branco com quadro de anotações  
+- Tabela de produtos com dados de exemplo (no SQLite):  
+
+| id | nome            | preco  |
+|----|-----------------|--------|
+| 1  | Casa            | 80     |
+| 2  | TV              | 250    |
+| 3  | Caixa de fósforos | 12    |
+| 4  | Laptop          | 150    |
+| 5  | Caneta          | 3      |
+| 6  | Mouse           | 50     |
+
+---
+
+### **3. Estrutura da Aula (50 minutos)**
+
+#### **A. Exposição Dialogada (15 minutos)**
+
+1. **Introdução (3 min)**  
+   - Pergunta: *“Como você acha que um computador sabe o que você quer ver em uma lista de produtos?”*  
+   - Explicar que o **SELECT** é usado para “escolher” dados, e o **WHERE** é para “filtrar” os dados com condições.
+
+2. **Conceito de SELECT (5 min)**  
+   - O que é `SELECT`?  
+     - Exemplo: `SELECT nome FROM produtos;` → retorna só o nome dos produtos.  
+   - O que é `WHERE`?  
+     - Exemplo: `WHERE preco > 100` → filtra produtos com preço maior que 100.
+
+3. **Combinar SELECT e WHERE (5 min)**  
+   - Sintaxe:  
+     ```sql
+     SELECT nome, preco FROM produtos WHERE preco > 100;
+     ```
+   - Que isso faz: seleciona **nome** e **preco**, mas **apenas** os produtos com preço > 100.
+
+4. **Demonstração no SQLite (2 min)**  
+   - Abrir o SQLite.  
+   - Criar tabela (se não existir):  
+     ```sql
+     CREATE TABLE produtos (id INTEGER PRIMARY KEY, nome TEXT, preco INTEGER);
+     ```
+   - Inserir os dados de exemplo.  
+   - Executar a consulta:  
+     ```sql
+     SELECT nome, preco FROM produtos WHERE preco > 100;
+     ```
+   - Mostrar os resultados na tela:  
+     ```
+     nome       preco
+     TV         250
+     Laptop     150
+     ```
+
+5. **Pergunta para reflexão (1 min)**  
+   - “O que acontece com os produtos que não foram mostrados? Por que?”
+
+---
+
+#### **B. Atividade em Duplas (25 minutos)**
+
+1. **Tarefa:**  
+   - Cada dupla deve escrever uma consulta SQL que selecione o **nome** e o **preço** dos produtos com preço superior a 100.  
+   - Utilizar o SQLite com a tabela já criada.
+
+2. **Passos para a atividade:**  
+   - Abrir o SQLite (arquivo `exemplo.db`).  
+   - Executar a consulta.  
+   - Copiar os resultados para um quadro.  
+   - Explicar quais registros foram **excluídos** pelo filtro `WHERE preco > 100`.
+
+3. **Apoio do professor:**  
+   - Circulando entre as duplas, corrigindo erros comuns (ex: usar `>=` em vez de `>`, ou esquecer de usar `SELECT nome, preco`).
+
+4. **Exemplo esperado:**  
+   ```sql
+   SELECT nome, preco FROM produtos WHERE preco > 100;
+   ```
+   **Resultado:**  
+   ```
+   nome       preco
+   TV         250
+   Laptop     150
+   ```
+
+---
+
+#### **C. Encerramento e Avaliação (10 minutos)**
+
+1. **Reunião rápida (5 min)**  
+   - Pedir que cada dupla apresente sua consulta e o resultado.  
+   - Perguntar: *“Quantos produtos foram excluídos? Por que?”*  
+     - Resposta esperada: 4 produtos (1, 3, 5, 6) não foram mostrados porque seu preço é ≤ 100.
+
+2. **Avaliação (5 min)**  
+   - Cada aluno entregará:  
+     - A consulta SQL correta.  
+     - A tabela resultante (em formato de tabela no quadro).  
+     - Uma explicação clara dos registros excluídos (ex: “Os produtos com preço de 80, 12, 3 e 50 não foram incluídos porque seu preço é menor ou igual a 100.”).
+
+---
+
+### **4. Conclusão**
+
+A aula reforça a sintaxe básica de `SELECT` e `WHERE` em SQL, com foco em aplicação prática no SQLite. A atividade em duplas estimula o pensamento colaborativo e a resolução de problemas reais. A avaliação combina correção técnica e explicação, garantindo compreensão do conceito.
+
+--- 
+
+**Professor:**  
+**Data:**  
+**Alunos:**  
+
+--- 
+
+✅ **Nota:** A tabela resultante deve ser apresentada como:  
+| nome       | preco |  
+|------------|-------|  
+| TV         | 250   |  
+| Laptop     | 150   |  
+
+E a explicação:  
+*“Foram excluídos os produtos com preço ≤ 100: Casa (80), Caixa de fósforos (12), Caneta (3) e Mouse (50), pois o filtro `WHERE preco > 100` não os seleciona.”*

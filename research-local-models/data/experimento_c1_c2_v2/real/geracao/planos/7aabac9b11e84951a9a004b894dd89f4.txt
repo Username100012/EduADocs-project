@@ -1,0 +1,99 @@
+**PLANO DE AULA**  
+**Disciplina:** Computação  
+**Turma:** Graduação em Computação  
+**Ano letivo:** 2025  
+**Professor(a):** [Nome do Professor]  
+**Duração:** 50 minutos  
+**Tema:** Funções com parâmetros e retorno em Python  
+
+---
+
+### **1. Objetivos da Aula**  
+Ao final desta aula, o estudante deverá ser capaz de:  
+- Explicar o conceito de **funções com parâmetros** e **retorno de valor** em Python.  
+- Implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.  
+- Utilizar a função com três chamadas diferentes, demonstrando os argumentos e os valores retornados.  
+- Trabalhar em duplas, colaborando na resolução de exercícios e na elaboração da solução.
+
+---
+
+### **2. Materiais Necessários**  
+- Computador com Python 3 instalado  
+- Editor de código (ex: IDLE, VS Code, Jupyter Notebook)  
+- Quadro branco  
+- Conjunto de notas de exemplo (ex: [7, 8, 9], [5, 6, 7], [9, 9, 9])  
+- Folhas de anotação
+
+---
+
+### **3. Estrutura da Aula (50 minutos)**  
+
+#### **A. Exposição Dialogada (15 minutos)**  
+- **Abertura:** "Hoje vamos falar de funções em Python. Elas são como objetos reutilizáveis que recebem entradas (parâmetros) e dão saída (retorno)."  
+- **Introdução ao conceito:**  
+  - Explicar parâmetros: valores que uma função recebe.  
+  - Explicar retorno: o valor que a função devolve após executar.  
+  - Mostrar exemplo básico:  
+    ```python
+    def soma(a, b):
+        return a + b
+    print(soma(3, 4))  # Saída: 7
+    ```
+- **Transição:** "Hoje vamos criar uma função que calcula a média de três notas. Vamos receber os valores como parâmetros e devolver o resultado."
+
+---
+
+#### **B. Resolução de Exercícios em Duplas (25 minutos)**  
+- **Dividir a turma em duplas.**  
+- **Exercício principal:**  
+  > "Elabore uma função chamada `media_aritmetica` que receba três notas como parâmetros e retorne a média aritmética."  
+  - Exemplo de implementação:  
+    ```python
+    def media_aritmetica(n1, n2, n3):
+        return (n1 + n2 + n3) / 3
+    ```
+- **Objetivo das duplas:**  
+  - Discutir o que é um parâmetro.  
+  - Implementar a função juntos.  
+  - Testar com um conjunto de notas (ex: 7, 8, 9).  
+  - Escrever três chamadas da função com argumentos diferentes.  
+  - Exibir os valores retornados.  
+- **Orientações do professor:**  
+  - Use o editor de código para testar.  
+  - Use o quadro para registrar os valores de retorno.  
+  - Verifique se o cálculo é correto (máximo 2 casas decimais).
+
+---
+
+#### **C. Conclusão e Avaliação (10 minutos)**  
+- **Verificação final:**  
+  - Cada dupla apresenta sua função e três chamadas com argumentos e valores de retorno.  
+  - O professor revisa a implementação e a correção dos resultados.  
+- **Entrega da tarefa:**  
+  - "Sua função deve estar no editor e você deve entregar um arquivo com as três chamadas e os valores retornados."  
+  - Os alunos devem salvar o código e imprimir os resultados.  
+- **Mensagem final:** "Funções são a base da programação orientada a objetos. Hoje você aprendeu a usar parâmetros e retorno — isso é essencial para resolver problemas de forma eficiente."
+
+---
+
+### **4. Avaliação**  
+- **Tarefa entregue:**  
+  - Função `media_aritmetica(n1, n2, n3)` implementada corretamente.  
+  - Três chamadas da função com argumentos válidos e valores de retorno corretos.  
+  - Exemplo de saída:  
+    ```python
+    print(media_aritmetica(7, 8, 9))  # 8.0
+    print(media_aritmetica(5, 6, 7))  # 6.0
+    print(media_aritmetica(9, 9, 9))  # 9.0
+    ```
+
+---
+
+### **5. Dica para o Professor**  
+- Incentive as duplas a discutirem a clareza da função e a correção do cálculo.  
+- Use o quadro para mostrar os valores de retorno em tempo real.  
+- Reforce que a função deve ser **reutilizável** — por isso os parâmetros são importantes.
+
+---
+
+**FIM DO PLANO DE AULA**

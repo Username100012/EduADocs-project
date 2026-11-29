@@ -1,0 +1,106 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Testes Unitários de uma Função de Cálculo de Desconto em Python  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+**Metodologia:** Exposição dialogada + Resolução de exercícios em duplas  
+**Materiais:** Computador com Python 3, biblioteca `unittest`, função de cálculo de desconto (com contrato), quadro branco  
+
+---
+
+### **1. Contextualização (5 minutos)**  
+**Professor:**  
+“Sabemos que funções de negócio, como o cálculo de desconto de um valor futuro, são essenciais em sistemas financeiros. Mas, como programadores, precisamos garantir que essas funções funcionem corretamente, mesmo em casos extremos. É por isso que usamos testes unitários. Hoje, vamos implementar testes para verificar se nossa função de desconto está correta, tanto em casos regulares quanto em valores de fronteira.”
+
+**Estimativa:** 1 minuto  
+**Diálogo com alunos:**  
+“Alguém tem dúvida sobre por que testamos funções?”  
+*Proposta de respostas (escolha um):*  
+- “Para evitar erros que possam gerar perdas no negócio.”  
+- “Para checar se a lógica está correta sem precisar rodar o sistema inteiro.”  
+
+---
+
+### **2. Exposição Guiada (10 minutos)**  
+**Professor:**  
+“Vamos analisar a função de desconto com contrato:  
+```python
+def calcular_desconto(valor_futuro, taxa, periodos):
+    desconto = valor_futuro * (taxa * periodos / 100)
+    return desconto
+```  
+Nós queremos testar:  
+- **Caso regular:** valor_futuro = 1000, taxa = 5%, periodos = 3 → desconto = 150.  
+- **Caso de fronteira:** taxa = 0% → desconto = 0.  
+- **Outro:** valor_futuro = 100, taxa = 20%, periodos = 1 → desconto = 20.”  
+
+**Pergunta ao grupo:**  
+“Será que a função já testa essas situações? Como implementar os testes?”  
+
+**Estimativa:** 5 minutos  
+**Diálogo:**  
+“Alguém já usou `unittest`?”  
+“Precisamos de casos regulares e limites, como zero ou valores extremos.”  
+
+---
+
+### **3. Atividade em Duplas (25 minutos)**  
+**Objetivo:** Implementar um teste unitário com `unittest.TestCase` para os casos acima.  
+
+**Procedimento:**  
+1. As duplas recebem o código da função e o contrato.  
+2. Têm 15 minutos para escrever o teste.  
+3. Depois, discutem (5 minutos) e compartilham.  
+
+**Exemplo de código esperado:**  
+```python
+import unittest
+
+class TestarDesconto(unittest.TestCase):
+    def test_caso_regular(self):
+        self.assertEqual(calcular_desconto(1000, 5, 3), 150)
+
+    def test_fronteira_zero_taxa(self):
+        self.assertEqual(calcular_desconto(1000, 0, 5), 0)
+
+    def test_caso_com_taxa_alta(self):
+        self.assertEqual(calcular_desconto(100, 20, 1), 20)
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+**Professora circula pelo grupo, respondendo perguntas.**  
+
+---
+
+### **4. Conclusão (5 minutos)**  
+**Professor:**  
+“O que aprendemos hoje?  
+- Testes unitários verificam se a lógica está correta.  
+- Casos regulares e limites são críticos.  
+- Sem testes, um erro pode falhar o sistema inteiro.”  
+
+**Exercício final:**  
+“Escreva no quadro: qual é o propósito do `self.assertEqual`?”  
+*Resposta esperada:* “Verifica se o resultado da função é igual ao esperado.”  
+
+---
+
+### **Avaliação (10 minutos)**  
+**Tarefa de entrega:**  
+- O código dos testes (em duplas).  
+- Execução do programa (`python test.py`).  
+- Explicação:  
+  - Resultado do teste regular: “Passa.”  
+  - Resultado do teste de fronteira: “Passa.”  
+  - O que acontece se a função tiver erro?  
+
+**Critérios:**  
+- Correção do código (cobertura dos casos).  
+- Execução correta dos testes.  
+- Explicação clara dos resultados.  
+
+--- 
+
+**Observação:**  
+O plano é estruturado para ser dinâmico, com interação constante entre o professor e os alunos. A avaliação é formativa, focada na compreensão do conceito e na prática.

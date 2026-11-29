@@ -1,0 +1,40 @@
+**Plano de Aula**
+
+**Objetivos:**
+
+- Entender a concepção de modelo entidade-relacionamento em sistemas de empréstimos de biblioteca.
+- Desenvolver habilidades de construção de diagramas entidade-relacionamento.
+- Aprender a justificar cardinalidades com base nas regras do sistema.
+
+**Conteúdo:**
+
+1. **Introdução (5 minutos):**
+ - Presentação do sistema de empréstimos de biblioteca.
+ - Exemplo de um sistema simples.
+ - Objetivos do curso.
+ - Preparação para a aula.
+
+2. **Modelagem Entidade-Relacionamento (20 minutos):**
+ - Desenvolvimento de um sistema de empréstimos de biblioteca.
+ - Identificação das entidades (Biblioteca, Livro, Empréstimo, Pessoa) e relacionamentos.
+ - Discusão sobre as propriedades e atributos de cada entidade.
+ - Exemplo de relacionamentos e cardinalidades.
+
+3. **Exposição Dialogada (15 minutos):**
+ - Parte de discussão com os alunos sobre as propriedades e atributos de cada entidade.
+ - Análise de exemplos de relacionamentos e cardinalidades.
+
+4. **Resolução de Exercícios em Duplas (10 minutos):**
+ - Colaboração dos alunos para construir um diagrama entidade-relacionamento.
+ - Acompanhamento e revisão dos alunos enquanto trabalham.
+ - Ajustes e revisões sugeridos.
+
+5. **Avaliação (5 minutos):**
+ - Entrega do diagrama entidade-relacionamento.
+ - Discussão sobre justificações das cardinalidades escolhidas.
+
+**Exercícios:**
+
+1. **Diagrama de Entidade-Relacionamento:** Os alunos devem construir um diagrama de entidade-relacionamento que represente um sistema de empréstimos de biblioteca.
+
+2. **Justificação de Cardinalidades:** Os alunos devem justificar duas cardinalidades com base nas regras do sistema de empréstimos de biblioteca.

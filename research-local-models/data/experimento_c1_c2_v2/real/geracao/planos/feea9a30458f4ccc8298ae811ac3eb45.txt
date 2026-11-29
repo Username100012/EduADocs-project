@@ -1,0 +1,104 @@
+# Plano de Aula: Agrupamento e Contagem em SQL (`GROUP BY` com `COUNT`)
+
+**Disciplina:** Bases de Dados I / Introdução ao SQL  
+**Público-alvo:** Estudantes de Graduação em Computação (Nível Inicial/Médio)  
+**Duração Total:** 50 minutos  
+**Recursos Necessários:** Projetor, Quadro, Computadores dos alunos (com SQLite instalado ou acesso via navegador), Tabela de Pedidos com dados fictícios.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender o conceito de agrupamento de registros em bancos de dados relacionais.
+*   Utilizar a cláusula `GROUP BY` para organizar os resultados por uma coluna específica (identificador do cliente).
+*   Aplicar a função agregadora `COUNT()` para determinar a quantidade de itens dentro de cada grupo.
+*   Escrever uma consulta SQL completa que agrupe pedidos por cliente e exibe o total de pedidos.
+*   Interpretar os resultados, identificando como os registros originais formam os grupos finais.
+
+---
+
+## 2. Estrutura da Aula (Cronograma)
+
+| Tempo | Atividade | Descrição |
+| :--- | :--- | :--- |
+| **00-10 min** | **Introdução e Explicação Teórica** | Conceito de `GROUP BY`, funcionamento das funções de agregação e regras básicas. |
+| **10-35 min** | **Exposição Dialogada e Exemplo ao Vivo** | Demonstração no SQLite, criação do cenário hipotético e resolução guiada com os alunos. |
+| **35-45 min** | **Atividade Prática em Duplas** | Os alunos escrevem a consulta solicitada no laboratório. |
+| **45-50 min** | **Encerramento e Entrega** | Revisão rápida dos conceitos, entrega das consultas e explicação da lógica de agrupamento. |
+
+---
+
+## 3. Desenvolvimento Detalhado
+
+### A. Introdução (10 minutos)
+*   **Atividade:** O professor inicia com uma pergunta provocativa no quadro: *"Se temos uma lista de compras de 500 pessoas, como sabemos quantas vezes cada pessoa comprou sem contar manualmente?"*
+*   **Conceito Chave:** Explicar que o `GROUP BY` funciona como um "funil" ou "caixa de som": ele pega linhas individuais e as joga em caixas separadas baseadas no valor de uma coluna. Depois, aplicamos funções matemáticas (como `SUM`, `AVG`, `COUNT`) dentro dessas caixas.
+*   **Regra Importante:** Destacar que apenas colunas presentes na cláusula `SELECT` ou nas funções de agregação podem aparecer sem estar listadas no `GROUP BY`.
+
+### B. Exposição Dialogada e Demonstração (25 minutos)
+*   **Ferramenta:** Ambiente SQLite (pode ser via ferramenta online como SQLFiddle, DB-Fiddle ou terminal local).
+*   **Cenário de Dados:** Criar/demonstrar uma tabela `pedidos` simplificada:
+    *   `id_pedido` (int)
+    *   `cliente_id` (int)
+    *   `data` (date)
+    *   `valor` (float)
+*   **Passo a Passo no Quadro/Tela:**
+    1.  **Visualização dos Dados Crus:** Executar `SELECT * FROM pedidos;`. Mostrar que existem múltiplos registros para o mesmo `cliente_id`.
+    2.  **Tentativa de Erro (Didática):** Tentar fazer `SELECT cliente_id, COUNT(*) FROM pedidos;` sem `GROUP BY`. Explicar por que isso falha (ambiguidade).
+    3.  **Solução com GROUP BY:** Escrever a sintaxe correta:
+        ```sql
+        SELECT 
+            cliente_id,
+            COUNT(*) AS total_pedidos
+        FROM pedidos
+        GROUP BY cliente_id;
+        ```
+    4.  **Execução:** Rodar o código no SQLite.
+    5.  **Análise do Resultado:** O professor pergunta: *"Por que a linha onde o cliente_id é 5 não aparece?"* (Supondo que o `cliente_id` 5 tenha sido deletado ou nunca existiu). Explicar que o banco retorna apenas os grupos existentes.
+    6.  **Ordenação (Opcional mas recomendado):** Adicionar `ORDER BY total_pedidos DESC` para ver quem são os clientes mais ativos.
+
+*   **Diálogo com a Turma:** Perguntar: *"Se eu quiser contar apenas pedidos acima de R$ 100, onde devo colocar a condição?"* Introduzir brevemente o conceito de *Filtering after grouping* (`HAVING`) vs *Filtering before grouping* (`WHERE`), focando no fato de que para filtrar por agregação (ex: "apenas clientes com mais de 3 pedidos"), precisamos de `HAVING`. *Nota: Manter foco em COUNT, mas mencionar HAVING como contexto futuro.*
+
+### C. Atividade Prática em Duplas (10 minutos)
+*   **Instrução:** Os alunos recebem um prompt no computador:
+    > "Crie uma consulta SQL que selecione o `cliente_id`, conte quantos pedidos cada cliente fez (`COUNT(*)`) e ordena a lista do maior número de pedidos para o menor. Salve sua consulta no arquivo de texto solicitado."
+*   **Dados:** A tabela `pedidos` já está carregada no banco local deles com dados fictícios variados (alguns clientes com 0, 1, 2, 5 pedidos).
+*   **Desafio:** Eles devem identificar visualmente na tela quais grupos foram formados e confirmar se o número contado corresponde ao número de linhas originais para aquele ID.
+
+### D. Encerramento e Avaliação (5 minutos)
+*   **Coleta:** Os alunos enviam o arquivo com a consulta via chat da sala ou upload rápido.
+*   **Verificação Rápida:** O professor projeta um resultado genérico gerado pelos alunos para validar se a sintaxe está correta.
+*   **Entrega Formal (Avaliação):**
+    Para concluir a aula, cada dupla deve submeter:
+    1.  O código da consulta SQL.
+    2.  Uma captura de tela do resultado executado no SQLite.
+    3.  Breve explicação (no próprio comentário do código ou anexo) apontando um exemplo específico de como os registros brutos foram consolidados em uma linha de resultado (ex: *"O cliente 10 tinha 4 linhas na tabela original e agora aparece com count=4"*).
+
+---
+
+## 4. Material de Apoio Sugerido (Para o Professor)
+*   **Script de Dados (SQLite):** Um arquivo `.sql` pronto para criar a tabela `pedidos` e inserir dados falsos (ex: 20 linhas variadas).
+    ```sql
+    CREATE TABLE pedidos (
+        id_pedido INTEGER PRIMARY KEY,
+        cliente_id INTEGER,
+        data TEXT,
+        valor REAL
+    );
+    -- Exemplo de inserção rápida para o professor
+    INSERT INTO pedidos VALUES (1, 101, '2023-01-01', 50.0);
+    INSERT INTO pedidos VALUES (2, 101, '2023-01-02', 60.0);
+    INSERT INTO pedidos VALUES (3, 102, '2023-01-01', 45.0);
+    -- ... adicionar mais dados para criar grupos desiguais
+    ```
+*   **Roteiro de Perguntas Frequentes:**
+    *   "Posso usar `WHERE` dentro do `GROUP BY`?" (Resposta: Não, usa-se `HAVING` ou `WHERE` antes do select).
+    *   "O que significa o asterisco (*) no COUNT?" (Resposta: Conta todas as linhas não nulas naquele grupo).
+
+---
+
+## 5. Critérios de Avaliação da Aula
+A avaliação ocorre de forma formativa durante a aula:
+1.  **Participação Dialogada:** Capacidade do aluno de responder às perguntas sobre como os grupos são formados.
+2.  **Correção da Sintaxe:** A consulta entregue deve usar corretamente `SELECT`, `GROUP BY` e `COUNT(*)`.
+3.  **Interpretação:** O aluno consegue explicar verbalmente ou por escrito que o resultado final tem menos linhas que a tabela original, pois múltiplos registros foram somados em uma única linha de agrupamento.

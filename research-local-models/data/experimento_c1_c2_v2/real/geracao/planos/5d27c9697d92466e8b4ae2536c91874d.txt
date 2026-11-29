@@ -1,0 +1,136 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** SELECT e WHERE em SQL  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Computadores com SQLite, tabela de produtos com dados de exemplo, quadro  
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Relembrar o conceito de consulta em SQL e apresentar os comandos SELECT e WHERE.
+
+**Atividade:**
+- Iniciar a aula com uma breve discussão sobre o que é uma consulta em SQL.
+- Introduzir o comando **SELECT** como forma de recuperar dados de uma tabela.
+- Explicar o uso do **WHERE** para filtrar registros com base em condições.
+
+**Perguntas de reflexão:**
+- "Você já utilizou algum comando SQL para buscar dados em uma tabela?"
+- "Como você poderia encontrar apenas os produtos com preço acima de 100?"
+
+---
+
+### **2. Aprendizagem (15 minutos)**
+
+**Objetivo:** Ensinar os alunos a utilizar os comandos SELECT e WHERE para filtrar registros.
+
+**Conteúdo:**
+- **SELECT**: Recupera dados de uma ou mais colunas.
+- **WHERE**: Filtra os registros com base em condições lógicas.
+- Exemplo da tabela **produtos**:
+  | id | nome         | preço |
+  |----|--------------|-------|
+  | 1  | Notebook     | 1200  |
+  | 2  | Mouse        | 50    |
+  | 3  | Monitor      | 300   |
+  | 4  | Teclado      | 80    |
+  | 5  | Impressora   | 250   |
+
+**Exemplo de consulta:**
+```sql
+SELECT nome, preço FROM produtos WHERE preço > 100;
+```
+
+**Explicação:**
+- A consulta seleciona as colunas `nome` e `preço`.
+- O `WHERE` filtra apenas os registros onde o `preço` é maior que 100.
+- Resultado esperado:
+  | nome      | preço |
+  |-----------|-------|
+  | Notebook  | 1200  |
+  | Monitor   | 300   |
+  | Impressora| 250   |
+
+---
+
+### **3. Atividade em Duplas (20 minutos)**
+
+**Objetivo:** Aplicar o conhecimento em uma situação prática.
+
+**Instruções:**
+- Dividir a turma em duplas.
+- Cada dupla receberá uma tabela de produtos com dados fictícios.
+- Cada dupla deverá:
+  1. Escrever uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100.
+  2. Executar a consulta no SQLite.
+  3. Registrar os resultados obtidos.
+  4. Identificar quais registros foram excluídos pelo filtro (preço ≤ 100).
+
+**Exemplo de tabela para uso:**
+| id | nome         | preço |
+|----|--------------|-------|
+| 1  | Notebook     | 1200  |
+| 2  | Mouse        | 50    |
+| 3  | Monitor      | 300   |
+| 4  | Teclado      | 80    |
+| 5  | Impressora   | 250   |
+| 6  | Caneta       | 20    |
+| 7  | Caderno      | 120   |
+| 8  | Lápis        | 10    |
+
+**Dica:** Incentivar o uso do SQLite para testar as consultas e compreender o funcionamento.
+
+---
+
+### **4. Avaliação e Encerramento (10 minutos)**
+
+**Objetivo:** Verificar se os alunos compreenderam o conteúdo e aplicaram corretamente os conceitos.
+
+**Atividade:**
+- Cada aluno deverá entregar:
+  1. A consulta SQL escrita.
+  2. A tabela resultante da consulta.
+  3. Uma explicação sobre quais registros foram excluídos e por quê.
+
+**Exemplo de resposta esperada:**
+- Consulta:  
+  ```sql
+  SELECT nome, preço FROM produtos WHERE preço > 100;
+  ```
+- Tabela resultante:
+  | nome      | preço |
+  |-----------|-------|
+  | Notebook  | 1200  |
+  | Monitor   | 300   |
+  | Impressora| 250   |
+  | Caderno   | 120   |
+- Registros excluídos:  
+  - Mouse (R$50)  
+  - Teclado (R$80)  
+  - Lápis (R$10)  
+  - Caneta (R$20)  
+  (Os valores são inferiores a 100, portanto foram excluídos pelo filtro WHERE.)
+
+**Encerramento:**
+- Resumir os principais pontos da aula.
+- Destacar a importância do uso do WHERE para filtros em consultas SQL.
+- Incentivar a prática com exercícios adicionais em casa.
+
+---
+
+**Recursos Complementares:**
+- Link para tutoriais de SQLite (opcional).
+- Guia de consulta SQL para revisão.
+
+--- 
+
+**Avaliação:**
+- A avaliação será baseada na entrega da consulta SQL, da tabela resultante e da explicação dos registros excluídos.  
+- A pontuação será atribuída com base na corretude da consulta e na clareza da explicação.
+
+--- 
+
+**Observação:** A aula pode ser adaptada para incluir mais exercícios ou abordar o uso de operadores lógicos como AND, OR e NOT, conforme o tempo disponível.

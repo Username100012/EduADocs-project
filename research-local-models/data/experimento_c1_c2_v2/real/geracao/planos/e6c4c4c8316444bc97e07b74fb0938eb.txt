@@ -1,0 +1,195 @@
+# Plano de Aula: Refatoração por Extração de Função em Python
+
+**Disciplina:** Engenharia de Software / Programação Avançada  
+**Público-alvo:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Tecnologia:** Python 3.x  
+**Recursos necessários:** Projetor, Quadro (digital ou físico), Computadores com ambiente virtual Python instalado.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1.  Identificar padrões de duplicação lógica no código fonte.
+2.  Extrair uma nova função (`function extraction`) contendo a lógica duplicada.
+3.  Passar os parâmetros e argumentos originais para a nova função.
+4.  Garantir que o comportamento do programa não mude após a refatoração, validando através de testes de regressão.
+
+## 2. Estrutura da Aula (50 min)
+
+### Fase 1: Introdução e Exposição Dialogada (15 minutos)
+*Objetivo: Contextualizar o problema da duplicação e definir os princípios da extração de função.*
+
+1.  **Motivação (5 min):**
+    *   O professor apresenta um trecho curto de código Python com duplicação deliberada em um `if/else`.
+    *   Pergunta retórica à turma: *"Se precisarmos mudar a lógica aqui, teremos que alterar o arquivo duas vezes? E se fizermos uma mudança no futuro?"*
+    *   Introdução do conceito: **"Duplicação é o inimigo da manutenção"**.
+
+2.  **Conceito Teórico (5 min):**
+    *   Definição de **Extração de Função**: Dividir um bloco grande de código em duas partes menores, separadas por uma chamada a uma função definida anteriormente.
+    *   Princípios SOLID aplicados: O princípio da Responsabilidade Única (SRP) – cada função deve ter uma única razão de existir.
+    *   Regra de ouro: *"Se você precisa copiar e colar o mesmo código mais de duas vezes, ele deve ser uma função."*
+
+3.  **Diálogo Interativo (5 min):**
+    *   Perguntas ao quadro sobre os desafios comuns na extração:
+        *   Como lidar com variáveis globais?
+        *   O que acontece se a lógica for longa?
+        *   A importância da ordem de execução.
+
+### Fase 2: Resolução de Exercícios em Duplas (30 minutos)
+*Objetivo: Prática guiada na identificação, extração e validação.*
+
+1.  **Montagem do Ambiente (5 min):**
+    *   Distribuição dos materiais para as duplas:
+        *   Um computador por dupla com o IDE/Editor de código.
+        *   Arquivo `codigo_original.py`: Contém a lógica duplicada.
+        *   Arquivo `testes_regressao.py`: Contém os casos de teste fixos (usando `unittest` ou `pytest`).
+
+2.  **Análise e Extração (15 min):**
+    *   As duplas recebem o código original, que apresenta a mesma operação matemática realizada em três lugares diferentes com nomes de variáveis diferentes.
+    *   Tarefa: Identificar o trecho duplicado, criar a nova função, chamar-a nas linhas originais e salvar o resultado em `codigo_refatorado.py`.
+
+3.  **Execução e Validação (10 min):**
+    *   As duplas executam os testes fornecidos no código original (`testes_regressao.py`).
+    *   Executam novamente os mesmos testes no código refatorado.
+    *   Se um teste falhar, devem debugar até encontrar a causa da mudança de comportamento antes de prosseguir.
+
+### Fase 3: Avaliação e Feedback (5 minutos)
+*Objetivo: Verificação formal do aprendizado.*
+
+*   **Entrega:** Cada dupla entrega no quadro ou via sistema digital:
+    1.  Código antes da refatoração.
+    2.  Código após a refatoração.
+    3.  Execução dos testes (com print de saída).
+    4.  Breve explicação verbal (ou escrita rápida) sobre qual duplicação foi removida e como foram gerencidos os parâmetros.
+
+---
+
+## 3. Materiais Didáticos
+
+### A. Trecho de Código Original (Para exibição no quadro e distribuição)
+Este código simula um cálculo de taxa de juros composta com duplicação de lógica condicional.
+
+```python
+# codigo_original.py
+
+def calcular_juros_anual(prejuizo, taxa, anos):
+    # Primeira verificação duplicada
+    if prejuizo > 0:
+        resultado = prejuizo * (1 + taxa) ** anos
+    else:
+        resultado = prejuizo
+    
+    # Segunda verificação duplicada com mesma lógica
+    if prejuizo >= 0:
+        return resultado
+    else:
+        return resultado
+
+def calcular_juros_especifico(prejuizo, taxa, anos):
+    # Terceira verificação duplicada novamente
+    if prejuizo > 0:
+        valor_final = prejuizo * (1 + taxa) ** anos
+    else:
+        valor_final = prejuizo
+    
+    return valor_final
+
+# Chamadas principais que não usam a função auxiliar abaixo
+def simular_situacao_a(tipo, p, t, a):
+    if tipo == "A":
+        res1 = calcular_juros_anual(p, t, a)
+        res2 = calcular_juros_especifico(p, t, a)
+        print(f"Resultado A: {res1}, {res2}")
+
+def simular_situacao_b(tipo, p, t, a):
+    if tipo == "B":
+        res3 = calcular_juros_anual(p, t, a)
+        res4 = calcular_juros_especifico(p, t, a)
+        print(f"Resultado B: {res3}, {res4}")
+
+if __name__ == "__main__":
+    # Executa para teste manual
+    simular_situacao_a("A", 1000, 0.1, 5)
+    simular_situacao_b("B", -100, 0.1, 3)
+```
+
+### B. Testes de Regressão (Para distribuição)
+Os testes devem garantir que a saída seja exatamente a mesma antes e depois da refatoração.
+
+```python
+# testes_regressao.py
+
+import unittest
+from codigo_original import calcular_juros_anual, calcular_juros_especifico
+
+class TestRefatoracaoJuros(unittest.TestCase):
+    
+    def test_caso_positivo(self):
+        """Teste com valor positivo"""
+        resultado = calcular_juros_anual(1000, 0.1, 5)
+        self.assertEqual(resultado, 1610.51) # Valor esperado
+        
+    def test_caso_negativo_anual(self):
+        """Teste com valor negativo na função anual"""
+        resultado = calcular_juros_anual(-100, 0.1, 3)
+        self.assertEqual(resultado, -100) # Valor esperado (não aplica juros)
+        
+    def test_caso_negativo_especifico(self):
+        """Teste com valor negativo na função específica"""
+        resultado = calcular_juros_especifico(-50, 0.2, 2)
+        self.assertEqual(resultado, -50) # Valor esperado
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+### C. Gabarito Esperado para Extração
+Uma referência para o professor e alunos (não deve ser vista durante a aula).
+
+**Conceito de Duplicação Removida:**
+A lógica `if prejuizo > 0: ... else: ...` era repetida em três funções distintas, além da duplicação na estrutura de retorno. O código foi desmontado para isolar o cálculo matemático e a verificação condicional em uma única função helper.
+
+**Código Sugerido (`codigo_refatorado.py`):**
+
+```python
+# codigo_refatorado.py
+
+def calcular_juros(prejuizo, taxa, anos):
+    """Função extraída: Calcula juros compostos se prejuizo > 0, senão retorna o valor base."""
+    if prejuizo > 0:
+        return prejuizo * (1 + taxa) ** anos
+    else:
+        return prejuizo
+
+def calcular_juros_anual(prejuizo, taxa, anos):
+    return calcular_juros(prejuizo, taxa, anos)
+
+def calcular_juros_especifico(prejuizo, taxa, anos):
+    return calcular_juros(prejuizo, taxa, anos)
+
+# As funções principais continuam chamando a lógica agora de forma unificada
+def simular_situacao_a(tipo, p, t, a):
+    res1 = calcular_juros_anual(p, t, a)
+    res2 = calcular_juros_especifico(p, t, a)
+    print(f"Resultado A: {res1}, {res2}")
+
+def simular_situacao_b(tipo, p, t, a):
+    res3 = calcular_juros_anual(p, t, a)
+    res4 = calcular_juros_especifico(p, t, a)
+    print(f"Resultado B: {res3}, {res4}")
+
+if __name__ == "__main__":
+    simular_situacao_a("A", 1000, 0.1, 5)
+    simular_situacao_b("B", -100, 0.1, 3)
+```
+
+---
+
+## 4. Critérios de Avaliação
+
+Para a dupla receber nota máxima, deve ser entregue:
+1.  **Código Antes:** Deve mostrar claramente as duplicações identificadas.
+2.  **Código Depois:** Deveria apresentar o código limpo, com uma única função realizando o cálculo matemático e verificações repetidas.
+3.  **Testes Executados:** A saída do comando `python testes_regressao.py` deve ser idêntica à do código original (sem erros de assert).
+4.  **Explicação:** O estudante deve articular: *"Identifiquei que a lógica condicional e o cálculo matemático eram iguais em X, Y e Z locais. Extraí essa lógica para uma função auxiliar `calcular_juros` para evitar repetição de código e facilitar futuras manutenções."*

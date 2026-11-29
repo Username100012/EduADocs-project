@@ -1,0 +1,58 @@
+## Plano de Aula: LEFT JOIN em SQL - Clientes e Pedidos
+
+**Disciplina:** Banco de Dados / Sistemas de Gerenciamento de Banco de Dados
+**Público-Alvo:** Graduação em Computação
+**Tópico:** `LEFT JOIN` entre tabelas de Clientes e Pedidos
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Objetivo Geral:** Capacitar o estudante a utilizar a cláusula `LEFT JOIN` em SQL para combinar dados de duas tabelas, garantindo a inclusão de todos os registros da tabela da esquerda, mesmo que não haja correspondência na tabela da direita.
+
+**Objetivo Específico (Ao final da aula):** O estudante deverá ser capaz de escrever uma consulta SQL utilizando `LEFT JOIN` que liste **todos os clientes** e, se existirem, os pedidos associados a eles, preservando explicitamente os clientes que ainda não realizaram nenhum pedido.
+
+### 2. Metodologia de Ensino
+
+A aula será conduzida através de uma combinação de:
+1. **Exposição Dialogada (Teoria e Demonstração):** Apresentação conceitual do problema de junção e explicação detalhada da sintaxe e lógica do `LEFT JOIN`.
+2. **Prática Orientada (Exercícios em Duplas):** Aplicação imediata do conhecimento em cenários práticos.
+
+### 3. Materiais Necessários
+
+* **Equipamento:** Computador(es) com software SQLite instalado e configurado.
+* **Dados:** Duas tabelas pré-carregadas no SQLite:
+    * **Clientes:** `cliente_id` (PK), `nome_cliente`, `email`.
+    * **Pedidos:** `pedido_id` (PK), `cliente_id` (FK), `data_pedido`, `valor`.
+* **Visual:** Quadro branco ou projetor para anotações e demonstração de sintaxe.
+
+---
+
+### 4. Cronograma Detalhado (50 Minutos)
+
+| Tempo (Min.) | Fase da Aula | Atividades do Professor | Atividades do Aluno | Recursos |
+| :----------: | :--- | :--- | :--- | :--- |
+| **0-5 min** | **Introdução e Contextualização** | Apresentar o cenário de negócio: "Precisamos de um relatório que mostre *todos* os nossos clientes, mesmo aqueles que ainda não fizeram compras." Introduzir o problema de usar `INNER JOIN` neste cenário. | Escuta ativa, formulação de dúvidas iniciais. | Quadro |
+| **5-15 min** | **Exposição Teórica (O Conceito LEFT JOIN)** | Explicar a lógica do `LEFT JOIN`: "Mantém todas as linhas da tabela da ESQUERDA e combina com as linhas correspondentes da tabela da DIREITA. Se não houver correspondência, preenche com `NULL`." Demonstrar sintaticamente: `SELECT ... FROM TabelaA LEFT JOIN TabelaB ON TabelaA.ID = TabelaB.FK`. | Anotações, acompanhamento da explicação e exemplos teóricos. | Quadro, SQLite |
+| **15-20 min** | **Demonstração Prática (Mão na Massa)** | Executar um exemplo simples no SQLite usando as tabelas de Clientes e Pedidos. Mostrar como o `INNER JOIN` falharia em capturar clientes sem pedidos, e como o `LEFT JOIN` resolve isso. | Observação da execução no SQLite. | Computador com SQLite |
+| **20-40 min** | **Resolução de Exercícios em Duplas** | Distribuir um cenário de teste (ou pedir para os alunos criarem um pequeno cenário de teste). Orientar as duplas a escreverem a consulta SQL correta. Circular pela sala para tirar dúvidas conceituais e de sintaxe. | Trabalho colaborativo em duplas. Escrever a consulta `LEFT JOIN` no ambiente SQLite. | SQLite, Caderno/Notebook |
+| **40-45 min** | **Discussão e Correção** | Coletar as soluções das duplas (ou pedir que compartilhem em voz alta). Apresentar a consulta ideal e explicar por que o `NULL` aparece no campo `Pedidos` para os clientes sem compras. | Comparação das soluções, discussão sobre a interpretação do resultado (o significado dos `NULLs`). | Quadro |
+| **45-50 min** | **Conclusão e Avaliação** | Resumir o conceito chave (`LEFT JOIN` = Prioridade da Tabela da Esquerda). Distribuir o formato de avaliação. Reforçar a importância de identificar os `NULLs` como o indicador de ausência de registro. | Revisão final do conceito. Preparação para a entrega da avaliação. | Material de avaliação |
+
+---
+
+### 5. Estratégias de Avaliação
+
+**Formato:** Entrega individual (ao final da aula ou em atividade complementar).
+
+**O que deve ser entregue:**
+1. **A Consulta SQL:** O código exato utilizando `LEFT JOIN` para listar todos os clientes e seus pedidos.
+2. **A Tabela Resultante:** Um *print screen* ou cópia da tabela gerada pelo SQLite após a execução da consulta.
+3. **Identificação de NULLs:** Uma breve explicação (ou anotação) indicando quais linhas ou colunas contêm valores `NULL` e o que esses valores representam no contexto do negócio (i.e., "Clientes X, Y e Z possuem `NULL` no campo `pedido_id`, indicando que não possuem pedidos cadastrados.").
+
+### 6. Observações do Professor (Dicas para o Sucesso)
+
+* **Foco na Persistência:** Reforce constantemente que o objetivo do `LEFT JOIN` é *nunca perder* um registro da tabela da esquerda.
+* **Cuidado com a Sintaxe:** Certifique-se de que os alunos entendem a diferença entre `ON` (condição de junção) e `WHERE` (filtragem de resultados).
+* **Analogia:** Use a analogia de uma lista de alunos (Clientes) e uma lista de provas entregues (Pedidos). Se o aluno for a tabela da esquerda, ele deve aparecer na lista final, mesmo que não tenha feito nenhuma prova.

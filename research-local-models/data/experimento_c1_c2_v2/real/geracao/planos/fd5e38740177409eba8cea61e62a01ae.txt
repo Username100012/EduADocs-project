@@ -1,0 +1,124 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** Estruturas condicionais em Python  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá implementar uma estrutura `if/elif/else` que classifique um número inteiro como positivo, negativo ou zero.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas.  
+**Materiais:** Computador com Python 3, editor de código, enunciado do problema e quadro.  
+**Avaliação:** Entrega do código e demonstração da execução com um número positivo, um negativo e zero.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Contextualizar o uso de estruturas condicionais em programação e sua relevância no cotidiano do programador.
+
+**Atividade:**
+- A professor(a) inicia com uma pergunta:  
+  *“Você já se deparou com um programa que precisa tomar decisões com base em valores? Por exemplo, um sistema que classifica um número como positivo, negativo ou zero.”*  
+- Introduz o conceito de **estruturas condicionais** em Python (`if`, `elif`, `else`) como ferramentas essenciais para criar programas que tomam decisões com base em condições.
+- Apresenta o objetivo da aula: criar um programa que classifique números inteiros com base em suas propriedades.
+
+---
+
+### **2. Exposição Dialogada (10 minutos)**
+
+**Objetivo:** Explorar os conceitos de `if`, `elif` e `else` com exemplos claros.
+
+**Atividade:**
+- A professor(a) explica a sintaxe da estrutura condicional em Python:
+  
+  ```python
+  if condição:
+      bloco de código
+  elif outra_condição:
+      bloco de código
+  else:
+      bloco de código
+  ```
+
+- Mostra exemplos no quadro ou no computador:
+  - Exemplo 1:
+    ```python
+    numero = 5
+    if numero > 0:
+        print("Positivo")
+    elif numero < 0:
+        print("Negativo")
+    else:
+        print("Zero")
+    ```
+
+  - Exemplo 2: Com valores negativo e zero.
+  
+- Pergunta aos estudantes:  
+  *“Como podemos adaptar esse código para classificar qualquer número digitado pelo usuário?”*  
+- Introduz o conceito de **variável de entrada** (`input()`) e conversão para inteiro (`int()`).
+
+---
+
+### **3. Resolução de Exercício em Duplas (25 minutos)**
+
+**Objetivo:** Aplicar os conceitos aprendidos em um problema prático.
+
+**Atividade:**
+- Os estudantes são organizados em duplas e recebem um enunciado de exercício:
+  
+  **Enunciado do Problema:**
+  *“Escreva um programa em Python que leia um número inteiro do usuário e classifique-o como positivo, negativo ou zero.”*
+
+- Instruções para as duplas:
+  - Utilizar `input()` para obter o número.
+  - Converter o valor para inteiro.
+  - Implementar as condições `if`, `elif`, `else`.
+  - Imprimir a classificação do número.
+
+**Apoio da Professor(a):**
+- Circula pelas duplas para orientar e corrigir erros.
+- Incentiva a discussão entre os estudantes e a busca por soluções diferentes.
+
+---
+
+### **4. Apresentação e Avaliação (10 minutos)**
+
+**Objetivo:** Verificar a compreensão dos alunos e avaliar o desempenho.
+
+**Atividade:**
+- Cada dupla apresenta seu código e demonstra a execução com:
+  - Um número positivo (ex: 10)
+  - Um número negativo (ex: -5)
+  - O valor zero (ex: 0)
+- A professor(a) coleta os códigos e revisa as entregas para verificar:
+  - Correção da estrutura condicional
+  - Funcionamento com os três casos
+  - Uso adequado de `input()` e `int()`
+
+---
+
+### **5. Encerramento (5 minutos)**
+
+**Objetivo:** Reforçar o aprendizado e orientar a próxima aula.
+
+**Atividade:**
+- A professor(a) ressalta a importância de estruturas condicionais para a tomada de decisões em programas.
+- Solicita que os estudantes revisem o código e enviem para correção.
+- Anuncia a próxima aula, que abordará **estruturas de repetição** (`for` e `while`).
+
+---
+
+### **6. Recursos Complementares (opcional)**
+
+- Documentação oficial do Python sobre estruturas condicionais.
+- Exemplos de uso em situações reais (como validação de dados, controle de fluxo de programas, etc.).
+
+---
+
+### **7. Avaliação**
+
+- **Entrega do código** com os três casos testados.
+- **Demonstração da execução** do programa com os valores solicitados.
+- **Avaliação da compreensão** com base na resolução do exercício e na participação nas duplas.
+
+---
+
+**Fim da aula.**

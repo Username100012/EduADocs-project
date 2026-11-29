@@ -1,0 +1,103 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Especificação textual de casos de uso para reserva de salas  
+**Duração:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Objetivo de aprendizagem:** Ao final da aula, o estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+- **Objetivo:** Apresentar o conceito de casos de uso e sua importância na modelagem de sistemas.
+- **Conteúdo:**
+  - Definição de caso de uso.
+  - Componentes de um caso de uso: ator, pré-condição, fluxo principal, fluxo alternativo.
+  - Aplicação prática: caso de uso para reserva de salas.
+- **Método:** Exposição dialogada com perguntas e respostas.
+
+---
+
+### **2. Explicação teórica (10 minutos)**
+
+- **Objetivo:** Introduzir os conceitos e estrutura do caso de uso.
+- **Conteúdo:**
+  - **Ator:** Usuário que interage com o sistema (ex.: professor, aluno).
+  - **Pré-condição:** Condição que deve ser verdadeira para que o caso de uso seja executado (ex.: usuário autenticado).
+  - **Fluxo principal:** Sequência de ações que ocorrem quando tudo funciona conforme esperado.
+  - **Fluxo alternativo:** Sequência de ações que ocorrem em situações anormais ou de erro (ex.: sala indisponível).
+- **Método:** Explicação com exemplos e uso do quadro para ilustrar os conceitos.
+
+---
+
+### **3. Exemplo de caso de uso (15 minutos)**
+
+- **Objetivo:** Demonstrar como especificar um caso de uso para reserva de salas.
+- **Conteúdo:**
+  - **Título do caso de uso:** Reservar sala
+  - **Ator:** Usuário (professor ou aluno)
+  - **Pré-condição:** O usuário está autenticado no sistema.
+  - **Fluxo principal:**
+    1. O usuário seleciona a sala desejada.
+    2. O usuário seleciona a data e horário da reserva.
+    3. O sistema verifica a disponibilidade da sala.
+    4. O sistema confirma a reserva e envia uma notificação ao usuário.
+  - **Fluxo alternativo (sala indisponível):**
+    1. O usuário seleciona a sala desejada.
+    2. O usuário seleciona a data e horário da reserva.
+    3. O sistema verifica a disponibilidade da sala.
+    4. O sistema informa ao usuário que a sala está indisponível.
+    5. O sistema sugere outras opções de sala ou data/horário.
+- **Método:** Explicação com diagrama no quadro e uso de papel e lápis para anotações.
+
+---
+
+### **4. Resolução de exercícios em duplas (15 minutos)**
+
+- **Objetivo:** Aplicar os conceitos em prática.
+- **Atividade:** Os alunos trabalham em duplas para especificar um caso de uso de reserva de sala com os elementos solicitados.
+- **Instruções:**
+  - Cada dupla deve criar um caso de uso com os elementos: ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade.
+  - Os alunos devem escrever a especificação textual em papel.
+  - O professor circula entre as duplas para orientar e verificar o progresso.
+- **Método:** Trabalho em duplas com orientação do professor.
+
+---
+
+### **5. Apresentação e correção (5 minutos)**
+
+- **Objetivo:** Verificar a compreensão e corrigir eventuais erros.
+- **Atividade:**
+  - Cada dupla apresenta seu caso de uso por 2 minutos.
+  - O professor avalia a estrutura e a precisão da especificação.
+  - Comentários e correções são feitos em tempo real.
+- **Método:** Apresentação oral com feedback.
+
+---
+
+### **6. Encerramento (5 minutos)**
+
+- **Objetivo:** Revisar os pontos principais e orientar a entrega.
+- **Conteúdo:**
+  - Resumo dos componentes de um caso de uso.
+  - Importância do fluxo alternativo na modelagem de sistemas.
+  - Aula finalizada. Estudantes devem entregar a especificação textual e demonstrar como o fluxo alternativo trata a indisponibilidade da sala.
+- **Método:** Exposição dialogada com perguntas finais.
+
+---
+
+### **Avaliação:**
+
+- **Entrega:** O estudante deverá entregar a especificação textual do caso de uso.
+- **Demonstração:** O estudante deve explicar como o fluxo alternativo trata a tentativa de reserva de sala indisponível.
+- **Critérios:** Precisão dos elementos (ator, pré-condição, fluxo principal, fluxo alternativo), clareza e coerência da especificação.
+
+---
+
+**Materiais necessários:**
+- Papel e lápis
+- Quadro para ilustração
+- Modelo textual de caso de uso (como referência)
+
+--- 
+
+**Nota:** Este plano de aula pode ser adaptado conforme a necessidade do professor e o conteúdo do curso.

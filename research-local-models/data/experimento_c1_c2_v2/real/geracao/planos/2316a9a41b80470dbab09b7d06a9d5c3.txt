@@ -1,0 +1,113 @@
+# Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Disciplina:** Introdução à Programação / Fundamentos de Algoritmos  
+**Nível:** Graduação em Computação  
+**Tópico:** Estruturas de Repetição – Laço `for` e Acumulação  
+**Duração:** 50 minutos  
+**Recursos Necessários:** Computadores com Python 3, Editor de Código (VS Code, PyCharm ou similar), Quadro branco, Enunciado impresso/projetado.
+
+---
+
+## 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a sintaxe e a lógica do laço `for` em Python.
+*   Diferenciar a estrutura básica do laço da aplicação de variáveis acumuladoras.
+*   Implementar um algoritmo que realize uma soma iterativa (acumulação).
+*   Depurar erros comuns relacionados à inicialização e atualização de variáveis no loop.
+
+## 2. Estrutura da Aula
+
+### Fase 1: Exposição Dialogada e Contextualização (15 minutos)
+
+**Contextualização:**
+*   **Objetivo:** Introduzir o problema da soma de inteiros sem usar loops (`while`), focando na elegância e concisão do `for`.
+*   **Atividade do Professor:** Apresentar um cenário hipotético: "Precisamos somar todos os números de 1 até N, mas não queremos escrever uma lista gigante ou repetir a soma manualmente."
+*   **Dialogo com os Alunos:**
+    *   *Prof:* "Como faríamos isso em Pseudocódigo?"
+    *   *Aluno:* "Inicializo `soma` como 0. Passo de 1 até N, somando ao `soma` a cada passo."
+    *   *Prof:* "Correto. Em Python, temos duas formas principais: `while` e `for`. Hoje vamos focar no `for`, pois ele é nativo para iterar sobre sequências fixas como intervalos numéricos ou listas."
+
+**Revisão Rápida:**
+*   Explicar rapidamente a diferença entre `range(start, stop, step)`. Destacar que o valor de parada (`stop`) **não** é incluído no intervalo.
+    *   Exemplo: `range(1, 6)` gera `[1, 2, 3, 4, 5]`.
+
+### Fase 2: Desenvolvimento Guiado e Resolução de Exercício (20 minutos)
+
+**Divisão do Tempo:**
+*   **Minutos 0-10:** Explicação da sintaxe com exemplos no quadro.
+*   **Minutos 10-20:** Atividades em duplas.
+
+#### Atividade em Duplas: "A Máquina de Soma"
+
+**Instruções para o Professor:**
+Distribua entre os computadores (ou projetado na tela) o seguinte fluxo de trabalho:
+
+1.  **Leitura do Enunciado:**
+    *   Escrever no quadro: *"Crie um programa que leia um inteiro positivo `N`. Calcule a soma dos inteiros de 1 até `N` utilizando um laço `for`. Ao final, exiba o valor total."*
+
+2.  **Roteiro de Programação (Passo a Passo para os alunos):**
+    *   **Variáveis:** Declare variáveis para entrada (`n`) e resultado (`soma`).
+    *   **Inicialização:** Defina `soma = 0` antes do loop. Pergunte aos alunos: "Por que iniciamos com 0?" (Resposta esperada: Para acumular o primeiro valor adicionado corretamente).
+    *   **O Loop:** Utilize `for i in range(1, n + 1):`.
+        *   *Dica:* Lembrar que `range` não inclui o último número, então precisamos de `n + 1`.
+    *   **A Acumulação:** Dentro do loop, execute `soma += i`.
+    *   **Saída:** Imprima a mensagem final.
+
+3.  **Desafio Adicional (Para grupos mais ágeis):**
+    *   Peça para comentarem o código indicando onde ocorre a inicialização e onde a atualização acontece.
+
+**Monitoramento:**
+*   O professor circula pela sala, verificando se os alunos estão utilizando `range(1, n + 1)` e não confundindo com `range(1, n)`.
+*   Ajuda com erros de sintaxe ou lógica básica.
+
+### Fase 3: Avaliação Formativa (15 minutos)
+
+**Entrega do Trabalho:**
+Os estudantes devem entregar o arquivo `.py` completo na tela.
+
+**Critérios de Aceitação:**
+O código deve ser funcional e contiver, além da lógica principal, a **Tabela de Rastreamento** solicitada abaixo para os casos de teste específicos:
+1.  Entrada `N = 1` (Soma esperada: 1)
+2.  Entrada `N = 5` (Soma esperada: 1+2+3+4+5 = 15)
+
+**Requisito Específico da Tabela:**
+O código deve imprimir, ao final da execução, uma tabela mostrando a evolução da soma para o limite informado. Exemplo visual esperado:
+
+```text
+Limite N=5
+Passo | Valor Iterado (i) | Soma Acumulada
+------|-------------------|---------------
+Início|                   | 0
+  1   | 1                 | 1
+  2   | 2                 | 3
+  3   | 3                 | 6
+  4   | 4                 | 10
+  5   | 5                 | 15
+Soma Total: 15
+```
+
+*(Nota para o professor: Peça que os alunos implementem uma lógica simples de impressão dentro do loop, antes da soma final, ou uma lista para armazenar os passos se preferirem. O foco é visualizar o processo de acumulação).*
+
+---
+
+## 3. Recursos Didáticos e Materiais
+
+*   **Computadores:** Cada estudante ou par com acesso ao terminal/IDE Python 3.
+*   **Quadro Branco:** Para escrever pseudocódigo, exemplos de `range()` e a estrutura da tabela de rastreamento solicitada.
+*   **Enunciado do Problema:** Documento ou PDF digitalizado contendo o problema da soma de inteiros.
+
+## 4. Roteiro para o Professor (Resumo dos Pontos Chave)
+
+1.  **Sintaxe:** `for variavel in range(inicio, fim, passo):`
+2.  **Lógica de Acumulação:**
+    *   `soma = 0` (Inicialização crítica).
+    *   `soma += i` (Atualização dentro do bloco).
+3.  **Pitfalls Comuns:**
+    *   Esquecer de adicionar 1 ao fim do `range` (`range(1, n)` para N=5 só vai até 4).
+    *   Iniciar a soma com um valor não zero (ex: `soma = 1`).
+    *   Tentar somar a variável de controle (`i`) antes de inicializar a soma.
+
+## 5. Fechamento da Aula (Opcional - se houver tempo sobrando)
+
+Revisão rápida dos erros mais frequentes observados durante o monitoramento e encerramento do tópico para a próxima aula (que pode abordar estruturas condicionais ou laços aninhados).

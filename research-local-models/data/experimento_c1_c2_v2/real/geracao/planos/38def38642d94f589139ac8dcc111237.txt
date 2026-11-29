@@ -1,0 +1,75 @@
+# Plano de Aula: Especificação Textual de Casos de Uso
+
+**Curso:** Graduação em Computação  
+**Disciplina:** Engenharia de Software / Análise e Projeto de Sistemas  
+**Tópico:** Especificação textual de casos de uso (Caso prático: Reserva de Salas)  
+**Duração:** 50 minutos  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Identificar os atores e seus objetivos no contexto de um sistema de reserva de salas.
+*   Estruturar a especificação textual de um caso de uso utilizando as seções padrão: Pré-condições, Fluxo Principal (básico) e Fluxos Alternativos.
+*   Modelar corretamente uma exceção específica (indisponibilidade da sala) dentro do fluxo alternativo.
+
+### 2. Metodologia
+*   **Exposição Dialogada:** O professor apresenta os conceitos fundamentais, guiando a turma com perguntas para garantir compreensão antes de avançar.
+*   **Resolução de Exercícios em Duplas:** Os alunos trabalham colaborativamente para escrever a especificação completa em papel, utilizando o quadro como suporte para discussões rápidas.
+
+### 3. Materiais Necessários
+*   Descrição simplificada do sistema de reserva de salas (texto impresso ou projetado).
+*   Papel e lápis/caneta para cada dupla.
+*   Quadro branco e pincéis para demonstrações.
+*   Modelo textual de referência (padrão UML/OOTB) disponível no quadro ou material distribuído.
+
+### 4. Desenvolvimento da Aula (Cronograma de 50 min)
+
+#### **A. Introdução e Contextualização (10 minutos)**
+*   **Apresentação do Cenário:** O professor projeta ou lê em voz alta a descrição breve do sistema: *"Um sistema que permite professores e alunos reservarem salas de aula para palestras, evitando conflitos de horário."*
+*   **Diálogo Inicial:**
+    *   Pergunta à turma: "Quem pode usar este sistema?" (Definição dos Atores).
+    *   Pergunta: "O que acontece se duas pessoas tentarem reservar a mesma sala no mesmo horário?" (Introdução ao conceito de exceção/fluxo alternativo).
+*   **Revisão Rápida:** Breve recapitulação da estrutura padrão de especificação textual (Título, Atores, Pré-condições, Fluxo Principal, Fluxos Alternativos).
+
+#### **B. Exposição Dialogada sobre Estrutura (10 minutos)**
+*   O professor escreve no quadro um modelo genérico:
+    ```text
+    Caso de Uso: [Nome]
+    Atores: [Lista]
+    Pré-condições: [O que deve existir antes]
+    Fluxo Principal:
+      1. [Ação do Ator]
+      2. [Resposta do Sistema]
+      ...
+    Fluxos Alternativos (Exceções):
+      <n> : Se [Condição de Erro], então [Sistema responde X].
+    ```
+*   **Discussão:** Explicar a diferença entre o "Fluxo Principal" (o melhor caso, sem erros) e o "Fluxo Alternativo" (tratamento de exceções). Enfatizar que o fluxo alternativo deve ser ligado a um passo específico do fluxo principal onde a falha pode ocorrer.
+
+#### **C. Atividade Prática em Duplas (20 minutos)**
+*   **Instrução:** Os alunos se organizam em duplas. Cada dupla recebe uma folha com o rascunho e o modelo textual no verso.
+*   **Desafio:** Especificar o caso de uso "Reservar Sala".
+    *   **Atores:** Professor, Aluno.
+    *   **Pré-condições:** O usuário deve estar logado; a sala deve existir no sistema.
+    *   **Fluxo Principal:** Selecionar sala -> Selecionar data/horário -> Confirmar reserva -> Sistema exibe sucesso.
+    *   **Fluxo Alternativo (Obrigatório):** Tratamento para "Sala Indisponível" (já reservada ou manutenção).
+*   **Papel do Professor:** Circula pela sala, observando as duplas, esclarecendo dúvidas pontuais e verificando se estão seguindo a estrutura correta. Intervém apenas se necessário, evitando fazer a tarefa pelos alunos.
+
+#### **D. Encerramento e Avaliação (10 minutos)**
+*   **Troca de Trabalhos (Opcional/Breve):** Se o tempo permitir, as duplas trocam os papeis para uma revisão rápida em grupo (5 min). Caso não haja tempo, o professor pede que algumas duplas leiam seus fluxos alternativos.
+*   **Avaliação Oral e Entrega:**
+    *   O professor solicita a entrega do papel com a especificação escrita.
+    *   Seleciona 1 ou 2 duplas para projetar sua resposta no quadro (ou lerem em voz alta).
+    *   **Foco da Pergunta de Avaliação:** "Expliquem exatamente onde, no Fluxo Principal, o sistema detecta que a sala está indisponível e qual é a ação do Fluxo Alternativo associado."
+*   **Feedback Final:** O professor destaca os pontos fortes das especificações entregues e corrige erros comuns na definição dos fluxos alternativos (ex: não vincular à etapa correta do fluxo principal).
+
+### 5. Critérios de Avaliação
+A nota da atividade será baseada em:
+1.  **Estrutura Completa:** O texto possui título, atores, pré-condições, fluxo principal e pelo menos um fluxo alternativo.
+2.  **Lógica do Fluxo Alternativo:** A especificação demonstra claramente como o sistema lida com a indisponibilidade da sala (ex: "Se a consulta de disponibilidade retorna falso, então interromper fluxo e notificar usuário").
+3.  **Clareza:** A linguagem é precisa e descreve as ações do sistema e do ator de forma não ambígua.
+
+### 6. Referências Sugeridas para o Professor
+*   Booch, G., Rumbaugh, J., & Jacobson, I. (2005). *The Unified Modeling Language User Guide*. Addison-Wesley. (Capítulos sobre especificação textual de casos de uso).
+*   Material de apoio: Padrão UML 2.5 para especificação de casos de uso.

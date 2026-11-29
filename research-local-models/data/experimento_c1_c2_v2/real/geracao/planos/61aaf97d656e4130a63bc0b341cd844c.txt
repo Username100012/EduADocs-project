@@ -1,0 +1,122 @@
+**PLANO DE AULA**
+
+---
+
+### **Título da Aula:**  
+**Estruturas de Repetição em Python – Laço for para somar inteiros**
+
+---
+
+### **Tópico:**  
+O tópico da aula é estruturas de repetição em Python.  
+Nível de ensino: Graduação em Computação  
+Duração: 50 minutos  
+Metodologia: Exposição dialogada seguida de resolução de exercícios em duplas  
+Materiais: Computador com Python 3, editor de código, enunciado do problema, quadro  
+Avaliação: Entrega do código e tabela de rastreamento da soma acumulada para os limites 1 e 5  
+
+---
+
+### **Objetivo de Aperfeiçoamento:**  
+Ao final da aula, o estudante deverá implementar um laço **for** que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+
+---
+
+### **Conteúdo a ser abordado:**
+
+1. **Introdução às estruturas de repetição**  
+   - Conceitos de **laços** em Python  
+   - Por que usamos laços: repetir ações  
+   - Tipos de laços: `while` e `for`  
+   - Foco: **laço for** como estrutura de repetição eficiente  
+
+2. **Exemplo prático: Soma de inteiros de 1 a n**  
+   - Problema: Dado um inteiro positivo `n`, calcular a soma de todos os números inteiros de 1 até `n`  
+   - Fórmula alternativa (para contextualizar): `S = n*(n+1)/2`  
+   - Objetivo: Implementar com laço `for`, **sem usar a fórmula direta**
+
+3. **Estrutura do laço for**  
+   - Sintaxe: `for i in range(1, n+1):`  
+   - Inicialização, condição, atualização  
+   - Uso do `range(start, stop+1)` para incluir o limite  
+   - Operação de soma acumulada com variável `soma`
+
+---
+
+### **Procedimento da Aula:**
+
+#### **1. Exposição Dialogada (15 minutos)**  
+- O professor apresenta o conceito de **laços** e o foco da aula: **laço for**  
+- Explica o problema: somar inteiros de 1 até um número informado  
+- Mostra o código-fonte com comentários  
+- Discute o funcionamento do `range()`  
+- Perguntas frequentes:  
+  - “Por que usamos `range(1, n+1)` e não `range(n)`?”  
+  - “O que acontece se o limite for 5?”  
+- Exemplo na prática (na tela):  
+  ```python
+  n = 5
+  soma = 0
+  for i in range(1, n+1):
+      soma = soma + i
+  print(soma)  # Saída: 15
+  ```
+
+#### **2. Atividade em Duplas (30 minutos)**  
+- Dividir os alunos em duplas  
+- Cada dupla recebe:  
+  - Computador com Python 3 instalado  
+  - Editor de código (ex: IDLE, VS Code, ou online)  
+  - Enunciado impresso:  
+    > "Implemente um programa que, dado um inteiro positivo `n`, calcule a soma dos inteiros de 1 até `n` usando um laço for. Use variáveis para armazenar o número iterado (`i`) e a soma acumulada (`soma`)."  
+  - Roteiro de rastreamento para o limite `n = 5`  
+- As duplas desenvolvem e testam o código  
+- Monitoramento do professor e apoio individual  
+- Troca de soluções entre as duplas  
+
+#### **3. Reunião Final (5 minutos)**  
+- Leitura rápida de alguns códigos  
+- Correções comuns (ex: erro de `n+1`, uso de `range(n)` sem +1)  
+- Apresentação do que foi aprendido  
+
+---
+
+### **Atividades do Aluno:**
+
+1. Desenvolver o programa com laço `for` para somar inteiros de 1 até `n`  
+2. Criar uma **tabela de rastreamento** para o limite `n = 5`  
+   | Passo | i | soma anterior | soma atual (soma anterior + i) |
+   |-------|---|----------------|-------------------------------|
+   | 1     | 1 | 0              | 1                             |
+   | 2     | 2 | 1              | 3                             |
+   | 3     | 3 | 3              | 6                             |
+   | 4     | 4 | 6              | 10                            |
+   | 5     | 5 | 10             | 15                            |
+   | Fim   | — | —              | 15                            |
+
+3. **Entrega**: código-fonte e tabela de rastreamento (PDF ou imagem)
+
+---
+
+### **Avaliação:**
+
+- **Avaliação formativa**:  
+  - Participação na atividade em duplas  
+  - Correção do código e da tabela de rastreamento  
+
+- **Avaliação sumativa (entrega):**  
+  - Código-fonte funcional com laço `for`  
+  - Tabela de rastreamento correta para `n = 5`  
+  - Mostra compreensão do fluxo de execução
+
+---
+
+### **Observações do Professor:**  
+- Incentive os alunos a usar variáveis claramente nomeadas  
+- Verifique se o limite `n` é positivo  
+- A tabela de rastreamento deve mostrar o progresso da soma  
+- Substitua `n = 5` por outro valor para testar  
+
+--- 
+
+**Fim do Plano de Aula**

@@ -1,0 +1,134 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** LEFT JOIN entre clientes e pedidos  
+**Duração:** 50 minutos  
+**Objetivo:** O aluno deverá ser capaz de escrever uma consulta SQL com LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.  
+**Recursos:** Computadores com SQLite, tabelas de clientes e pedidos com dados de exemplo, quadro branco.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+Boa tarde, turma! Hoje vamos falar sobre uma operação fundamental em SQL, o **LEFT JOIN**.  
+Você já ouviu falar sobre junções de tabelas em SQL?  
+*Espera respostas...*
+
+**Professor:**  
+Muito bem! Vamos recordar: a junção é uma forma de combinar dados de duas ou mais tabelas. Já vimos o INNER JOIN, que retorna apenas os registros que existem em ambas as tabelas. Mas, e se quisermos **preservar** os registros da tabela da esquerda, mesmo que não existam correspondentes na tabela da direita?  
+*Espera respostas...*
+
+**Professor:**  
+Exatamente! Isso é o que o **LEFT JOIN** faz. Hoje, vamos explorar o LEFT JOIN entre as tabelas **clientes** e **pedidos**, e ver como podemos listar todos os clientes, mesmo aqueles que não têm pedidos, com valores **NULL** para os campos de pedidos.
+
+---
+
+### **2. Exposição e Explicação (10 minutos)**
+
+**Professor:**  
+Vamos abrir o SQLite e criar duas tabelas simples: **clientes** e **pedidos**.  
+Vamos ver um exemplo de dados:
+
+#### **Tabela clientes**
+| id_cliente | nome_cliente |
+|------------|--------------|
+| 1          | João         |
+| 2          | Maria        |
+| 3          | Pedro        |
+
+#### **Tabela pedidos**
+| id_pedido | id_cliente | valor_pedido |
+|-----------|------------|--------------|
+| 101       | 1          | 200,00       |
+| 102       | 1          | 150,00       |
+| 103       | 2          | 300,00       |
+
+**Professor:**  
+Agora, se fizermos um INNER JOIN entre essas tabelas, só veremos os clientes que têm pedidos. Mas se usarmos o LEFT JOIN, veremos todos os clientes, e os que não têm pedidos terão **NULL** nos campos da tabela pedidos.
+
+**Professor:**  
+Vamos ver o que acontece quando usamos a consulta:  
+```sql
+SELECT clientes.id_cliente, clientes.nome_cliente, pedidos.id_pedido, pedidos.valor_pedido
+FROM clientes
+LEFT JOIN pedidos
+ON clientes.id_cliente = pedidos.id_cliente;
+```
+
+**Professor:**  
+Vamos executar essa consulta no SQLite e ver o resultado.  
+*Exibe a tabela resultante no quadro.*
+
+#### **Resultado da consulta:**
+| id_cliente | nome_cliente | id_pedido | valor_pedido |
+|------------|--------------|-----------|--------------|
+| 1          | João         | 101       | 200,00       |
+| 1          | João         | 102       | 150,00       |
+| 2          | Maria        | 103       | 300,00       |
+| 3          | Pedro        | NULL      | NULL         |
+
+**Professor:**  
+Perceberam que o cliente Pedro não tem pedidos, então os campos do pedidos ficam com **NULL**. Isso é importante para evitar a perda de dados.
+
+---
+
+### **3. Exercício em Duplas (20 minutos)**
+
+**Professor:**  
+Agora, vamos dividir a turma em duplas. Cada dupla receberá um conjunto de tabelas com dados diferentes (números de clientes e pedidos variados), e deverá:
+
+1. Escrever uma consulta SQL com LEFT JOIN para listar todos os clientes e seus pedidos.
+2. Executar a consulta no SQLite.
+3. Identificar quais clientes não têm pedidos, marcando os campos correspondentes como **NULL**.
+4. Entregar a consulta SQL e a tabela resultante.
+
+**Professor:**  
+Lembre-se de preservar todos os clientes, mesmo aqueles que não têm pedidos. Use a cláusula LEFT JOIN e verifique os resultados com o SQLite.
+
+**Professor:**  
+Vamos dar 20 minutos para resolver o exercício. Estarei andando pela sala para ajudar se precisarem.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Professor:**  
+Agora, vamos reunir as duplas e pedir que apresentem suas consultas e resultados.  
+
+**Professor:**  
+Você conseguiu preservar todos os clientes, mesmo aqueles que não têm pedidos?  
+*Espera respostas...*
+
+**Professor:**  
+Muito bem! Vamos ver alguns exemplos de consultas corretas.  
+*Espera apresentações...*
+
+**Professor:**  
+Vamos reforçar: o LEFT JOIN é muito útil quando queremos **preservar os dados da tabela da esquerda**, mesmo que não haja correspondência na tabela da direita. E os campos da tabela da direita que não têm correspondência ficam com **NULL**.
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Professor:**  
+No final da aula, cada estudante deverá entregar:
+
+- A **consulta SQL** com LEFT JOIN.
+- A **tabela resultante** da consulta.
+- **Identificar** quais clientes não têm pedidos e os campos correspondentes com **NULL**.
+
+**Professor:**  
+Vamos passar para a próxima aula com o conceito de LEFT JOIN bem claro e a habilidade de aplicá-lo em consultas reais. Até a próxima!
+
+---
+
+**Observações:**
+- As tabelas podem ser criadas no SQLite com comandos como:
+  ```sql
+  CREATE TABLE clientes (id_cliente INTEGER PRIMARY KEY, nome_cliente TEXT);
+  CREATE TABLE pedidos (id_pedido INTEGER PRIMARY KEY, id_cliente INTEGER, valor_pedido REAL);
+  ```
+- Os dados podem ser inseridos com `INSERT INTO` para cada tabela.
+
+--- 
+
+**Fim da aula.**

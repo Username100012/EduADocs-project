@@ -1,0 +1,159 @@
+**Plano de Aula: Listas em Python**
+
+---
+
+### **Disciplina:** Introdução à Programação  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Tópico:** Listas em Python  
+**Objetivo da Aula:**  
+- Entender o conceito de listas em Python  
+- Aprender a manipular listas (acesso, iteração, operações)  
+- Resolver um problema prático: criar uma nova lista com apenas números pares de uma lista de inteiros, preservando a ordem original  
+- Aplicar o conhecimento em um exercício em duplas  
+
+---
+
+## **1. Introdução (5 minutos)**
+
+**Objetivo:** Relembrar o conceito de listas e apresentar o problema a ser resolvido.
+
+**Atividade:**  
+- Iniciar com uma pergunta aberta:  
+  *“O que é uma lista em Python? Em quais situações elas são úteis?”*  
+- Introduzir o conceito de listas como estruturas de dados que armazenam uma coleção de elementos, que podem ser de diferentes tipos, mas geralmente homogêneos (ex: inteiros, strings, etc.).
+
+**Exemplo no Quadro:**  
+```python
+numeros = [10, 7, 15, 2, 8, 1]
+print(numeros)
+```
+
+**Resposta esperada:**  
+- Listas são coleções ordenadas de elementos, acessíveis por índice.  
+- Podem ser criadas com colchetes `[]`.  
+- Podem conter qualquer tipo de dado, mas normalmente são usadas com elementos do mesmo tipo.
+
+---
+
+## **2. Exposição Dialogada (10 minutos)**
+
+**Objetivo:** Explorar as operações básicas com listas e apresentar o problema a ser resolvido.
+
+**Perguntas para Discussão:**  
+- *“Como acessar o primeiro elemento de uma lista?”*  
+- *“Como verificar se um elemento está na lista?”*  
+- *“Como percorrer todos os elementos de uma lista com um loop?”*  
+- *“Como criar uma nova lista com apenas os números pares de uma lista de inteiros?”*
+
+**Exemplo de Loop com Listas no Quadro:**
+
+```python
+numeros = [10, 7, 15, 2, 8, 1]
+for num in numeros:
+    print(num)
+```
+
+**Resposta esperada:**  
+- O loop `for` permite percorrer todos os elementos da lista.  
+- Podemos verificar se o número é par com `num % 2 == 0`.
+
+---
+
+## **3. Resolução do Problema (15 minutos)**
+
+**Objetivo:** Resolver o problema de criar uma nova lista com apenas números pares da lista original, preservando a ordem.
+
+**Exemplo de Lista de Exemplo no Quadro:**
+
+```python
+numeros = [10, 7, 15, 2, 8, 1]
+```
+
+**Pergunta:**  
+*“Como criar uma nova lista com apenas os números pares da lista acima?”*
+
+**Resposta Esperada:**  
+```python
+numeros_pares = [num for num in numeros if num % 2 == 0]
+print(numeros_pares)
+```
+
+**Explicação:**  
+- A list comprehension cria uma nova lista.  
+- O critério `num % 2 == 0` seleciona apenas os números pares.  
+- A ordem da lista original é preservada.
+
+---
+
+## **4. Atividade em Duplas (15 minutos)**
+
+**Objetivo:** Aplicar o conhecimento em um exercício prático.
+
+**Instruções:**  
+- Os alunos serão divididos em duplas.  
+- Cada dupla receberá uma lista de inteiros.  
+- Eles devem criar uma nova lista com apenas os números pares, preservando a ordem.  
+- Eles devem entregar o código e testar com os seguintes casos:
+
+### **Casos de Teste:**
+
+1. **Lista vazia:** `[]`  
+   → Resultado esperado: `[]`
+
+2. **Lista sem números pares:** `[1, 3, 5, 7]`  
+   → Resultado esperado: `[]`
+
+3. **Lista com valores repetidos:** `[2, 4, 2, 6, 2]`  
+   → Resultado esperado: `[2, 4, 2, 6, 2]`
+
+**Exemplo de Código Esperado:**
+
+```python
+def filtrar_pares(numeros):
+    return [num for num in numeros if num % 2 == 0]
+
+# Teste 1
+print(filtrar_pares([]))  # Saída: []
+
+# Teste 2
+print(filtrar_pares([1, 3, 5, 7]))  # Saída: []
+
+# Teste 3
+print(filtrar_pares([2, 4, 2, 6, 2]))  # Saída: [2, 4, 2, 6, 2]
+```
+
+---
+
+## **5. Avaliação e Conclusão (5 minutos)**
+
+**Objetivo:** Verificar a compreensão do conteúdo e entregar a atividade.
+
+**Passos:**  
+- Cada dupla apresenta seu código e demonstra os resultados dos três casos de teste.  
+- O professor faz uma correção rápida e ressalta os pontos principais:  
+  - Listas em Python são flexíveis e úteis.  
+  - List comprehensions são uma forma concisa de criar listas.  
+  - Preservar a ordem original é essencial em alguns cenários.
+
+---
+
+## **Materiais Necessários:**
+
+- Computadores com Python 3 instalado  
+- Editor de código (ex: VS Code, PyCharm, ou IDLE)  
+- Listas de exemplo (disponíveis no quadro ou em um arquivo de texto)  
+- Quadro branco ou lousa para demonstrações
+
+---
+
+## **Referências Adicionais:**
+
+- Documentação oficial do Python: https://docs.python.org/3/tutorial/datastructures.html  
+- Guia de list comprehensions: https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions
+
+---
+
+## **Observação Final:**
+
+O plano de aula é estruturado para promover o aprendizado ativo, com foco na prática e na resolução de problemas reais. A dupla trabalha em conjunto, incentivando a colaboração e a troca de conhecimento entre os estudantes.

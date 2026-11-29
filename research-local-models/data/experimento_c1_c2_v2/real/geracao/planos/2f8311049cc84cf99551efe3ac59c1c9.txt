@@ -1,0 +1,105 @@
+## Plano de Aula: SELECT e WHERE em SQL
+
+**Disciplina:** Banco de Dados (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Consultas Básicas em SQL: `SELECT` e `WHERE`
+**Duração:** 50 minutos
+**Objetivo Geral:** Capacitar os alunos a consultar dados de um banco de dados relacional utilizando as cláusulas `SELECT` e `WHERE` em SQL, aplicando filtros específicos.
+
+---
+
+### 1. Objetivos de Aprendizagem Específicos (Ao final da aula, o estudante deverá ser capaz de):
+
+1. **Compreender** a função da cláusula `SELECT` para especificar colunas desejadas.
+2. **Dominar** o uso da cláusula `WHERE` para filtrar registros com base em condições lógicas.
+3. **Escrever** uma consulta SQL funcional que selecione o nome e o preço de produtos cujo preço seja estritamente superior a 100.
+
+### 2. Materiais e Recursos:
+
+* **Hardware:** Computadores com acesso à internet e software SQLite instalado.
+* **Software:** SQLite (ou outro SGBD leve como PostgreSQL/MySQL, se preferir, mas manter o SQLite simplifica a configuração).
+* **Dados de Exemplo:** Uma tabela de `Produtos` pré-carregada com dados variados (ver anexo de exemplo).
+* **Recursos Visuais:** Quadro branco ou projetor para anotações e demonstração.
+
+### 3. Estrutura da Aula (Cronograma Detalhado - 50 Minutos)
+
+| Fase | Atividade | Duração Estimada | Metodologia | Foco Principal |
+| :--- | :--- | :--- | :--- | :--- |
+| **Introdução** | Revisão e Contextualização | 5 min | Exposição Dialogada | Por que precisamos consultar dados? O papel do SQL. |
+| **Desenvolvimento 1** | Conceito de `SELECT` | 10 min | Exposição Dialogada + Demonstração | Sintaxe básica: `SELECT coluna1, coluna2 FROM tabela`. |
+| **Desenvolvimento 2** | Conceito de `WHERE` | 15 min | Exposição Dialogada + Demonstração | Sintaxe de filtragem: `WHERE condicao`. Operadores de comparação (`>`, `<`, `=`, `!=`). |
+| **Prática Guiada** | Resolução de Exercícios em Duplas | 15 min | Resolução Colaborativa (Mão na massa) | Aplicação prática das duas cláusulas em cenários diferentes. |
+| **Conclusão e Avaliação** | Desafio Final e Entrega | 5 min | Orientação e Instrução | Apresentação do desafio final e das regras de entrega. |
+
+---
+
+### 4. Detalhamento das Atividades
+
+#### A. Introdução (5 minutos)
+
+* **Abertura (Pergunta Geradora):** "Se o banco de dados é um grande armazém de informações, como nós, programadores, conseguimos pedir apenas os itens específicos que precisamos sem ter que ler tudo?"
+* **Contextualização:** Apresentar SQL como a linguagem padrão para comunicação com bancos de dados relacionais.
+* **Objetivo da Aula:** Focar em como *filtrar* e *selecionar* dados, introduzindo `SELECT` e `WHERE`.
+
+#### B. Desenvolvimento 1: O Poder do `SELECT` (10 minutos)
+
+* **Exposição Dialogada:** Explicar que `SELECT` define **o que** queremos ver (quais colunas).
+* **Demonstração (Quadro/SQLite):**
+    * Apresentar a tabela de exemplo (`Produtos`).
+    * Demonstrar: `SELECT * FROM Produtos;` (Selecionar tudo).
+    * Demonstrar: `SELECT Nome, Preco FROM Produtos;` (Selecionar apenas colunas específicas).
+* **Interação:** Perguntar aos alunos: "Se eu só quero ver o nome do produto, qual comando eu usaria?"
+
+#### C. Desenvolvimento 2: A Precisão do `WHERE` (15 minutos)
+
+* **Exposição Dialogada:** Explicar que `WHERE` define **quais** linhas queremos ver (o filtro).
+* **Demonstração (Quadro/SQLite):**
+    * **Cenário 1 (Igualdade):** Filtrar por uma categoria específica. `SELECT * FROM Produtos WHERE Categoria = 'Eletrônicos';`
+    * **Cenário 2 (Comparação Numérica):** Filtrar por preço. `SELECT * FROM Produtos WHERE Preco < 50.00;`
+    * **Foco Principal:** Detalhar o operador `>` (maior que) e `<` (menor que).
+* **Exemplo de Transição:** "Agora, vamos combinar o que aprendemos: quero ver o NOME e o PRECO, *somente* dos produtos que custam mais de 100." (Apresentar a solução final, mas sem forçar a memorização imediata).
+
+#### D. Prática Guiada: Exercícios em Duplas (15 minutos)
+
+* **Divisão:** Organizar os alunos em duplas.
+* **Instrução:** Pedir que utilizem seus computadores com o SQLite e a tabela fornecida.
+* **Exercícios Sugeridos (Para praticar o conceito antes do desafio final):**
+    1. Liste todos os nomes de produtos que custam exatamente R$ 50.
+    2. Mostre o nome e a descrição de todos os produtos que não estão na categoria 'Livros'.
+    3. (Desafio intermediário) Liste todos os produtos cujo preço seja menor ou igual a R$ 20.
+* **Monitoramento:** O professor deve circular pela sala, auxiliando as duplas que travarem, reforçando a sintaxe.
+
+#### E. Conclusão e Avaliação (5 minutos)
+
+* **Retomada:** Breve resumo dos conceitos: `SELECT` = Colunas; `WHERE` = Filtro de Linhas.
+* **Entrega da Avaliação (Instrução):** Apresentar o Desafio Final.
+    * **Desafio:** Escrever a consulta SQL que selecione o **nome** e o **preço** dos produtos com preço **superior a 100**.
+    * **Entrega:** Os alunos devem entregar:
+        1. A consulta SQL correta.
+        2. A tabela de resultados gerada pela consulta.
+        3. Uma breve explicação (2-3 linhas) detalhando quais registros foram **excluídos** pelo filtro `WHERE`.
+
+---
+
+### Anexo: Estrutura da Tabela de Exemplo (`Produtos`)
+
+*(O professor deve criar esta tabela no SQLite antes da aula e inserir os seguintes dados)*
+
+| ProdutoID (PK) | Nome | Categoria | Preco | Descricao |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | Mouse Gamer | Eletrônicos | 129.90 | Mouse de alta precisão. |
+| 2 | Livro SQL Avançado | Livros | 75.50 | Guia completo de bancos de dados. |
+| 3 | Teclado Mecânico | Eletrônicos | 180.00 | Teclado com feedback tátil. |
+| 4 | Caneta Azul | Escritório | 5.99 | Caneta esferográfica padrão. |
+| 5 | Monitor 24" | Eletrônicos | 350.75 | Tela de alta resolução. |
+| 6 | Romance de Ficção | Livros | 45.00 | Clássico moderno. |
+
+---
+
+### Roteiro de Avaliação (Para o Professor)
+
+**Critérios de Sucesso:**
+
+1. **Consulta SQL Correta:** `SELECT Nome, Preco FROM Produtos WHERE Preco > 100;`
+2. **Tabela Resultante Correta:** Deve mostrar os 3 produtos (Mouse Gamer, Teclado Mecânico, Monitor 24") e seus respectivos preços.
+3. **Explicação Correta:** O aluno deve listar os produtos excluídos (Livro SQL Avançado, Caneta Azul, Romance de Ficção) e justificar que foram excluídos porque seus preços eram $\le 100$.

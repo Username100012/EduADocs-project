@@ -1,0 +1,90 @@
+## Plano de Aula: Listas em Python - Filtragem de Números Pares
+
+**Disciplina:** Estruturas de Dados / Programação em Python
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Listas em Python - Manipulação e Filtragem
+**Duração:** 50 minutos
+**Objetivo Geral da Aula:** Capacitar os estudantes a utilizar estruturas de listas em Python para realizar operações de filtragem, especificamente, extrair elementos que satisfazem uma determinada condição (ser par), mantendo a ordem original.
+**Objetivo Específico de Aprendizagem (Ao final da aula):** O estudante deverá construir um código em Python que recebe uma lista de inteiros e retorna uma nova lista contendo apenas os números pares dessa lista, preservando a ordem original.
+
+---
+
+### Recursos Necessários:
+
+1. **Hardware:** Computadores com acesso à internet (preferencialmente), Python 3 instalado.
+2. **Software:** Editor de código (VS Code, PyCharm, ou Jupyter Notebook).
+3. **Materiais:** Projetor, Quadro branco/Flipchart.
+4. **Suporte:** Listas de exemplo prontas, código base para demonstração.
+
+### Metodologia:
+
+1. **Exposição Dialogada (Teoria e Conceitos)**
+2. **Prática Guiada/Resolução de Exercícios em Duplas**
+
+---
+
+### Cronograma Detalhado (50 Minutos)
+
+| Tempo Estimado | Fase da Aula | Atividades do Professor | Atividades do Aluno | Recursos Utilizados |
+| :---: | :--- | :--- | :--- | :--- |
+| **0 - 5 min** | **Introdução e Revisão** | Apresentar o tema: "Listas em Python". Breve revisão sobre o que é uma lista (mutabilidade, indexação) e o conceito de iteração (`for`). | Participar da revisão, relembrar conceitos anteriores. | Quadro, Apresentação de Slides. |
+| **5 - 15 min** | **Exposição Dialogada (Conceitual)** | Explicar o conceito de **filtragem** (seleção de subconjuntos). Introduzir o conceito de **laço de repetição (`for`)** e **condicional (`if`)** em conjunto com listas. Demonstrar o uso do operador módulo (`%`) para verificar paridade (`x % 2 == 0`). | Fazer anotações, acompanhar a lógica de construção do filtro. | Quadro, Editor de Código (Demonstração ao vivo). |
+| **15 - 25 min** | **Exposição Dialogada (Aprofundamento - Métodos)** | Apresentar duas abordagens para o filtro: **1. Usando loop `for` tradicional** (Construção manual) e **2. Usando *List Comprehension*** (abordagem mais "Pythonica"). Mostrar a eficiência e concisão de cada método. | Observar as diferenças entre os métodos. Fazer perguntas sobre a sintaxe. | Quadro, Editor de Código (Comparação lado a lado). |
+| **25 - 45 min** | **Prática em Duplas (Aplicação)** | Dividir a turma em duplas. Apresentar o desafio: *Construir uma função que recebe uma lista de inteiros e retorna uma nova lista contendo apenas os pares, mantendo a ordem.* Circular pela sala, auxiliando, corrigindo erros conceituais e promovendo a colaboração. | Discutir a melhor abordagem (loop vs. *comprehension*). Escrever e testar o código no ambiente de desenvolvimento. | Computadores, Editor de Código. |
+| **45 - 50 min** | **Conclusão e Avaliação (Entrega)** | Solicitar que cada dupla prepare os cenários de teste (Lista Vazia, Sem Pares, Com Repetidos). Instruir sobre o formato de entrega (código + resultados dos testes). Responder dúvidas finais. | Finalizar os testes, salvar o código e anotar os resultados esperados para a entrega. | Quadro (Resumo dos requisitos de entrega). |
+
+---
+
+### Detalhamento Pedagógico
+
+#### 1. Exposição Dialogada (Foco na Lógica)
+
+* **Pergunta-Guia:** "Como podemos inspecionar cada elemento de uma lista sem saber de antemão quantos elementos ela tem?" (Resposta esperada: Iteração/Loop).
+* **Conexão Lógica:** Reforçar que o objetivo é *construir* uma nova estrutura (lista) baseada nas propriedades dos elementos da estrutura original.
+* **Apresentação da Solução:** Mostrar primeiro o loop `for` (mais explícito) e, em seguida, introduzir a *List Comprehension* como uma sintaxe elegante que encapsula o processo de iteração e filtragem em uma linha.
+
+**Exemplo de Demonstração (Quadro/Projetor):**
+
+```python
+# Exemplo de lista de teste
+numeros = [1, 2, 3, 4, 5, 6]
+
+# 1. Usando Loop For
+pares_loop = []
+for n in numeros:
+    if n % 2 == 0:
+        pares_loop.append(n)
+print(pares_loop)  # Saída: [2, 4, 6]
+
+# 2. Usando List Comprehension (Método recomendado)
+pares_comprehension = [n for n in numeros if n % 2 == 0]
+print(pares_comprehension) # Saída: [2, 4, 6]
+```
+
+#### 2. Prática em Duplas (Foco na Implementação e Robustez)
+
+O desafio não é apenas obter a resposta para um caso simples, mas sim criar uma **função robusta** que trate diferentes entradas.
+
+**Desafio Principal:**
+Escreva uma função `filtrar_pares(lista_de_inteiros)` que utilize Python para retornar uma nova lista contendo apenas os números pares da lista de entrada, preservando a ordem.
+
+**Casos de Teste Obrigatórios (Para a Avaliação):**
+1. **Lista Vazia:** `[]` $\rightarrow$ Resultado esperado: `[]`
+2. **Sem Números Pares:** `[1, 3, 5, 7]` $\rightarrow$ Resultado esperado: `[]`
+3. **Com Valores Repetidos:** `[2, 4, 2, 1, 4]` $\rightarrow$ Resultado esperado: `[2, 4, 2, 4]`
+
+---
+
+### Avaliação (Entrega)
+
+A avaliação será **processual e prática**, focada na capacidade de aplicar o conhecimento em um cenário completo.
+
+**O estudante deverá entregar:**
+
+1. **O Código Fonte Completo:** O arquivo `.py` contendo a função `filtrar_pares()` e os blocos de teste.
+2. **Demonstração dos Resultados:** O *output* (saída) do programa ao ser executado com os três casos de teste obrigatórios (Lista Vazia, Sem Pares, Com Repetidos), provando que o código funcionou corretamente sob diferentes condições.
+
+**Critérios de Sucesso:**
+* A função deve ser corretamente definida.
+* A lógica de filtragem deve ser impecável (uso correto do `%` e da estrutura de repetição/compreensão).
+* O código deve passar nos três cenários de teste fornecidos.

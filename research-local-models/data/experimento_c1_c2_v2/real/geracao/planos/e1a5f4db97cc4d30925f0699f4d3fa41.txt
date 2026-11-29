@@ -1,0 +1,85 @@
+# Plano de Aula: Engenharia de Requisitos para Sistemas de Biblioteca
+
+**Disciplina:** Engenharia de Software / Análise e Projeto de Sistemas  
+**Público-alvo:** Graduação em Computação (Semestres 6º ao 8º)  
+**Duração Total:** 50 minutos  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Diferenciar conceitualmente entre requisitos funcionais e não funcionais.
+*   Identificar a importância da mensurabilidade e verificabilidade em cada tipo de requisito.
+*   Redigir e classificar **dois requisitos funcionais** e **dois requisitos não funcionais** específicos para um sistema de gestão de biblioteca, incluindo critérios de aceitação claros.
+
+### 2. Conteúdo Programático
+1.  Introdução ao contexto: O que são requisitos em engenharia de software?
+2.  Conceitos-chave:
+    *   Requisitos Funcionais (RF): "O que o sistema deve fazer?" (Comportamento).
+    *   Requisitos Não Funcionais (RNF): "Como o sistema deve ser?" (Qualidade/Restrições).
+3.  Foco prático: A mensurabilidade e verificabilidade de RFs e RNFs.
+4.  Atividade Prática: Elaboração em duplas com validação no quadro.
+
+### 3. Materiais Necessários
+*   Projetor (opcional, para mostrar o caso do sistema de biblioteca).
+*   Quadro branco e marcadores.
+*   Folhas de papel e lápis para os estudantes.
+*   Modelo de tabela impresso ou projetado com as colunas: *ID, Tipo, Descrição do Requisito, Critério Verificável (Teste de Aceitação)*.
+
+---
+
+### 4. Desenvolvimento da Aula (Cronograma)
+
+#### **A. Introdução e Exposição Dialogada (15 minutos)**
+*   **Minuto 00-05: Contextualização**
+    *   O professor apresenta o cenário: Um projeto para digitalizar a biblioteca da universidade.
+    *   Pergunta disparadora à turma: *"Se vocês fossem contratar um desenvolvedor, quais coisas seriam obrigatórias e quais seriam desejaráveis mas difíceis de medir?"*
+    *   Breve discussão guiada pelo professor para introduzir os termos RF vs. RNF.
+
+*   **Minuto 05-15: Conceituação e Exemplos**
+    *   O professor explica as definições formais, focando na distinção prática.
+    *   **Requisito Funcional (RF):** Relação entre atores e dados. Exemplo genérico: "O sistema deve permitir login."
+    *   **Requisito Não Funcional (RNF):** Restrições de qualidade ou desempenho. Exemplos genéricos: "Tempo de resposta", "Integridade dos dados", "Usabilidade".
+    *   **Ponto Crítico (Mensurabilidade):** O professor enfatiza que um requisito não é completo sem um critério de teste.
+        *   *Exemplo ruim:* "O sistema deve ser rápido."
+        *   *Exemplo bom:* "O sistema deve carregar a lista de livros em menos de 2 segundos em uma conexão de 4G."
+
+#### **B. Atividade Prática: Resolução em Duplas (25 minutos)**
+*   **Organização:** Os estudantes são divididos em duplas (ou trabalham com seus grupos existentes).
+*   **Instruções Passadas pelo Professor:**
+    1.  Utilizem o modelo de tabela fornecido.
+    2.  Redijam **2 Requisitos Funcionais** baseados no sistema de biblioteca (ex: empréstimo, devolução, busca, cadastro).
+    3.  Redijam **2 Requisitos Não Funcionais** (ex: segurança de dados, tempo de resposta da busca, disponibilidade do servidor, interface acessível).
+    4.  Para cada um, escrevam um **Critério Verificável** específico (como uma regra de negócio ou um teste automatizado manual).
+        *   *Dica:* Evite termos subjetivos como "fácil", "rápido" ou "seguro". Use números, datas, protocolos ou passos lógicos.
+*   **Circulação do Professor:** O professor percorre a sala, ajudando as duplas que travarem na formulação dos critérios mensuráveis e garantindo que não estejam repetindo o mesmo requisito para ambos os tipos.
+
+#### **C. Encerramento e Validação Rápida (10 minutos)**
+*   **Minuto 45-50: Socialização e Conclusão**
+    *   Cada dupla escolhe um RF e um RNF da sua lista para ler em voz alta (ou o professor projeta exemplos na tela se houver tempo).
+    *   O professor valida rapidamente a qualidade dos critérios propostos, destacando erros comuns (ex: confundir "o sistema deve ter login" [RF] com "o login deve usar criptografia AES-256" [RNF]).
+    *   Distribuição da atividade para entrega formal (se aplicável ao contexto do curso) ou indicação de onde salvar o trabalho.
+
+---
+
+### 5. Modelo de Tabela para os Estudantes
+*Para ser entregue ou projetado na aula:*
+
+| ID | Tipo (RF/RNF) | Descrição do Requisito | Critério Verificável de Atendimento (Teste de Aceitação) |
+|:--:|:---:|:---|:---|
+| 01 | RF/RNF | [Descrição escrita pela dupla] | [Critério específico e mensurável escrito pela dupla] |
+| 02 | RF/RNF | [Descrição escrita pela dupla] | [Critério específico e mensurável escrito pela dupla] |
+
+---
+
+### 6. Critérios de Avaliação
+A avaliação será baseada na qualidade da tabela entregue ao final da aula (ou enviada posteriormente):
+1.  **Quantidade:** Presença exata de 2 RFs e 2 RNFs.
+2.  **Classificação Correta:** A distinção entre funcional e não funcional deve ser evidente.
+3.  **Mensurabilidade:** Cada requisito deve possuir um critério verificável objetivo (evitando ambiguidades).
+    *   *Exemplo de acerto:* "O sistema rejeita empréstimos se o livro já estiver emprestado para outro usuário."
+    *   *Exemplo de erro:* "O sistema impede empréstimos quando necessário."
+4.  **Contexto:** Os requisitos devem ser coerentes com um sistema real de biblioteca universitária.
+
+### 7. Recursos Adicionais (Sugestão de Leitura Rápida)
+*   Seção relevante do livro: *Engenharia de Software: Uma Abordagem Pragmática* (Pressman) ou *Requisitos de Software: Como Especificar, Validar e Gerenciar Requisitos* (Wiegers).

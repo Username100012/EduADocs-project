@@ -1,0 +1,77 @@
+# Plano de Aula: Listas em Python (Filtragem)
+
+**Disciplina:** Programação I / Algoritmos e Estrutura de Dados  
+**Público-alvo:** Graduação em Computação  
+**Tempo total:** 50 minutos  
+**Metodologia:** Exposição dialogada + Resolução colaborativa (duplas)  
+
+---
+
+### 1. Objetivos de Aprendizagem
+*   Compreender a estrutura interna de uma lista em Python (`list`).
+*   Dominar o uso do operador `in`, comparação de valores e iteração para filtrar elementos.
+*   Aplicar lógica de programação para construir listas filtradas mantendo a ordem original dos elementos.
+*   Lidar com casos limites: listas vazias, listas sem dados válidos e listas com repetições.
+
+### 2. Recursos Necessários
+*   Computadores equipados com Python 3 (Jupyter Notebook ou IDE como VS Code/PyCharm).
+*   Projetor para exibição de código e exemplos no quadro virtual.
+*   Quadro branco/físico para rascunho de lógica.
+
+---
+
+### 3. Desenvolvimento da Aula (Cronograma)
+
+#### **A. Introdução e Revisão Rápida (00:00 – 10:00)**
+*   **Contextualização:** O professor inicia a aula revisitando brevemente como criar listas em Python (`[]`, `list()`) e acessando índices.
+    *   *Pergunta disparadora:* "Se eu tenho uma lista de notas de alunos, como consigo extrair apenas as notas que foram aprovadas (ex: nota > 6) sem alterar a ordem em que os alunos apareceram na turma?"
+*   **Conceito Central:** Explicação da diferença entre *iterar com `for` e índice* vs. *iterar com o elemento direto*. Introdução ao conceito de "List Comprehension" (como abordagem avançada) versus a construção explícita via loop, focando na clareza lógica para graduação.
+    *   Diferenciação: Mostrar que em outras linguagens usamos `filter`, mas em Python temos o List Comprehension e loops comuns. Para esta aula, focaremos na construção passo-a-passo para entender a lógica de filtragem.
+
+#### **B. Exposição Dialogada e Demonstração (10:00 – 25:00)**
+*   **Exemplo Prático no Quadro/Projetor:**
+    *   O professor apresenta uma lista mista: `nums = [3, 8, 15, 22, 4, 10, 5]`.
+    *   Objetivo: Criar `pares` contendo apenas os números pares.
+*   **Algoritmo Passo a Passo:**
+    1.  Inicializar lista vazia `pares = []`.
+    2.  Iterar sobre cada número na lista original.
+    3.  Verificar condição: `if numero % 2 == 0`.
+    4.  Se verdadeiro, adicionar à nova lista (`append`).
+    5.  Manter a ordem (explicar que como iteramos da esquerda para a direita, a ordem é preservada naturalmente).
+*   **Diálogo:** Perguntar aos alunos sobre cenários onde essa lógica falharia ou seria ineficiente? Discutir brevemente a complexidade $O(n)$.
+*   **Apresentação do List Comprehension (Como alternativa):** Mostrar rapidamente a sintaxe concisa `[x for x in nums if x % 2 == 0]` para contextualizar, mas enfatizar que o entendimento do loop explícito é fundamental antes de usar atalhos sintáticos.
+
+#### **C. Atividade Prática em Duplas (25:00 – 40:00)**
+*   Os alunos formam duplas e recebem um desafio no computador.
+*   **Tarefa:** Escrever uma função `filtrar_pares(lista_inteiros)` que retorne a nova lista conforme o objetivo de aprendizagem.
+*   **Desafios Obrigatórios no Código:**
+    1.  Implementar a lógica usando loop explícito (`for` e `if`).
+    2.  Testar internamente (ou mentalmente) os casos:
+        *   Lista vazia: `[]`.
+        *   Lista sem pares: `[1, 3, 5]` -> Esperado: `[]`.
+        *   Lista com repetidos e desordenados: `[2, 4, 2, 7, 4, 9]` -> Esperado: `[2, 4, 2, 4]`.
+*   **Circulação do Professor:** O professor circula pelas duplas, tirando dúvidas sobre sintaxe e lógica de verificação de paridade.
+
+#### **D. Encerramento e Avaliação (40:00 – 50:00)**
+*   **Troca de Código:** As duplas trocam os códigos para testar mutuamente.
+*   **Solução no Quadro:** O professor projeta a solução ideal e aponta erros comuns encontrados durante a circulação (ex: modificar a lista original acidentalmente, ou esquecer de tratar listas vazias).
+*   **Instruções de Entrega (Avaliação):**
+    *   Cada dupla deve submeter seu arquivo `.py` ou bloco de código via plataforma da disciplina até o fim da aula.
+    *   O código será avaliado especificamente na capacidade de lidar com os três cenários de teste solicitados.
+
+---
+
+### 4. Critérios de Avaliação
+A entrega será considerada aprovada se:
+1.  **Funcionalidade:** O código executa sem erros (`SyntaxError`, `NameError`).
+2.  **Lógica de Filtragem:** Retorna corretamente apenas os números pares.
+3.  **Preservação de Ordem:** A sequência dos pares na saída é idêntica à sua ordem de aparição na entrada.
+4.  **Robustez (Casos Teste):**
+    *   Entrada: `[]` $\rightarrow$ Saída: `[]`.
+    *   Entrada: `[1, 3, 5]` $\rightarrow$ Saída: `[]`.
+    *   Entrada: `[2, 4, 2, 7, 4, 9]` $\rightarrow$ Saída: `[2, 4, 2, 4]`.
+
+### 5. Dicas para o Professor durante a Aula
+*   **Evite "Copy-Paste":** Incentive os alunos a escreverem a lógica no quadro antes de codificar.
+*   **Debugging:** Se uma dupla não conseguir rodar o teste da lista vazia, use-o como momento didático sobre inicialização de variáveis e loops vazos.
+*   **Extensão Curricular (Bônus):** Para alunos com mais tempo nos computadores, desafie-os a fazer a mesma tarefa usando *List Comprehension* e comparar qual abordagem eles preferem para leitura de código.

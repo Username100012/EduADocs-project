@@ -1,0 +1,111 @@
+## Plano de Aula: LEFT JOIN (Clientes e Pedidos)
+
+**Disciplina:** Bancos de Dados / Sistemas de Informação
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Operador `LEFT JOIN` em SQL
+**Duração:** 50 minutos
+**Objetivo Geral:** Capacitar o aluno a utilizar a cláusula `LEFT JOIN` para recuperar dados de ambas as tabelas, garantindo que todos os registros da tabela à esquerda sejam mantidos, mesmo na ausência de correspondência na tabela à direita.
+
+---
+
+### 1. Objetivos de Aprendizagem Específicos (Ao final da aula, o estudante deverá ser capaz de):
+
+1. **Compreender** o conceito e a funcionalidade do `LEFT JOIN` em relação a relacionamentos de um-para-muitos (1:N).
+2. **Escrever** uma consulta SQL utilizando `LEFT JOIN` para listar todos os clientes e seus pedidos.
+3. **Identificar** corretamente os registros onde a junção não encontrou correspondência, manifestados por valores `NULL` na tabela da direita.
+
+### 2. Recursos Necessários:
+
+* **Hardware:** Computador com acesso à internet (se necessário).
+* **Software:** SQLite (ou outro SGBD compatível).
+* **Materiais:** Quadro branco/Projetor, Canetas/Marcadores.
+* **Dados de Exemplo:** Tabelas `Clientes` e `Pedidos` pré-carregadas no SQLite.
+
+### 3. Estrutura da Aula (50 Minutos)
+
+| Fase | Tempo Estimado | Atividades do Professor | Atividades do Aluno | Metodologia |
+| :--- | :--- | :--- | :--- | :--- |
+| **Introdução e Revisão** | 5 min | Apresentar o problema de consulta (Ex: "Quero ver todos os clientes, mesmo aqueles que nunca fizeram pedido"). Revisar brevemente `INNER JOIN`. | Participação na discussão, lembrança de conceitos de JOIN. | Exposição Dialogada |
+| **Desenvolvimento Teórico (LEFT JOIN)** | 15 min | Explicar o conceito do `LEFT JOIN`. Desenhar um diagrama de Venn ou um exemplo simples no quadro, enfatizando que **todos os registros da tabela da esquerda (Clientes) são mantidos**. Mostrar a sintaxe. | Anotações, esclarecimento de dúvidas conceituais. | Exposição Dialogada e Demonstração |
+| **Demonstração Prática (SQLite)** | 10 min | Carregar as tabelas de exemplo. Executar a consulta correta no SQLite, mostrando o resultado no projetor. Focar em como os campos de `Pedidos` aparecerão como `NULL` para clientes sem pedidos. | Observação atenta, acompanhamento da execução no ambiente de laboratório (se disponível). | Demonstração Prática |
+| **Exercício em Duplas** | 15 min | Distribuir o desafio: "Escreva a consulta SQL para listar todos os clientes e seus pedidos, preservando clientes sem pedidos." Orientar o tempo e circular pela sala para auxiliar. | Trabalhar em dupla, escrever o código SQL, testar em seus ambientes SQLite. | Resolução de Exercícios em Duplas |
+| **Conclusão e Avaliação** | 5 min | Coletar as soluções. Pedir que 1 ou 2 duplas apresentem sua consulta e a tabela resultante, justificando os valores `NULL`. Reforçar o conceito chave. | Apresentação das soluções, autoavaliação do aprendizado. | Apresentação e Feedback |
+
+---
+
+### 4. Detalhamento do Conteúdo e Atividades
+
+#### 4.1. Preparação dos Dados de Exemplo (Pré-requisito)
+
+**Tabela: `Clientes`**
+
+| ClienteID | NomeCliente | Cidade |
+| :--- | :--- | :--- |
+| 1 | Ana Silva | São Paulo |
+| 2 | Bruno Costa | Rio de Janeiro |
+| 3 | Carla Mendes | Belo Horizonte |
+| 4 | David Lima | Porto Alegre |
+
+**Tabela: `Pedidos`**
+
+| PedidoID | ClienteID | DataPedido | Valor |
+| :--- | :--- | :--- | :--- |
+| 101 | 1 | 2023-10-01 | 150.00 |
+| 102 | 1 | 2023-10-15 | 200.00 |
+| 103 | 2 | 2023-10-05 | 50.00 |
+| 104 | 1 | 2023-11-01 | 300.00 |
+
+***Observação Crucial:** O ClienteID 3 (Carla Mendes) e o ClienteID 4 (David Lima) não possuem registros na tabela `Pedidos`.*
+
+#### 4.2. Desenvolvimento Teórico (Exposição Dialogada)
+
+**Ponto Central:** Comparar `INNER JOIN` vs. `LEFT JOIN`.
+
+* **`INNER JOIN`:** Só retorna linhas onde há correspondência *em ambas* as tabelas. (Ex: Se usarmos `INNER JOIN`, perdemos Carla e David).
+* **`LEFT JOIN` (ou `LEFT OUTER JOIN`):** Retorna *todos* os registros da tabela à esquerda (`Clientes`) e os registros correspondentes da tabela à direita (`Pedidos`). Se não houver correspondência na direita, os campos dessa tabela virão como `NULL`.
+
+**Sintaxe a ser apresentada:**
+```sql
+SELECT T1.coluna, T2.coluna
+FROM TabelaEsquerda AS T1
+LEFT JOIN TabelaDireita AS T2
+  ON T1.chave_comum = T2.chave_comum;
+```
+
+#### 4.3. Resolução de Exercícios em Duplas
+
+**Desafio:** Escrever a consulta SQL que liste **todos os clientes** e, se existirem, seus pedidos.
+
+**Orientação:** A dupla deve escrever o código, executá-lo no SQLite e capturar a saída.
+
+**Consulta Esperada:**
+```sql
+SELECT
+    C.NomeCliente,
+    C.Cidade,
+    P.PedidoID,
+    P.Valor
+FROM
+    Clientes AS C
+LEFT JOIN
+    Pedidos AS P ON C.ClienteID = P.ClienteID;
+```
+
+**Tabela Resultante Esperada (Foco na Identificação de NULL):**
+
+| NomeCliente | Cidade | PedidoID | Valor |
+| :--- | :--- | :--- | :--- |
+| Ana Silva | São Paulo | 101 | 150.00 |
+| Ana Silva | São Paulo | 102 | 200.00 |
+| Ana Silva | São Paulo | 104 | 300.00 |
+| Bruno Costa | Rio de Janeiro | 103 | 50.00 |
+| **Carla Mendes** | **Belo Horizonte** | **NULL** | **NULL** | $\leftarrow$ **Foco da Avaliação**
+| **David Lima** | **Porto Alegre** | **NULL** | **NULL** | $\leftarrow$ **Foco da Avaliação**
+
+### 5. Avaliação (Entregável)
+
+A avaliação será feita com base na entrega de dois itens por dupla:
+
+1. **O Código SQL Completo:** A consulta `LEFT JOIN` correta.
+2. **A Tabela Resultante:** Um print ou transcrição da tabela gerada pelo SQLite.
+3. **Justificativa:** Identificação clara dos clientes (Carla e David) que possuem valores `NULL` nos campos de `PedidoID` e `Valor`, explicando que isso confirma o sucesso do `LEFT JOIN` em preservar todos os registros da tabela `Clientes`.

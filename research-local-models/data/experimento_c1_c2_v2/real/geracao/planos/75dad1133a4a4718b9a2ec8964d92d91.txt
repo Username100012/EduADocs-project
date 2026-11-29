@@ -1,0 +1,108 @@
+# Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Disciplina:** Fundamentos de Programação / Algoritmos  
+**Nível:** Graduação em Computação  
+**Tempo Total:** 50 minutos  
+**Tecnologias Utilizadas:** Computador com Python 3, Editor de Código (IDE ou Terminal), Quadro Branco, Enunciado do Problema.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1.  Compreender a sintaxe e a lógica de funcionamento do laço `for` em Python.
+2.  Diferenciar a iteração sobre sequências (como `range`) de outras estruturas de repetição.
+3.  Implementar um algoritmo que utilize o laço `for` para calcular a soma cumulativa de inteiros.
+4.  Analisar o comportamento do programa através da criação de uma tabela de rastreamento (trace table).
+
+## 2. Recursos Didáticos
+*   Projetor/Smartboard para exposição visual.
+*   Editor de código instalado com Python 3 (ex: VS Code, PyCharm ou Jupyter Notebook).
+*   Quadro branco e marcadores.
+*   Documento impresso ou digitalizado com o enunciado do problema.
+
+---
+
+## 3. Cronograma da Aula (50 Minutos)
+
+### I. Introdução e Contextualização (10 minutos)
+*   **Exposição Dialogada:**
+    *   O professor inicia discutindo cenários onde repetição é necessária (processamento de listas, cálculos acumulativos).
+    *   Apresentação do laço `for`: diferença fundamental em relação ao `while` (iteração baseada no número de elementos vs. condição de parada).
+    *   Foco na função `range(inicio, fim)` e como ela define a sequência a ser iterada.
+    *   Discussão sobre variáveis acumuladoras (`soma = 0`) e o conceito de atualização dentro do laço (`soma += i`).
+
+### II. Demonstração Prática (10 minutos)
+*   **Exemplo no Computador/Projetor:**
+    *   O professor executa um código simples na tela:
+        ```python
+        limite = 5
+        soma = 0
+        for i in range(1, limite + 1):
+            soma += i
+            print(f"Iteração {i}: Soma atual é {soma}")
+        print(f"Resultado final: {soma}")
+        ```
+    *   **Análise da Saída:** Explicar linha por linha o que acontece na memória (valor de `i`, valor de `soma` após a adição). Enfatizar a importância do `+ 1` no `range` devido ao comportamento exclusivo do limite superior.
+
+### III. Exercício em Duplas: Implementação e Rastreamento (25 minutos)
+*   **Distribuição de Tarefas:**
+    *   Os alunos são divididos em duplas.
+    *   Cada dupla recebe o enunciado formalizado no quadro ou projetor.
+*   **Atividade:**
+    1.  Implementar no editor de código um script que receba (ou defina) um limite inteiro positivo e calcule a soma dos inteiros de 1 até esse limite usando `for`.
+    2.  O código deve exibir o resultado final.
+    3.  Preencher manualmente uma **Tabela de Rastreamento** no caderno ou no próprio editor (como comentário) para os casos específicos:
+        *   Limite = 1
+        *   Limite = 5
+*   **Monitoramento:** O professor circula pelas duplas, auxiliando na depuração básica (ex: esquecimento do `+=`, erro de sintaxe, confusão no `range`).
+
+### IV. Encerramento e Entrega (5 minutos)
+*   **Coleta:** As duplas entregam o arquivo do código e a tabela preenchida.
+*   **Feedback Rápido:** O professor destaca erros comuns observados na sala (ex: somar de 0 a N em vez de 1 a N, esquecer de somar a variável atual).
+*   **Próxima Aula:** Breve menção à estrutura `while` e à quebra de laços (`break`/`continue`).
+
+---
+
+## 4. Enunciado do Problema (Para os Alunos)
+
+> **Título:** Soma Acumulativa com Laço `for`
+>
+> **Descrição:**
+> Crie um programa em Python que calcule a soma de todos os inteiros positivos consecutivos desde 1 até um limite $N$, onde $N$ é um número inteiro positivo fornecido como entrada (pode ser uma variável fixa para teste ou via `input()`).
+>
+> **Requisitos:**
+> 1.  Utilize exclusivamente a estrutura de repetição `for`.
+> 2.  O programa deve imprimir o resultado final da soma.
+> 3.  Para fins de avaliação, você deve gerar uma tabela mostrando o valor da variável `i` (contador) e o valor acumulado de `soma` para os dois casos de teste:
+>     *   Caso A: Limite = 1
+>     *   Caso B: Limite = 5
+>
+> **Entregáveis:**
+> *   O código fonte completo (.py ou célula do notebook).
+> *   Uma tabela preenchida com os valores intermediários para os casos A e B.
+
+---
+
+## 5. Critérios de Avaliação
+
+A entrega será avaliada com base nos seguintes pontos:
+
+1.  **Corretude Lógica (40%):** O código produz a soma matemática correta ($S = \frac{N(N+1)}{2}$).
+2.  **Uso da Estrutura `for` (20%):** A solução utiliza obrigatoriamente o laço `for` com `range()` e não `while`.
+3.  **Tabela de Rastreamento (40%):**
+    *   Para **Limite = 1**: Deve mostrar uma única iteração onde `i=1` e `soma=1`.
+    *   Para **Limite = 5**: Deve mostrar 5 iterações, demonstrando a evolução da soma (1 -> 3 -> 6 -> 10 -> 15).
+    *   A tabela deve estar clara, legível e alinhada com o fluxo do código.
+
+### Exemplo de Tabela Esperada (Guia para o Aluno):
+
+| Iteração | Valor de `i` | Ação (`soma += i`) | Valor Acumulado de `soma` |
+| :--- | :---: | :--- | :---: |
+| Inicial | - | - | 0 |
+| 1 | 1 | $0 + 1$ | 1 |
+| 2 | 2 | $1 + 2$ | 3 |
+| 3 | 3 | $3 + 3$ | 6 |
+| 4 | 4 | $6 + 4$ | 10 |
+| 5 | 5 | $10 + 5$ | 15 |
+
+*(Nota para o professor: O exemplo acima é para Limite=5. Para Limite=1, a tabela terá apenas a iteração inicial e final).*

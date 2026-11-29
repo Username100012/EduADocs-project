@@ -1,0 +1,113 @@
+# Plano de Aula: Manipulação de Listas em Python (Filtragem)
+
+**Disciplina:** Fundamentos de Programação / Estrutura de Dados I  
+**Público-alvo:** Graduação em Ciência da Computação  
+**Duração:** 50 minutos  
+**Tópico:** Listas em Python – Filtragem e Imutabilidade Lógica  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a estrutura interna de listas em Python (`list`).
+*   Implementar lógica de filtragem utilizando iteração e condições lógicas (`if`).
+*   Preservar a ordem original dos elementos ao filtrar dados.
+*   Avaliar cenários de borda (casos extremos) como listas vazias, ausência de elementos alvo e duplicatas.
+
+---
+
+## 2. Materiais Necessários
+*   Computadores com Python 3 instalado (ou ambiente virtual via Docker/Jupyter).
+*   Editor de código (ex: VS Code, PyCharm ou Jupyter Notebooks).
+*   Quadro branco/caneta para anotações de lógica e pseudocódigo.
+*   Projeção do computador para demonstração ao vivo.
+
+---
+
+## 3. Desenvolvimento da Aula (Cronograma)
+
+### A. Introdução e Exposição Dialogada (15 minutos)
+*   **Revisão Rápida (5 min):** Perguntar aos alunos quais são as propriedades básicas de uma lista em Python (ordenadas, mutáveis, indexadas). Escrever no quadro: `[1, 2, 3]`.
+*   **Apresentação do Problema (5 min):**
+    *   Explicar o objetivo: Dada uma lista `numeros`, criar uma nova lista `pares` contendo apenas os números pares, mantendo a sequência original.
+    *   Discutir conceitos chave:
+        *   *Iteração:* Percorrer cada elemento da lista original.
+        *   *Condição:* O operador módulo (`%`) para verificar paridade (`x % 2 == 0`).
+        *   *Preservação de Ordem:* Por que não basta usar um conjunto (`set`) antes? (Explicar que conjuntos não preservam ordem e são imutáveis em termos de sequência).
+*   **Demonstração ao Vivo (5 min):**
+    *   Executar no projeto: `lista_original = [10, 3, 8, 12, 5, 4]`
+    *   Mostrar a abordagem "bruta" vs. a construção da nova lista via `append()` dentro de um `for`.
+    *   Destacar boas práticas: Criar uma lista vazia antes do loop ou usar *List Comprehension* (mencionar como alternativa mais Pythonica, mas focar na compreensão do loop para garantir o objetivo).
+
+### B. Exercícios em Duplas e Prática Guiada (25 minutos)
+*   **Formação de Grupos:** Os alunos formam duplas e se sentam juntos.
+*   **Tarefa 1: Implementação Básica (10 min):**
+    *   Criar um script que receba a lista `[7, 2, 9, 4, 6]` e imprima a lista de pares filtrada.
+    *   O professor circula pela sala, auxiliando apenas quando necessário para evitar bloqueios cognitivos prematuros.
+*   **Tarefa 2: Casos de Teste (10 min):**
+    *   Modificar o código para lidar com:
+        1.  Lista vazia `[]`.
+        2.  Lista sem números pares `[1, 3, 5]`.
+        3.  Lista com valores repetidos e negativos `[-4, -2, 0, 1, 2]` (destacar que 0 é par).
+*   **Discussão Rápida (5 min):**
+    *   Pedir a uma dupla para mostrar como lidaram com o caso da lista vazia.
+    *   Reforçar que `if not lista:` retorna uma lista vazia imediatamente, sem erros de índice.
+
+### C. Avaliação e Fechamento (10 minutos)
+*   **Entrega Rápida:** As duplas compartilham seu código final no computador do professor ou enviam via chat da sala virtual.
+*   **Verificação de Resultados:** O professor projeta o código de uma dupla e testa os três cenários obrigatórios:
+    1.  Entrada: `[]` -> Saída esperada: `[]`.
+    2.  Entrada: `[1, 3, 5]` -> Saída esperada: `[]`.
+    3.  Entrada: `[4, 6, 8, 4]` -> Saída esperada: `[4, 6, 8, 4]`.
+*   **Feedback Imediato:** Comentários sobre a clareza do código e tratamento dos casos de borda.
+*   **Encerramento:** Resumo dos pontos principais (Iteração + Condição = Filtragem) e tarefa de casa sugerida (exercícios no livro-texto ou plataforma online).
+
+---
+
+## 4. Conteúdo Teórico Sugerido (Para o Quadro/Projetor)
+
+Durante a exposição, anotar no quadro:
+
+```python
+# Exemplo Conceitual
+numeros = [5, 2, 8, 10, 3]
+pares = [] 
+
+for numero in numeros:
+    if numero % 2 == 0:
+        pares.append(numero)
+
+print(pares) # Saída: [2, 8, 10]
+```
+
+**Casos Especiais:**
+```python
+# Caso Lista Vazia
+numeros = []
+pares = [] 
+# Loop não executa -> pares permanece vazio. CORRETO.
+
+# Caso Sem Pares
+numeros = [1, 3, 5]
+# Loop executa, condição nunca verdadeira -> pares fica []. CORRETO.
+
+# Casos com Duplicatas e Negativos
+numeros = [-4, -2, 0, 1, 2]
+# Lógica: -4%2==0 (V), -2%2==0 (V), 0%2==0 (V)
+# Preservação de ordem é mantida automaticamente pelo loop.
+```
+
+---
+
+## 5. Critérios de Avaliação
+O estudante será considerado aprovado nesta aula se:
+1.  **Código Funcional:** O código roda sem erros de sintaxe ou `IndexError`.
+2.  **Lógica Correta:** A lista resultante contém apenas números pares e na mesma ordem de entrada.
+3.  **Robustez:** O código retorna uma lista vazia corretamente para listas que não possuem elementos pares ou são originalmente vazias, sem gerar exceções.
+4.  **Colaboração:** Participação ativa na resolução em dupla durante os exercícios práticos.
+
+---
+
+## 6. Dicas para o Professor
+*   **Gestão de Tempo:** Use um cronômetro visível. Se a discussão sobre "List Comprehension" (`[x for x in numeros if x % 2 == 0]`) se alongar demais, limite-se e diga: *"Esta é uma forma mais concisa, mas hoje focamos na lógica do loop `for` para entender o que acontece internamente."*
+*   **Engajamento:** Se a turma estiver lenta, faça perguntas como: "O que acontece se eu tentar acessar o índice 5 de uma lista de tamanho 3 durante o teste?" para trazer foco à segurança do código.

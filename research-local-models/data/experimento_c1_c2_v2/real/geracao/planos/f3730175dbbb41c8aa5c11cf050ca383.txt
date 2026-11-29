@@ -1,0 +1,101 @@
+**Plano de Aula – Computação (Grado)**  
+**Tópico:** Especificação textual de casos de uso para reserva de salas  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Quadro, lápis, papel, modelo textual de caso de uso  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.  
+**Avaliação:** Na avaliação, o estudante deverá entregar a especificação textual e demonstrar como o fluxo alternativo trata uma tentativa de reserva de sala indisponível.  
+
+---
+
+### **1. Introdução (10 minutos)**  
+**Professor:**  
+"Hoje vamos trabalhar no **caso de uso de reserva de salas**, um elemento fundamental na modelagem de sistemas. O caso de uso descreve como os usuários interagem com o sistema. Vamos começar com uma pergunta: **o que acontece se o aluno tentar reservar uma sala que já está ocupada?**"  
+
+**Resposta esperada do aluno:**  
+"O sistema deve bloquear a reserva ou informar que a sala não está disponível."  
+
+**Objetivo da introdução:**  
+- Contextualizar o caso de uso.  
+- Identificar os elementos-chave: ator, pré-condição, fluxo principal e fluxo alternativo.  
+
+---
+
+### **2. Exposição dialogada (15 minutos)**  
+**Professor:**  
+"Vamos construir o caso de uso juntos. O **ator** é o **aluno** que deseja reservar uma sala. A **pré-condição** é que a sala exista e esteja disponível. O **fluxo principal** é o sucesso da reserva. O **fluxo alternativo** será quando a sala **não está disponível**."  
+
+**Exemplo textual de caso de uso:**  
+```
+Caso de Uso: Reserva de Sala  
+Ator: Aluno  
+Pré-condição: Sala existe e está disponível  
+Fluxo principal:  
+  1. Aluno solicita reserva de sala  
+  2. Sistema verifica disponibilidade  
+  3. Se disponível, reserva é confirmada  
+Fluxo alternativo:  
+  1. Sistema verifica disponibilidade  
+  2. Se indisponível, avisa usuário e não realiza reserva  
+```  
+
+**Atividade com o quadro:**  
+- O professor escreve os elementos com as mãos.  
+- Pergunta: "Por que o fluxo alternativo é importante? Como ele trata o erro?"  
+- Alunos respondem: "Ele evita reservas inválidas e informa ao usuário."  
+
+---
+
+### **3. Atividade em duplas (25 minutos)**  
+**Professor:**  
+"Agora, em duplas, vocês vão **escrever um caso de uso textual** para a reserva de sala. Use os elementos: ator, pré-condição, fluxo principal e fluxo alternativo. O foco é a **indisponibilidade da sala**."  
+
+**Instruções:**  
+1. Escreva o caso de uso no papel (modelo fornecido).  
+2. Inclua:  
+   - Ator: Aluno  
+   - Pré-condição: Sala existe e está disponível  
+   - Fluxo principal: Reserva bem-sucedida  
+   - Fluxo alternativo: Sistema avisa que a sala não está disponível  
+3. Troque os casos com a dupla do lado oposto e verifique se está correto.  
+
+**Exemplo de boa resposta:**  
+```
+Caso de Uso: Reserva de Sala  
+Ator: Aluno  
+Pré-condição: Sala existe e está disponível  
+Fluxo principal:  
+  1. Aluno solicita reserva de sala  
+  2. Sistema verifica disponibilidade  
+  3. Se disponível, reserva é confirmada  
+Fluxo alternativo:  
+  1. Sistema verifica disponibilidade  
+  2. Se indisponível, avisa usuário e não realiza reserva  
+```  
+
+**Professor circula entre as duplas, corrige erros e esclarece dúvidas.**  
+
+---
+
+### **4. Conclusão e Apresentação (10 minutos)**  
+**Professor:**  
+"Vocês escreveram o caso de uso? Vamos ler um exemplo."  
+- Leitura do caso de uso escrito por uma dupla.  
+- Pergunta: "Como o fluxo alternativo resolve a indisponibilidade?"  
+  - Resposta: "O sistema não permite a reserva e avisa o usuário."  
+
+**Feedback:**  
+- "Você identificou todos os elementos? O fluxo alternativo está claro?"  
+- "Isso é o que vamos entregar na avaliação."  
+
+---
+
+**Avaliação:**  
+- **Tarefa entregue:** Especificação textual com ator, pré-condição, fluxo principal e fluxo alternativo.  
+- **Demonstração:** Explicação do fluxo alternativo na reunião.  
+
+**Observações:**  
+- A aula segue a metodologia dialogada e prática.  
+- Os alunos aprendem a estruturar casos de uso com foco em falhas do sistema.  
+- A avaliação verifica a compreensão do fluxo alternativo.

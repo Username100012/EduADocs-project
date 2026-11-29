@@ -1,0 +1,142 @@
+## Plano de Aula: Refatoração por Extração de Função em Python com Duplicação
+
+**Curso:** Graduação em Ciência da Computação/Computação
+**Disciplina:** Programação Orientada a Objetos / Estruturas de Dados (ou similar)
+**Tópico:** Refatoração de Código: Extração de Função para Eliminação de Duplicação
+**Duração:** 50 minutos
+**Público-alvo:** Estudantes de Graduação em Computação
+**Pré-requisitos:** Conhecimento básico/intermediário em Python (variáveis, estruturas de controle, funções básicas).
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante deverá ser capaz de:
+
+* **Compreender** o problema da duplicação de código (código repetitivo) e seus impactos na manutenibilidade do software.
+* **Identificar** trechos de código redundantes que podem ser encapsulados em funções.
+* **Aplicar** o princípio da refatoração por extração de função para melhorar a clareza, a reutilização e a manutenção do código Python.
+* **Validar** a correção da refatoração através da execução de testes de regressão.
+
+### 2. Recursos Necessários
+
+* **Hardware:** Computador com acesso ao Python 3.
+* **Software:** Ambiente de desenvolvimento Python (IDE ou editor de texto).
+* **Materiais:**
+    * Quadro branco/Projetor.
+    * Código de exemplo (com duplicação).
+    * Arquivo de testes de regressão (com entradas e saídas esperadas).
+
+### 3. Estrutura da Aula (50 Minutos)
+
+| Tempo Estimado | Fase da Aula | Atividades do Professor | Atividades do Aluno | Método de Ensino |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-10 min** | **Introdução e Contextualização** | Apresentar o conceito de código duplicado. Discutir os problemas (manutenção, bugs, inconsistência). Introduzir a refatoração como solução. | Participação na discussão, anotações. | Exposição Dialogada |
+| **10-20 min** | **Exposição Teórica: O Conceito de Função** | Explicar a sintaxe básica de definição de função em Python (`def`), o que é um escopo de função e como a extração de código se traduz em uma função. | Observação, perguntas sobre a sintaxe. | Exposição Dialogada |
+| **20-35 min** | **Exposição Prática: Demonstração** | Apresentar o código de exemplo com duplicação. **Demonstrar** o processo passo a passo de como identificar o código duplicado e como extrair a função. | Observação atenta da demonstração. | Exposição Dialogada e Demonstração (Live Coding) |
+| **35-45 min** | **Resolução de Exercícios (Duplas)** | Distribuir o código inicial e os testes de regressão. Instruir as duplas a refatorar o código, focando na extração de função. Circular pela sala para tirar dúvidas e orientar. | Trabalho em duplas: Refatorar o código, executar os testes. | Resolução de Exercícios em Duplas |
+| **45-50 min** | **Discussão e Conclusão** | Solicitar a apresentação de um resultado (ou discutir os desafios). Focar na explicação: "Qual duplicação foi removida e como a função resolveu o problema?". Reforçar os conceitos de DRY (Don't Repeat Yourself). | Apresentação das soluções, feedback, dúvidas finais. | Discussão Guiada |
+
+---
+
+### 4. Desenvolvimento Detalhado das Etapas
+
+#### Fase 1: Introdução e Contextualização (10 min)
+
+* **Gancho:** Começar perguntando aos alunos sobre a experiência de ler código extenso e repetitivo.
+* **Conceito Central:** Introduzir o princípio **DRY (Don't Repeat Yourself)**. Explicar que código duplicado aumenta a chance de erro e torna o código difícil de manter.
+* **Meta da Aula:** Mostrar como a extração de função é uma ferramenta poderosa de refatoração para resolver essa duplicação.
+
+#### Fase 2: Exposição Teórica (10 min)
+
+* **Foco:** Revisitar a sintaxe de `def` e o conceito de **reutilização de código**.
+* **Analogia:** Comparar a função como uma "receita" que pode ser usada várias vezes, em vez de escrever os passos da receita toda vez.
+
+#### Fase 3: Demonstração Prática (15 min)
+
+* **Ação:** O professor projeta o código inicial (exemplo de duplicação).
+* **Passos da Demonstração:**
+    1. Identificar o bloco de código repetido.
+    2. Criar uma nova função para encapsular essa lógica.
+    3. Substituir as instâncias duplicadas pela chamada da nova função.
+    4. Executar os testes para mostrar que o comportamento final é idêntico ao original.
+
+#### Fase 4: Resolução de Exercícios em Duplas (10 min)
+
+* **Distribuição:** Entregar o material (código e testes).
+* **Instrução Clara:** "Sua tarefa é refatorar o código fornecido, extraindo a lógica duplicada em uma função. Após a refatoração, execute os testes fornecidos para garantir que o comportamento do programa não foi alterado."
+* **Monitoramento:** O professor circula, focando em *como* a duplicação foi identificada e *como* a função foi implementada.
+
+#### Fase 5: Discussão e Conclusão (5 min)
+
+* **Verificação:** Pedir a uma ou duas duplas para brevemente descrever a refatoração feita.
+* **Foco da Avaliação:** Reforçar que a entrega deve incluir:
+    1. Código **Antes** da refatoração.
+    2. Código **Depois** da refatoração.
+    3. Confirmação de que os testes passaram.
+    4. Uma explicação clara sobre **qual duplicação foi removida** e como a função resolveu isso.
+
+---
+
+### 5. Avaliação do Aprendizado
+
+A avaliação será formativa e somativa, baseada na entrega do trabalho prático:
+
+**Critérios de Avaliação (Entrega do Aluno):**
+
+1. **Corretude da Refatoração (Peso Maior):** O código refatorado deve ser funcional e passar **todos** os testes de regressão fornecidos.
+2. **Clareza da Extração:** A função extraída deve ser logicamente coerente e encapsular corretamente o código duplicado.
+3. **Documentação/Justificativa (Peso Significativo):** O estudante deve anexar uma breve explicação (em texto ou no próprio código) identificando explicitamente:
+    * Qual bloco de código foi duplicado.
+    * Como a nova função foi criada para substituir a duplicação.
+
+---
+
+### Exemplo de Estrutura do Código (Para o Professor)
+
+**Código Inicial (Exemplo Simplificado):**
+
+```python
+# Código Duplicado
+def processar_dados_A(dados):
+    resultado = dados * 2
+    return resultado
+
+def processar_dados_B(dados):
+    resultado = dados * 2
+    return resultado
+
+# Uso
+dado1 = 5
+print(f"Resultado A: {processar_dados_A(dado1)}")
+print(f"Resultado B: {processar_dados_B(dado1)}")
+```
+
+**Testes de Regressão (Exemplo):**
+
+```python
+testes = [
+    ((5,), 10),  # Esperado: 10
+    ((10,), 20)   # Esperado: 20
+]
+# (O professor deve adaptar os testes para o código real que for usar)
+```
+
+**Código Final Esperado (Após Refatoração):**
+
+```python
+def multiplicar_por_dois(valor):
+    """Multiplica um valor por 2."""
+    return valor * 2
+
+def processar_dados_A(dados):
+    return multiplicar_por_dois(dados)
+
+def processar_dados_B(dados):
+    return multiplicar_por_dois(dados)
+
+# Uso
+dado1 = 5
+print(f"Resultado A: {processar_dados_A(dado1)}")
+print(f"Resultado B: {processar_dados_B(dado1)}")
+```

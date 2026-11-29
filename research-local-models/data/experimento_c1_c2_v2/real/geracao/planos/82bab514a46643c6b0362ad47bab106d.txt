@@ -1,0 +1,54 @@
+**Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas**
+
+**Duración:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+
+**Metodologia:**
+
+1. **Exposição Dialogada** (15 minutos):
+ * Apresentar o sistema de reserva de salas e a importância de especificar casos de uso textualmente.
+ * Discutir os componentes de um caso de uso (ator, pré-condição, fluxo principal e fluxo alternativo).
+ * Utilizar exemplos práticos para ilustrar cada componente.
+2. **Resolução de Exercícios em Duplas** (20 minutos):
+ * Distribuir os alunos em duplas e fornecer cada dupla com um modelo textual de caso de uso de reserva de sala.
+ * Instruções para que cada dupla complete os campos vazio (ator, pré-condição, fluxo principal e fluxo alternativo).
+ * Circular pela sala para ajudar e responder a dúvidas.
+3. **Demonstração e Ajuste** (10 minutos):
+ * Circular pela sala para revisar os modelos de caso de uso textualmente completos.
+ * Discutir quaisquer dúvidas ou questões com as duplas.
+4. **Avaliação** (5 minutos):
+ * Reúnar os alunos e discutir os casos de uso textualmente completos.
+ * Avaliar os modelos de caso de uso de acordo com a precisão e completeza.
+
+**Materiais:**
+
+* Descrição de um sistema de reserva de salas.
+* Modelo textual de caso de uso.
+* Papel.
+* Lápis.
+* Quadro.
+
+**Avaliação:**
+
+* Entrega da especificação textual de caso de uso (ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala).
+* Demonstrar como o fluxo alternativo trata uma tentativa de reserva de sala indisponível.
+
+**Sugestões de Exemplos:**
+
+* Ator: "Um aluno tenta reservar uma sala no campus."
+* Pré-condição: "O aluno tem uma identidade válida e está logado no sistema."
+* Fluxo Principal: "O sistema verifica a disponibilidade da sala. Se disponível, o aluno é alocado na sala. Caso contrário, o aluno é informado sobre a indisponibilidade da sala."
+* Fluxo Alternativo: "Se a sala não estiver disponível, o sistema solicita ao aluno se ele deseja tentar reservar outra sala. Caso afirmativo, o sistema rejeita a solicitação inicial e continua solicitando sala disponível. Caso negativo, o sistema informa ao aluno que a reserva foi cancelada devido à indisponibilidade da sala."
+
+**Dicas para a Aula:**
+
+* Incentive as duplas a trabalhar em equipe e se ajudar.
+* Circule pela sala para ajudar e responder a dúvidas.
+* Reúna os alunos para discutir os casos de uso textualmente completos e ajustar as questões de acordo com a avaliação.
+
+Espero que este plano de aula ajude a orientar a sua aula de forma eficaz!

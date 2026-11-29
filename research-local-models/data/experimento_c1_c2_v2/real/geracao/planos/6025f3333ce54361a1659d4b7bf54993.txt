@@ -1,0 +1,116 @@
+**Plano de Aula: SELECT e WHERE em SQL**  
+**Disciplina:** Computação  
+**Carga horária:** 50 minutos  
+**Objetivo:** Compreender e aplicar as cláusulas SELECT e WHERE em consultas SQL para filtrar registros com base em condições.
+
+---
+
+### **I. Introdução (5 minutos)**
+
+**Professor:**  
+"Olá, pessoal. Hoje vamos explorar duas cláusulas essenciais no SQL: SELECT e WHERE. Vamos ver como usamos elas para extrair dados específicos de uma tabela. A ideia é que, com SELECT, conseguimos definir quais colunas queremos, e com WHERE, podemos filtrar os registros que atendem a certas condições."
+
+**Pergunta inicial:**  
+"Vocês já ouviram falar de SQL? O que vocês entendem por consulta SQL?"
+
+**Resposta esperada:**  
+"Consultas SQL são instruções usadas para manipular dados em bancos de dados, como selecionar, inserir, atualizar ou excluir registros."
+
+---
+
+### **II. Explicação Teórica (10 minutos)**
+
+**Professor:**  
+"Vamos revisar brevemente a estrutura básica de uma consulta SQL. A cláusula SELECT é usada para recuperar dados de uma tabela. A cláusula WHERE é usada para filtrar os registros que devem ser retornados."
+
+**Exemplo de consulta com WHERE:**
+
+```sql
+SELECT nome, preco
+FROM produtos
+WHERE preco > 100;
+```
+
+**Explicação:**
+
+- **SELECT nome, preco:** Define as colunas que serão retornadas.
+- **FROM produtos:** Indica a tabela da qual os dados serão extraídos.
+- **WHERE preco > 100:** Filtra apenas os registros onde o preço é maior que 100.
+
+**Professor:**  
+"Vamos agora mostrar a tabela de produtos com dados de exemplo. Vamos ver quais registros serão excluídos pelo filtro."
+
+**Demonstraçāo no quadro e no computador com SQLite:**
+
+- Tabela `produtos` com os seguintes dados de exemplo:
+
+| nome       | preco |
+|------------|-------|
+| Notebook   | 1200  |
+| Celular    | 800   |
+| Desktop    | 1500  |
+| Tablet     | 600   |
+| Monitor    | 300   |
+
+**Professor:**  
+"Com a consulta acima, quais registros serão retornados? Vamos ver juntos."
+
+---
+
+### **III. Atividade em Duplas (25 minutos)**
+
+**Professor:**  
+"Vamos fazer uma atividade em duplas. Cada um de vocês vai receber um conjunto de dados de uma tabela similar à tabela `produtos`, mas com valores diferentes. Vamos criar uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100."
+
+**Instruções:**
+
+1. Cada dupla recebe uma tabela de exemplo com dados de produtos.
+2. O estudante deve escrever a consulta SQL com SELECT e WHERE para selecionar os produtos com preço > 100.
+3. Após a consulta, o estudante deve mostrar a tabela resultante e explicar quais registros foram excluídos pelo filtro.
+
+**Professor:**  
+"Vamos ter 15 minutos para isso. Depois, vamos discutir as respostas."
+
+---
+
+### **IV. Discussão e Avaliação (10 minutos)**
+
+**Professor:**  
+"Agora, vamos discutir as respostas. Vamos ver se as duplas conseguiram escrever a consulta correta e explicar os registros filtrados."
+
+**Avaliação:**
+
+- **Consulta SQL correta:** 1 ponto
+- **Tabela resultante correta:** 1 ponto
+- **Explicação clara dos registros excluídos:** 1 ponto
+
+**Nota total:** 3 pontos
+
+**Professor:**  
+"Alguém consegue explicar por que os registros de preço 600 e 300 não apareceram na tabela? E por que o notebook e o desktop apareceram?"
+
+---
+
+### **V. Encerramento (5 minutos)**
+
+**Professor:**  
+"Resumindo, hoje vimos como usar SELECT e WHERE para filtrar dados em uma consulta SQL. A chave é entender que WHERE filtra os registros antes de serem retornados. Hoje vocês devem entregar a consulta SQL e a tabela resultante, explicando os registros excluídos."
+
+**Pergunta final:**  
+"Qual é a diferença entre SELECT e WHERE? Por que a cláusula WHERE é importante em uma consulta?"
+
+**Resposta esperada:**  
+"SELECT define as colunas que queremos, e WHERE filtra os registros que atendem a uma condição. O WHERE é importante para obter apenas os dados que nos interessam."
+
+---
+
+**Material utilizado:**
+- Computador com SQLite
+- Tabela de produtos com dados de exemplo
+- Quadro para anotações
+- Folhas de atividade para as duplas
+
+---
+
+**Duração total da aula:** 50 minutos  
+**Resultado esperado:** Estudantes são capazes de escrever uma consulta SQL com SELECT e WHERE para selecionar dados com base em uma condição.

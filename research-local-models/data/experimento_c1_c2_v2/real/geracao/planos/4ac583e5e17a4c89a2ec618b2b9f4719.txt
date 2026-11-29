@@ -1,0 +1,64 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Título da Aula:** Consultas com SELECT e WHERE em SQL
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo de Aprendizagem:**
+
+* Entender a sintaxe básica do SELECT e WHERE em SQL.
+* Aprender a utilizar o WHERE para filtrar resultados de uma consulta.
+* Escrever uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100.
+
+**Duração da Aula:** 50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada (20 minutos)**
+
+* Apresente a sintaxe básica do SELECT em SQL, explicando o que é um SELECT e como ele funciona.
+* Mostre exemplos de consultas SELECT simples e como elas podem ser utilizadas para extrair dados de uma tabela.
+* Discussão sobre o papel do WHERE na consulta, explicando que ele é utilizado para filtrar resultados.
+
+2. **Resolução de Exercícios em Duplas (20 minutos)**
+
+* Forneça um exemplo de tabela de produtos com dados de exemplo.
+* Peça aos alunos que trabalhem em duplas para criar uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100.
+* Circule pela sala para ajudar e orientar os alunos.
+
+3. **Exposição Dialogada e Discussão (10 minutos)**
+
+* Apresente os resultados das consultas e discuta os casos de uso.
+* Peça aos alunos para compartilhar suas consultas e explicar por que escolheram uma certa estrutura.
+
+**Materiais Necessários:**
+
+* Computador com SQLite e tabela de produtos com dados de exemplo.
+* Quadro para anotações.
+
+**Avaliação:**
+
+* Os alunos devem entregar a consulta SQL e a tabela resultante, explicando quais registros foram excluídos pelo filtro.
+* A consulta deve ser bem estruturada e seguir a sintaxe correta.
+
+**Estrutura da Tabela:**
+
+| Coluna | Tipo de Dados | Descrição |
+| --- | --- | --- |
+| nome | VARCHAR(50) | Nome do produto |
+| preço | DECIMAL(10,2) | Preço do produto |
+
+**Exemplo de Dados:**
+
+| nome | preço |
+| --- | --- |
+| Produto A | 50,00 |
+| Produto B | 100,00 |
+| Produto C | 200,00 |
+| Produto D | 30,00 |
+
+**Consulta SQL:**
+
+SELECT nome, preço
+FROM produtos
+WHERE preço > 100

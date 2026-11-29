@@ -1,0 +1,128 @@
+# Plano de Aula: Fundamentos de Bases de Dados I
+**Disciplina:** Introdução às Bases de Dados Relacionais  
+**Nível:** Graduação em Computação  
+**Tópico:** Agrupamento de dados com `GROUP BY` e agregação com `COUNT()` em SQL  
+**Duração:** 50 minutos  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1. Compreender a necessidade de agrupar registros quando os dados brutos são excessivos para análise imediata.
+2. Sintetizar uma consulta SQL que utilize o comando `GROUP BY` para formar grupos baseados em um identificador único (ex: ID do Cliente).
+3. Aplicar a função agregadora `COUNT()` para quantificar o número de registros dentro de cada grupo formado.
+4. Interpretar os resultados obtidos, relacionando-os com a lógica de formação dos grupos na tabela original.
+
+## 2. Recursos Didáticos
+*   Projetor multimídia (para exibir o quadro e o código).
+*   Computadores para cada dupla de alunos (aparelhados com **SQLite** via terminal ou ferramenta gráfica como DB Browser for SQLite).
+*   Tabela de dados de exemplo (`pedidos`) carregada previamente.
+
+---
+
+## 3. Desenvolvimento da Aula (50 min)
+
+### Introdução e Contextualização (5 min)
+*   **Proposta:** O professor apresenta o cenário: "Temos uma tabela `pedidos` com milhares de linhas, cada uma contendo o ID do cliente, data e valor. Se tentarmos ler toda a tabela para entender quantos pedidos cada cliente fez, será inviável visualmente."
+*   **Diálogo:** Pergunta-se aos alunos: *"Como transformamos essa lista gigante em um resumo por pessoa?"*.
+*   **Conceito Chave:** A introdução do conceito de **Agrupamento (Grouping)**. Explica-se que o `GROUP BY` é a ferramenta que organiza os registros idênticos na mesma "caixa".
+
+### Exposição Dialogada e Exibição de Código (20 min)
+*   **Visualização:** O professor exibe no quadro a estrutura da tabela fictícia `pedidos`.
+    *   Colunas: `id_cliente`, `data`, `valor`.
+    *   Dados de exemplo:
+        | id_cliente | data       | valor |
+        | :--- | :--- | :--- |
+        | 101 | 2023-01-01 | 50.00 |
+        | 101 | 2023-01-05 | 120.00|
+        | 102 | 2023-01-02 | 80.00 |
+        | 102 | 2023-01-03 | 45.00 |
+        | 103 | 2023-01-04 | 90.00 |
+
+*   **Construção Conjunta:** O professor escreve no quadro a sintaxe básica, explicando cada parte:
+    ```sql
+    SELECT id_cliente, COUNT(*) 
+    FROM pedidos 
+    GROUP BY id_cliente;
+    ```
+*   **Ponto de Atenção (Dialogado):** O professor pergunta: *"Por que colocamos o `id_cliente` na cláusula `SELECT`? E por que não apenas usamos `COUNT(*)`?"*.
+    *   *Resposta esperada:* Porque precisamos saber *quem* é o cliente, além do número de pedidos. Se usássemos apenas `COUNT`, perderíamos a identidade do grupo.
+*   **Execução em Tempo Real:** O professor roda a consulta no SQLite e projeta o resultado:
+    | id_cliente | COUNT(*) |
+    | :--- | :--- |
+    | 101 | 2 |
+    | 102 | 2 |
+    | 103 | 1 |
+
+*   **Análise do Resultado:** O professor destaca como o `COUNT(*)` ignorou as outras colunas (data, valor) e focou apenas na contagem dos registros agrupados.
+
+### Resolução de Exercícios em Duplas (20 min)
+*   **Instrução:** Os alunos recebem um desafio prático no terminal do SQLite.
+    *   **Tarefa:** Criar uma tabela `pedidos` com novos dados de exemplo se não existir, e escrever a consulta para:
+        1. Agrupar pelos `id_cliente`.
+        2. Contar o número total de pedidos por cliente.
+        3. Somar o valor total gasto por cliente (como exercício extra de bônus, opcional, mas recomendado mencionar a sintaxe `SUM()` para enriquecer). *Nota: O foco principal é COUNT, conforme solicitado.*
+*   **Circulação:** O professor circula entre as duplas, verificando se os alunos compreendem que o `GROUP BY` deve estar na cláusula `FROM`/`WHERE` (não permitido) e apenas nas colunas selecionadas.
+*   **Apoio:** Auxílio imediato em erros de sintaxe (`SELECT id_cliente, COUNT(*) FROM pedidos GROUP BY id_cliente;` vs tentativas erradas comuns).
+
+### Conclusão e Avaliação (5 min)
+*   **Síntese Rápida:** O professor resume: `GROUP BY` cria os grupos, `COUNT()` conta os elementos dentro deles. A ordem importa: primeiro agrupar, depois contar.
+*   **Entrega da Avaliação:** Cada dupla deve enviar o documento final contendo:
+    1. O código SQL completo executado.
+    2. Uma captura de tela ou representação da tabela resultante.
+    3. Uma breve explicação (parágrafo) demonstrando como os registros originais se agruparam para formar as linhas do resultado (ex: "O registro com id 101 apareceu duas vezes na tabela original, logo o COUNT retornou 2").
+
+---
+
+## 4. Avaliação da Aprendizagem
+
+### Critérios de Aceitação
+Para ser considerado aprovado nesta atividade prática, o estudante deve entregar:
+
+1.  **Correção Sintática:** O código SQL esteja livre de erros de sintaxe (`GROUP BY` aplicado corretamente).
+2.  **Acerto Lógico:** A tabela resultante mostre linhas correspondentes aos `id_cliente` únicos e valores numéricos iguais à quantidade de ocorrências desse ID na tabela base.
+3.  **Raciocínio Demonstrado:** O texto explicativo descreva explicitamente o processo de agrupamento (ex: "Todos os pedidos do cliente 101 foram juntados para formar um grupo único").
+
+### Exemplo Esperado da Entrega
+> **Código:**
+> ```sql
+> SELECT id_cliente, COUNT(*) AS numero_pedidos
+> FROM pedidos
+> GROUP BY id_cliente;
+> ```
+>
+> **Resultado (Tabela):**
+> | id_cliente | numero_pedidos |
+> | :--- | :--- |
+> | 101 | 3 |
+> | 102 | 1 |
+>
+> **Explicação:**
+> Na tabela de pedidos, o cliente 101 possui três linhas distintas (registros). Ao aplicar `GROUP BY id_cliente`, esses três registros foram unidos em um único grupo. A função `COUNT(*)` então analisou esse grupo único e retornou 3, indicando que há 3 pedidos para o cliente 101. O mesmo processo ocorreu para o cliente 102, resultando em um grupo com apenas um registro.
+
+---
+
+## 5. Gabarito da Tabela de Pedidos (Para o Professor)
+*Use este conjunto de dados para verificar a execução das duplas:*
+
+```sql
+CREATE TABLE IF NOT EXISTS pedidos (
+    id_cliente INTEGER,
+    data TEXT,
+    valor REAL
+);
+
+INSERT INTO pedidos VALUES
+(101, '2023-01-01', 50.00),
+(101, '2023-01-05', 120.00),
+(101, '2023-01-10', 80.00),
+(102, '2023-01-02', 45.00),
+(103, '2023-01-04', 90.00);
+```
+
+*Resultado esperado da consulta principal:*
+| id_cliente | COUNT(*) |
+| :--- | :--- |
+| 101 | 3 |
+| 102 | 1 |
+| 103 | 1 |

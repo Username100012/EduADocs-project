@@ -1,0 +1,83 @@
+# Plano de Aula – Graduação em Computação
+
+## Dados da Aula
+*   **Disciplina:** Introdução à Programação (ou Estrutura de Dados e Algoritmos)
+*   **Tópico:** Estruturas Condicionais (`if`, `elif`, `else`) no Python.
+*   **Público-alvo:** Estudantes do curso de Ciência da Computação (Graduação).
+*   **Duração Total:** 50 minutos.
+*   **Materiais Necessários:** Projetor/Quadro, Computadores com Python 3 instalado e IDE (ex: VS Code, PyCharm), Enunciado impresso ou projetado.
+
+---
+
+## Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+1.  Compreender a sintaxe e a lógica das estruturas condicionais compostas (`if`, `elif`, `else`) em Python.
+2.  Diferenciar entre comparação de valores e avaliação de expressões lógicas complexas.
+3.  Implementar um algoritmo que realize classificação condicional baseada em múltiplas condições (positivo, negativo ou zero).
+
+---
+
+## Metodologia Didática
+A aula seguirá a abordagem **Exposição Dialogada Seguida de Prática Colaborativa**:
+1.  **Explicação Dialogada (20 min):** O professor apresenta o conceito através de uma conversa interativa, conectando a lógica matemática à sintaxe do Python, validando hipóteses dos alunos em tempo real.
+2.  **Resolução de Exercícios em Duplas (30 min):** Os estudantes aplicam o conhecimento em atividades guiadas, recebendo feedback imediato e correção coletiva.
+
+---
+
+## Desenvolvimento da Aula
+
+### 1. Introdução e Exposição Dialogada (00:00 – 00:20)
+*   **Contextualização:** O professor inicia perguntando à turma como o computador toma decisões ("Se a entrada for X, faça Y").
+*   **Lógica Matemática vs. Programação:** Discute brevemente como as equações matemáticas (ex: $x > 0$) são traduzidas para código.
+*   **Sintaxe Python:** O professor escreve no quadro/slide a estrutura básica:
+    ```python
+    if condição1:
+        ação1
+    elif condição2:
+        ação2
+    else:
+        ação3
+    ```
+*   **Dialogo sobre Erros Comuns:**
+    *   *Pergunta:* "Alguém sabe o que acontece se eu colocar uma string dentro da condição `if`?" (Discutir tipos de dados e conversão).
+    *   *Pergunta:* "Por que usamos `elif` e não apenas dois `if`s independentes para este caso específico?" (Introduzir a exclusividade das camadas).
+*   **Exemplo Prático:** O professor demonstra um código simples classificando notas ou números, enfatizando a ordem das verificações.
+
+### 2. Resolução de Exercícios em Duplas (00:20 – 00:50)
+*   **Organização:** Divisão da turma em duplas. Cada dupla recebe o mesmo enunciado e acesso ao computador.
+*   **Enunciado do Problema:**
+    > "Crie um programa que receba um número inteiro (`n`) como entrada. O programa deve imprimir uma mensagem indicando se o número é:
+    > 1. Positivo (maior que zero).
+    > 2. Negativo (menor que zero).
+    > 3. Zero (igual a zero)."
+*   **Passo a Passo para os Alunos:**
+    1.  Ler um valor inteiro usando `input()`.
+    2.  Converter o texto lido para tipo inteiro (`int()`).
+    3.  Implementar a estrutura condicional completa.
+    4.  Imprimir as mensagens correspondentes.
+*   **Circulação e Monitoramento:** O professor caminha pela sala, observando os códigos, ajudando com dúvidas específicas (ex: esquecimento de colônia `:` ou uso incorreto da função `int()`).
+
+### 3. Encerramento e Avaliação (00:50 – 00:55)
+*   **Demonstração em Tempo Real:** As duplas selecionadas voluntariamente executam seus códigos na frente da turma, testando os três cenários (positivo, negativo, zero).
+*   **Debriefing Rápido:** O professor destaca pontos positivos e sugere melhorias de estilo se necessário.
+*   **Entrega Formal:** Os alunos copiam seu código no arquivo final ou enviam por e-mail para cumprir o requisito de entrega do exercício.
+
+---
+
+## Materiais Auxiliares
+*   **Slide/Projetor:** Resumo da sintaxe e exemplos visuais.
+*   **Enunciado do Problema:** Disposto na tela ou em folha impressa para as duplas.
+*   **Ambiente:** Computadores com ambiente de desenvolvimento (IDE) configurado com Python 3.
+
+---
+
+## Avaliação e Critérios de Sucesso
+A avaliação é formativa e baseada na execução prática, composta por dois pilares:
+
+1.  **Correção do Código (40%):** Verificação da sintaxe correta (`if`, `elif`, `else`) e lógica booleana aplicável ao problema.
+2.  **Execução e Teste (60%):** Capacidade do aluno de rodar o programa com entradas variadas:
+    *   Entrar com um número positivo $\rightarrow$ Esperado: Mensagem "Positivo".
+    *   Entrar com um número negativo $\rightarrow$ Esperado: Mensagem "Negativo".
+    *   Entrar com zero $\rightarrow$ Esperado: Mensagem "Zero".
+
+**Nota de Observação:** O professor fará anotações sobre a clareza da solução durante a execução em duplas para feedback imediato no final do período.

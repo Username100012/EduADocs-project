@@ -1,0 +1,132 @@
+# Plano de Aula: Introdução ao `LEFT JOIN` em SQL
+
+**Disciplina:** Banco de Dados I / Sistemas de Informação  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Tópico:** Operação `LEFT JOIN` (Junção Esquerda) entre tabelas `Clientes` e `Pedidos`.  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante será capaz de construir uma consulta SQL utilizando `LEFT JOIN` para listar todos os clientes e seus respectivos pedidos, garantindo que clientes sem histórico de compras apareçam na lista com os campos do pedido marcados como `NULL`.
+
+---
+
+## 1. Preparação Prévia (Inspecção do Professor)
+*   **Ambiente:** Computadores equipados com o SQLite (via CLI ou ferramenta gráfica como DB Browser for SQLite/DBeaver).
+*   **Base de Dados:** Arquivo `.db` pré-carregado contendo:
+    *   Tabela `Clientes` (`id`, `nome`, `email`).
+    *   Tabela `Pedidos` (`id`, `cliente_id`, `data`, `valor`).
+    *   *Dados:* Incluir intencionalmente clientes que não possuem registros na tabela `Pedidos`.
+*   **Materiais:** Quadro branco, marcadores, projetor (opcional para mostrar código).
+
+---
+
+## 2. Roteiro da Aula (Cronograma)
+
+| Tempo | Atividade | Descrição Detalhada |
+| :--- | :--- | :--- |
+| **00-05 min** | **Introdução e Contexto** | Apresentação do problema de negócio: "Queremos uma lista completa de clientes, mas alguns nunca compraram. Um `INNER JOIN` não serve aqui." |
+| **05-20 min** | **Exposição Dialogada & Conceito** | Explicação teórica da sintaxe e lógica do `LEFT JOIN`. Discussão sobre o surgimento dos valores `NULL`. Uso de analogia (Cliente A esbarra em Pedidos, Cliente B passa reto). |
+| **20-35 min** | **Resolução em Duplas (Parte 1)** | Os alunos tentam escrever a consulta base sem ajuda. O professor circula, oferecendo *feedback* pontual e correção de erros comuns (ex: esquecer da cláusula `LEFT`, trocar a ordem das tabelas). |
+| **35-45 min** | **Refinamento e Interpretação** | Correção coletiva no quadro. Análise do resultado gerado pelo SQLite. Identificação visual dos campos `NULL` para os clientes sem pedidos. |
+| **45-50 min** | **Encerramento e Entrega** | Instruções finais para submissão da tarefa: Código SQL + Print/Table resultante. Recapitulação rápida. |
+
+---
+
+## 3. Desenvolvimento Detalhado da Aula
+
+### 1. Introdução (5 minutos)
+*   O professor inicia perguntando: *"Se eu quero ver todos os meus clientes cadastrados no sistema, mas só tenho uma tabela de Pedidos, como faço para saber quem comprou e quem não comprou?"*
+*   Explica que um `INNER JOIN` filtraria silenciosamente os clientes sem pedidos, o que muitas vezes é indesejável (ex: identificar clientes inativos).
+*   Apresenta o objetivo: Usar a cláusula `LEFT JOIN`.
+
+### 2. Exposição Dialogada e Conceito (15 minutos)
+*   **Sintaxe:** Escreve no quadro:
+    ```sql
+    SELECT tabela_esquerda.*, tabela_direita.*
+    FROM tabela_esquerda
+    LEFT JOIN tabela_direita ON tabela_esquerda.chave_pk = tabela_direita.chave_fk;
+    ```
+*   **Conceito Chave:** Explica que o `LEFT JOIN` garante que todos os registros da **tabela à esquerda** (`Clientes`) apareçam no resultado. A união ocorre apenas com base na chave primária/estranha.
+*   **Tratamento de Dados:** Aborda explicitamente o comportamento do SQLite (e SQL padrão) ao não encontrar correspondência: os campos provenientes da tabela direita (`Pedidos`) receberão o valor `NULL`.
+*   **Diálogo:** Pergunta aos alunos: *"Por que a tabela esquerda é a 'base' e não a direita?"*. Discute a semântica de "partir do todo (clientes) e buscar as partes (pedidos)".
+
+### 3. Resolução de Exercícios em Duplas (15 minutos)
+*   **Dinâmica:** Os alunos se sentam em duplas nos computadores.
+*   **Tarefa:** Escrever a consulta SQL no SQLite para:
+    1.  Selecionar `nome` e `email` da tabela `Clientes`.
+    2.  Selecionar `valor` e `data` da tabela `Pedidos`.
+    3.  Usar `LEFT JOIN` ligando por `cliente_id`.
+*   **Papel do Professor:** Circula pela sala, observando se:
+    *   A ordem das tabelas está correta (`Clientes` primeiro).
+    *   A cláusula é realmente `LEFT JOIN` e não `INNER` ou `RIGHT`.
+    *   A condição `ON` conecta as chaves corretamente.
+*   **Intervenção:** Se um aluno usar `WHERE pedido.valor IS NOT NULL`, o professor deve orientar a remover essa cláusula, pois isso transformaria o `LEFT JOIN` em um `INNER JOIN` prático.
+
+### 4. Correção Coletiva e Análise (10 minutos)
+*   O professor projeta ou escreve no quadro uma solução correta:
+    ```sql
+    SELECT 
+        c.nome AS cliente,
+        c.email,
+        p.data_pedido,
+        p.valor
+    FROM Clientes c
+    LEFT JOIN Pedidos p ON c.id = p.cliente_id;
+    ```
+*   **Análise do Resultado:**
+    *   Mostra a tabela resultante no SQLite.
+    *   Aponta explicitamente os clientes que aparecem apenas uma vez na lista (sem linhas de pedido abaixo deles).
+    *   Destaca as colunas `data_pedido` e `valor` marcadas com `NULL`.
+*   **Discussão:** Por que isso é importante? (Ex: Relatórios de churn, análise de carteira de clientes inativos).
+
+### 5. Encerramento e Avaliação (10 minutos)
+*   **Instruções de Entrega:** Os alunos devem salvar seu arquivo SQL ou copiar o código e gerar um print da tela mostrando a tabela resultante.
+*   **Critérios de Avaliação:**
+    1.  Uso correto de `SELECT`, `FROM`, `LEFT JOIN`, `ON`.
+    2.  Presença de todos os clientes na lista.
+    3.  Identificação clara dos campos com valor `NULL` para clientes sem pedidos (não é necessário adicionar uma coluna extra, mas sim interpretar a saída).
+*   **Fechamento:** Resumo breve do conceito e indicação de leitura para próxima aula (ex: `RIGHT JOIN` vs `LEFT JOIN`).
+
+---
+
+## 4. Material de Apoio para o Professor (Snippet da Consulta)
+
+Para facilitar a execução na sala, utilize os seguintes scripts de preparação (caso não pré-carregado):
+
+```sql
+-- Criação das tabelas e dados de exemplo
+CREATE TABLE Clientes (
+    id INTEGER PRIMARY KEY,
+    nome TEXT NOT NULL,
+    email TEXT NOT NULL
+);
+
+CREATE TABLE Pedidos (
+    id INTEGER PRIMARY KEY,
+    cliente_id INTEGER,
+    data_pedido DATE,
+    valor REAL,
+    FOREIGN KEY(cliente_id) REFERENCES Clientes(id)
+);
+
+-- Inserção de dados: 
+-- Cliente 1 e 2 têm pedidos.
+-- Cliente 3 NÃO tem pedido (para testar o LEFT JOIN).
+INSERT INTO Clientes VALUES (1, 'Ana Silva', 'ana@email.com');
+INSERT INTO Clientes VALUES (2, 'Bruno Souza', 'bruno@email.com');
+INSERT INTO Clientes VALUES (3, 'Carlos Lima', 'carlos@email.com');
+
+INSERT INTO Pedidos VALUES (101, 1, '2023-10-01', 50.00);
+INSERT INTO Pedidos VALUES (102, 1, '2023-10-05', 120.50);
+INSERT INTO Pedidos VALUES (103, 2, '2023-10-06', 80.00);
+-- Nota: Nenhum pedido inserido para o cliente 3.
+```
+
+**Consulta Esperada dos Alunos:**
+```sql
+SELECT 
+    c.nome, 
+    c.email, 
+    p.data_pedido, 
+    p.valor
+FROM Clientes c
+LEFT JOIN Pedidos p ON c.id = p.cliente_id;
+```

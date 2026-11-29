@@ -1,0 +1,127 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca  
+**Duração:** 50 minutos  
+**Objetivo:** Construir um diagrama Entidade-Relacionamento (ER) que represente as entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.  
+**Metodologia:** Exposição dialogada + resolução de exercícios em duplas  
+**Recursos:** Papel, lápis, quadro branco  
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+Boa tarde, pessoal! Hoje vamos trabalhar com um tema muito importante na área de Sistemas de Informação: a **modelagem Entidade-Relacionamento**. Vamos aplicar esse conceito em um sistema de empréstimos de biblioteca.
+
+**Pergunta inicial:**  
+Vocês já utilizaram um sistema de empréstimos de biblioteca? Como é o funcionamento dele?  
+*(Espera respostas dos alunos. Utiliza a interação para contextualizar.)*
+
+**Professor:**  
+Vamos definir o sistema. Um sistema de empréstimos de biblioteca permite que usuários (como estudantes, professores, etc.) emprestem livros. Para isso, precisamos de algumas entidades: **usuário**, **livro**, **emprestimo**, e talvez **biblioteca**. Cada uma dessas entidades tem atributos e relacionamentos específicos.
+
+---
+
+### **2. Explicação da Modelagem ER (10 minutos)**
+
+**Professor:**  
+Vamos entender o que é uma **Modelagem Entidade-Relacionamento**. É uma forma de representar um sistema de informações com:
+
+- **Entidades:** Representam objetos do mundo real (ex: Usuário, Livro).
+- **Atributos:** Características das entidades (ex: nome do usuário, título do livro).
+- **Relacionamentos:** Relações entre as entidades (ex: um usuário pode emprestar vários livros).
+- **Cardinalidades:** Quantos elementos de uma entidade podem estar relacionados a outra (ex: 1 usuário pode ter muitos empréstimos).
+
+**Professor:**  
+Vamos definir as entidades do nosso sistema:
+
+1. **Usuário** – possui nome, CPF, data de nascimento, e-mail.
+2. **Livro** – possui título, autor, ano de publicação, ISBN.
+3. **Emprestimo** – possui data de empréstimo, data de devolução, status (ativo, devolvido, atrasado).
+4. **Biblioteca** – possui endereço, telefone, horário de funcionamento.
+
+**Professor:**  
+Vamos agora definir os relacionamentos entre essas entidades:
+
+- Um **usuário** pode fazer **vários empréstimos**.
+- Um **livro** pode ser emprestado por **um ou mais usuários**.
+- Um **emprestimo** está relacionado a **um usuário** e a **um livro**.
+- A **biblioteca** é responsável por **registrar os empréstimos**.
+
+**Professor:**  
+Agora, vamos definir as **cardinalidades**:
+
+- **Usuário → Emprestimo:** 1:N (um usuário pode ter muitos empréstimos).
+- **Livro → Emprestimo:** 1:N (um livro pode ser emprestado por vários usuários).
+- **Emprestimo → Livro:** 1:1 (um empréstimo está relacionado a um único livro).
+- **Emprestimo → Usuário:** 1:1 (um empréstimo está relacionado a um único usuário).
+
+---
+
+### **3. Atividade em Duplas (25 minutos)**
+
+**Professor:**  
+Agora, vocês vão trabalhar em duplas para construir o diagrama ER do sistema. Vamos organizar a sala em duplas e distribuir papel e lápis.  
+
+**Instruções:**
+
+- Cada dupla deve:
+  - Identificar **todas as entidades** do sistema.
+  - Definir **atributos** para cada entidade.
+  - Identificar **relacionamentos** entre as entidades.
+  - Definir **cardinalidades** para cada relacionamento.
+  - Desenhar o **diagrama ER** em papel.
+
+**Professor:**  
+Vamos acompanhar algumas duplas para dar suporte e corrigir dúvidas.  
+*(Acompanha algumas duplas, interage com as que têm dificuldades, orienta e motiva.)*
+
+---
+
+### **4. Apresentação e Justificativa (10 minutos)**
+
+**Professor:**  
+Agora, cada dupla vai apresentar seu diagrama. Depois, vocês devem justificar **duas cardinalidades** com base nas regras do sistema.
+
+**Pergunta de orientação:**  
+Por que um usuário pode ter muitos empréstimos? E por que um livro pode ser emprestado por vários usuários?
+
+**Professor:**  
+Vamos ouvir algumas duplas. Depois, vamos revisar e corrigir as respostas, garantindo que as cardinalidades sejam corretas.
+
+---
+
+### **5. Avaliação e Entrega (5 minutos)**
+
+**Professor:**  
+No final da aula, vocês devem entregar o **diagrama ER** que vocês construíram. Além disso, vocês devem **justificar duas cardinalidades** com base nas regras do sistema.
+
+**Exemplo de justificativa:**
+
+- **Usuário → Emprestimo: 1:N**  
+  Um usuário pode ter múltiplos empréstimos ao longo do tempo, como empréstimos consecutivos ou simultâneos.
+
+- **Livro → Emprestimo: 1:N**  
+  Um livro pode ser emprestado por diferentes usuários em diferentes datas, o que justifica a relação de 1:N.
+
+**Professor:**  
+Vamos fechar a aula com uma breve recapitulação dos conceitos. Até a próxima aula, pessoal!
+
+---
+
+### **Recursos Necessários:**
+
+- Papel e lápis para cada aluno.
+- Quadro branco para demonstração.
+- Exemplo de diagrama ER (opcional, para orientação).
+
+---
+
+### **Objetivos de Aprendizagem:**
+
+- Reconhecer e aplicar os conceitos de modelagem Entidade-Relacionamento.
+- Desenhar diagramas ER de sistemas reais.
+- Compreender o significado de cardinalidades e justificá-las com base em regras do sistema.
+
+--- 
+
+**Fim da aula.**

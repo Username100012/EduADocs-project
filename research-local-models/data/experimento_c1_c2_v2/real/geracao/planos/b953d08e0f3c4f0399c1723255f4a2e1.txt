@@ -1,0 +1,87 @@
+# Plano de Aula: Fundamentos de Consulta SQL (SELECT e WHERE)
+
+**Instituição:** [Nome da Universidade/Instituição]  
+**Curso:** Graduação em Computação  
+**Disciplina:** Bases de Dados I / Sistemas de Informação  
+**Tópico:** Cláusulas `SELECT` e `WHERE` no SQL  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada → Prática guiada em duplas  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Definir a estrutura básica de uma consulta SQL utilizando as cláusulas `SELECT` e `FROM`.
+*   Aplicar corretamente a cláusula `WHERE` para filtrar registros com base em condições lógicas (valores numéricos).
+*   Interpretar resultados de consultas aplicando filtros de exclusão.
+
+---
+
+### 2. Desenvolvimento da Aula
+
+#### Fase 1: Introdução e Exposição Dialogada (10 minutos)
+*   **Abertura:** O professor inicia com uma pergunta provocatória ao quadro: *"Como diríamos em português para 'buscar apenas os produtos caros'?"*. A turma responde intuitivamente, gerando o conceito de filtragem.
+*   **Conceituação:**
+    *   **`SELECT`:** Explicar que é a "janela" da visão; define quais colunas queremos ver (pode ser uma ou várias). Destacar que `SELECT *` traz tudo, mas pode sobrecarregar o sistema.
+    *   **`FROM`:** Indicar de qual tabela pegaremos os dados.
+    *   **`WHERE`:** Definir como a "peneira" da seleção; elimina registros que não atendem à condição especificada antes do resultado chegar ao usuário.
+*   **Exemplo Teórico no Quadro:**
+    ```sql
+    SELECT nome, preco 
+    FROM produtos 
+    WHERE preco > 100;
+    ```
+    *Discussão rápida:* Analisar juntos o significado de cada palavra-chave e prever visualmente qual linha seria excluída se houver dados com preço 50 ou 120.
+
+#### Fase 2: Contextualização Prática (5 minutos)
+*   O professor conecta o conceito à realidade de programação: *"Em linguagens como Python ou Java, usamos `if` para filtrar listas manualmente. No SQL, essa lógica é declarativa e feita internamente pelo motor de banco de dados."*
+*   Apresentação do ambiente: Computadores com SQLite instalados. Criação (ou referência) da tabela modelo `produtos(id, nome, preco, categoria)`.
+
+#### Fase 3: Prática Guiada em Duplas (20 minutos)
+*   **Organização:** Os estudantes formam pares. Cada dupla recebe um script inicial vazio no SQLite.
+*   **Tarefa:**
+    1.  Criar a tabela de exemplo se não existir (com dados fictícios: um produto custa 50, outro 99, outro 105, outro 200).
+    2.  Escrever a consulta solicitada no objetivo de aprendizagem (*selecionar nome e preço dos produtos com preço superior a 100*).
+    3.  Executar a consulta e salvar o resultado em um arquivo de texto ou imprimir na tela.
+*   **Circulação:** O professor circula pela sala, verificando se os alunos estão utilizando as sintaxes corretas (`>` vs `>=`) e auxiliando nas dúvidas de pontuação.
+
+#### Fase 4: Resolução de Exercícios e Discussão (10 minutos)
+*   As duplas trocam seus resultados ou apresentam o código para a turma.
+*   **Desafio Adicional:** O professor apresenta um cenário novo no quadro: *"Se adicionarmos uma condição lógica AND `categoria = 'Eletrônicos'`, como mudamos nossa consulta?"*.
+*   Um voluntário modifica a query anterior e executa. A turma verifica quais registros foram mantidos versus excluídos agora (excluindo itens baratos **e** não eletrônicos).
+
+#### Fase 5: Conclusão e Feedback (5 minutos)
+*   O professor resume os pontos-chave: a importância da especificidade das colunas em `SELECT` para performance e o poder da lógica booleana no `WHERE`.
+*   Anúncio de que o próximo passo será sobre ordenação (`ORDER BY`) e agrupamento (`GROUP BY`).
+
+---
+
+### 3. Materiais Didáticos
+*   **Hardware:** Computadores com acesso à terminal ou IDE (ex.: DB Browser for SQLite).
+*   **Software:** SQLite instalado em todos os computadores da turma.
+*   **Tabela de Referência:** Estrutura de dados pronta:
+    | id | nome | preco | categoria |
+    |----|------|-------|-----------|
+    | 1 | Caneta Azul | 5,00 | Papéis |
+    | 2 | Caderno A4 | 15,00 | Papéis |
+    | 3 | Monitor LED | 110,00 | Eletrônicos |
+    | 4 | Teclado Mecânico | 99,90 | Eletrônicos |
+    | 5 | Impressora Jato | 250,00 | Eletrônicos |
+
+---
+
+### 4. Avaliação da Aprendizagem
+
+**Critérios de Avaliação:**
+1.  **Correção Sintática:** O código SQL segue a estrutura `SELECT colunas FROM tabela WHERE condição`.
+2.  **Lógica de Filtragem:** A condição numérica (`preco > 100`) está correta e aplicada à coluna adequada.
+3.  **Interpretação dos Resultados:** O estudante consegue identificar, ao analisar a tabela resultante, quais linhas foram filtradas (aquelas com preço $\le$ 100).
+
+**Entrega:**
+No final da aula ou imediatamente após, cada dupla deve entregar:
+1.  O código SQL utilizado.
+2.  A captura de tela ou impressão da tabela resultante.
+3.  Um breve parágrafo explicando quais registros foram excluídos e por que (ex: *"Os registros com id 1 e 2 foram excluídos porque seus valores de preço (5,00 e 15,00) não satisfazem a condição de ser maior que 100"*).
+
+**Feedback:**
+O professor fornecerá feedback imediato sobre erros comuns (como esquecer as colunas em `SELECT` ou usar o operador equivocado), reforçando o conceito declarativo do SQL.

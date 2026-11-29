@@ -1,0 +1,121 @@
+**Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+---
+
+### **Disciplina:** Engenharia de Software  
+**Turma:** Graduação em Computação  
+**Duração da Aula:** 50 minutos  
+**Objetivo Geral:**  
+Identificar e classificar requisitos funcionais e não funcionais de um sistema de biblioteca, elaborando uma tabela com quatro requisitos classificados e critérios verificáveis de atendimento.
+
+---
+
+### **Conteúdo Programático:**
+- Requisitos funcionais: funcionalidades do sistema (o que o sistema deve fazer).
+- Requisitos não funcionais: características do sistema (como o sistema deve funcionar).
+- Exemplo de sistema de biblioteca.
+- Modelo de tabela de requisitos.
+
+---
+
+### **Metodologia:**
+- Exposição dialogada com questionamentos e discussões.
+- Resolução de exercícios em duplas.
+- Apresentação e correção em grupo.
+
+---
+
+### **Materiais:**
+- Quadro branco e marcadores.
+- Papel e lápis.
+- Modelo de tabela de requisitos (distribuído ou projetado no quadro).
+- Exemplo de sistema de biblioteca (apresentado pelo professor).
+
+---
+
+### **Plano de Aula Detalhado:**
+
+#### **1. Introdução (5 minutos)**
+- **Professor:**  
+  "Bom dia, turma! Hoje vamos abordar um tema essencial na engenharia de software: os requisitos de um sistema. Vamos focar em um sistema de biblioteca. Antes de tudo, vamos entender o que é um sistema de biblioteca e quais são as suas principais funcionalidades."
+
+- **Pergunta para reflexão:**  
+  "Você já utilizou um sistema de biblioteca? Quais funcionalidades você espera nesse sistema?"
+
+- **Resposta esperada:**  
+  Exemplos: empréstimo de livros, devolução, pesquisa por autor ou título, cadastro de usuários, etc.
+
+---
+
+#### **2. Explicação Teórica (10 minutos)**
+- **Professor:**  
+  "Vamos definir os dois tipos de requisitos: funcionais e não funcionais."
+
+- **Requisitos Funcionais:**  
+  "São as ações que o sistema deve executar. Exemplos: permitir o cadastro de usuários, permitir a pesquisa de livros, permitir o empréstimo e devolução de livros."
+
+- **Requisitos Não Funcionais:**  
+  "São características que o sistema deve ter, como desempenho, segurança, usabilidade, confiabilidade, etc. Eles são mensuráveis e indicam como o sistema deve funcionar."
+
+- **Exemplo prático de sistema de biblioteca:**  
+  "Imagine um sistema onde usuários podem buscar livros por título ou autor, emprestá-los, devolvê-los, visualizar seu histórico de empréstimos e gerenciar suas listas de desejos."
+
+---
+
+#### **3. Resolução de Exercícios em Duplas (25 minutos)**
+- **Professor:**  
+  "Vamos trabalhar em duplas. Cada dupla deverá criar **dois requisitos funcionais** e **dois requisitos não funcionais mensuráveis** para o sistema de biblioteca que vocês acaba de conhecer."
+
+- **Modelo de tabela a ser preenchido:**
+  | Requisito | Classificação | Critério Verificável de Atendimento |
+  |-----------|--------------|-------------------------------------|
+  |           |              |                                   |
+  |           |              |                                   |
+  |           |              |                                   |
+  |           |              |                                   |
+
+- **Instruções para as duplas:**
+  - Identificar dois requisitos funcionais (o que o sistema deve fazer).
+  - Identificar dois requisitos não funcionais mensuráveis (como o sistema deve funcionar, com critérios específicos).
+  - Preencher a tabela com as informações.
+
+---
+
+#### **4. Apresentação e Correção (10 minutos)**
+- **Professor:**  
+  "Vamos escolher algumas duplas para apresentar suas tabelas. Cada dupla apresentará os quatro requisitos, a classificação e o critério verificável de atendimento."
+
+- **Critérios de avaliação:**
+  - Correção da classificação (funcional ou não funcional).
+  - Clareza do critério verificável.
+  - Relevância ao sistema de biblioteca.
+
+- **Correção coletiva (opcional):**  
+  O professor pode corrigir as tabelas em grupo ou individualmente, com base nos critérios acima.
+
+---
+
+### **5. Encerramento (5 minutos)**
+- **Professor:**  
+  "Hoje aprendemos a diferenciar requisitos funcionais e não funcionais, e aplicamos esse conhecimento a um sistema de biblioteca. Lembrem-se que os requisitos são a base para a construção de qualquer sistema. Agradeço pela atenção e espero que vocês tenham compreendido o conteúdo com clareza."
+
+- **Tarefa para casa:**  
+  "Faça o preenchimento da tabela com os quatro requisitos e entregue na próxima aula."
+
+---
+
+### **Avaliação:**
+- **Critério:** Entrega da tabela com quatro requisitos, classificados e com critérios verificáveis de atendimento.
+- **Peso:** 10% da avaliação da unidade.
+- **Formato:** Tabela impressa ou digital, conforme orientação do professor.
+
+---
+
+### **Referências (opcional):**
+- Sommerville, I. *Engenharia de Software*.
+- Booch, R. *UML e padrões de projeto*.
+- Modelos de requisitos para sistemas de biblioteca.
+
+--- 
+
+**Fim do plano de aula.**

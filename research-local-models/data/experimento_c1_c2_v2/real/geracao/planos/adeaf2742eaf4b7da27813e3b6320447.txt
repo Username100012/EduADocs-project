@@ -1,0 +1,82 @@
+**Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação**
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo:**
+
+* Entender a importância da refatoração em código Python
+* Aprender a extrair funções de código duplicado
+* Praticar a refatoração em duplas
+
+**Materiais:**
+
+* Computador com Python 3
+* Código com duplicação
+* Testes de regressão fornecidos
+* Quadro de anotações
+
+**Prazo da Aula:**
+
+1. Introdução (5 minutos)
+ * Apresentar o tópico da aula: refatoração por extração de função em código Python com duplicação
+ * Discutir a importância da refatoração em código Python e como ela pode melhorar a legibilidade e a manutenibilidade do código
+2. Exposição Dialogada (15 minutos)
+ * Mostrar um exemplo de código com duplicação (ex: código duplicado em um loop)
+ * Discutir como a duplicação pode causar problemas de manutenção e legibilidade
+ * Apresentar a técnica de refatoração por extração de função
+ * Fornecer exemplos de como extrair funções de código duplicado
+3. Resolução de Exercícios em Duplas (20 minutos)
+ * Distribuir os exercícios de refatoração em duplas
+ * Os alunos trabalharão em duplas para extrair funções de código duplicado
+ * Fornecer apoio e orientação quando necessário
+4. Análise e Discussão (10 minutos)
+ * Os alunos apresentarão seus resultados e explicarão como realizaram a refatoração
+ * Discutir os resultados e fornecer feedback
+ * Fazer perguntas para garantir que os alunos entendam a refatoração correta
+
+**Avaliação:**
+
+* Os alunos devem entregar o código antes e depois da refatoração
+* Os alunos devem executar os testes fornecidos e garantir que a refatoração não afete os resultados
+* Os alunos devem explicar qual duplicação foi removida e por que a refatoração foi feita
+
+**Quadro de Aula:**
+
+* Quadro de anotações para registrar os exemplos de código com duplicação
+* Quadro de anotações para registrar os exercícios de refatoração
+* Quadro de anotações para registrar os resultados e feedback
+
+**Exemplo de Código com Duplicação:**
+
+```python
+def calcular_area_livre():
+    # Código duplicado
+    area = 0
+    for i in range(10):
+        area += 100
+    return area
+
+print(calcular_area_livre())
+
+def calcular_area_livre_faster():
+    # Código duplicado
+    area = 0
+    for i in range(10):
+        area += 100
+    return area
+
+print(calcular_area_livre_faster())
+```
+
+**Testes de Regressão:**
+
+* Testes de regressão fornecidos para garantir que a refatoração não afeta os resultados
+
+**Dicas para a Aula:**
+
+* Certifique-se de que os alunos entendam a importância da refatoração em código Python
+* Fornecer apoio e orientação quando necessário
+* Garantir que os alunos entendam a refatoração correta
+* Discutir os resultados e fornecer feedback

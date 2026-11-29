@@ -1,0 +1,103 @@
+**PLANO DE AULA**
+
+---
+
+### **Título da Aula:**  
+Especificação Textual de Casos de Uso para Reserva de Salas
+
+---
+
+### **Conteúdo da Aula:**  
+Especificação textual de casos de uso para reserva de salas, com foco no ator, pré-condição, fluxo principal e fluxo alternativo (caso de indisponibilidade da sala).
+
+---
+
+### **Objetivo de Aprendizagem:**  
+Ao final da aula, o estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+
+---
+
+### **Duração:**  
+50 minutos
+
+---
+
+### **Metodologia:**  
+Exposição dialogada seguida de resolução de exercícios em duplas.
+
+---
+
+### **Materiais Utilizados:**  
+- Descrição do sistema de reserva de salas  
+- Modelo textual de caso de uso  
+- Papel, lápis e quadro  
+
+---
+
+### **Desenvolvimento da Aula (50 minutos):**
+
+#### **1. Exposição Dialogada (10 minutos)**  
+- **Introdução:**  
+  O professor apresenta o tema: “Especificação textual de casos de uso para reserva de salas”. Explica brevemente o que é um caso de uso no contexto da especificação do software e sua importância na modelagem de requisitos.  
+  - Definição: um caso de uso é uma descrição do comportamento de um ator em uma situação específica.  
+  - Exemplo rápido: “O estudante pede para reservar uma sala” → esse é um caso de uso.  
+- **Conteúdo do caso de uso:**  
+  - **Ator:** Estudante  
+  - **Pré-condição:** O estudante está logado no sistema e tem permissão para usar a sala.  
+  - **Fluxo principal:**  
+    1. O estudante clica em “Reservar Sala”.  
+    2. O sistema verifica a disponibilidade da sala.  
+    3. Se disponível, a reserva é criada e o estudante é informado do sucesso.  
+    4. O sistema libera a sala após o horário.  
+  - **Fluxo alternativo:**  
+    - Se a sala estiver indisponível, o sistema exibe uma mensagem de erro e o estudante é informado que a sala está ocupada ou indisponível.  
+- **Discussão rápida:**  
+  O professor verifica se os alunos entendem os componentes do modelo textual.  
+  - Pergunta: “Qual é a pré-condição do caso de uso?”  
+  - Resposta esperada: “O estudante está logado e autorizado.”  
+  - Pergunta: “O que acontece no fluxo alternativo?”  
+  - Resposta esperada: “O sistema não permite a reserva, pois a sala está indisponível.”  
+
+#### **2. Resolução de Exercícios em Duplas (35 minutos)**  
+- **Atividade:**  
+  Cada dupla recebe um modelo de caso de uso incompleto (com ator e pré-condição, mas sem fluxo principal e alternativo).  
+  - O objetivo é completar a especificação textual com:  
+    - Fluxo principal (passos do sistema)  
+    - Fluxo alternativo (caso de indisponibilidade da sala)  
+  - A entrega deve ser por escrito no papel, com a estrutura:  
+    - **Ator:** [nome]  
+    - **Pré-condição:** [descrição]  
+    - **Fluxo principal:** [passo a passo]  
+    - **Fluxo alternativo:** [passo a passo]  
+- **Dinâmica:**  
+  - 5 minutos para leitura e compreensão do modelo.  
+  - 20 minutos para trabalho em duplas (discussão, escrita).  
+  - 5 minutos para a professora percorrer as mesas e corrigir dúvidas.  
+  - 3 minutos para apresentação rápida de uma ou duas duplas (opcional).  
+
+#### **3. Encerramento (5 minutos)**  
+- Revisão dos pontos-chave:  
+  - O caso de uso deve ter ator, pré-condição, fluxo principal e alternativo.  
+  - O fluxo alternativo trata o caso de indisponibilidade da sala.  
+- Feedback:  
+  “A próxima aula, trabalharemos na especificação de mais casos de uso do sistema.”  
+
+---
+
+### **Avaliação:**  
+- **Entrega:** A especificação textual completa (ator, pré-condição, fluxo principal, fluxo alternativo) deve ser entregue no papel.  
+- **Demonstração:** O professor verifica se o aluno pode explicar o fluxo alternativo, especialmente o caso de indisponibilidade da sala.  
+- **Critérios de avaliação:**  
+  - Completação correta do modelo textual  
+  - Clareza e coerência na descrição dos fluxos  
+  - Correta identificação do caso de indisponibilidade no fluxo alternativo  
+
+---
+
+**Professor:** [Nome do Professor]  
+**Data:** [Data da Aula]  
+**Disciplina:** Computação (Graduação)  
+
+--- 
+
+Este plano de aula atende às diretrizes de ensino, metodologia e avaliação, promovendo a prática ativa de especificação textual e o pensamento sistêmico no contexto da modelagem de casos de uso.

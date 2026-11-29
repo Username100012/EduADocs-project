@@ -1,0 +1,68 @@
+**Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+**Duración:** 50 minutos
+
+**Objetivo:** Analisar os requisitos funcionais e não funcionais de um sistema de biblioteca, classificando-os e identificando critérios verificáveis de atendimento.
+
+**Materiais:**
+
+* Papel e lápis para cada aluno
+* Quadro para apresentação da tabela de requisitos
+* Modelo de tabela de requisitos
+* Descrição de um sistema de biblioteca
+
+**Aula:**
+
+**I. Introdução (5 minutos)**
+
+* Apresente a descrição de um sistema de biblioteca: um sistema que permite aos usuários buscar, emprestam e devolver livros, além de realizar outras operações relacionadas à gestão de livros e usuários.
+* Peça aos alunos que compartilhem suas experiências com sistemas de biblioteca ou que tenham conhecimento sobre o tema.
+
+**II. Requisitos Funcionais (15 minutos)**
+
+* Explique que os requisitos funcionais são aqueles que definem o que o sistema deve fazer.
+* Apresente a tabela de requisitos seguinte:
+ + Requerimento 1: O sistema deve permitir que os usuários busquem livros por título, autor ou ISBN.
+ + Requerimento 2: O sistema deve permitir que os usuários emprestem livros por um período determinado.
+ + Requerimento 3: O sistema deve permitir que os usuários devolvam livros dentro do prazo estabelecido.
+ + Requerimento 4: O sistema deve permitir que os usuários criem e editem perfis de usuários.
+* Peça aos alunos que trabalhem em duplas para classificar os requisitos funcionais como:
+ + "Muito importante" (M)
+ + "Importante" (I)
+ + "Pouco importante" (P)
+ + "Nenhum impacto" (N)
+* Peça que eles justifiquem suas classificações.
+
+**III. Requisitos Não Funcionais (10 minutos)**
+
+* Explique que os requisitos não funcionais são aqueles que definem o que o sistema deve ser capaz de fazer, mas não necessariamente o que ele deve fazer.
+* Apresente a tabela de requisitos seguinte:
+ + Requerimento 1: O sistema deve ser capaz de lidar com uma grande quantidade de dados.
+ + Requerimento 2: O sistema deve ter uma interface de usuário intuitiva e acessível.
+ + Requerimento 3: O sistema deve ser seguro e proteger os dados dos usuários.
+ + Requerimento 4: O sistema deve ser escalável para atender a uma grande demanda.
+* Peça aos alunos que trabalhem em duplas para classificar os requisitos não funcionais como:
+ + "Muito importante" (M)
+ + "Importante" (I)
+ + "Pouco importante" (P)
+ + "Nenhum impacto" (N)
+* Peça que eles justifiquem suas classificações.
+
+**IV. Conclusão e Avaliação (10 minutos)**
+
+* Peça aos alunos que apresentem seus requisitos funcionais e não funcionais classificados.
+* Peça que eles expliquem suas classificações e justifiquem suas escolhas.
+* Distribua as tabelas de requisitos classificadas para os alunos.
+* Peça que eles entreguem as tabelas classificadas e um critério verificável de atendimento para cada requisito.
+
+**Avaliação:**
+
+* Tabela de requisitos classificadas com critérios verificáveis de atendimento para cada requisito.
+* Justificativa para as classificações dos requisitos funcionais e não funcionais.
+
+**Critérios de Avaliação:**
+
+* Corretude da tabela de requisitos classificada.
+* Justificativa clara e coerente para as classificações dos requisitos funcionais e não funcionais.
+* Uso correto do modelo de tabela de requisitos.
+* Compreensão dos requisitos funcionais e não funcionais.

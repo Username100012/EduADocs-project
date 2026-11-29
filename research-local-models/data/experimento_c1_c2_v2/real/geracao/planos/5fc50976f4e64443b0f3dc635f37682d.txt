@@ -1,0 +1,137 @@
+**PLANO DE AULA EM PORTUGUÊS – GRADUAÇÃO EM COMPUTAÇÃO**  
+**Tema:** SELECT e WHERE em SQL  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+**Método Pedagógico:** Exposição dialogada + Resolução de exercícios em duplas  
+**Ferramenta:** SQLite (com tabela de produtos com dados de exemplo)  
+**Objetivo da Aula:** O estudante será capaz de escrever uma consulta SQL utilizando as cláusulas **SELECT** e **WHERE** para filtrar registros de uma tabela de produtos com preço superior a 100, selecionando apenas o nome e o preço dos produtos.
+
+---
+
+### **1. Objetivos da Aula**
+
+- **Conhecimento:**  
+  - Aplicar corretamente a cláusula `SELECT` para recuperar colunas específicas de uma tabela.  
+  - Utilizar a cláusula `WHERE` para filtrar registros com base em condições lógicas.  
+  - Compreender o comportamento dos filtros em consultas SQL.
+
+- **Habilidades:**  
+  - Escrever consultas SQL corretas e eficientes.  
+  - Interpretar os resultados de uma consulta e explicar o que foi excluído.
+
+- **Competência:**  
+  - Apresentar a consulta SQL e a tabela resultante em duplas, justificando as escolhas.
+
+---
+
+### **2. Estrutura da Aula (50 minutos)**
+
+| Tempo | Atividade |
+|-------|-----------|
+| 0–10 min | Boas-vindas e introdução ao tema |
+| 10–20 min | Exposição dialogada (pense-and-discuss) |
+| 20–40 min | Resolução de exercícios em duplas (prática) |
+| 40–50 min | Revisão, entrega da consulta e explicação do resultado |
+
+---
+
+### **3. Exposição Dialogada (10–20 min)**
+
+**Pergunta para reflexão (no quadro ou no computador):**  
+> "Como você pode mostrar apenas os produtos que têm preço acima de R$100?"
+
+**Diálogo com o professor (pensando e discutindo):**  
+- O que queremos selecionar? → Nome e preço.  
+- Como filtrar? → Preço maior que 100.  
+- Como escrever isso em SQL? → `SELECT nome, preço FROM produtos WHERE preço > 100;`
+
+**Exemplo de consulta:**  
+```sql
+SELECT nome, preço FROM produtos WHERE preço > 100;
+```
+
+**Explicação:**  
+- `SELECT nome, preço` → escolhe apenas duas colunas.  
+- `FROM produtos` → de onde vem os dados.  
+- `WHERE preço > 100` → mantém apenas os registros onde o preço é maior que 100.
+
+---
+
+### **4. Resolução de Exercícios em Duplas (20–40 min)**
+
+**Instruções:**  
+Trabalhem em duplas para resolver o seguinte exercício:
+
+> Crie uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100 reais.
+
+**Passos:**
+1. Abra o arquivo SQLite com a tabela `produtos`.
+2. Escreva a consulta no editor (por exemplo, no Blender, ou com o `sqlite3` no terminal).
+3. Execute a consulta e observe os resultados.
+
+**Tabela de Exemplo (preenchida no quadro ou no computador):**
+
+| id | nome         | preço |
+|----|--------------|-------|
+| 1  | Camisa       | 25.00 |
+| 2  | Capa        | 80.00 |
+| 3  | Mochila     | 120.00 |
+| 4  | Laptop      | 1500.00 |
+| 5  | Fone        | 100.00 |
+
+> **Nota:** O fone tem preço 100.00, então será **excluído** (já que o filtro é `> 100`, não `>= 100`).
+
+**Consulta esperada:**  
+```sql
+SELECT nome, preço FROM produtos WHERE preço > 100;
+```
+
+**Resultado esperado (na tela ou quadro):**  
+```
+nome    | preço |
+mochila | 120.00
+laptop  | 1500.00
+```
+
+---
+
+### **5. Revisão e Entrega (40–50 min)**
+
+- Reúna a sala e peça que cada dupla apresente sua consulta.
+- O professor verifica se a consulta é correta e se o resultado está certo.
+- Entrega dos alunos:  
+  1. A consulta SQL (em um arquivo ou no quadro).  
+  2. A tabela resultante (copiada do SQLite ou mostrada na tela).  
+  3. Uma explicação breve (2-3 frases) sobre quais registros foram excluídos.
+
+---
+
+### **6. Avaliação**
+
+- **Conclusão da atividade:**  
+  A entrega será avaliada com base na correta formulação da consulta e na explicação do que foi excluído.  
+  O aluno não pode apenas copiar a consulta, mas deve demonstrar compreensão do uso do `WHERE`.
+
+---
+
+### **7. Materiais Necessários**
+
+- Computador com SQLite instalado (ex: Blender ou terminal).  
+- Tabela `produtos` preenchida com os dados de exemplo.  
+- Quadro ou projetor para a exposição dialogada.  
+- Quadro branco ou tela para exibir a consulta e os resultados.
+
+---
+
+### **8. Observações**
+
+- Ajuste a duração se necessário, mas mantenha o foco no uso prático do `SELECT` e `WHERE`.  
+- Incentive os alunos a trabalharem em duplas para promover colaboração e aprendizado ativo.  
+- Pode-se usar o SQLite no terminal com o comando:  
+  ```bash
+  sqlite3 exemplo.db "SELECT nome, preço FROM produtos WHERE preço > 100;"
+  ```
+
+--- 
+
+**FIM DO PLANO DE AULA**

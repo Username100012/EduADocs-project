@@ -1,0 +1,124 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** *LEFT JOIN entre clientes e pedidos*  
+**Duração:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Metodologia:** Exposição dialogada + Resolução de exercícios em duplas  
+**Materiais:** Computador com SQLite, tabelas de clientes e pedidos, quadro branco, dados de exemplo  
+**Avaliação:** Entrega da consulta SQL e da tabela resultante, com identificação dos valores NULL  
+
+---
+
+### **1. Introdução (10 minutos)**
+
+**Objetivo:** Apresentar o tema da aula e o objetivo de aprendizagem.
+
+**Atividade:**  
+O professor inicia a aula com uma pergunta:  
+> “Como podemos listar todos os clientes e seus pedidos, mesmo que um cliente não tenha feito nenhum pedido?”  
+
+O professor explica brevemente que, em bancos de dados relacionais, o **LEFT JOIN** (ou *JOIN ESQUERDO*) garante que todos os registros do lado esquerdo (clientes) sejam preservados, mesmo que não haja correspondência no lado direito (pedidos).  
+
+**Conteúdo-chave a ser abordado:**  
+- Diferença entre INNER JOIN e LEFT JOIN.  
+- Quando e por que usar LEFT JOIN.  
+- Sintaxe básica do LEFT JOIN no SQLite: `SELECT ... FROM clientes LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id`.
+
+---
+
+### **2. Exposição dialogada (15 minutos)**
+
+**Objetivo:** Explicar o conceito com diálogo e exemplos.
+
+**Atividade:**  
+O professor utiliza o quadro para desenhar um pequeno diagrama de relacionamento entre **clientes** e **pedidos**, destacando a chave estrangeira `cliente_id` nos pedidos.
+
+**Diálogo com o aluno:**  
+- Pergunta: “Se um cliente não fez nenhum pedido, como ele aparece na lista?”  
+- Resposta: “Ele aparecerá com os valores NULL nas colunas de pedidos, como pedimos.”  
+- Exemplo prático:  
+  ```sql
+  SELECT c.nome, c.email, p.id_pedido
+  FROM clientes c
+  LEFT JOIN pedidos p ON c.id = p.cliente_id
+  ```
+
+**Mostra de dados em SQLite:**  
+O professor demonstra com 3 clientes:  
+- Cliente A (id=1) → tem 1 pedido  
+- Cliente B (id=2) → não tem pedido  
+- Cliente C (id=3) → tem 1 pedido  
+
+Ele executa a consulta e mostra a tabela resultante, destacando que Cliente B tem NULL em `id_pedido`.
+
+---
+
+### **3. Resolução de exercícios em duplas (25 minutos)**
+
+**Objetivo:** Aplicar o conhecimento em dupla e consolidar o entendimento.
+
+**Atividade:**  
+Os alunos são divididos em pares e recebem um computador com SQLite e as tabelas já criadas:  
+
+- Tabela `clientes`:  
+  ```sql
+  CREATE TABLE clientes (id INTEGER PRIMARY KEY, nome TEXT, email TEXT);
+  INSERT INTO clientes VALUES (1, 'Ana', 'ana@email.com'), (2, 'Beto', 'beto@email.com'), (3, 'Carlos', 'carlos@email.com');
+  ```
+
+- Tabela `pedidos`:  
+  ```sql
+  CREATE TABLE pedidos (id_pedido INTEGER PRIMARY KEY, cliente_id INTEGER, data_pedido TEXT);
+  INSERT INTO pedidos VALUES (101, 1, '2024-04-01'), (102, 3, '2024-04-02');
+  ```
+
+**Exercício:**  
+> “Escreva uma consulta SELECT que liste todos os clientes e seus pedidos (se houver), preservando clientes sem pedidos. Use LEFT JOIN. Mostre os valores NULL dos clientes sem pedidos.”
+
+**Instruções para o professor:**  
+- Circula pela sala, auxilia dúvidas.  
+- Verifica se a consulta usa `LEFT JOIN`, não `INNER JOIN`.  
+- Confirma que os campos de pedidos vêm vazios (NULL) quando não há correspondência.
+
+**Exemplo de resposta correta:**  
+```sql
+SELECT c.nome, c.email, p.id_pedido
+FROM clientes c
+LEFT JOIN pedidos p ON c.id = p.cliente_id
+ORDER BY c.nome;
+```
+
+---
+
+### **4. Encerramento e avaliação (10 minutos)**
+
+**Objetivo:** Avaliar o entendimento e fechar a aula.
+
+**Atividade:**  
+Cada aluno entrega individualmente:  
+1. A consulta SQL escrita.  
+2. A tabela resultante (como ela aparece no SQLite).  
+3. Identificação dos valores NULL (ex: “Cliente B: id_pedido = NULL”).
+
+**Feedback:**  
+O professor comemora as respostas corretas e reforça:  
+> “O LEFT JOIN nos permite manter todos os clientes, mesmo que não tenham feito nenhum pedido. Isso é essencial em aplicações reais, como relatórios de clientes.”
+
+---
+
+### **Materiais necessários:**  
+- Computador com SQLite instalado  
+- Tabelas `clientes` e `pedidos` com dados de exemplo  
+- Quadro branco e canetas  
+- Tabela de resultados para entrega  
+
+---
+
+### **Avaliação:**  
+- **Conteúdo:** Correta a consulta com `LEFT JOIN`  
+- **Estrutura:** Tabela resultante com NULLs identificados  
+- **Entendimento:** Identificação correta de clientes sem pedidos (valores NULL)  
+
+---
+
+**Professor:** [Nome do Professor]  
+**Data:** [Data da aula]

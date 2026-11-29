@@ -1,0 +1,124 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Especificação textual de casos de uso para reserva de salas  
+**Duração:** 50 minutos  
+**Objetivo:** Especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.  
+**Metodologia:** Exposição dialogada, resolução de exercícios em duplas, uso de modelo textual de caso de uso, papel, lápis e quadro.  
+**Recursos:** Lousa, folhas de papel, lápis, pincel, marcador, slides de apoio (opcional).  
+**Avaliação:** Entrega da especificação textual e demonstração do fluxo alternativo.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+"Boa tarde, pessoal! Hoje vamos falar sobre especificação textual de casos de uso, com foco em um sistema de reserva de salas. Antes de começarmos, quero que vocês me respondam: o que é um caso de uso e por que ele é importante para o desenvolvimento de sistemas?"
+
+**Estudantes:**  
+(Respostas variadas, como: "É uma forma de descrever o que o sistema faz", "É usado para entender as necessidades do usuário", etc.)
+
+**Professor:**  
+"Excelente! Um caso de uso é uma interação entre o sistema e um ator (usuário ou outro sistema) que descreve um objetivo específico. Hoje, vamos especificar um caso de uso para a reserva de salas, incluindo ator, pré-condição, fluxo principal e fluxo alternativo para quando a sala estiver indisponível."
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Professor:**  
+"Vamos começar com um exemplo de sistema de reserva de salas. Imagine que um estudante quer reservar uma sala para apresentação. O sistema precisa verificar se a sala está disponível no horário solicitado. Se estiver, ele deve reservar; se não estiver, o sistema deve informar que a sala está indisponível."
+
+**Professor:**  
+"Vamos então definir os componentes de um caso de uso textual:"
+
+1. **Atores:** Quem está envolvido na interação.  
+2. **Descrição do Caso de Uso:** O que o sistema faz.  
+3. **Pré-condição:** O que precisa estar verdadeiro antes que o caso de uso comece.  
+4. **Fluxo Principal:** A sequência de ações que ocorrem normalmente.  
+5. **Fluxo Alternativo:** O que acontece em situações excepcionais (como a sala estar indisponível).
+
+**Professor:**  
+"Vamos criar um exemplo de caso de uso. Vamos pensar em um sistema simples de reserva de salas. Quem são os atores?"
+
+**Estudantes:**  
+(Respostas: "Estudante", "Administrador", "Sistema de reserva")
+
+**Professor:**  
+"Vamos focar no ator 'Estudante' e no caso de uso 'Reservar Sala'."
+
+---
+
+### **3. Exercício em Duplas (25 minutos)**
+
+**Professor:**  
+"Agora, vocês vão trabalhar em duplas. Cada dupla vai especificar um caso de uso textual para o caso de uso 'Reservar Sala', incluindo os seguintes elementos:"
+
+- **Atores:** Estudante, Sistema de Reserva  
+- **Descrição do Caso de Uso:** Reservar Sala  
+- **Pré-condição:** A sala está disponível no horário solicitado  
+- **Fluxo Principal:**  
+  1. O estudante escolhe a sala e o horário.  
+  2. O sistema verifica a disponibilidade.  
+  3. O sistema confirma a reserva.  
+- **Fluxo Alternativo:**  
+  1. O estudante escolhe a sala e o horário.  
+  2. O sistema verifica a disponibilidade.  
+  3. A sala está indisponível.  
+  4. O sistema informa que a sala não está disponível.  
+  5. O estudante pode escolher outro horário ou sala.
+
+**Professor:**  
+"Vamos lembrar: o fluxo alternativo deve tratar a situação em que a sala está indisponível. O estudante precisa ser informado e ter opção de ação."
+
+**Estudantes:**  
+(Trabalham em duplas, escrevendo os casos de uso em folhas de papel.)
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Professor:**  
+"Vamos agora escolher algumas duplas para apresentar suas especificações. Cada dupla vai ler o caso de uso que elaborou e explicar como o fluxo alternativo trata a indisponibilidade da sala."
+
+**Dupla 1:**  
+(Exemplo de apresentação)  
+"O ator é o estudante. A descrição do caso de uso é 'Reservar Sala'. A pré-condição é que a sala esteja disponível no horário solicitado. O fluxo principal é: estudante escolhe a sala e horário, sistema verifica disponibilidade e confirma reserva. O fluxo alternativo é: sistema informa que a sala está indisponível, e o estudante pode escolher outro horário ou sala."
+
+**Professor:**  
+"Excelente! O fluxo alternativo mostra a situação de indisponibilidade e fornece opção ao usuário. Vamos ver outra dupla."
+
+**Dupla 2:**  
+(Exemplo de apresentação)  
+"O ator é o estudante. O caso de uso é 'Reservar Sala'. A pré-condição é que a sala esteja disponível. O fluxo principal: estudante escolhe sala e horário, sistema verifica e confirma. O fluxo alternativo: sistema informa que a sala não está disponível, e o estudante é direcionado para uma lista de salas alternativas."
+
+**Professor:**  
+"Isso também é muito bom. A dupla utilizou uma abordagem que facilita a navegação do usuário. Muito bem!"
+
+---
+
+### **5. Conclusão e Avaliação (10 minutos)**
+
+**Professor:**  
+"Vamos recapitular o que aprendemos hoje. Um caso de uso textual deve conter ator, descrição, pré-condição, fluxo principal e fluxo alternativo. O fluxo alternativo é importante para lidar com situações excepcionais, como a indisponibilidade de uma sala."
+
+**Professor:**  
+"Vocês devem entregar a especificação textual de um caso de uso de reserva de sala. A entrega será feita até a próxima aula. Além disso, durante a aula, vocês devem demonstrar como o fluxo alternativo trata a tentativa de reserva de uma sala indisponível."
+
+**Professor:**  
+"Quero que vocês saibam que o objetivo é que vocês compreendam como modelar casos de uso de forma clara e funcional. Isso é fundamental para a modelagem de sistemas e para a comunicação com os usuários e equipes de desenvolvimento."
+
+**Professor:**  
+"Vamos encerrar. Agradecem a participação e boas aulas!"
+
+---
+
+### **Material para Leitura e Estudo Adicional (Opcional)**
+
+- Livro: *UML e Padrões de Projeto* – Robert C. Martin  
+- Artigo: "Casos de Uso: Uma Abordagem Prática" – D. M. R. Pinto  
+- Site: [UML.org](https://www.uml.org/)
+
+---
+
+**Avaliação:**  
+- Entrega da especificação textual do caso de uso.  
+- Demonstração do fluxo alternativo para a indisponibilidade da sala.  
+- Participação ativa em discussões e resolução do exercício em duplas.

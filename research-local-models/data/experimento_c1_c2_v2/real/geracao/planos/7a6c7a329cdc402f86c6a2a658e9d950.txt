@@ -1,0 +1,147 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** Estruturas de repetição em Python  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá implementar um laço `for` que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Computador com Python 3, editor de código, enunciado do problema e quadro  
+**Avaliação:** Entrega de código e tabela de rastreamento da soma acumulada para os limites 1 e 5
+
+---
+
+### **1. Introdução (5 minutos)**
+
+- **Motivação:**  
+  - Introduzir o conceito de estruturas de repetição como ferramentas essenciais para automatizar tarefas.
+  - Explicar a utilidade de loops em problemas que envolvem cálculos iterativos, como a soma de números.
+
+- **Objetivo da Aula:**  
+  - Apresentar o laço `for` em Python.
+  - Ensinar como utilizar o `for` para calcular a soma de números inteiros de 1 até um valor informado pelo usuário.
+
+---
+
+### **2. Exposição Dialogada (10 minutos)**
+
+#### **A. Estrutura do laço `for` em Python**
+
+- Sintaxe básica:
+  ```python
+  for variavel in range(inicio, fim, passo):
+      # bloco de código
+  ```
+
+- Exemplos:
+  ```python
+  for i in range(1, 6):
+      print(i)
+  ```
+
+- Explicação:
+  - `range(início, fim)` gera números de `início` até `fim - 1`.
+  - O `range` é inclusivo no início e exclusivo no fim.
+
+#### **B. Aplicação do laço `for` para soma de números**
+
+- Exemplo com valores fixos:
+  ```python
+  soma = 0
+  for i in range(1, 6):
+      soma += i
+  print("A soma dos números de 1 a 5 é:", soma)
+  ```
+
+- Explicação:
+  - Variável `soma` inicia com 0.
+  - Cada iteração adiciona o número atual à `soma`.
+  - No final, imprime o resultado total.
+
+#### **C. Revisão de conceitos importantes**
+- Variáveis
+- Tipos de dados inteiros
+- Estruturas de controle
+
+---
+
+### **3. Atividade em Duplas (25 minutos)**
+
+**Enunciado do Problema:**  
+Escreva um programa em Python que:
+- Peça ao usuário um número inteiro positivo `n`.
+- Calcule a soma dos números inteiros de 1 até `n` usando um laço `for`.
+- Exiba o resultado da soma.
+
+**Exemplo de saída:**
+```
+Informe o limite: 5
+A soma dos números de 1 a 5 é: 15
+```
+
+**Instruções:**
+- Os alunos devem trabalhar em duplas.
+- Cada dupla deve elaborar o código e testá-lo.
+- Após a implementação, devem preencher uma **tabela de rastreamento** da soma acumulada para os limites 1 e 5.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+- **Perguntas para a turma:**
+  - Como o laço `for` foi utilizado para calcular a soma?
+  - Qual é o papel da variável `soma`?
+  - Por que o `range` é definido como `range(1, n+1)`?
+
+- **Exemplo de tabela de rastreamento:**
+
+| Iteração | Valor de i | Soma Acumulada |
+|----------|------------|----------------|
+| 1        | 1          | 1              |
+| 2        | 2          | 3              |
+| 3        | 3          | 6              |
+| 4        | 4          | 10             |
+| 5        | 5          | 15             |
+
+- **Resolução de dúvidas:**  
+  - Discutir possíveis erros de sintaxe.
+  - Revisar o uso de `input()` e conversão para inteiro.
+  - Revisar a lógica de incremento da soma.
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+- **Entrega de código:**
+  - Cada aluno deverá entregar o código desenvolvido em dupla.
+  - O código deve estar comentado e funcionar corretamente.
+
+- **Tabela de rastreamento:**
+  - A tabela deve ser preenchida para os limites 1 e 5.
+  - O aluno deve explicar o que cada linha representa.
+
+- **Feedback:**
+  - Verificar se o código está alinhado ao objetivo da aula.
+  - Verificar a compreensão da lógica por meio da tabela de rastreamento.
+
+---
+
+### **6. Encerramento (5 minutos)**
+
+- **Resumo da aula:**
+  - O `for` é uma estrutura de repetição que permite iterar sobre uma sequência.
+  - Pode ser usado para calcular somas de números inteiros.
+  - A tabela de rastreamento ajuda a entender o funcionamento do laço.
+
+- **Próxima aula:**
+  - Introduzir o `while` e comparar com o `for`.
+  - Aplicar o conceito de somas em problemas mais complexos.
+
+---
+
+### **7. Recursos Complementares (opcional)**
+
+- Link para tutoriais de `for` no Python (ex: docs.python.org).
+- Exercícios extras em plataformas como Exercism, Codewars ou GitHub.
+
+---
+
+**Fim da aula.**

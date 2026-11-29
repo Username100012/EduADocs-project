@@ -1,0 +1,126 @@
+# Plano de Aula: Funções com Parâmetros e Retorno em Python
+
+**Disciplina:** Programação Estruturada / Introdução à Computação  
+**Nível:** Graduação em Ciência da Computação  
+**Tópico:** Definição de funções, parâmetros (argumentos) e retorno de valores.  
+**Duração:** 50 minutos  
+**Ferramentas:** Python 3, IDE do PyCharm/VS Code/Jupyter, Quadro Branco, Projetor.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Compreender a estrutura sintática de uma função em Python (`def`).
+*   Identificar e utilizar parâmetros para receber dados externos.
+*   Utilizar a instrução `return` para enviar valores de volta ao local de chamada.
+*   Calcular a média aritmética de um conjunto de dados passados como parâmetros.
+*   Documentar e testar o código em ambiente colaborativo (duplas).
+
+## 2. Recursos Necessários
+*   Computadores com Python 3 instalado.
+*   Editor de código configurado para PyCharm ou VS Code.
+*   Quadro branco e marcadores coloridos.
+*   Projetor multimídia.
+*   Lista de exercícios prontos (fornecida na tela).
+
+---
+
+## 3. Roteiro da Aula (50 Minutos)
+
+### Fase 1: Exposição Dialogada (15 minutos)
+**Objetivo:** Introduzir o conceito de função, parâmetro e retorno através de uma discussão guiada.
+
+1.  **Aquecimento (5 min):**
+    *   O professor inicia perguntando no quadro: *"Como calculamos a média de duas notas? E de três?"*
+    *   Os alunos respondem verbalmente ou escrevem rapidamente na lousa: `(n1 + n2) / 2` e `(n1 + n2 + n3) / 3`.
+    *   O professor pergunta: *"Se eu quiser usar isso em várias partes do meu programa, onde guardo esse cálculo?"* (Resposta esperada: Criar uma regra ou função).
+
+2.  **Conceito de Função e Parâmetro (7 min):**
+    *   Explicação conceitual: Uma função é um bloco reutilizável de código. Os parâmetros são os "ingredientes" que entram na função, mas não precisam ser definidos antes da chamada.
+    *   **Exemplo no Quadro:**
+        ```python
+        def calcular_media_a(m1, m2):  # m1 e m2 são parâmetros
+            return (m1 + m2) / 2       # 'return' envia o resultado
+        ```
+    *   Dialogar sobre a diferença entre definir uma função e chamar uma função. Destacar que o retorno (`return`) é obrigatório para devolver o valor calculado.
+
+3.  **Contextualização (3 min):**
+    *   Apresentar o desafio da aula: Criar uma função chamada `calcular_media_tris` que aceite três notas e retorne a média.
+
+### Fase 2: Resolução de Exercícios em Duplas (25 minutos)
+**Objetivo:** Aplicação prática, depuração colaborativa e documentação do código.
+
+1.  **Organização das Duplas (2 min):**
+    *   Os alunos formam duplas. Cada dupla recebe um computador com o editor de código aberto.
+    *   Tarefa inicial: Criar o arquivo `aula_funcoes.py` e importar a biblioteca `math` (opcional, mas bom para comparar).
+
+2.  **Desenvolvimento do Código (15 min):**
+    *   **Passo A:** Definir a função com três parâmetros (`nota1`, `nota2`, `nota3`).
+    *   **Passo B:** Implementar a lógica de cálculo da média dentro da função.
+    *   **Passo C:** Adicionar chamadas de teste (mockups) na mesma função para demonstrar o uso.
+    *   **Sugestão de Estrutura para os Alunos:**
+        ```python
+        def calcular_media(n1, n2, n3):
+            # Sua lógica aqui
+            pass
+        
+        # Exemplo de uso
+        if __name__ == "__main__":
+            # Chamar 3 vezes com valores diferentes
+            pass
+        ```
+
+3.  **Interação e Monitoramento (8 min):**
+    *   O professor circula pelas duplas, fazendo perguntas provocadoras: *"O que acontece se eu passar uma nota maior que 10?"*, *"Como garantir que a divisão seja precisa?"*.
+    *   Os alunos devem documentar brevemente o código (docstring) explicando o propósito da função.
+
+### Fase 3: Avaliação e Encerramento (10 minutos)
+**Objetivo:** Verificação formativa e entrega do trabalho.
+
+1.  **Apresentação de Soluções (5 min):**
+    *   Dois grupos diferentes selecionados para projetar suas soluções no quadro (ou na tela principal).
+    *   Os alunos devem explicar verbalmente como chamaram a função e quais foram os retornos esperados.
+    *   O professor corrige erros comuns: uso de `/` vs `//`, esquecimento da chave `return`.
+
+2.  **Entrega Formal e Critérios (5 min):**
+    *   Os alunos devem salvar o arquivo com o nome do grupo no diretório de entregas (`/home/aluno/depositio/final_aula`).
+    *   **Critério de Avaliação:**
+        1.  A função deve aceitar exatamente três parâmetros.
+        2.  O cálculo da média aritmética deve estar correto.
+        3.  Deverem haver, no mínimo, três chamadas distintas à função com argumentos variados (ex: notas válidas, notas zero, notas iguais).
+        4.  O código deve ser limpo e legível.
+
+---
+
+## 4. Exemplo de Solicitação para os Alunos (Para entregar em folha ou projetar)
+
+**Nome do Grupo:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  
+**Data:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+### Tarefa: Função de Cálculo de Média
+
+1.  **Definir a Função:**
+    Crie uma função chamada `media_tris` que receba três parâmetros flutuantes (`n1`, `n2`, `n3`) e retorne o resultado da média aritmética entre eles.
+
+2.  **Implementar Testes:**
+    Logo abaixo da definição da função, inclua um bloco de código (dentro do `if __name__ == "__main__":`) que execute a função pelo menos três vezes, imprimindo no console:
+    *   A nota utilizada.
+    *   O valor calculado como retorno.
+
+### Exemplo Esperado de Estrutura
+
+```python
+def media_tris(n1, n2, n3):
+    # Seu código aqui
+    pass
+
+# Testes obrigatórios (mínimo de 3 chamadas)
+if __name__ == "__main__":
+    print(media_tris(10.0, 8.5, 9.0))
+    print(media_tris(5.0, 5.0, 5.0))
+    print(media_tris(10.0, 0.0, 10.0))
+```
+
+**Dicas para o professor:**
+*   Incentive os alunos a usarem `input()` apenas nos testes, mas lembre-os que as funções devem receber parâmetros diretamente, não depender de inputs dentro da definição da função.
+*   Se houver dúvidas sobre tipagem (`int` vs `float`), permita que usem `float` para evitar erros de divisão inteira em Python 3.

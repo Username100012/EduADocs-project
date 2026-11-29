@@ -1,0 +1,107 @@
+# Plano de Aula: Introdução ao LEFT JOIN em SQL (SQLite)
+
+**Disciplina:** Fundamentos de Bases de Dados  
+**Nível:** Graduação em Computação  
+**Tópico:** Compreensão e aplicação da cláusula `LEFT JOIN` para unir tabelas onde a tabela esquerda é obrigatória.  
+**Tempo Total:** 50 minutos  
+
+---
+
+## 1. Objetivos de Aprendizado
+Ao final desta aula, o estudante será capaz de:
+*   Diferenciar visualmente um `INNER JOIN` de um `LEFT JOIN` em relação ao resultado retornado.
+*   Explicar a regra fundamental do `LEFT JOIN`: "Tudo da tabela esquerda + tudo do direito que corresponder".
+*   Escrever uma consulta SQL válida utilizando `LEFT JOIN` para listar clientes e seus pedidos, garantindo que clientes sem pedidos apareçam na lista com valores NULL nos campos de pedido.
+
+---
+
+## 2. Recursos Didáticos
+*   Computadores pessoais ou estação fixa por grupo.
+*   Ambiente SQLite configurado (banco de dados local).
+*   Quadro branco/papel para rascunho e diagramas.
+*   Banco de dados de exemplo pré-carregado com tabelas `clientes` e `pedidos`.
+
+---
+
+## 3. Estrutura da Aula
+
+### FASE 1: Contextualização e Exposição Dialogada (10 minutos)
+
+**Atividade:** O professor inicia explicando o cenário: temos uma tabela de Clientes e uma de Pedidos. Queremos ver todos os clientes, mesmo aqueles que nunca fizeram compra.
+
+*   **Questionamento Inicial (no Quadro):**
+    *   "Se eu fizer um `INNER JOIN` entre Clientes e Pedidos, o que acontece com o cliente 'Ana' se ela não comprou nada?"
+    *   *(Resposta esperada do aluno: Ela desaparece da lista).*
+    *   "E se eu quisesse ver Ana mesmo assim? Como faço para garantir que ela apareça, mas os campos de pedido fiquem vazios?"
+
+*   **Explicação Conceitual:**
+    *   O professor desenha no quadro o conceito: A tabela à esquerda (Client) é sempre mantida. A tabela à direita (Pedido) só aparece se houver um ID correspondente. Se não houver correspondência, os campos do lado direito ficam como `NULL`.
+    *   Diferença chave: `INNER JOIN` = interseção; `LEFT JOIN` = projeção total da esquerda + interseção com a direita.
+
+### FASE 2: Demonstração Prática (5 minutos)
+
+**Ação no Computador:**
+O professor abre o SQLite e carrega as tabelas de exemplo (`clientes` e `pedidos`).
+
+1.  **Exibição do Estado Inicial:** Mostrar os dados brutos das duas tabelas.
+2.  **Execução de INNER JOIN:**
+    ```sql
+    SELECT c.nome, p.descricao 
+    FROM clientes c 
+    INNER JOIN pedidos p ON c.id = p.cliente_id;
+    ```
+    *Observação:* A lista diminui. Clientes sem pedidos sumiram.
+3.  **Execução do ALGORITMO (LEFT JOIN):**
+    ```sql
+    SELECT c.nome, p.descricao 
+    FROM clientes c 
+    LEFT JOIN pedidos p ON c.id = p.cliente_id;
+    ```
+    *Observação:* A lista de clientes permanece completa. Os clientes sem pedidos aparecem com `NULL` ao lado da descrição do pedido.
+
+### FASE 3: Resolução de Exercícios em Duplas (25 minutos)
+
+**Organização:** Os alunos formam duplas. Cada dupla recebe um computador e acesso ao banco de dados SQLite idêntico ao do professor.
+
+**Desafio:**
+Escrever uma consulta SQL que liste:
+1.  O nome do cliente.
+2.  A cidade do cliente.
+3.  A descrição do pedido (se houver).
+4.  A data do pedido (se houver).
+
+**Requisitos Críticos:**
+*   Usar `LEFT JOIN`.
+*   Garantir que todos os clientes apareçam, independentemente de terem pedidos.
+*   Identificar claramente onde os valores serão `NULL` para clientes sem histórico de compra.
+
+**Dinâmica da Aula:**
+*   **Minuto 5-10 (Rascunho):** As duplas discutem a sintaxe no papel ou em um editor de texto, definindo as colunas e a condição do `ON`.
+*   **Minuto 10-20 (Execução):** Executam o código no SQLite. O professor circula pela sala para corrigir erros comuns (ex: inverter as tabelas na cláusula JOIN).
+*   **Minuto 20-25 (Validação em Tempo Real):** Se possível, o professor pede que a dupla execute `SELECT * FROM sqlite_master;` ou uma seleção rápida apenas para verificar os tipos de dados e confirme visualmente que clientes sem pedidos possuem `NULL`.
+
+### FASE 4: Avaliação e Encerramento (10 minutos)
+
+**Entrega Individual:**
+Cada estudante deve entregar no caderno ou na tela da máquina:
+1.  O código SQL utilizado.
+2.  A tabela resultante (print de tela ou captura) mostrando explicitamente os clientes sem pedidos com `NULL`.
+
+**Critérios de Avaliação:**
+*   Uso correto da sintaxe `LEFT JOIN`.
+*   Ausência de dados extras de clientes que não deveriam estar lá (comparação implícita com um INNER JOIN).
+*   Identificação correta dos valores `NULL` nos campos da tabela direita.
+
+**Fechamento:**
+O professor projeta a resposta ideal no quadro, destacando:
+*   A sintaxe final.
+*   Um resumo visual de como os clientes sem pedidos geraram linhas com colunas vazias (`NULL`).
+*   Feedback coletivo sobre erros comuns observados durante o exercício (ex: esquecimento da cláusula `ON`, uso indevido do operador `=` em vez de `JOIN` no contexto, ou inversão das tabelas).
+
+---
+
+## 4. Recursos Necessários (Checklist)
+*   [ ] Computadores com SQLite instalado ou ambiente virtualizado.
+*   [ ] Script SQL inicial criando as tabelas e inserindo dados fictícios (ex: Clientes João, Maria, Pedro; Pedidos apenas de João e Maria).
+*   [ ] Quadro branco para diagramas.
+*   [ ] Projetor para exibição da resposta final durante a avaliação.

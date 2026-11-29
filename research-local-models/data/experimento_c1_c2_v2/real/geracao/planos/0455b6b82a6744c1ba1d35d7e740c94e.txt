@@ -1,0 +1,64 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Durada:** 50 minutos
+
+**Objetivo:** Entender a utilização do SELECT e WHERE em SQL para selecionar registros de uma tabela com base em condições específicas.
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabela de produtos com dados de exemplo
+* Quadro para anotações
+
+**Exposição Dialogada (15 minutos):**
+
+1. **Introdução** (2 minutos)
+ * Apresente-se e explique que a aula será sobre SELECT e WHERE em SQL.
+ * Pergunte se os alunos já têm conhecimento básico de SQL.
+2. **SELECT** (5 minutos)
+ * Explique o que é SELECT e como ele funciona.
+ * Mostre um exemplo de consulta SQL que seleciona todos os registros de uma tabela.
+ * Discuta como o SELECT seleciona apenas os registros que atendem às condições específicas.
+3. **WHERE** (5 minutos)
+ * Explique o que é WHERE e como ele funciona.
+ * Mostre um exemplo de consulta SQL que utiliza WHERE para filtrar registros.
+ * Discuta como o WHERE exclui registros que não atendem às condições específicas.
+
+**Exercícios em Duplas (20 minutos):**
+
+1. **Exercício 1:** Escreva uma consulta SQL que seleciona todos os registros de uma tabela que têm um preço inferior a 50.
+ * A turma trabalhará em duplas para escrever a consulta.
+ * Circule pelas duplas e ajude os alunos a resolver a consulta.
+2. **Exercício 2:** Escreva uma consulta SQL que seleciona todos os registros de uma tabela que têm um preço igual a 100.
+ * A turma trabalhará em duplas para escrever a consulta.
+ * Circule pelas duplas e ajude os alunos a resolver a consulta.
+
+**Resolução de Exercícios (10 minutos):**
+
+1. **Exercício 3:** Escreva uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100.
+ * A turma trabalhará em duplas para escrever a consulta.
+ * Circule pelas duplas e ajude os alunos a resolver a consulta.
+2. **Tabela Resultante:** Mostre a tabela resultante da consulta SQL.
+ * Explique quais registros foram excluídos pelo filtro de preço superior a 100.
+
+**Avaliação:**
+
+* Os alunos devem entregar a consulta SQL e a tabela resultante.
+* A consulta SQL deve incluir o WHERE para filtrar os registros.
+* A tabela resultante deve ser a resposta correta para a consulta SQL.
+
+**Quadro de Aula:**
+
+| Tempo | Atividade |
+| --- | --- |
+| 0-2 minutos | Introdução |
+| 2-7 minutos | SELECT |
+| 7-12 minutos | WHERE |
+| 15-35 minutos | Exercícios em Duplas |
+| 35-40 minutos | Resolução de Exercícios |
+| 40-50 minutos | Avaliação |
+
+**Conclusão:**
+
+* Conclua a aula destacando a importância do SELECT e WHERE em SQL para selecionar registros de uma tabela com base em condições específicas.
+* Encoraje os alunos a praticar e a aplicar o que aprendeu na aula.

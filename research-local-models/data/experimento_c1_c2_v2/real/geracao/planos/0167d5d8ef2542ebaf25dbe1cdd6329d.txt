@@ -1,0 +1,92 @@
+## Plano de Aula: Estruturas Condicionais em Python
+
+**Disciplina:** Fundamentos de Programação / Estruturas de Dados (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Estruturas Condicionais em Python (`if`, `elif`, `else`)
+**Duração:** 50 minutos
+**Objetivo Geral:** Capacitar o estudante a utilizar estruturas de decisão em Python para controlar o fluxo de execução de um programa.
+**Objetivo Específico (Ao final da aula):** O estudante deverá implementar uma estrutura `if/elif/else` que classifique um número inteiro fornecido como positivo, negativo ou zero.
+
+---
+
+### 1. Recursos Necessários
+
+* **Tecnológicos:** Computadores com Python 3 instalado, Editor de Código (VS Code, PyCharm, Jupyter Notebook, etc.).
+* **Didáticos:** Projetor/Quadro Branco, Apresentação de Slides (opcional), Enunciado do Problema impresso ou digital.
+* **Materiais:** Cópias do enunciado do problema para as duplas.
+
+### 2. Estrutura da Aula (50 Minutos)
+
+| Tempo (Min.) | Etapa | Atividade Principal | Metodologia | Foco/Objetivo |
+| :---: | :--- | :--- | :--- | :--- |
+| 0 - 5 min | **Introdução e Aquecimento** | Apresentação do tema e revisão de conceitos básicos (tipos de dados, operadores de comparação). | Exposição Dialogada (Interativa) | Engajar e ativar conhecimento prévio. |
+| 5 - 15 min | **Desenvolvimento Teórico** | Explicação conceitual de estruturas condicionais (`if`, `elif`, `else`), operadores lógicos (`and`, `or`). | Exposição Dialogada (Com exemplos no quadro) | Compreender a lógica de decisão em programação. |
+| 15 - 20 min | **Demonstração Guiada** | Demonstração de um exemplo simples de `if/else` (ex: verificar se um número é par ou ímpar). | Demonstração Prática (Ao vivo no computador) | Conectar a teoria à sintaxe do Python. |
+| 20 - 45 min | **Prática em Duplas** | Os estudantes trabalham em duplas para implementar a solução do problema proposto. O professor circula auxiliando. | Resolução de Exercícios em Duplas (Mão na massa) | Aplicar o conhecimento na resolução de um problema específico. |
+| 45 - 50 min | **Conclusão e Avaliação** | Breve discussão dos resultados, coleta dos códigos e explicação da entrega da avaliação. | Discussão e Feedback | Consolidar o aprendizado e definir os próximos passos. |
+
+---
+
+### 3. Detalhamento das Etapas
+
+#### A. Introdução e Aquecimento (0-5 min)
+
+* **Abertura (2 min):** Iniciar a aula perguntando aos alunos: "Em programação, como fazemos com que o computador tome decisões? Como ele sabe se deve fazer A ou B?"
+* **Revisão (3 min):** Brevemente revisar operadores de comparação (`==`, `!=`, `>`, `<`, `>=`, `<=`) e tipos de dados (foco em inteiros).
+
+#### B. Desenvolvimento Teórico (5-15 min)
+
+* **Conceito (5 min):** Apresentar a necessidade de estruturas condicionais. Explicar a lógica: "Se esta condição for verdadeira, faça X; senão, faça Y."
+* **Sintaxe Python (5 min):**
+    * Apresentar `if`: Estrutura básica. Enfatizar a importância dos **dois pontos (`:`)** e da **indentação**.
+    * Apresentar `elif` (else if): Para verificar múltiplas condições sequencialmente.
+    * Apresentar `else`: O bloco de código executado se *nenhuma* das condições anteriores for verdadeira.
+* **Exemplo no Quadro:** Escrever um código simples no quadro, como:
+    ```python
+    idade = 20
+    if idade >= 18:
+        print("Maior de idade")
+    else:
+        print("Menor de idade")
+    ```
+
+#### C. Demonstração Guiada (15-20 min)
+
+* **Demonstração Prática (5 min):** O professor utiliza o computador para rodar um exemplo ligeiramente mais complexo (ex: verificar se um número está entre 1 e 10).
+* **Foco:** Mostrar como o fluxo do programa "pula" blocos de código desnecessários, executando apenas o caminho verdadeiro.
+
+#### D. Prática em Duplas (20-45 min)
+
+* **Entrega do Problema (20 min):** Distribuir o enunciado:
+    > **PROBLEMA:** Implemente um programa em Python que solicite ao usuário um número inteiro. Utilize uma estrutura `if/elif/else` para classificar esse número e imprimir uma mensagem apropriada:
+    > 1. Se for maior que zero, imprimir: "O número é Positivo."
+    > 2. Se for menor que zero, imprimir: "O número é Negativo."
+    > 3. Se for igual a zero, imprimir: "O número é Zero."
+* **Orientação (5 min):** Reforçar que o uso de `input()` será necessário para obter o valor do usuário.
+* **Monitoramento (5 min):** O professor circula pela sala, auxiliando duplas que encontram dificuldades com a conversão de tipo de dados (pois `input()` retorna string) ou com a lógica condicional.
+
+#### E. Conclusão e Avaliação (45-50 min)
+
+* **Discussão (3 min):** Pedir que uma ou duas duplas compartilhem brevemente suas soluções, focando na clareza da estrutura `if/elif/else`.
+* **Definição da Avaliação (2 min):** Explicar claramente o critério de avaliação:
+    * **Entrega:** O código funcional deve ser entregue (via plataforma ou e-mail).
+    * **Demonstração:** O estudante (ou a dupla) deve demonstrar a execução do código, fornecendo **três entradas de teste**: um número positivo, um número negativo e o número zero.
+
+---
+
+### 4. Avaliação do Aprendizado
+
+**Formato:** Entrega de Código + Demonstração Prática.
+
+**Critérios de Sucesso (Checklist do Professor):**
+
+1. **Sintaxe Correta:** O código utiliza `if`, `elif` e `else` corretamente.
+2. **Lógica Implementada:** As condições para positivo (> 0), negativo (< 0) e zero (== 0) estão implementadas.
+3. **Funcionalidade:** O código roda sem erros.
+4. **Teste Completo:** O estudante demonstra que o código funciona corretamente para os três casos de teste (positivo, negativo, zero).
+
+### 5. Observações Pedagógicas para o Professor
+
+* **Diferenciação:** Para alunos avançados, sugira que implementem uma função para encapsular a lógica de classificação.
+* **Gerenciamento de Tempo:** O tempo de prática é apertado. Seja rigoroso no tempo de exposição teórica para maximizar o tempo de codificação.
+* **Erros Comuns:** Antecipe erros de tipo de dados (esquecer de usar `int()` no `input()`) e erros de indentação. Use esses momentos para reforçar os conceitos.

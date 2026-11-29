@@ -1,0 +1,66 @@
+**Plano de Aula: Estruturas de Repetição em Python**
+
+**Título:** Implementação de Laços For para Soma de Inteiros
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo de Aprendizagem:**
+
+* Implementar um laço for em Python para calcular a soma dos inteiros de 1 até um limite inteiro positivo;
+* Entender a estrutura de um laço for e como utilizá-lo para realizar cálculos;
+* Desenvolver habilidades de resolução de problemas e pensamento programático.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada** (10 minutos):
+ * Introdução ao conceito de laços for e sua importância em programação;
+ * Explicação da sintaxe básica de um laço for em Python;
+ * Exemplos práticos de laços for para calcular a soma de inteiros;
+2. **Resolução de Exercícios em Duplas** (30 minutos):
+ * Os alunos trabalharão em duplas para resolver exercícios que utilizam laços for para calcular a soma de inteiros;
+ * Os exercícios serão progressivamente mais difíceis, começando com limites simples e aumentando gradualmente;
+ * Os alunos deverão compartilhar suas soluções e explicar suas estratégias com o professor;
+3. **Avaliação** (10 minutos):
+ * Os alunos entregarão seu código e uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+
+**Materiais:**
+
+* Computador com Python 3
+* Editor de código
+* Enunciado do problema
+* Quadro
+
+**Avaliação:**
+
+* O código implementado por cada aluno será avaliado por:
+ + Correção da sintaxe e estrutura do laço for;
+ + Correção da lógica de cálculo da soma;
+ + Utilização eficiente de recursos do Python;
+* A tabela de rastreamento da soma acumulada será avaliada por:
+ + Precisão e completeza;
+ + Uso de formatos de tabulação adequados;
+
+**Exercícios:**
+
+1. Implementar um laço for para calcular a soma de inteiros de 1 até 5.
+2. Implementar um laço for para calcular a soma de inteiros de 1 até 10.
+3. Implementar um laço for para calcular a soma de inteiros de 1 até um limite inteiro positivo informado pelo aluno.
+
+**Quadro:**
+
+| Limites | Soma Acumulada |
+| --- | --- |
+| 1 | 1 |
+| 2 | 3 |
+| 3 | 6 |
+| 4 | 10 |
+| 5 | 15 |
+|  |  |
+
+**Notas:**
+
+* O professor estará disponível para ajudar e orientar os alunos durante a aula.
+* Os alunos devem trabalhar em duplas para resolver os exercícios e compartilhar suas soluções com o professor.
+* A avaliação será feita com base na correção do código e na tabela de rastreamento da soma acumulada.

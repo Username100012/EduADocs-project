@@ -1,0 +1,104 @@
+**PLANO DE AULA – GRADUAÇÃO EM COMPUTAÇÃO**  
+**Disciplina:** Programação em Python  
+**Tópico:** Estruturas Condicionais em Python  
+**Duração:** 50 minutos  
+**Nível:** Pós-Graduação em Computação  
+
+---
+
+### **Objetivos da Aula**  
+Ao final desta aula, o estudante deverá:  
+1. Explicar a lógica das estruturas condicionais em Python (`if`, `elif`, `else`).  
+2. Implementar uma estrutura condicional que classifique um número inteiro como **positivo**, **negativo** ou **zero**.  
+3. Utilizar o computador com Python 3 para desenvolver e executar o código.  
+4. Demonstrar a execução do programa com os três casos: número positivo, negativo e zero.
+
+---
+
+### **Materiais Necessários**  
+- Computador com Python 3 instalado  
+- Editor de código (ex: VS Code, PyCharm, ou IDLE)  
+- Quadro branco e caneta  
+- Enunciado do problema impresso ou projetado  
+- Lista de avaliação (código + execução)
+
+---
+
+### **Estrutura da Aula (50 minutos)**
+
+#### **1. Exposição (10 minutos)**  
+**Atividade:** Exposição dialogada.  
+**Conteúdo:**  
+- Revisão rápida do conceito de **condicionais** em Python.  
+- Diferença entre `if`, `elif` e `else`.  
+- Exemplo simples: `if x > 0: print("positivo")`.  
+- Explicação do fluxo de execução.  
+
+**Dinâmica:**  
+- Perguntas frequentes do professor.  
+- Alunos levantam a mão para confirmar compreensão.  
+- Exemplo de código projetado no quadro.
+
+---
+
+#### **2. Exercício em Duplas (25 minutos)**  
+**Atividade:** Resolução de exercício em duplas.  
+**Enunciado do problema (exibido no quadro):**  
+> Escreva um programa em Python que solicite ao usuário um número inteiro e, com base em uma estrutura condicional, classifique o número como **positivo**, **negativo** ou **zero**.  
+> O programa deve imprimir o resultado correspondente.
+
+**Passos do professor:**  
+1. Dividir a turma em duplas.  
+2. Distribuir o enunciado.  
+3. Ajudar as duplas com a implementação (pode usar suporte).  
+4. Monitorar o desenvolvimento e corrigir dúvidas.
+
+**Tempo estimado por dupla:** 25 minutos (15 minutos de desenvolvimento + 10 minutos de apresentação rápida).
+
+---
+
+#### **3. Apresentação e Avaliação (15 minutos)**  
+**Atividade:** Apresentação em duplas e demonstração de execução.  
+**Tarefas das duplas:**  
+- Apresentar o código no computador.  
+- Executar o programa com **um número positivo**, **um negativo** e **zero**.  
+- Mostrar a saída correspondente.  
+
+**Avaliação:**  
+- **Entrega do código** (via plataforma ou entrega física).  
+- **Execução demonstrada** com os três casos.  
+- **Correção do programa** (lógica, uso de `if`, `elif`, `else`, entrada do usuário).
+
+---
+
+### **Desenvolvimento do Código (exemplo esperado)**  
+```python
+numero = int(input("Digite um número inteiro: "))
+
+if numero > 0:
+    print("O número é POSITIVO")
+elif numero < 0:
+    print("O número é NEGATIVO")
+else:
+    print("O número é ZERO")
+```
+
+---
+
+### **Avaliação**  
+| Critério | Pontuação |
+|--------|----------|
+| Código escrito corretamente | 3 pontos |
+| Execução demonstrada com os três casos | 2 pontos |
+| Legibilidade e organização do código | 1 ponto |
+| **Total** | **6 pontos** |
+
+---
+
+### **Observações**  
+- O professor pode fornecer um modelo inicial para ajudar as duplas.  
+- Em caso de dificuldade, o professor pode resolver o exemplo em frente ao quadro.  
+- A aula pode ser revisada na próxima, com foco na depuração de código.
+
+---  
+**Fim do Plano de Aula**

@@ -1,0 +1,102 @@
+# Plano de Aula: Especificação Textual de Casos de Uso (Reserva de Salas)
+
+**Disciplina:** Engenharia de Requisitos / Modelagem de Sistemas  
+**Público-alvo:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Tópico:** Especificação textual de casos de uso para o domínio de reserva de salas.  
+**Metodologia:** Exposição dialogada e resolução de exercícios em duplas.  
+**Recursos:** Papel, lápis, quadro-negro (ou branco).
+
+---
+
+## 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a estrutura básica da especificação textual de um caso de uso.
+*   Identificar e descrever corretamente os **atores**, as **pré-condições** e o **fluxo principal**.
+*   Elaborar um **fluxo alternativo** que lide com erros específicos, como a indisponibilidade de recursos (salas).
+*   Aplicar esses conceitos em uma prática colaborativa para criar especificações funcionais claras.
+
+## 2. Estrutura da Aula (50 min)
+
+### Fase 1: Introdução e Exposição Dialogada (10 minutos)
+**Atividade:** O professor apresenta o conceito de Caso de Uso, focando na especificação textual. A interação é feita através de perguntas diretas ao quadro ou para a turma, simulando uma conversa entre desenvolvedores experientes.
+
+*   **Contexto:** O professor projeta um esboço no quadro: Um sistema onde alunos querem reservar salas para apresentações.
+*   **Conceitos-chave definidos oralmente (e escritos brevemente no quadro):**
+    *   **Atores:** Quem usa o sistema? (Ex: Aluno, Professor).
+    *   **Pré-condição:** O que precisa ser verdade antes de começar? (Ex: O aluno deve estar logado).
+    *   **Fluxo Principal:** O caminho ideal do sucesso. (Reserva feita sem problemas).
+    *   **Fluxo Alternativo (Negativo):** O que acontece se algo der errado? (Sala ocupada, sala não existe).
+*   **Exemplo Guiado no Quadro:**
+    > **Título:** Reservar Sala de Aula  
+    > **Atores:** Aluno, Professor  
+    > **Pré-condição:** A sala deve existir e estar livre.  
+    > **Fluxo Principal:** 1. Aluno seleciona sala. 2. Sistema verifica disponibilidade. 3. Se livre, reserva com sucesso.  
+    > *(O professor destaca aqui a falha: o passo 3 ignora a possibilidade de a sala não estar livre).*
+
+### Fase 2: Resolução de Exercícios em Duplas (30 minutos)
+**Atividade:** Os estudantes formam duplas e recebem uma folha de papel com um cenário específico para resolver. Eles devem desenhar, no papel, a especificação textual completa seguindo o modelo da introdução.
+
+*   **Distribuição dos Materiais:** Cada dupla recebe uma folha A4 (Papel) e canetas coloridas (Lápis).
+*   **Tarefa do Exercício:**
+    Especifique textualmente o caso de uso **"Reservar Sala de Aula"** para um sistema universitário.
+    
+    *Requisitos obrigatórios da tarefa:*
+    1.  Nome do Caso de Uso.
+    2.  Descrição breve (opcional, mas recomendada).
+    3.  **Atores:** Quem pode reservar?
+    4.  **Pré-condição:** O que deve acontecer antes que a reserva seja feita (inclua verificação de existência da sala e disponibilidade).
+    5.  **Fluxo Principal:** Passo a passo para uma reserva bem-sucedida.
+    6.  **Fluxo Alternativo:** Descreva detalhadamente o que ocorre se a sala selecionada já estiver reservada por outra pessoa (indisponibilidade).
+
+*   **Dinâmica da Sala:**
+    *   O professor circula pela sala observando as duplas.
+    *   O professor faz perguntas retóricas para guiar o raciocínio das duplas sem dar a resposta pronta (ex: "E se eu tentar reservar a mesma sala que meu amigo acabou de usar?", "Como o sistema deve reagir ao usuário nesse momento?").
+    *   As duplas devem argumentar entre si e escrever a lógica no papel.
+
+### Fase 3: Socialização e Avaliação Final (10 minutos)
+**Atividade:** Cada dupla escolhe um representante para apresentar rapidamente sua especificação projetada no quadro (ou projetar em tela). O professor atua como revisor, validando se todos os elementos solicitados foram cobertos, com foco especial no fluxo alternativo.
+
+*   **Critérios de Avaliação (Verificação):**
+    1.  Está claro quem é o ator?
+    2.  A pré-condição menciona que a sala deve existir e estar livre?
+    3.  O fluxo principal descreve a ação de seleção e confirmação?
+    4.  **Ponto Crítico:** O fluxo alternativo foi descrito explicitamente? Ele trata o cenário de "indisponibilidade"?
+    5.  A resposta ao erro está coerente (ex: mensagem de erro, bloqueio da reserva)?
+
+*   **Feedback e Encerramento:**
+    *   O professor valida a especificação das duplas que apresentaram.
+    *   Se houver lacunas na lógica do fluxo alternativo (ex: falha em descrever o retorno ao usuário), o professor corrige no quadro em tempo real, escrevendo um exemplo perfeito para servir de referência final.
+    *   **Entrega:** As folhas de papel com a especificação completa são coletadas como material avaliativo formal.
+
+---
+
+## 3. Roteiro de Perguntas-Chave para o Professor (Durante a Exposição)
+
+*   "Quem é o usuário que está tentando reservar?"
+*   "Antes de clicar em 'reservar', o que o sistema precisa saber sobre a sala escolhida?"
+*   "Se o fluxo principal falhar porque a sala está cheia, qual mensagem aparece para o usuário? O processo termina lá ou tenta outro caminho?"
+*   "Como descrevemos formalmente essa situação de erro na especificação textual?"
+
+## 4. Exemplo de Esperança de Resposta das Duplas (Sugestão para validação)
+
+**Caso de Uso:** Reservar Sala de Aula
+*   **Atores:** Aluno, Professor.
+*   **Pré-condição:** A sala desejada deve existir no sistema e não deve ter reserva ativa neste horário. O usuário deve estar autenticado.
+*   **Fluxo Principal:**
+    1.  Usuário acessa o sistema e seleciona a sala desejada e o horário.
+    2.  Sistema verifica existência e disponibilidade da sala.
+    3.  Se a sala estiver livre, realiza a reserva e exibe confirmação ao usuário.
+*   **Fluxo Alternativo (Indisponibilidade):**
+    1.  Usuário seleciona uma sala que já possui reserva ativa nesse horário.
+    2.  Sistema detecta o conflito de disponibilidade.
+    3.  O sistema impede a conclusão da reserva e exibe uma mensagem de erro indicando que a sala está ocupada, sugerindo outro horário ou sala.
+
+---
+
+## 5. Materiais Necessários
+*   Quadro-negro ou quadro branco com marcadores coloridos.
+*   Folha de papel A4 (uma por dupla).
+*   Lápis/canetas coloridas (para diferenciar fluxos principais e alternativos).
+*   Lista de alunos para monitorar a turma durante o exercício.

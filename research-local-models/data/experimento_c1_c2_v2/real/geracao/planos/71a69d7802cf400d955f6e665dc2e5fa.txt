@@ -1,0 +1,39 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+**Tópico:** Estruturas Condicionais em Python
+
+**Objetivo de Aprendizagem:**
+
+- Implementar estruturas if/elif/else para classificar um número inteiro como positivo, negativo ou zero.
+- Entender a sintaxe e a aplicação prática dessas estruturas.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada:**
+   - Introdução: Explicação sobre estruturas condicionais e suas principais aplicações.
+   - Explicação detalhada das estruturas if/elif/else e suas combinações.
+   - Exemplo de uso prático em Python.
+2. **Resolução de Exercícios em Duplas:**
+   - **Exercício 1:** Implementar a estrutura if/elif/else para classificar um número inteiro como positivo, negativo ou zero.
+   - **Exercício 2:** Implementar a estrutura if/elif/else para classificar números com operadores de negação.
+   - **Exercício 3:** Implementar a estrutura if/elif/else para classificar números com operadores de divisão.
+   - Distribuição de exercícios em duplas para que os estudantes possam trabalhar em equipe.
+
+**Materiais:**
+
+- Computador com Python 3
+- Editor de código
+- Enunciado do problema
+- Quadro
+
+**Avaliação:**
+
+1. **Código Implementado:** Aproveitar o momento de que os estudantes entregarem o código implementado.
+2. **Demonstração de Execução:** Verificar a execução do código com um número positivo, um negativo e zero.
+
+**Etapas de Avaliação:**
+
+- **Etapas prévio:** Revisão dos conceitos básicos de estruturas condicionais e implementação simples.
+- **Etapas de Avaliação:** Aferição da capacidade dos estudantes de implementar estruturas condicionais com precisão.

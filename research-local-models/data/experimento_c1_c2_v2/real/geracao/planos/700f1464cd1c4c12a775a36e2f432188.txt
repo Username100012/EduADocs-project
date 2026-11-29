@@ -1,0 +1,126 @@
+# Plano de Aula: Refatoração por Extração de Função em Python
+
+**Disciplina:** Engenharia de Software / Qualidade de Código  
+**Público-alvo:** Estudantes de Graduação em Computação (Nível Superior)  
+**Duração:** 50 minutos  
+**Tecnologias:** Python 3, Ambiente IDE (VS Code ou Jupyter), Quadro Branco.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Identificar padrões de duplicação de código (*code smells*) em scripts Python.
+*   Aplicar a técnica de refatoração por **extração de função** para eliminar duplicidade sem alterar o comportamento externo do sistema.
+*   Preservar a integridade dos testes de regressão fornecidos durante o processo.
+*   Documentar as alterações (código antes/depois) e justificar tecnicamente a remoção da duplicação.
+
+## 2. Recursos Necessários
+*   Computadores com Python 3 instalado.
+*   Ambiente preparado com: arquivo `codigo_duplicado.py`, arquivo `testes.py` e um arquivo `README.md` com instruções.
+*   Quadro branco e marcadores para o professor demonstrar o conceito visualmente.
+
+---
+
+## 3. Desenvolvimento da Aula (Cronograma de 50 min)
+
+### Fase 1: Introdução e Conceito Teórico (10 minutos)
+*Modo: Exposição Dialogada*
+
+1.  **Acolhida e Contextualização (2 min):**
+    *   O professor apresenta o problema: "Como lidar com código que faz a mesma coisa em lugares diferentes?"
+    *   Definição rápida de **Duplicação de Código** como um cheiro (*smell*) que aumenta a complexidade cognitiva e o risco de erros ao modificar.
+
+2.  **Explicação da Técnica (5 min):**
+    *   No quadro, o professor desenha um diagrama simples: dois blocos de código iguais lado a lado $\rightarrow$ extrair para uma função $\rightarrow$ chamar em ambos os lugares.
+    *   Discussão sobre a regra de ouro da refatoração: **"Não mude o comportamento observável"**. Se os testes passarem antes e depois, a refatoração foi bem-sucedida.
+    *   Breve menção à convenção `snake_case` para nomes de funções em Python.
+
+3.  **Instruções Práticas (3 min):**
+    *   Distribuição do material digital: Código fonte com duplicação explícita e uma suíte de testes que cobre os casos baseados na lógica duplicada.
+    *   Instrução para formar duplas e configurar o ambiente (`pip install pytest` se necessário, ou já configurado).
+
+### Fase 2: Atividade Prática em Duplas (30 minutos)
+*Modo: Resolução de Exercícios Guiados*
+
+**Cenário do Código Fornecido:**
+O arquivo `codigo_duplicado.py` contém uma função `calcular_faturamento_bruto` repetida duas vezes com pequenas variações nos parâmetros ou lógica interna, simulando um erro de copiar e colar. O arquivo `testes.py` valida que o resultado final é correto para diferentes entradas.
+
+**Tarefa das Duplas:**
+1.  **Execução Inicial:** Rodar os testes (`pytest`) no código original para confirmar que ele passa (estabelecendo a linha de base).
+2.  **Identificação:** Localizar onde ocorre a duplicação no código. Discutir no quadro ou anotar o padrão comum.
+3.  **Refatoração:**
+    *   Criar uma nova função (ex: `calcular_base`).
+    *   Extrair a lógica repetida para essa nova função.
+    *   Atualizar as chamadas originais para usar a nova função, passando os parâmetros específicos.
+4.  **Validação:** Rodar os testes novamente para garantir que nenhum regrediu.
+5.  **Documentação:** Salvar o arquivo `refatoracao.py` contendo:
+    *   O código "Antes" (copiado ou comentado).
+    *   O código "Depois" (o novo estado).
+    *   Uma breve explicação escrita de qual duplicação foi removida.
+
+*O professor circula pela sala, auxiliando duplas que travam na lógica de extração ou no manejo dos argumentos da função.*
+
+### Fase 3: Encerramento e Entrega (10 minutos)
+*Modo: Apresentação Rápida e Feedback*
+
+1.  **Socialização Breve (5 min):**
+    *   Duas duplas voluntárias apresentam em 1 minuto cada:
+        *   "O que tínhamos?" (Ex: Duplicação na validação de entrada).
+        *   "Como refatoramos?" (Nome da nova função criada).
+        *   Demonstração rápida de que os testes ainda passam.
+
+2.  **Critérios de Avaliação e Entrega (3 min):**
+    *   Relembrar o entregável final: O arquivo `refatoracao.py` ou um commit no repositório local contendo o código antes/depois e a explicação.
+    *   Destacar que apenas a entrega sem testes passando será considerada falha na refatoração.
+
+3.  **Considerações Finais (2 min):**
+    *   Encorajar os alunos a buscarem ferramentas automáticas (como `refactoring.ui` ou IDE plugins) para ajudar, mas enfatizar que entender o "porquê" é mais importante que usar o botão mágico.
+
+---
+
+## 4. Critérios de Avaliação
+
+A entrega do estudante será avaliada com base nos seguintes pontos:
+
+1.  **Correção Técnica (50%):** Os testes de regressão fornecidos devem passar tanto no código original quanto no refatorado sem falhas.
+2.  **Qualidade da Refatoração (30%):** A nova função criada deve ter um nome significativo (`snake_case`), encapsular a lógica corretamente e eliminar efetivamente a duplicação identificados.
+3.  **Documentação e Explicação (20%):** O arquivo entregue deve conter claramente:
+    *   Trecho do código original com comentários indicando a duplicação.
+    *   Código refatorado limpo.
+    *   Texto explicando qual padrão de duplicação foi removido e como os argumentos foram passados na nova função.
+
+## 5. Materiais de Apoio (Para o Professor)
+
+*   **Exemplo de Código Duplicado (`codigo_duplicado.py`):**
+    ```python
+    def processar_vendas(vendedor, data, valor):
+        if vendedor == "Ana":
+            return valor * 1.1
+        elif vendedor == "Bruno":
+            return valor * 1.05
+        else:
+            return valor
+
+    # Duplicação 1
+    resultado_ana = processar_vendas("Ana", "2023-10-01", 100)
+    print(f"Venda Ana: {resultado_ana}")
+
+    # Duplicação 2 (mesma lógica, mesmo bloco copiado)
+    def aplicar_bonus_anal(vendedor, data, valor):
+        if vendedor == "Ana":
+            return valor * 1.1
+        elif vendedor == "Bruno":
+            return valor * 1.05
+        else:
+            return valor
+
+    resultado_bruno = aplicar_bonus_anal("Ana", "2023-10-01", 100)
+    print(f"Venda Bruno (lógica duplicada): {resultado_bruno}")
+    ```
+*   **Exemplo de Testes (`testes.py`):**
+    ```python
+    import codigo_duplicado
+
+    def test_resultado_anal():
+        assert codigo_duplicado.processar_vendas("Ana", "2023-10-01", 100) == 110.0
+    ```

@@ -1,0 +1,45 @@
+**Plano de Aula: Listas em Python**
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo de Aprendizagem:** Construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+**Duração:** 50 minutos
+
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas
+
+**Materiais:**
+
+* Computador com Python 3
+* Editor de código
+* Listas de exemplo
+* Quadro
+
+**Conteúdo:**
+
+1. **Introdução** (5 minutos)
+	* Explique o objetivo da aula e o que os estudantes precisarão aprender.
+	* Faça uma breve revisão sobre listas em Python.
+2. **Construção de Listas** (10 minutos)
+	* Apresente as funções básicas para criar e manipular listas em Python (ex.: `[]`, `append()`, `extend()`, `sort()`, etc.).
+	* Mostre exemplos de listas vazias e preenchidas com inteiros.
+3. **Filtrando Números Pares** (15 minutos)
+	* Explique a necessidade de filtrar números pares de uma lista.
+	* Apresente a função `filter()` e mostre como utilizar para criar uma lista de números pares.
+	* Demonstre como preservar a ordem original da lista.
+4. **Exercícios em Duplas** (15 minutos)
+	* Distribua as listas de exemplo e o editor de código para os estudantes.
+	* Peça que eles construam uma lista de números pares a partir das listas de exemplo.
+	* Encoraje a discussão entre os estudantes para resolver os exercícios.
+5. **Resumo e Avaliação** (5 minutos)
+	* Faça um resumo dos conceitos aprendidos.
+	* Peça que os estudantes entreguem o código e demonstrem os resultados para:
+		+ Uma lista vazia.
+		+ Uma lista sem números pares.
+		+ Uma lista com valores repetidos.
+
+**Observações:**
+
+* Durante a aula, interaja com os estudantes para esclarecer dúvidas e motivá-los a participar.
+* Certifique-se de que os estudantes tenham acesso a recursos de referência (ex.: documentação de Python) caso precisem.
+* Avalie o desempenho dos estudantes em relação ao objetivo de aprendizagem e ajuste o plano de aula para futuras aulas conforme necessário.

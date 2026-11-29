@@ -1,0 +1,95 @@
+## Plano de Aula: Listas em Python (Filtragem de Números Pares)
+
+**Curso:** Graduação em Ciência da Computação
+**Disciplina:** Programação Orientada a Objetos / Estrutura de Dados (ou similar)
+**Tópico:** Listas em Python e Iteração (Filtragem)
+**Duração:** 50 minutos
+**Nível:** Graduação (Básico/Intermediário)
+**Pré-requisitos:** Conhecimento básico de sintaxe Python, variáveis, estruturas de controle (if/else), e conceitos básicos de listas.
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar os alunos a manipular listas em Python utilizando laços de repetição e estruturas condicionais para realizar operações de filtragem.
+
+**Objetivos Específicos:**
+1. Compreender a estrutura e as operações básicas das listas em Python.
+2. Dominar o uso de *loops* (`for`) e condicionais (`if`) para percorrer listas.
+3. Desenvolver a habilidade de construir uma nova lista a partir de uma lista original, aplicando uma condição específica.
+4. Praticar a resolução de problemas algorítmicos simples.
+
+### 2. Recursos Necessários
+
+* **Equipamento:** Computadores com acesso ao Python 3.
+* **Software:** Editor de código (VS Code, PyCharm, ou similar).
+* **Material Didático:** Quadro branco/Projetor, Slides (opcional, para estruturar a exposição), Listas de exemplo pré-definidas.
+
+### 3. Estrutura da Aula (50 Minutos)
+
+| Tempo (min) | Etapa | Atividade do Professor | Atividade do Aluno | Recursos/Foco |
+| :---: | :--- | :--- | :--- | :--- |
+| 0 - 5 | **Introdução e Aquecimento** | Apresentar o tema (Listas) e revisar a sintaxe básica de listas e acesso por índice. | Revisão rápida dos conceitos de lista. | Quadro, Definições. |
+| 5 - 15 | **Exposição Dialogada (Conceitual)** | Explicar como percorrer uma lista (uso do `for` loop). Introduzir a lógica de filtragem: "Como verificar se um número é par?" (Operador Módulo `%`). | Anotações, Perguntas sobre o conceito de módulo. | Quadro, Demonstração de código. |
+| 15 - 25 | **Modelagem (Construção do Problema)** | Apresentar o desafio central: "Construir uma nova lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem." Apresentar um exemplo passo a passo. | Observação atenta, Tentativa de entender a lógica de implementação. | Listas de Exemplo no quadro/slides. |
+| 25 - 40 | **Resolução de Exercícios em Duplas** | Distribuir ou projetar os exercícios práticos. Circular pela sala, auxiliando na depuração (debugging) e orientando a sintaxe correta. | Trabalho em duplas. Implementação do código no editor, discussão das soluções. | Computadores, Editor de Código. |
+| 40 - 45 | **Discussão e Consolidação** | Solicitar que algumas duplas compartilhem suas soluções. Reforçar a solução ideal (ex: introdução breve a *List Comprehension* como alternativa avançada, se o tempo permitir). | Apresentação das soluções, Comparação de abordagens. | Quadro. |
+| 45 - 50 | **Avaliação e Encerramento** | Definir os critérios de avaliação e solicitar a entrega dos códigos e a demonstração dos resultados. Responder dúvidas finais. | Preparação para a avaliação, Dúvidas finais. | Instruções de avaliação. |
+
+### 4. Desenvolvimento Detalhado da Aula
+
+#### A. Introdução e Aquecimento (5 min)
+* **Professor:** Inicia perguntando o que os alunos lembram sobre listas (definição, indexação, métodos básicos).
+* **Foco:** Reforçar a estrutura `lista = [1, 2, 3, 4]`.
+
+#### B. Exposição Dialogada (10 min)
+* **Professor:** Demonstra o uso do `for` loop para iterar sobre a lista.
+* **Conceito Chave:** Introduzir a **condição de paridade**: Um número $N$ é par se $N \pmod{2} = 0$.
+* **Exemplo no Quadro:**
+    ```python
+    numeros = [1, 2, 3, 4, 5, 6]
+    pares = []
+    for numero in numeros:
+        if numero % 2 == 0:
+            pares.append(numero)
+    print(pares) # Esperado: [2, 4, 6]
+    ```
+* **Diálogo:** Incentivar os alunos a verbalizarem a lógica antes de digitar o código.
+
+#### C. Modelagem (10 min)
+* **Professor:** Apresenta o desafio principal formalmente.
+* **Tarefa:** Construir a lista de pares.
+* **Ênfase:** A necessidade de usar uma lista vazia inicialmente e adicionar elementos *apenas* quando a condição for satisfeita, para garantir a preservação da ordem.
+
+#### D. Resolução de Exercícios em Duplas (15 min)
+* **Distribuição dos Cenários (Exemplos para o Professor):**
+    1. **Lista Vazia:** `lista_vazia = []` $\rightarrow$ Resultado esperado: `[]`
+    2. **Lista Sem Números Pares:** `lista_impar = [1, 3, 5, 7]` $\rightarrow$ Resultado esperado: `[]`
+    3. **Lista com Valores Repetidos:** `lista_repetida = [2, 1, 4, 2, 5, 8]` $\rightarrow$ Resultado esperado: `[2, 4, 2, 8]` (Verificar se a repetição é mantida).
+* **Ação do Professor:** Monitorar, focar em erros comuns (erro de sintaxe, erro de lógica na condição, erro de inicialização da lista de resultado).
+
+#### E. Discussão e Encerramento (10 min)
+* **Compartilhamento:** Pedir a uma dupla que demonstre a solução para o caso 3 (repetidos).
+* **Reforço:** Breve menção à eficiência (opcional: introduzir *List Comprehension* como uma forma mais "Pythônica" de fazer a filtragem, mas manter o foco na solução iterativa que foi praticada).
+* **Fechamento:** Revisão dos objetivos alcançados.
+
+### 5. Avaliação
+
+A avaliação será **prática e baseada em entrega**, cobrindo a capacidade do aluno de aplicar o conceito aprendido.
+
+**Critérios de Avaliação:**
+
+1. **Entrega do Código:** O código deve ser funcional e seguir a lógica de filtragem estabelecida.
+2. **Demonstração dos Resultados:** O aluno deverá rodar o código com os três cenários fornecidos e demonstrar (via tela ou oralmente) os resultados esperados:
+    * **Cenário 1:** Lista vazia.
+    * **Cenário 2:** Lista sem números pares.
+    * **Cenário 3:** Lista com valores repetidos.
+
+**Pontos a serem observados:**
+* Correta utilização do *loop* (`for`).
+* Correta implementação da condição (`if numero % 2 == 0`).
+* Capacidade de inicializar e manipular a lista de resultados corretamente.
+
+---
+**Observação para o Professor:** Este plano é denso para 50 minutos. É crucial manter o ritmo rápido durante a exposição e garantir que a prática em duplas seja o foco principal para consolidar o aprendizado da lógica de filtragem. Se o tempo estiver apertado, a introdução à *List Comprehension* pode ser sacrificada em favor da consolidação do loop `for`.

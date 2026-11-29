@@ -1,0 +1,89 @@
+## Plano de Aula: Estruturas Condicionais em Python (if/elif/else)
+
+**Disciplina:** Programação em Python (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Estruturas Condicionais em Python
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral:** Capacitar o estudante a utilizar estruturas de controle de fluxo para tomar decisões lógicas em programas.
+
+**Objetivo Específico (Ao final da aula):** O estudante deverá implementar uma estrutura `if/elif/else` em Python que classifique um número inteiro fornecido pelo usuário como positivo, negativo ou zero.
+
+### 2. Metodologia
+
+A aula será conduzida através de uma combinação de:
+1. **Exposição Dialogada (Teoria e Demonstração):** Apresentação dos conceitos de condicionais e exemplos práticos.
+2. **Resolução de Exercícios em Duplas (Prática Guiada):** Aplicação imediata do conhecimento adquirido em um cenário de colaboração.
+
+### 3. Materiais Necessários
+
+* **Hardware:** Computador (para o professor e alunos).
+* **Software:** Python 3 instalado, Editor de Código (VS Code, PyCharm, ou ambiente online como Google Colab).
+* **Didáticos:** Quadro branco/Projetor, Marcadores/Canetas.
+* **Recursos:** Enunciado do problema impresso ou projetado.
+
+---
+
+### 4. Estrutura da Aula (Cronograma Detalhado)
+
+| Tempo Estimado | Atividade | Metodologia | Foco Principal |
+| :---: | :--- | :--- | :--- |
+| **0-5 min** | **Introdução e Revisão** | Exposição Dialogada | Motivar a importância da tomada de decisão em programação. Revisão rápida de variáveis e entrada de dados (`input()`). |
+| **5-15 min** | **Conceituação das Condicionais** | Exposição Dialogada | Explanação de `if`, `elif` (else if) e `else`. Foco na lógica booleana e operadores de comparação (`==`, `>`, `<`, `>=`, `<=`). Demonstração de código simples. |
+| **15-20 min** | **Demonstração do Problema Alvo** | Exposição Dialogada | Apresentação do desafio: Classificar um número como positivo, negativo ou zero. Demonstração passo a passo da lógica correta em Python. |
+| **20-45 min** | **Atividade Prática em Duplas** | Resolução em Duplas | Os alunos, em duplas, devem implementar o código solicitado. O professor circula pela sala, atuando como consultor, tirando dúvidas conceituais e de sintaxe. |
+| **45-50 min** | **Fechamento e Avaliação** | Verificação e Feedback | Solicitar que algumas duplas demonstrem seus códigos. Esclarecer o critério de avaliação. |
+
+---
+
+### 5. Detalhamento das Etapas
+
+#### A. Introdução e Revisão (0-5 min)
+* **Professor:** Iniciar perguntando: "Quando um programa precisa fazer coisas diferentes dependendo de uma condição (ex: se o usuário for maior de idade, permite acesso; senão, não permite)?".
+* **Conexão:** Apresentar as estruturas condicionais como a ferramenta que permite ao código "pensar" e tomar decisões.
+* **Revisão Rápida:** Garantir que todos entendam como receber um valor numérico do usuário (`input()`).
+
+#### B. Conceituação das Condicionais (5-15 min)
+* **Explanação:**
+    * **`if`:** O bloco principal. Se a condição for verdadeira (`True`), o código dentro dele é executado.
+    * **`elif`:** Usado para testar condições *subsequentes* se a condição anterior foi falsa.
+    * **`else`:** O bloco "padrão", executado se *nenhuma* das condições anteriores foi verdadeira.
+* **Demonstração no Quadro:** Escrever exemplos simples:
+    * Exemplo 1: Checar se um número é par ou ímpar (`if num % 2 == 0: ... else: ...`).
+    * Exemplo 2: Um caso mais complexo com `elif`.
+
+#### C. Demonstração do Problema Alvo (15-20 min)
+* **Enunciado:** "Implementar um programa que recebe um número inteiro e imprime: 'Positivo', 'Negativo' ou 'Zero'."
+* **Raciocínio Lógico (Professor guiando):**
+    1. Se o número for **maior que zero** ($\text{num} > 0$), é positivo.
+    2. Se o número for **menor que zero** ($\text{num} < 0$), é negativo.
+    3. Caso contrário (se não for maior e não for menor, ele deve ser **igual a zero**), é zero.
+* **Estrutura em Python:** $\text{if num} > 0: \text{print("Positivo")}$ $\text{elif num} < 0: \text{print("Negativo")}$ $\text{else: \text{print("Zero")}}$
+
+#### D. Atividade Prática em Duplas (20-45 min)
+* **Instrução:** Distribuir o enunciado. Pedir que as duplas escrevam o código completando a lógica.
+* **Monitoramento:** O professor deve circular, incentivando a colaboração, mas intervir apenas para corrigir erros conceituais (ex: esquecer os dois pontos `:` ou usar `<=` quando deveria usar `<`).
+* **Diferenciação (Se houver tempo):** Desafiar duplas avançadas a adicionar validação de tipo de dado (garantir que o input seja um inteiro).
+
+#### E. Fechamento e Avaliação (45-50 min)
+* **Verificação:** Pedir a 2 ou 3 duplas para executarem seu código no projetor.
+* **Teste de Sanidade:** O professor deve fornecer os seguintes testes para as duplas confirmarem que seu código funciona:
+    1. Entrada: `15` (Esperado: Positivo)
+    2. Entrada: `-8` (Esperado: Negativo)
+    3. Entrada: `0` (Esperado: Zero)
+* **Síntese:** Reforçar a importância das estruturas condicionais como base de todo o raciocínio algorítmico.
+
+---
+
+### 6. Critérios de Avaliação (Entrega)
+
+A avaliação será formativa e prática, baseada na entrega do código e sua correta execução.
+
+**Critérios de Sucesso:**
+1. **Implementação Correta:** O código deve utilizar a estrutura `if/elif/else` de forma sintaticamente correta em Python.
+2. **Funcionalidade Lógica:** O programa deve classificar corretamente os três casos: número positivo, número negativo e zero.
+3. **Demonstração:** O estudante (ou a dupla) deve ser capaz de demonstrar a execução do código utilizando os três casos de teste definidos.

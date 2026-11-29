@@ -1,0 +1,109 @@
+**Plano de Aula – Grado em Computação**  
+**Tema:** Listas em Python  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Computador com Python 3, editor de código, listas de exemplo, quadro  
+**Objetivo de aprendizagem:** Ao final da aula, o estudante deverá construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.  
+**Avaliação:** Entrega do código e demonstração dos resultados para três casos: lista vazia, lista sem números pares e lista com valores repetidos.
+
+---
+
+### **1. Introdução (10 minutos)**
+
+**Atividade:**  
+O professor apresenta o tema da aula: *Listas em Python* e o foco da aula: *Extração de elementos pares preservando a ordem*.  
+
+**Exposição dialogada:**  
+- A lista em Python é uma estrutura de dados que armazena múltiplos valores em ordem fixa.  
+- Exemplo: `lista = [1, 2, 3, 4, 5]`.  
+- O objetivo é criar uma nova lista com apenas os números pares (2 e 4 no exemplo).  
+- A ordem deve ser mantida: se a lista for `[5, 2, 7, 2, 3]`, a lista resultante será `[2, 2]`.  
+- A estratégia de uso de **compreensão de listas** será proposta:  
+  ```python
+  pares = [x for x in lista if x % 2 == 0]
+  ```
+
+**Pergunta para o aluno:**  
+- Como você identificaria os números pares em uma lista?  
+- O que acontece se a lista for vazia ou não tiver números pares?
+
+---
+
+### **2. Atividade em duplas (20 minutos)**
+
+**Atividade:**  
+O estudante trabalha em duplas com o professor, usando o computador e o editor de código. A tarefa é implementar o código para filtrar apenas os números pares de uma lista, preservando a ordem.
+
+**Passos da atividade:**  
+1. Receber uma lista de entrada (ex: `lista = [1, 2, 3, 4, 5]`).  
+2. Criar uma nova lista com apenas os elementos pares.  
+3. Imprimir a lista resultante.  
+4. Testar os seguintes casos:  
+   a) Lista vazia: `lista = []`  
+   b) Lista sem números pares: `lista = [1, 3, 5]`  
+   c) Lista com valores repetidos: `lista = [5, 2, 7, 2, 3]`  
+
+**Orientação do professor:**  
+- Use a compreensão de listas.  
+- Verifique se a lista original é preservada (não modifique-a).  
+- Exiba o resultado com `print(pares)`.
+
+**Exemplo de código a ser entregue:**  
+```python
+def filtrar_pares(lista):
+    pares = [x for x in lista if x % 2 == 0]
+    return pares
+
+# Testes
+lista1 = []
+lista2 = [1, 3, 5]
+lista3 = [5, 2, 7, 2, 3]
+
+print(filtrar_pares(lista1))  # []
+print(filtrar_pares(lista2))  # []
+print(filtrar_pares(lista3))  # [2, 2]
+```
+
+---
+
+### **3. Discussão e conclusão (10 minutos)**
+
+**Atividade:**  
+O professor conduz uma breve discussão com a turma, destacando os resultados dos testes.  
+
+**Perguntas para o aluno:**  
+- Por que o resultado da lista vazia é `[]`?  
+- O que significa quando uma lista não tem números pares?  
+- A lista com valores repetidos é tratada corretamente?  
+
+**Reforço do objetivo:**  
+- O estudante demonstrou que entendeu como filtrar elementos de uma lista em Python.  
+- A lógica de uso da compreensão de listas foi aplicada corretamente.  
+- A ordem dos elementos foi preservada.
+
+---
+
+### **4. Encerramento (10 minutos)**
+
+**Atividade:**  
+O professor sintetiza o conteúdo da aula e entrega a tarefa final de entrega:  
+- Código funcional para filtrar números pares.  
+- Demonstração dos três casos: lista vazia, lista sem pares, lista com valores repetidos.
+
+**Mensagem final:**  
+- "Hoje você aprendeu a usar listas e compreensão de listas para manipular dados em Python. Essa técnica é essencial para processar informações de forma eficiente."
+
+---
+
+**Resumo do plano de aula:**  
+| Etapa | Tempo | Atividade |
+|-------|-------|-----------|
+| Introdução | 10 min | Exposição dialogada e definição do objetivo |
+| Atividade em duplas | 20 min | Implementação e testes dos casos |
+| Discussão | 10 min | Reflexão sobre os resultados |
+| Encerramento | 10 min | Sincronização e entrega da tarefa |
+
+**Avaliação:**  
+- Código entregue com correção dos três casos.  
+- Demonstração oral dos resultados.  
+- Uso correto da compreensão de listas.

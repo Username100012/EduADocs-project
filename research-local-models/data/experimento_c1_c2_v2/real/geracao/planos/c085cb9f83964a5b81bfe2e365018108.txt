@@ -1,0 +1,121 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Estruturas de repetição em Python  
+**Duração:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Objetivo de aprendizagem:** Ao final da aula, o estudante deverá implementar um laço *for* que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Contextualizar o conceito de estruturas de repetição e mostrar a importância delas em programação.
+
+- Apresentar o conceito de **laços de repetição** e sua utilidade em algoritmos.
+- Introduzir a estrutura **for** em Python.
+- Explicar brevemente como o laço *for* funciona com uma sequência de valores.
+- Mostrar a aplicação prática: calcular a soma de números inteiros de 1 até um limite informado.
+
+**Materiais utilizados:**  
+- Quadro para anotações  
+- Projetor (se disponível)  
+- Folha de anotações para os alunos
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Conteúdo:**
+
+- Definição de estrutura de repetição (*loop*).
+- Exemplo de um laço *for* com uma sequência de números.
+- Como utilizar a função `range()` para gerar uma sequência de números.
+- Exemplo de código:
+  ```python
+  soma = 0
+  limite = int(input("Digite um número inteiro positivo: "))
+  for i in range(1, limite + 1):
+      soma += i
+  print("A soma dos números de 1 até", limite, "é:", soma)
+  ```
+
+**Explicação do código:**
+- `range(1, limite + 1)` gera números de 1 até o limite informado.
+- A variável `soma` acumula os valores dos números.
+- O `print()` exibe o resultado final.
+
+**Apoio visual:**  
+- Mostrar a execução do código no quadro para ilustrar o funcionamento do laço.
+
+---
+
+### **3. Resolução de Exercícios em Duplas (25 minutos)**
+
+**Início da atividade:**
+
+- Distribuir o enunciado do problema para os alunos.
+- Instruir os alunos a resolverem o exercício em duplas, usando o editor de código.
+- Cada dupla deve:
+  - Implementar o programa com laço *for*.
+  - Testar o programa com os limites 1 e 5.
+  - Criar uma tabela de rastreamento da soma acumulada para os valores 1 e 5.
+
+**Exemplo de tabela de rastreamento:**
+
+| Iteração | Valor de i | Valor de soma | Observação |
+|----------|------------|----------------|-------------|
+| 1        | 1          | 1              | Início do laço |
+| 2        | 2          | 3              | soma = 1 + 2 |
+| 3        | 3          | 6              | soma = 3 + 3 |
+| ...      | ...        | ...            | ...         |
+| 5        | 5          | 15             | Fim do laço  |
+
+**Instruções para a entrega:**
+- Cada dupla deve entregar:
+  - O código fonte do programa.
+  - A tabela de rastreamento para os limites 1 e 5.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Verificar o entendimento dos alunos e corrigir possíveis dúvidas.
+
+- Cada dupla apresenta o código e a tabela de rastreamento.
+- Professora faz uma correção e explica eventuais erros.
+- Discutir o funcionamento do laço *for* e a lógica do programa.
+- Perguntas e respostas para esclarecer dúvidas.
+
+---
+
+### **5. Conclusão e Avaliação (5 minutos)**
+
+**Objetivo:** Reforçar o conteúdo e avaliar a compreensão dos alunos.
+
+- Resumir o conteúdo da aula.
+- Destacar a importância do laço *for* para a repetição de cálculos.
+- Dizer que os alunos devem entregar o código e a tabela de rastreamento.
+- Recomendar que os alunos testem o programa com outros valores, para consolidar o aprendizado.
+
+---
+
+### **Avaliação:**
+
+- **Entrega do código:** 2 pontos  
+- **Tabela de rastreamento:** 2 pontos  
+- **Entendimento do funcionamento do laço *for*:** 1 ponto  
+
+**Total: 5 pontos**
+
+---
+
+### **Materiais:**
+
+- Computador com Python 3 instalado  
+- Editor de código (PyCharm, VS Code, ou editor do Python)  
+- Enunciado do problema (distribuído para os alunos)  
+- Quadro para anotações  
+- Folhas de papel para anotações
+
+---
+
+**Nota:** Este plano de aula é adaptado para uma aula prática de programação, com ênfase na compreensão de estruturas de repetição e no uso do laço *for* em Python.

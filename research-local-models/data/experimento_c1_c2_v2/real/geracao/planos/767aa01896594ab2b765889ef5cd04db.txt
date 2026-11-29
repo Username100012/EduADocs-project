@@ -1,0 +1,70 @@
+## Plano de Aula: SELECT e WHERE em SQL
+
+**Curso:** Graduação em Computação
+
+**Disciplina:** Banco de Dados / Sistemas de Banco de Dados (ou similar)
+
+**Tópico:** `SELECT` e `WHERE` em SQL (Seleção e Filtragem de Dados)
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Objetivo Geral:** Ao final desta aula, o estudante deverá ser capaz de utilizar as cláusulas `SELECT` e `WHERE` para recuperar dados específicos de uma tabela, aplicando condições de filtragem.
+
+**Objetivo Específico (Alcançável):** Ao final da aula, o estudante deverá escrever uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100.
+
+### 2. Conteúdo Programático
+
+1. **Introdução ao SQL:** Breve revisão sobre o papel do SQL em sistemas de gerenciamento de banco de dados.
+2. **Cláusula `SELECT`:** Como selecionar colunas específicas de uma tabela.
+3. **Cláusula `FROM`:** Identificação da tabela de origem.
+4. **Cláusula `WHERE`:** Introdução à filtragem de registros com base em condições lógicas (operadores de comparação, como `>`).
+
+### 3. Metodologia de Ensino
+
+A aula será estruturada em três fases principais:
+
+1. **Exposição Dialogada (20 minutos):** Apresentação teórica dos conceitos de `SELECT`, `FROM` e `WHERE`, utilizando exemplos práticos e interativos.
+2. **Resolução de Exercícios em Duplas (20 minutos):** Os alunos trabalharão em duplas para aplicar o conhecimento adquirido em um ambiente prático (SQLite).
+3. **Discussão e Feedback (10 minutos):** Correção dos exercícios e esclarecimento de dúvidas.
+
+### 4. Recursos e Materiais
+
+* **Hardware:** Computadores com acesso a um ambiente de banco de dados (SQLite instalado e funcional).
+* **Software:** SQLite (ou outro SGBD relevante para a disciplina).
+* **Material Didático:**
+    * Quadro branco/projetor para anotações e exemplos.
+    * Script SQL pré-configurado com uma tabela de exemplo (`Produtos`) contendo dados variados (incluindo produtos com preço acima e abaixo de 100).
+
+### 5. Desenvolvimento da Aula (Passo a Passo)
+
+| Tempo (min) | Fase | Atividades do Professor | Atividades dos Alunos |
+| :---: | :--- | :--- | :--- |
+| **0-5** | **Introdução** | Apresentar o tópico, revisar o que é SQL e o que será aprendido (o objetivo da aula). | Escuta e preparação para a atividade prática. |
+| **5-15** | **Exposição Dialogada** | Explicar o papel de `SELECT` (o que queremos ver), `FROM` (de onde vem) e `WHERE` (como filtrar). Apresentar a sintaxe básica de comparação (`>`). | Anotações, participação em perguntas sobre a sintaxe. |
+| **15-25** | **Exemplo Prático Guiado** | Demonstrar passo a passo a criação/seleção da consulta alvo: **"Selecione o nome e o preço dos produtos com preço superior a 100."** (Guiar a escrita da consulta no quadro/tela). | Observação atenta da construção da consulta e acompanhamento da sintaxe. |
+| **25-45** | **Resolução de Exercícios em Duplas** | Distribuir o ambiente SQLite e a tabela de exemplo. Propor um exercício inicial mais simples (ex: "Selecione todos os produtos"). Solicitar que, em seguida, tentem atingir o objetivo de aprendizagem. Circular pela sala para auxiliar. | Trabalho em duplas. Tentativa de escrever a consulta `SELECT nome, preco FROM produtos WHERE preco > 100;`. |
+| **45-50** | **Avaliação e Fechamento** | Solicitar que as duplas apresentem suas consultas. Definir os critérios de avaliação (Consulta SQL correta, Tabela resultante, e a explicação sobre os registros excluídos). Coletar as entregas. | Entrega da consulta e da tabela resultante. Discussão final sobre os filtros aplicados. |
+
+### 6. Avaliação
+
+A avaliação será **formativa e somativa**, baseada na entrega final dos estudantes:
+
+1. **Entrega da Consulta SQL:** A consulta escrita que atende ao objetivo específico ($\text{SELECT nome, preco FROM Produtos WHERE preco > 100;}$).
+2. **Entrega da Tabela Resultante:** O resultado da execução da consulta no SQLite.
+3. **Justificativa:** A explicação escrita de quais registros foram excluídos pelo filtro `WHERE` (ou seja, quais produtos com preço $\le 100$ foram omitidos do resultado).
+
+### 7. Reflexões Pós-Aula (Para o Professor)
+
+* O tempo de 50 minutos foi suficiente para cobrir a teoria e a prática guiada?
+* Os alunos tiveram dificuldade em diferenciar a sintaxe de `SELECT` da sintaxe de `WHERE`?
+* O ambiente SQLite foi acessível e funcional para todos os grupos?
+* O objetivo de aprendizagem foi plenamente atingido pela maioria dos estudantes?
+
+---
+**Observação:** Este plano é um guia. O professor deve estar preparado para adaptar o ritmo, especialmente se os alunos demonstrarem proficiência rápida ou dificuldade com a sintaxe específica do SQL.

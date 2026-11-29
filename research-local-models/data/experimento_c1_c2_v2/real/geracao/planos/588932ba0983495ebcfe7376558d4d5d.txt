@@ -1,0 +1,91 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**
+
+**Objetivo:** Entender como criar e usar funções com parâmetros e retorno em Python.
+
+**Duração:** 50 minutos
+
+**Conteúdo:**
+
+I. Introdução às Funções (10 minutos)
+
+*   Apresentação das funções em Python e sua importância.
+*   Exemplo simples de função que não recebe parâmetros.
+
+Exemplo simples de função que não recebe parâmetros:
+
+```python
+def saudacao():
+    return "Olá, mundo!"
+
+print(saudacao())
+```
+
+II. Funções com Parâmetros (15 minutos)
+
+*   Explicação sobre os tipos de parâmetros: argumentos nomeados e argumentos não nomeados.
+*   Exemplos de funções que recebem parâmetros nomeados e não nomeados.
+
+Exemplo de função que recebe parâmetros nomeados:
+
+```python
+def soma(a, b):
+    return a + b
+
+print(soma(2, 3))
+```
+
+Exemplo de função que recebe parâmetros não nomeados:
+
+```python
+def saudacao(nome):
+    return f"Olá, {nome}!"
+
+print(saudacao("João"))
+```
+
+III. Funções com Retorno (15 minutos)
+
+*   Explicação sobre como os valores devem ser devolvidos.
+*   Exemplos de funções que retornam valores.
+
+Exemplo de função que retorna um valor:
+
+```python
+def area(largura, altura):
+    return largura * altura
+
+print(area(5, 10))
+```
+
+IV. Exercício em Duplas (10 minutos)
+
+*   Distribuição dos alunos em duplas.
+*   Cada dupla deve criar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+
+**Regras para a Aula:**
+
+1.  Os alunos devem criar uma função que receba três notas como parâmetros.
+2.  A função deve calcular a média aritmética das notas.
+3.  A função deve retornar a média aritmética.
+
+**Quadro de Avaliação:**
+
+*   Exemplificação das funções com parâmetros e retorno.
+*   Exercício em duplas.
+*   Demonstração de três chamadas com os argumentos e respectivos valores de retorno.
+
+**Durante a Aula:**
+
+*   Discutir os exemplos de funções com parâmetros e retorno.
+*   Apresentar o exercício em duplas e ajudar os alunos a resolvê-lo.
+*   Fornecer feedback e orientação aos alunos durante o exercício.
+
+**Após a Aula:**
+
+*   Coletar os exercícios em duplas e avaliar os resultados.
+*   Entregar os exercícios para serem revisados.
+
+**Avaliação:**
+
+*   A função criada por cada aluno.
+*   Demonstração de três chamadas com os argumentos e respectivos valores de retorno.

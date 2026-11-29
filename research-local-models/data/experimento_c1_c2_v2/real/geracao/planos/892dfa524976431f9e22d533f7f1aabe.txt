@@ -1,0 +1,107 @@
+## Plano de Aula: Estruturas Condicionais em Python
+
+**Disciplina:** Fundamentos de Programação / Algoritmos
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Estruturas Condicionais em Python (`if`, `elif`, `else`)
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Geral:** Capacitar os estudantes a tomar decisões dentro de um programa utilizando estruturas de controle de fluxo.
+**Específico:** Ao final da aula, o estudante deverá implementar uma estrutura `if/elif/else` que classifique um número inteiro fornecido como positivo, negativo ou zero.
+
+### 2. Metodologia
+
+A aula será dividida em duas fases principais:
+1. **Exposição Dialogada (Teoria e Conceitos):** Apresentação do conceito, sintaxe e lógica das estruturas condicionais.
+2. **Resolução de Exercícios em Duplas (Prática Guiada):** Aplicação imediata do conhecimento adquirido em um problema prático.
+
+### 3. Materiais Necessários
+
+* **Hardware:** Computadores com Python 3 instalado.
+* **Software:** Editor de código (VS Code, PyCharm, Jupyter Notebook, etc.).
+* **Recursos Didáticos:** Quadro/Projetor para anotações e demonstrações.
+* **Material de Apoio:** Enunciado do problema impresso ou digitalizado para distribuição às duplas.
+
+---
+
+### 4. Cronograma Detalhado (50 Minutos)
+
+| Tempo Estimado | Fase da Aula | Atividade do Professor | Atividade do Aluno | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-5 min** | **Introdução e Revisão** | Apresentar o objetivo da aula. Fazer uma breve revisão sobre o fluxo sequencial de um programa. Perguntar: "Como fazemos um programa tomar decisões?" | Participar da discussão, relembrar conceitos básicos de variáveis e entrada/saída. | Quadro |
+| **5-15 min** | **Exposição Dialogada (Teoria)** | Apresentar o conceito de tomada de decisão em programação. Explicar a sintaxe de `if`, `elif` (else if) e `else`. **Demonstrar** a execução de um código simples em Python (e.g., verificar se um número é par ou ímpar). Enfatizar a importância da **indentação**. | Anotar a sintaxe, fazer perguntas conceituais sobre operadores de comparação (`==`, `>`, `<`, etc.). | Projetor, Editor de Código |
+| **15-20 min** | **Transição e Esclarecimento** | Apresentar o problema central: Classificar um número como Positivo, Negativo ou Zero. Esboçar logicamente no quadro o caminho de decisão (Se for > 0 $\rightarrow$ Positivo; Senão, se for < 0 $\rightarrow$ Negativo; Caso contrário $\rightarrow$ Zero). | Observar o raciocínio lógico apresentado pelo professor, conectando-o à sintaxe aprendida. | Quadro |
+| **20-40 min** | **Prática em Duplas (Aplicação)** | Distribuir o enunciado do problema. Circular pela sala, auxiliando as duplas, corrigindo erros de sintaxe e reforçando o conceito de fluxo de controle. Incentivar a colaboração. | Trabalhar em duplas para escrever o código Python que implementa a lógica `if/elif/else` para a classificação do número. | Computadores, Enunciado |
+| **40-45 min** | **Discussão e Correção** | Solicitar que algumas duplas compartilhem seus códigos. Corrigir coletivamente, reforçando a solução ideal e discutindo possíveis erros comuns (ex: esquecer o `else`, usar `or` ou `and` incorretamente). | Apresentar seus códigos, debater as abordagens, e ajustar o código com a correção apontada pelo professor. | Quadro, Projetor |
+| **45-50 min** | **Conclusão e Avaliação** | Explicar a tarefa de avaliação: cada aluno deve entregar o código finalizado e demonstrar sua execução com um número positivo, um negativo e zero. Responder dúvidas finais. | Organizar o código para a entrega e confirmar os requisitos da avaliação. | - |
+
+---
+
+### 5. Detalhamento do Conteúdo Teórico (Para o Professor)
+
+**Conceito:** Estruturas condicionais permitem que um programa execute blocos de código diferentes dependendo se uma determinada condição lógica é verdadeira (`True`) ou falsa (`False`).
+
+**Sintaxe em Python:**
+
+1. **`if`:** Testa a primeira condição. Se for verdadeira, o bloco de código sob ele é executado.
+2. **`elif` (Else If):** Se a condição do `if` for falsa, o `elif` testa a próxima condição. Pode haver múltiplos `elif`s.
+3. **`else`:** É o bloco opcional que é executado **se todas as condições anteriores** (`if` e todos os `elif`s) forem falsas.
+
+**Exemplo de Sintaxe:**
+```python
+if condicao_1:
+    # Código executado se condicao_1 for True
+    pass
+elif condicao_2:
+    # Código executado se condicao_1 for False E condicao_2 for True
+    pass
+else:
+    # Código executado se TODAS as condições acima forem False
+    pass
+```
+
+**Operadores de Comparação:**
+* `==` (Igual a)
+* `!=` (Diferente de)
+* `>` (Maior que)
+* `<` (Menor que)
+* `>=` (Maior ou igual)
+* `<=` (Menor ou igual)
+
+---
+
+### 6. Enunciado do Problema (Para Distribuição)
+
+**Problema: Classificador de Números**
+
+**Objetivo:** Escreva um programa em Python que solicite ao usuário um número inteiro. O programa deve, então, imprimir uma mensagem clara classificando esse número como **"Positivo"**, **"Negativo"** ou **"Zero"**, utilizando obrigatoriamente a estrutura condicional `if`, `elif` e `else`.
+
+**Requisitos de Saída:**
+1. O programa deve pedir a entrada do usuário.
+2. A saída deve ser exatamente uma das três opções mencionadas.
+
+**Exemplo de Execução 1 (Entrada: 15):**
+> Digite um número inteiro: 15
+> O número 15 é Positivo.
+
+**Exemplo de Execução 2 (Entrada: -5):**
+> Digite um número inteiro: -5
+> O número -5 é Negativo.
+
+**Exemplo de Execução 3 (Entrada: 0):**
+> Digite um número inteiro: 0
+> O número 0 é Zero.
+
+---
+
+### 7. Critérios de Avaliação (Entrega Final)
+
+O estudante será avaliado com base em:
+
+1. **Funcionalidade (70%):** O código deve rodar sem erros sintáticos e produzir a saída correta para os três casos de teste (positivo, negativo, zero).
+2. **Estrutura (30%):** Utilização correta da estrutura `if/elif/else` para cobrir todas as possibilidades.
+
+**Demonstração Obrigatória:** Durante a avaliação, o estudante deve executar o código em tempo real, fornecendo explicitamente um teste para cada um dos três cenários (positivo, negativo, zero).

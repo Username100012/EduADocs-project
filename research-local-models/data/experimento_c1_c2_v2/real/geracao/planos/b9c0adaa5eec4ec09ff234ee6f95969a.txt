@@ -1,0 +1,144 @@
+**Plano de Aula – Graduação em Computação**
+
+---
+
+### **Tópico da Aula:**
+**Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+---
+
+### **Nível de Ensino:**
+Graduação em Computação
+
+---
+
+### **Objetivo de Aprendizagem:**
+Ao final da aula, o estudante deverá implementar testes unitários que verifiquem **casos regulares** e **valores de fronteira** de uma função de cálculo de desconto, conforme seu contrato.
+
+---
+
+### **Duração:**
+50 minutos
+
+---
+
+### **Metodologia:**
+- **Exposição dialogada** com a apresentação do conceito de testes unitários e sua importância na programação.
+- **Resolução de exercícios em duplas**, com orientação do professor.
+- **Discussão em grupo** para compartilhar resultados e aprender com os erros.
+
+---
+
+### **Materiais Necessários:**
+- Computadores com Python 3 instalado
+- Biblioteca `unittest` (inclusa no Python padrão)
+- Função de cálculo de desconto com contrato (a ser fornecida)
+- Quadro branco ou pizzaria para anotações
+
+---
+
+### **Estrutura da Aula**
+
+#### **1. Introdução (5 minutos)**
+- **Contextualização:** O que é um teste unitário e por que ele é importante?
+- **Objetivo da aula:** Ensinar os alunos a escrever testes unitários para uma função de cálculo de desconto.
+- **Contrato da função:** Definir o que a função deve fazer, quais parâmetros ela recebe e quais resultados deve retornar.
+  - Exemplo de contrato:
+    ```python
+    def calcular_desconto(preco, desconto_percentual):
+        """
+        Calcula o desconto de um valor com base em um percentual.
+        Parâmetros:
+            preco (float): Preço original do produto.
+            desconto_percentual (float): Percentual de desconto (0 a 100).
+        Retorna:
+            float: Preço final com desconto aplicado.
+        """
+        # Implementação da função
+    ```
+
+---
+
+#### **2. Aula Expositiva (10 minutos)**
+- **Testes Unitários:** Explicar o que são e quando utilizá-los.
+- **Exemplo de código com unittest:**
+  ```python
+  import unittest
+
+  class TestCalcularDesconto(unittest.TestCase):
+      def test_desconto_regular(self):
+          resultado = calcular_desconto(100, 20)
+          self.assertEqual(resultado, 80)
+
+      def test_desconto_fronteira(self):
+          resultado = calcular_desconto(100, 100)
+          self.assertEqual(resultado, 0)
+  ```
+- **Casos de teste a considerar:**
+  - Casos regulares (ex: 20% de desconto)
+  - Valores de fronteira (ex: 0% e 100%)
+  - Valores negativos (se aplicável)
+  - Valores acima de 100% (se aplicável)
+
+---
+
+#### **3. Atividade em Duplas (25 minutos)**
+- **Dividir os alunos em duplas.**
+- **Tarefa:**
+  - Implementar a função `calcular_desconto`.
+  - Escrever testes unitários que cubram **casos regulares** e **valores de fronteira**.
+- **Instruções:**
+  - Cada dupla deve desenvolver a função e os testes em um ambiente de desenvolvimento.
+  - O professor circula pela sala para orientar e ajudar.
+  - Após a conclusão, cada dupla deve apresentar os testes e explicar o que cada caso testa.
+
+---
+
+#### **4. Apresentação e Discussão (10 minutos)**
+- **Cada dupla apresenta:**
+  - A função `calcular_desconto`.
+  - Os testes unitários.
+  - Explicação dos casos testados (caso regular e caso de fronteira).
+- **Discussão de erros comuns:**
+  - Falta de cobertura de todos os casos.
+  - Erros de lógica na função.
+  - Testes que não cobrem o contrato da função.
+
+---
+
+### **Avaliação**
+- **Entrega e execução dos testes unitários.**
+- **Explicação dos valores esperados e resultados obtidos:**
+  - **Caso regular:** Exemplo: `calcular_desconto(100, 20)` → esperado 80.
+  - **Caso de fronteira:** Exemplo: `calcular_desconto(100, 100)` → esperado 0.
+- **Critérios de avaliação:**
+  - Correção dos testes.
+  - Cobertura dos casos regulares e de fronteira.
+  - Explicação clara dos resultados.
+
+---
+
+### **Recursos Adicionais (Opcional)**
+- Exemplo de código da função `calcular_desconto` para orientação.
+- Documentação do `unittest` para consulta.
+- Guia de boas práticas para escrita de testes.
+
+---
+
+### **Encerramento (5 minutos)**
+- **Resumo da aula:**
+  - Testes unitários são ferramentas essenciais para garantir a qualidade do código.
+  - A cobertura de todos os casos (regulares e de fronteira) é fundamental.
+- **Pergunta reflexiva:** "Por que é importante testar valores de fronteira em uma função?"
+- **Agradecimento e encerramento da aula.**
+
+---
+
+**Preparação do Professor:**
+- Garantir que todos os alunos tenham acesso aos materiais.
+- Criar um exemplo de função `calcular_desconto` para orientação.
+- Estar disponível para orientar as duplas durante a atividade.
+
+--- 
+
+**Observação:** A aula pode ser adaptada para uma sala de aula virtual, com uso de plataformas como Google Colab, Jupyter Notebook ou VS Code em tempo real.

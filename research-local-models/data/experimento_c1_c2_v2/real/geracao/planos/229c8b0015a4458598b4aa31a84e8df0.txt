@@ -1,0 +1,35 @@
+**Plano de Aula: O Tópico da Aula: Especificação Textual de Casos de Uso para Reserva de Salas**
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+
+**Duração da Aula:** 50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada (15 minutos)**
+ * Introdução: apresente o tópico e exponha o contexto da reserva de salas em um ambiente escolar ou de trabalho.
+ * Explicação: explique o conceito de reserva de salas, os diferentes tipos de reservas (por exemplo, reserva de sala por um professor, reserva de sala para um evento, etc.).
+ * Exemplo: apresente um exemplo de reserva de sala para um evento.
+2. **Resolução de Exercícios em Duplas (20 minutos)**
+ * Divida os estudantes em duplas e forneça um sistema de reserva de salas (anônimo ou com nome dos usuários).
+ * Objetivo: os estudantes trabalhem em duplas para resolver um caso de uso específico, como:
+ + Uma turma precisa de reserva de sala para um aula, mas não tem disponibilidade de sala.
+ + Um professor precisa de reserva de sala para um evento, mas não tem disponibilidade de sala.
+3. **Tarefa Final (15 minutos)**
+ * Os estudantes trabalham em duplas e devem especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+
+**Avaliação:**
+
+* **Especificação Textual:** o estudante deverá entregar a especificação textual do caso de uso, que incluirá:
+ + Ator: quem é o ator?
+ + Pré-condição: quais são as condições necessárias para a reserva de sala?
+ + Fluxo Principal: qual é o fluxo principal para a reserva de sala?
+ + Fluxo Alternativo: quais são as alternativas para a reserva de sala?
+* **Démonstração:** o estudante deverá demonstrar como o fluxo alternativo trata uma tentativa de reserva de sala indisponível.
+
+**Revisão e Improvisação:**
+
+* Após a aula, os estudantes devem revisar as especificações textuais e melhorar a explicação se necessário.
+* Os estudantes também podem participar de improvisações para melhorar a troca de experiências e a compreensão do tópico.

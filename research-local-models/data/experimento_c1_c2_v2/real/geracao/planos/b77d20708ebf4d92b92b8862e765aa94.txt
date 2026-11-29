@@ -1,0 +1,130 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Listas em Python  
+**Duração:** 50 minutos  
+**Objetivo:** Compreender e utilizar listas em Python, com foco em operações de manipulação, especialmente a extração de números pares.  
+**Competências:** Analisar, manipular e implementar listas em Python; aplicar lógica de seleção em listas.  
+**Recursos:** Computadores com Python 3 instalado, editor de código (ex: VS Code, Thonny, PyCharm), quadro branco, listas de exemplo.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+Boa tarde, pessoal! Hoje vamos explorar uma estrutura de dados fundamental em Python: as listas. Listas são muito usadas em programação para armazenar coleções de dados. Nós já vimos algumas operações básicas com listas, como adicionar, remover e acessar elementos. Mas hoje vamos focar em algo mais complexo: **filtrar elementos de uma lista**.
+
+**Pergunta para os alunos:**  
+*O que vocês entendem por "filtrar elementos de uma lista"?*  
+*(Espera-se respostas como "selecionar apenas alguns elementos", "excluir alguns", etc.)*
+
+**Professor:**  
+Exatamente! Filtrar significa selecionar apenas os elementos que atendem a uma determinada condição. Nossa tarefa de hoje é: *construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original*.
+
+---
+
+### **2. Aprendizagem (15 minutos)**
+
+**Professor:**  
+Vamos começar com um exemplo simples. Suponha que temos a lista:  
+```python
+numeros = [1, 2, 3, 4, 5, 6, 7, 8]
+```
+Qual é o critério para selecionar apenas os números pares?  
+*(Resposta esperada: os números que são divisíveis por 2, ou seja, `n % 2 == 0`)*
+
+**Professor:**  
+Vamos escrever uma nova lista com apenas os números pares, mantendo a ordem original.  
+```python
+pares = [n for n in numeros if n % 2 == 0]
+print(pares)
+```
+**Saída:** `[2, 4, 6, 8]`  
+Essa é uma forma de compreensão de lista que nos ajuda a filtrar elementos.
+
+**Professor:**  
+Vamos fazer mais um exemplo. Suponha que temos uma lista vazia:  
+```python
+numeros = []
+```
+Neste caso, a lista de pares será também vazia. E se a lista não tiver números pares?  
+*(Exemplo: `numeros = [1, 3, 5, 7]` → `pares = []`)*
+
+**Professor:**  
+E se houver valores repetidos? Por exemplo:  
+```python
+numeros = [2, 4, 2, 6, 4, 8]
+```
+A lista de pares será: `[2, 4, 2, 6, 4, 8]` (ordem preservada, mas repetidos mantidos).
+
+---
+
+### **3. Exercício em Duplas (20 minutos)**
+
+**Professor:**  
+Agora, vamos trabalhar em duplas. Cada dupla vai receber uma lista de inteiros e precisa criar uma nova lista com apenas os números pares, preservando a ordem original. Vamos usar a compreensão de lista para resolver isso.
+
+**Instruções:**  
+- Cada dupla recebe uma lista de números inteiros (ex: `[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]`, `[1, 3, 5, 7]`, `[2, 4, 6, 8, 2, 4]`, etc.).  
+- Cada dupla deve:  
+  1. Criar uma nova lista com apenas os números pares.  
+  2. Imprimir a lista original e a nova lista.  
+  3. Verificar se a ordem foi preservada.  
+- Após resolver, as duplas devem compartilhar suas soluções com a turma.
+
+**Observação:**  
+O professor deve circular pela sala para ajudar e verificar o progresso das duplas.
+
+---
+
+### **4. Apresentação e Avaliação (10 minutos)**
+
+**Professor:**  
+Agora, vamos verificar os resultados. Cada dupla apresentará:  
+1. A lista original.  
+2. A lista de pares.  
+3. Se houve alguma dificuldade.  
+
+**Exemplos de testes que devem ser verificados:**  
+- Lista vazia → Resultado: `[]`  
+- Lista sem números pares → Resultado: `[]`  
+- Lista com números repetidos → Resultado com repetição preservada  
+
+**Professor:**  
+Vamos verificar o código de algumas duplas. O estudante deve entregar o código e demonstrar os resultados para as 3 situações acima.
+
+---
+
+### **5. Encerramento (5 minutos)**
+
+**Professor:**  
+Hoje aprendemos a filtrar elementos de uma lista em Python, preservando a ordem original. Foi muito útil trabalhar em duplas, pois permitiu que vocês trocassem ideias e resolverem problemas juntos. Lembrem-se: listas são flexíveis e podem ser usadas para muitas aplicações, como processamento de dados, análise de conjuntos, etc.
+
+**Tarefa para casa:**  
+Escreva um programa que recebe uma lista de inteiros via input e retorna uma nova lista com apenas os números pares, preservando a ordem. Teste com as 3 situações mencionadas.
+
+**Avaliação:**  
+- Entrega do código com comentários.  
+- Demonstração dos resultados para listas vazia, sem pares e com repetição.
+
+---
+
+### **Anexos (opcional)**
+
+- **Listas de exemplo para uso em duplas:**
+  - `[1, 2, 3, 4, 5, 6, 7, 8]`  
+  - `[1, 3, 5, 7, 9]`  
+  - `[2, 4, 6, 8, 2, 4, 6]`  
+  - `[]`  
+  - `[1, 2, 1, 2, 1, 2]`  
+  - `[10, 20, 30, 40, 50]`
+
+---
+
+### **Recursos Complementares (opcional)**
+
+- **Link para tutoriais de listas em Python (como: docs.python.org/3/tutorial/datastructures.html)**
+- **Exercícios adicionais em plataformas como Exercism, Codewars, ou GitHub Classroom**
+
+---
+
+**Fim da aula!**  
+Parabéns, pessoal! 😊

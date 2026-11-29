@@ -1,0 +1,130 @@
+**Plano de Aula: Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+---
+
+### **Disciplina:** Programação de Software  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Professor:** [Nome do Professor]  
+**Turma:** [Nome da Turma]  
+**Data:** [Data da Aula]  
+
+---
+
+### **Tópico da Aula:**  
+**Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+---
+
+### **Objetivo de Aprendizagem:**
+Ao final da aula, o estudante deverá implementar testes unitários que verifiquem **casos regulares** e **valores de fronteira** de uma função de cálculo de desconto, conforme seu contrato.
+
+---
+
+### **Objetivos Específicos:**
+1. Revisar o conceito de testes unitários e sua importância no desenvolvimento de software.
+2. Implementar testes unitários usando a biblioteca `unittest` em Python.
+3. Verificar a corretude de uma função de cálculo de desconto em diferentes cenários.
+4. Entender a importância de testar casos regulares e valores de fronteira.
+
+---
+
+### **Metodologia:**
+- **Exposição dialogada:** Introdução teórica com discussão sobre testes unitários e a importância de validação de contrato.
+- **Resolução de exercícios em duplas:** Atividade prática em que os alunos implementam os testes unitários.
+- **Avaliação com apresentação:** Cada dupla apresenta os testes desenvolvidos e explica os resultados.
+
+---
+
+### **Materiais Necessários:**
+- Computadores com Python 3 instalado e o módulo `unittest` disponível.
+- Função de cálculo de desconto com contrato pré-definido (exemplo abaixo).
+- Quadro branco ou tela para apresentação.
+
+---
+
+### **Conteúdo Programático:**
+
+#### **1. Introdução (10 minutos)**
+- **Definição de testes unitários:** São testes que verificam a corretude de funções ou componentes isolados.
+- **Importância dos testes unitários:** Garantem que a função funcione conforme o contrato estabelecido, aumentam a confiabilidade do código e facilitam a manutenção.
+- **Exemplo de contrato da função de cálculo de desconto:**
+  - **Entrada:** Valor do produto, percentual de desconto (0 <= p <= 100).
+  - **Saída:** Valor final após o desconto.
+  - **Regras:**
+    - Se o percentual de desconto for maior que 100, retorna o valor original.
+    - Se o percentual for negativo, retorna o valor original.
+    - Caso contrário, aplica o desconto.
+
+---
+
+#### **2. Demonstrações (15 minutos)**
+- **Exemplo de função de cálculo de desconto:**
+  ```python
+  def calcular_desconto(valor, percentual):
+      if percentual < 0 or percentual > 100:
+          return valor
+      return valor * (1 - percentual / 100)
+  ```
+- **Explicação dos testes unitários com `unittest`:**
+  - Importação do módulo `unittest`.
+  - Definição de uma classe de testes que herda de `unittest.TestCase`.
+  - Implementação de métodos de teste com nomes que começam com `test_`.
+- **Exemplo de teste unitário:**
+  ```python
+  import unittest
+
+  class TestCalcularDesconto(unittest.TestCase):
+      def test_desconto_regular(self):
+          self.assertEqual(calcular_desconto(100, 20), 80)
+
+      def test_desconto_fronteira(self):
+          self.assertEqual(calcular_desconto(100, 100), 0)
+          self.assertEqual(calcular_desconto(100, 0), 100)
+          self.assertEqual(calcular_desconto(100, -10), 100)
+  ```
+
+---
+
+#### **3. Atividade Prática em Duplas (20 minutos)**
+- Os alunos são organizados em duplas.
+- Cada dupla recebe o contrato da função e deve:
+  - Implementar testes unitários para **casos regulares** (ex: 10%, 25%, 50%) e **valores de fronteira** (0%, 100%, -10%, 110%).
+  - Verificar que os testes cobrem todos os cenários do contrato.
+  - Executar os testes e validar os resultados.
+- O professor circula entre as duplas para orientar e ajudar.
+
+---
+
+#### **4. Apresentação e Avaliação (5 minutos)**
+- Cada dupla apresenta os testes desenvolvidos, explicando:
+  - Os valores esperados em cada caso.
+  - Os resultados obtidos.
+  - Qual o objetivo de cada teste.
+- O professor avalia a qualidade dos testes, a cobertura do contrato e a clareza da apresentação.
+- A entrega dos testes será feita como parte da avaliação da aula.
+
+---
+
+### **Avaliação:**
+- **Critérios de avaliação:**
+  - Correção e cobertura dos testes.
+  - Uso adequado da biblioteca `unittest`.
+  - Explicação clara dos valores esperados e resultados obtidos.
+  - Participação ativa na atividade prática.
+
+---
+
+### **Recursos Complementares:**
+- Documentação da biblioteca `unittest`: https://docs.python.org/3/library/unittest.html
+- Exemplos de testes unitários em Python: https://realpython.com/python-unittest/
+
+---
+
+### **Observações:**
+- A atividade pode ser estendida para a próxima aula com a implementação de testes integrados e de regressão.
+- É importante incentivar o pensamento crítico sobre os limites e validade dos contratos das funções.
+
+---
+
+**Fim da aula.**

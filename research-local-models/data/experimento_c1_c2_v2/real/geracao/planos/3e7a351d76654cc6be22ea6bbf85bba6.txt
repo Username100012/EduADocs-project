@@ -1,0 +1,45 @@
+**Plano de Aula: Requisitos Functionais e Não Funcionais de um Sistema de Biblioteca**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+1. Entender os conceitos de requisitos funcionais e não funcionais em sistemas de biblioteca.
+2. Desenvolver habilidades para criar e classificar requisitos funcionais e não funcionais de um sistema de biblioteca.
+3. Aprender a utilizar um modelo de tabela de requisitos para organizar e classificar requisitos.
+4. Aprender a avaliar e classificar requisitos em parágrafo.
+
+**Preparação:**
+
+- Desenho de um sistema de biblioteca (quadro)
+- Estabelecimento de um modelo de tabela de requisitos (papel e lápis)
+- Preparação de materiais (quadro, papel, lápis, quadro de avaliação)
+
+**Exposição Dialogada (15 minutos)**
+
+- Introdução: Explicação dos conceitos de requisitos funcionais e não funcionais.
+- Desenvolvimento: Explicação de como os requisitos funcionais e não funcionais são utilizados em sistemas de biblioteca.
+- Exemplos: Uso de um sistema de biblioteca como exemplo de aplicação prática.
+
+**Resolução de Exercícios em Duplas (20 minutos)**
+
+- Divisão em duplas: Estabelecimento de parâmetros e solicitações para a aula.
+- Exercícios: Criação e classificação de requisitos funcionais e não funcionais para um sistema de biblioteca.
+- Apresentação: Exposição das respostas e discussão sobre os resultados.
+
+**Classificação de Requisitos (20 minutos)**
+
+- Divisão em duplas: Criação de um modelo de tabela de requisitos para um sistema de biblioteca.
+- Apresentação: Exposição das respostas e discussão sobre os resultados.
+- Avaliação: Classificação dos requisitos funcionais e não funcionais.
+
+**Avaliação e Classificação (10 minutos)**
+
+- Divisão em duplas: Avaliação e classificação dos requisitos funcionais e não funcionais.
+- Exposição: Exposição das respostas e discussão sobre os resultados.
+- Classificação de critério: Avaliação de como os requisitos funcionais e não funcionais foram classificados.
+
+**Conclusão:**
+
+- Apresentação de resumo e conclusão da aula.
+- Discussão sobre os desafios e oportunidades de desenvolvimento no campo da Computação.

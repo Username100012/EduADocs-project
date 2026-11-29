@@ -1,0 +1,85 @@
+## Plano de Aula: GROUP BY com COUNT em SQL
+
+**Curso:** Graduação em Computação
+**Disciplina:** Banco de Dados / SQL
+**Tópico:** Agregação de Dados com `GROUP BY` e `COUNT()` em SQL
+**Duração:** 50 minutos
+**Público-Alvo:** Estudantes de Graduação em Computação
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar os alunos a utilizar as cláusulas `GROUP BY` e `COUNT()` em SQL para realizar agregações e contagens de dados em conjuntos de registros.
+
+**Objetivos Específicos:**
+* Compreender o propósito do `GROUP BY` na manipulação de dados.
+* Entender como a função de agregação `COUNT()` funciona em conjunto com `GROUP BY`.
+* Desenvolver a habilidade de escrever consultas SQL complexas para sumarização de dados.
+* Aplicar os conceitos aprendidos na resolução prática de exercícios.
+
+### 2. Conteúdo Programático
+
+1. **Introdução à Agregação de Dados:** O que são dados agregados?
+2. **A Cláusula `GROUP BY`:** Como ela funciona para particionar dados.
+3. **A Função `COUNT()`:** Utilização para contar registros.
+4. **Combinação:** Utilizando `COUNT()` com `GROUP BY` para obter contagens por categoria.
+
+### 3. Recursos Necessários
+
+* **Hardware:** Computadores com acesso a um ambiente de banco de dados (SQLite).
+* **Software:** Cliente SQLite (ou ferramenta similar).
+* **Material Didático:**
+    * Quadro branco/Projetor.
+    * Slides de apresentação (conceitos e sintaxe SQL).
+    * Script SQL de exemplo (tabela de dados).
+
+### 4. Metodologia de Ensino
+
+A aula será estruturada em três fases: Exposição Dialogada, Demonstração Prática e Resolução de Exercícios em Duplas.
+
+#### Fase 1: Exposição Dialogada (15 minutos)
+
+* **Introdução (5 min):** Iniciar perguntando aos alunos o que eles entendem por "agrupar" dados e "contar" registros. Ligar esses conceitos ao cenário de um sistema de pedidos.
+* **Conceituação Teórica (10 min):**
+    * Apresentar a sintaxe básica do `GROUP BY`.
+    * Apresentar a função `COUNT()` e como ela se comporta quando usada com `GROUP BY` (contar *dentro* de cada grupo definido).
+    * **Exemplo Conceitual:** Desenhar no quadro um cenário simples (Ex: Tabela de Clientes e Pedidos) e mostrar como a consulta SQL transforma linhas individuais em totais por cliente.
+
+#### Fase 2: Demonstração Prática no SQLite (15 minutos)
+
+* **Configuração do Ambiente (5 min):** O professor prepara o banco de dados SQLite, criando a tabela `Pedidos` com dados de exemplo.
+* **Execução Guiada (10 min):** O professor executa passo a passo a consulta de exemplo no console do SQLite, explicando cada parte da sintaxe (`SELECT`, `GROUP BY`, `COUNT()`, `ORDER BY`). Os alunos acompanham a execução no seu ambiente, se possível, ou observam a execução do professor.
+
+#### Fase 3: Resolução de Exercícios em Duplas (15 minutos)
+
+* **Desafio Prático (10 min):** Os alunos são divididos em duplas. O desafio é:
+    > **"Escreva uma consulta SQL que agrupe os registros da tabela `Pedidos` pelo identificador do cliente e conte quantos pedidos cada cliente realizou."**
+* **Discussão e Verificação (5 min):** As duplas apresentam suas consultas. O professor circula pela sala, corrigindo erros de sintaxe e orientando na lógica de agrupamento.
+
+### 5. Avaliação (Produto Final)
+
+**Instrumento de Avaliação:** Entrega de Tarefa Prática.
+
+**Entrega Solicitada:**
+1. **Consulta SQL Final:** A consulta que resolve o desafio proposto (agrupar pedidos por cliente e contar a quantidade de pedidos).
+2. **Tabela de Contagens por Cliente:** Uma representação clara (pode ser uma tabela gerada pela consulta ou um output formatado) que demonstre como os registros foram agrupados (ex: Cliente ID | Número de Pedidos).
+
+**Critérios de Avaliação:**
+* **Correção Sintática:** Uso correto das cláusulas `SELECT`, `FROM`, `GROUP BY`, e `COUNT()`.
+* **Lógica de Agrupamento:** Correta identificação da coluna de agrupamento (ID do Cliente).
+* **Funcionalidade:** A consulta deve retornar a contagem correta para cada cliente.
+* **Clareza da Apresentação:** A forma como os resultados são apresentados deve demonstrar a compreensão do conceito de agrupamento.
+
+---
+
+### Roteiro Detalhado (Para o Professor)
+
+| Tempo (Minutos) | Fase | Atividade Principal | Foco Pedagógico |
+| :---: | :--- | :--- | :--- |
+| 0 - 5 | Introdução | Sondagem inicial e definição dos objetivos. | Engajamento e contextualização. |
+| 5 - 20 | Exposição | Explicação teórica de GROUP BY e COUNT(). Desenho no quadro. | Entendimento do *porquê* e *como* da sintaxe. |
+| 20 - 35 | Demonstração | Criação da tabela SQLite e execução da consulta modelo passo a passo. | Visualização prática da sintaxe. |
+| 35 - 45 | Prática em Dupla | Distribuição do desafio. Monitoramento e auxílio. | Aplicação do conhecimento (Hands-on). |
+| 45 - 50 | Conclusão | Coleta das entregas. Revisão rápida dos pontos-chave. Feedback geral. | Consolidação do aprendizado e feedback formativo. |

@@ -1,0 +1,177 @@
+**Plano de Aula – Estruturas de Repetição em Python**
+
+---
+
+### **Tema da Aula:**
+**Estruturas de repetição em Python – Laço for**
+
+---
+
+### **Nível de Ensino:**
+Graduação em Computação – 1º ou 2º semestre
+
+---
+
+### **Duração da Aula:**
+50 minutos
+
+---
+
+### **Objetivos de Aprendizagem:**
+1. Entender o conceito de estruturas de repetição em Python.
+2. Identificar e utilizar a estrutura `for` para iterar sobre uma sequência.
+3. Implementar um laço `for` que calcule a soma dos inteiros de 1 até um limite positivo informado pelo usuário.
+4. Realizar um rastreamento do programa para verificar o funcionamento correto do algoritmo.
+
+---
+
+### **Conteúdo Programático:**
+
+1. **Introdução às estruturas de repetição** – explicação de `while` e `for`.
+2. **Estrutura `for` em Python** – como iterar sobre uma sequência numérica.
+3. **Leitura de entrada do usuário** – usando `input()` e `int()`.
+4. **Cálculo de soma de números inteiros** – com `for` e variável de acumulação.
+5. **Rastreamento de programa** – usando valores específicos (limite 1 e 5).
+
+---
+
+### **Materiais Necessários:**
+
+- Computador com Python 3 instalado
+- Editor de código (PyCharm, VS Code ou IDLE)
+- Quadro (ou painel de projeção) para anotações
+- Enunciado do problema (anexado)
+- Ficha de avaliação (com espaço para entrega do código e tabela de rastreamento)
+
+---
+
+### **Estrutura da Aula:**
+
+#### **1. Introdução (5 minutos)**
+
+- **Discussão inicial:**  
+  - O que é uma estrutura de repetição?  
+  - Para que serve?  
+  - Como é usada em algoritmos?
+
+- **Exemplo prático:**  
+  - Mostrar um exemplo simples de `for` com uma sequência numérica.
+
+- **Objetivo da aula:**  
+  - Implementar um programa que calcula a soma dos inteiros de 1 até um limite definido pelo usuário.
+
+---
+
+#### **2. Explicação da Estrutura `for` (10 minutos)**
+
+- **Definição:**  
+  - O `for` é usado para iterar sobre uma sequência de valores, como uma lista, uma string ou um intervalo numérico.
+
+- **Sintaxe:**  
+  ```python
+  for i in range(start, end):
+      # código a ser executado
+  ```
+
+- **Exemplo:**  
+  ```python
+  for i in range(1, 6):
+      print(i)
+  ```
+
+- **Explain:**  
+  - `range(1, 6)` gera os números 1, 2, 3, 4, 5.
+
+---
+
+#### **3. Implementação do Programa (15 minutos)**
+
+- **Passo a passo:**
+  1. Pedir ao usuário que digite o limite.
+  2. Converter a entrada para inteiro.
+  3. Iniciar uma variável de soma com 0.
+  4. Iterar de 1 até o limite usando `for`.
+  5. Adicionar cada número à variável de soma.
+  6. Imprimir o resultado.
+
+- **Exemplo de código:**
+  ```python
+  limite = int(input("Digite o limite: "))
+  soma = 0
+  for i in range(1, limite + 1):
+      soma += i
+  print("A soma dos números de 1 até", limite, "é:", soma)
+  ```
+
+- **Explicação do código:**
+  - `limite + 1` para incluir o último número no intervalo.
+
+---
+
+#### **4. Rastreamento do Programa (10 minutos)**
+
+- **Exercício em duplas:**
+  - Os alunos devem realizar o rastreamento do programa para os limites **1** e **5**.
+
+- **Tabela de rastreamento:**
+  | Passo | Valor de `i` | Valor de `soma` |
+  |-------|--------------|------------------|
+  | Início | -            | 0                |
+  | 1     | 1            | 1                |
+  | 2     | 2            | 3                |
+  | 3     | 3            | 6                |
+  | 4     | 4            | 10               |
+  | 5     | 5            | 15               |
+  | Fim   | -            | 15               |
+
+- **Apoio do professor:**  
+  - Apresentar a tabela para os limites 1 e 5.
+  - Verificar os cálculos de forma coletiva.
+
+---
+
+#### **5. Avaliação (10 minutos)**
+
+- **Entrega do código:**  
+  - Os alunos devem entregar o código em seu editor de código.
+
+- **Tabela de rastreamento:**  
+  - O professor fornecerá uma tabela com espaços para os alunos preencherem.
+
+- **Avaliação formativa:**  
+  - Verificação do funcionamento do programa, com foco em:
+    - Uso correto do `for`.
+    - Leitura e conversão de entrada.
+    - Cálculo correto da soma.
+
+---
+
+### **Avaliação:**
+
+- **Código:**  
+  - 10 pontos – correto, sem erros de sintaxe e lógica.
+- **Tabela de rastreamento:**  
+  - 5 pontos – preenchimento correto para os limites 1 e 5.
+
+---
+
+### **Próxima Aula:**
+
+- **Estruturas de repetição com `while`**
+- **Estruturas de decisão aninhadas**
+- **Funções em Python**
+
+---
+
+### **Anexo:**
+
+- **Enunciado do Problema:**
+  - Escreva um programa em Python que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado pelo usuário.
+
+- **Ficha de Avaliação:**
+  - Espaço para o código.
+  - Espaço para a tabela de rastreamento.
+
+---
+
+**Fim do plano de aula.**

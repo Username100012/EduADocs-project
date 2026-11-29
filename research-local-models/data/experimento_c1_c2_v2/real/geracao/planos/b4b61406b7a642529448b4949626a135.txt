@@ -1,0 +1,52 @@
+**Plano de Aula: LEFT JOIN entre clientes e pedidos**
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá escrever uma consulta LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabelas de clientes e pedidos com dados de exemplo
+* Quadro para anotações
+
+**Metodologia:**
+
+1. **Exposição Dialogada (10 minutos)**
+	* Introdução ao tópico de LEFT JOIN e sua importância em consultas SQL.
+	* Explicação do que é LEFT JOIN e como ele difere do INNER JOIN.
+	* Exemplo de uso do LEFT JOIN para resolver um problema real.
+2. **Resolução de Exercícios em Duplas (20 minutos)**
+	* Distribuição de exercícios em duplas para os alunos resolverem.
+	* Cada par de alunos receberá uma consulta SQL para completar com LEFT JOIN.
+	* Monitoria disponível para orientar e auxiliar em caso de dúvidas.
+3. **Discussão e Análise (10 minutos)**
+	* Discussão sobre as soluções apresentadas pelos alunos.
+	* Análise dos resultados e identificação dos erros.
+	* Exemplo de como corrigir os erros e melhorar as soluções.
+4. **Avaliação (10 minutos)**
+	* Entrega da consulta SQL escrita pelos alunos.
+	* Verificação da correção da consulta e da tabela resultante.
+	* Identificação dos valores NULL dos clientes sem pedidos.
+
+**Conteúdo Programático:**
+
+1. Introdução ao LEFT JOIN (5 minutos)
+	* Definição e exemplo de uso.
+2. Exemplo de consulta LEFT JOIN (10 minutos)
+	* Tabelas de clientes e pedidos com dados de exemplo.
+	* Consulta SQL que lista todos os clientes e seus pedidos.
+3. Resolução de Exercícios em Duplas (20 minutos)
+	* Distribuição de exercícios e orientação.
+4. Discussão e Análise (10 minutos)
+	* Discussão sobre as soluções apresentadas pelos alunos.
+5. Avaliação (10 minutos)
+	* Entrega da consulta SQL e verificação da correção.
+
+**Considerações Finais:**
+
+* O estudante deverá ter conhecimento prévio sobre consultas SQL e tabelas relacionadas.
+* É importante que os alunos tenham acesso a um computador com SQLite e as tabelas de clientes e pedidos.
+* A avaliação será baseada na entrega da consulta SQL e na tabela resultante, com ênfase na identificação dos valores NULL dos clientes sem pedidos.

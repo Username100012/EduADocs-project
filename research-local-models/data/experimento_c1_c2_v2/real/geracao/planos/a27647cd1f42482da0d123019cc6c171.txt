@@ -1,0 +1,92 @@
+# Plano de Aula: Agregação de Dados em SQL (GROUP BY e COUNT)
+
+**Disciplina:** Banco de Dados / Engenharia de Software  
+**Público-alvo:** Estudantes de Graduação em Computação  
+**Tempo Total:** 50 minutos  
+**Ferramentas Necessárias:** Computadores com instalação do SQLite (ou navegador via SQLite Online), Quadro branco/lousa e marcadores.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender o conceito de agregação de dados em SQL.
+*   Diferenciar a execução lógica das cláusulas `GROUP BY` e `COUNT()`.
+*   Escrever uma consulta SQL que agrupa registros por um identificador (ex: ID do cliente) e calcula a contagem de itens por grupo.
+*   Explicar como os dados brutos são transformados em grupos lógicos antes da aplicação da função de agregação.
+
+---
+
+## 2. Estrutura da Aula (Cronograma de 50 min)
+
+### Fase 1: Introdução e Exposição Dialogada (15 minutos)
+*   **Aquecimento (3 min):** O professor inicia perguntando à turma: *"Se eu quiser saber quantos alunos frequentam cada sala de aula, como faremos isso sem listar o nome de todos?"*. Isso introduz o conceito intuitivo de "contar em grupos".
+*   **Conceito Teórico (7 min):**
+    *   Apresentação no quadro da sintaxe básica: `SELECT coluna_agregada, GROUP_BY FROM tabela`.
+    *   Explicação detalhada:
+        *   Por que precisamos do `GROUP BY`? (Para dizer ao banco de dados "qual coluna define quem é um membro do mesmo grupo").
+        *   O papel do `COUNT(*)`: Conta todas as linhas pertencentes a aquele grupo específico.
+        *   Regra de ouro: As colunas na cláusula `SELECT` que não são agregadas (como o `client_id`) **devem** estar presentes no `GROUP BY`.
+*   **Dúvidas Iniciais (5 min):** Espaço para esclarecer dúvidas sobre a ordem dos comandos (`WHERE` antes ou depois do `GROUP BY`, caso seja necessário mencionar, mas focando na sintaxe básica hoje).
+
+### Fase 2: Contextualização com Dados Reais (7 minutos)
+*   **Montagem do Ambiente:** O professor conecta o SQLite ao projetor.
+*   **Criação da Tabela de Exemplo:** Criação rápida de uma tabela `pedidos` no quadro e execução na tela:
+    *   Colunas: `id_pedido`, `cliente_id`, `valor`.
+    *   Inserção manual de 10-12 linhas rápidas para garantir variedade (vários clientes, alguns com múltiplos pedidos).
+    *   Exemplo visualizado no projetor para a turma ver os dados brutos.
+
+### Fase 3: Resolução de Exercícios em Duplas (20 minutos)
+*   **Organização:** A turma é dividida ou trabalha nos pares já existentes.
+*   **Desafio Prático:**
+    *   Os alunos devem escrever a consulta no editor do SQLite no computador.
+    *   **Tarefa 1:** Escrever o código para agrupar por `cliente_id` e contar os pedidos (`COUNT(*)`).
+    *   **Tarefa 2 (Opcional/Aprofundamento):** Ordenar o resultado pelos clientes que possuem mais pedidos (`ORDER BY count DESC`).
+*   **Circulação do Professor:** O professor caminha entre as duplas, verificando a sintaxe e orientando sobre erros comuns (ex: esquecer de colocar a coluna no `GROUP BY` ou tentar agrupar por colunas não relacionadas).
+
+### Fase 4: Fechamento e Avaliação Rápida (8 minutos)
+*   **Solução no Quadro:** O professor projeta uma consulta resolvida na tela.
+*   **Discussão Guiada:**
+    *   "Por que o resultado tem menos linhas do que a tabela original?" (Explicação visual de como as linhas se fundem em grupos).
+    *   Interpretação do resultado: Mostrar a tabela final gerada pela consulta.
+*   **Entrega da Avaliação:**
+    *   Os alunos devem copiar seu código para um arquivo de texto simples ou bloco de notas e salvar no computador.
+    *   O arquivo deve conter:
+        1.  A consulta SQL completa.
+        2.  Um print da tabela resultante (ou a própria tabela mostrada na tela, se permitido pelo sistema).
+        3.  Uma breve explicação escrita de 2 linhas descrevendo como os registros formaram cada grupo.
+    *   **Instrução final:** "Salvem e entreguem antes de desligarem o computador".
+
+---
+
+## 3. Recursos Didáticos
+*   **Quadro Branco:** Para desenhar diagramas conceituais (Tabela Original -> Grupos -> Tabela Agregada).
+*   **Computador Projetor:** Para mostrar a tabela `pedidos` e a execução da consulta em tempo real.
+*   **Ambiente SQLite:** Instale o SQLite CLI ou utilize uma extensão de navegador (como o SQLite Viewer) para garantir que todos tenham acesso rápido aos dados.
+
+---
+
+## 4. Critérios de Avaliação da Aula
+A entrega final do estudante será validada com base nos seguintes pontos:
+1.  **Corretude Sintática:** A consulta utiliza `GROUP BY` na coluna correta e `COUNT()` corretamente.
+2.  **Precisão dos Dados:** A tabela resultante reflete exatamente o agrupamento dos dados da tabela de exemplo (ex: se um cliente tem 3 pedidos, a contagem deve ser 3).
+3.  **Compreensão Conceitual:** A explicação escrita demonstra que o aluno entende que a agregação ocorre *por* uma chave de grupo específica e não aleatoriamente.
+
+---
+
+## 5. Sugestão de Roteiro Visual para o Quadro (Durante a Exposição)
+
+```text
++-----------------------+
+|   TABELA: pedidos     |
+| id | cliente_id | valor      |
++----+------------+-----------+
+| 1  | 101        | 50.00     |  <- Grupo A (Cliente 101)
+| 2  | 101        | 60.00     |       Contagem: 2
+| 3  | 102        | 45.00     |  <- Grupo B (Cliente 102)
++----+------------+-----------+       Contagem: 1
+
+COMANDO SQL:
+SELECT cliente_id, COUNT(*) AS total_pedidos
+FROM pedidos
+GROUP BY cliente_id;
+```

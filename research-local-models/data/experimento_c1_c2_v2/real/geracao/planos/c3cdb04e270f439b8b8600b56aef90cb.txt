@@ -1,0 +1,113 @@
+# Plano de Aula – Graduação em Computação
+
+**Disciplina:** Fundamentos de Banco de Dados ou Linguagens de Programação  
+**Tópico:** O comando `LEFT JOIN` em SQL (Juntar Clientes e Pedidos)  
+**Nível de Ensino:** Graduação em Computação  
+**Duração:** 50 minutos  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Diferenciar conceptualmente um `LEFT JOIN` de outras formas de junção (como `INNER JOIN`).
+*   Escrever uma consulta SQL que utilize `LEFT JOIN` para listar todos os clientes e seus pedidos correspondentes.
+*   Interpretar corretamente o valor `NULL` na tabela resultante, identificando-o como indicador de registros que não possuem correspondência no outro conjunto de dados.
+
+### 2. Pré-requisitos
+Os estudantes devem já ter dominado:
+*   O conceito de tabelas e chaves primárias/externas.
+*   Os comandos básicos de seleção (`SELECT`), projeção e filtragem (`WHERE`).
+*   A sintaxe básica de junção (`JOIN`) com `INNER JOIN`.
+
+---
+
+### 3. Conteúdo da Aula
+
+#### A. Introdução e Contextualização (05 min)
+O professor inicia explicando o cenário: temos uma tabela `Clientes` e uma tabela `Pedidos`. O objetivo é visualizar a relação onde alguns clientes podem não ter feito nenhum pedido no período analisado.
+*   **Pergunta disparadora:** "Se eu fizer um `INNER JOIN`, o que acontece com o Cliente ID 10 se ele nunca fez um pedido?" (Resposta esperada: Ele desaparece da lista).
+*   **Definição:** Introduzir o `LEFT JOIN` como uma operação de junção que retorna todas as linhas da tabela esquerda (Clientes) e as linhas correspondentes da tabela direita (Pedidos), ou `NULL` se não houver correspondência.
+
+#### B. Exposição Dialogada (15 min)
+Utilização do quadro branco para demonstração passo a passo no ambiente SQLite:
+
+1.  **Criação das Tabelas (Exemplos):**
+    Mostrar o script de criação com dados reais.
+    ```sql
+    CREATE TABLE Clientes (
+        id INTEGER PRIMARY KEY,
+        nome TEXT,
+        cidade TEXT
+    );
+
+    -- Dados: C1 a C5. O Cliente 3 não tem pedidos.
+    INSERT INTO Clientes VALUES (1, 'Ana', 'SP'), (2, 'Bruno', 'RJ'), (3, 'Carlos', 'MG');
+
+    CREATE TABLE Pedidos (
+        id INTEGER PRIMARY KEY,
+        cliente_id INTEGER,
+        valor REAL
+    );
+    
+    -- Dados: Pedidos apenas para C1 e C2.
+    INSERT INTO Pedidos VALUES (101, 1, 50.00), (102, 2, 120.00);
+    ```
+
+2.  **Demonstração do Erro Comum:**
+    Mostrar um `INNER JOIN` e destacar que o Cliente Carlos (ID 3) sumiu.
+    
+3.  **Aplicação da Solução (`LEFT JOIN`):**
+    Escrever a consulta correta no quadro. Destacar a ordem das tabelas após o `JOIN`.
+    *   *Regra de ouro:* A tabela "Principal" deve vir à esquerda (antes do `JOIN`).
+    
+    ```sql
+    SELECT c.nome, p.valor 
+    FROM Clientes c
+    LEFT JOIN Pedidos p ON c.id = p.cliente_id;
+    ```
+
+4.  **Execução e Análise de Resultados:**
+    Executar no computador projetado. Analisar a tabela resultante lado a lado com o quadro:
+    *   Linhas para Ana e Bruno (com valores numéricos).
+    *   Linha para Carlos (valor `NULL` em `p.valor`).
+    *   Explicar por que apareceu a linha do Carlos e qual é o significado de `NULL`.
+
+#### C. Resolução de Exercícios em Duplas (20 min)
+Os alunos se organizam em pares. O professor circula pela sala fazendo perguntas direcionadas e corrigindo dúvidas pontuais.
+
+*   **Atividade:** Cada dupla recebe um arquivo `.sql` local com tabelas fictícias (`TabelaA` e `TabelaB`).
+    *   **Desafio 1:** Escrever a consulta para mostrar todos os itens de `TabelaA` e seus preços em `TabelaB`. Se o item não tiver preço, mostrar `NULL`.
+    *   **Desafio 2 (Opcional/Avançado):** Adicionar uma cláusula `WHERE c.id IS NOT NULL` para filtrar apenas quem tem valor, observando como isso altera o resultado em comparação ao passo anterior.
+
+*   **Dinâmica:** As duplas devem comentar suas consultas oralmente no quadro ou anotar as dúvidas comuns para serem resolvidas coletivamente no final da aula.
+
+#### D. Avaliação e Fechamento (10 min)
+*   **Entrega Imediata:** As duplas devolvem um documento digital ou papel contendo:
+    1.  A consulta SQL completa.
+    2.  Uma captura de tela ou representação da tabela resultante.
+    3.  Um breve comentário apontando explicitamente a linha onde o valor `NULL` aparece e explicando por que ele está ali (cliente sem pedido).
+
+*   **Feedback:** O professor seleciona duas consultas aleatórias para projetar na tela, validando se a ordem das tabelas no `JOIN` está correta e se a interpretação de `NULL` foi adequada.
+    *   *Critério de sucesso:* A consulta retorna mais linhas do que o número de registros apenas da tabela "Esquerda" (devido aos NULLs), e a coluna vinda da tabela "Direita" contém `NULL` para os casos sem correspondência.
+
+---
+
+### 4. Materiais Necessários
+*   Computadores com ambiente SQLite instalado ou acesso remoto ao banco de dados.
+*   Projetor de multimídia.
+*   Quadro branco e marcadores.
+*   Fichas de exercícios (ou script SQL pronto para execução).
+*   Documento de entrega dos resultados.
+
+### 5. Avaliação e Critérios de Sucesso
+A avaliação é formativa, focando na capacidade prática de escrita da consulta e interpretação lógica do resultado.
+
+*   **Critério 1:** O estudante utiliza a sintaxe correta `TabelaEsquerda LEFT JOIN TabelaDireita ON condicao`.
+*   **Critério 2:** A tabela resultante inclui registros que não possuem correspondência na tabela direita, mantendo os dados da esquerda intactos.
+*   **Critério 3:** O estudante identifica e marca (ou comenta) onde o valor `NULL` aparece, demonstrando compreensão de que isso indica "ausência de dado" no conjunto direito, e não um erro no banco de dados.
+
+### 6. Recursos Adicionais para Estudo
+Para os alunos que desejam aprofundar o conteúdo fora da aula, recomenda-se:
+*   Documentação oficial do SQLite sobre `JOIN`.
+*   Exercícios interativos em plataformas como LeetCode ou HackerRank focados em SQL.
+*   Artigos sobre "Diferenças entre INNER e LEFT JOIN" em bases de dados relacionais.

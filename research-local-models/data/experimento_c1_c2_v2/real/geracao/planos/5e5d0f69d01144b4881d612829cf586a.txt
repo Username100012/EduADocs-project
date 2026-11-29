@@ -1,0 +1,95 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** LEFT JOIN entre clientes e pedidos  
+**Duração da aula:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Objetivo da aula:**  
+Ao final da aula, o estudante deverá escrever uma consulta SQL com LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes que não possuem pedidos. O estudante deverá entregar a consulta SQL e a tabela resultante, identificando os valores NULL dos clientes sem pedidos.
+
+---
+
+### **I. Introdução (5 minutos)**
+
+**Professor:**  
+Olá, pessoal! Hoje vamos abordar o conceito de LEFT JOIN em SQL, um tipo de junção que é muito útil para combinar dados de duas tabelas, mantendo todos os registros da tabela esquerda (a que está antes do JOIN), mesmo que não haja correspondência na tabela direita.
+
+Vamos usar duas tabelas: **clientes** e **pedidos**, que já estão configuradas no SQLite. A tabela **clientes** tem campos: `id_cliente`, `nome`, `email`, e a tabela **pedidos** tem campos: `id_pedido`, `id_cliente`, `data`, `valor`.
+
+Vamos começar com uma breve explicação do que é um LEFT JOIN e por que ele é útil.  
+**Objetivo:** Entender o funcionamento do LEFT JOIN e aplicá-lo para listar clientes com seus pedidos, incluindo os que não possuem pedidos.
+
+---
+
+### **II. Explicação e Exemplo (10 minutos)**
+
+**Professor:**  
+Vamos analisar o que acontece com um LEFT JOIN. A tabela **clientes** tem registros, e a tabela **pedidos** tem registros associados a clientes. O LEFT JOIN vai unir os dados, mantendo todos os clientes, mesmo que não tenham pedidos.
+
+Exemplo de consulta:
+
+```sql
+SELECT clientes.nome, pedidos.id_pedido, pedidos.data
+FROM clientes
+LEFT JOIN pedidos ON clientes.id_cliente = pedidos.id_cliente;
+```
+
+Nessa consulta, todos os clientes serão listados, e os que não possuem pedidos terão campos de pedidos como `NULL`.
+
+**Professor:**  
+Vamos mostrar essa consulta no SQLite. Vou criar uma tabela de exemplo com alguns dados de clientes e pedidos, para que vocês entendam melhor. Vamos abrir o SQLite e verificar a estrutura das tabelas.
+
+---
+
+### **III. Exercício em Duplas (20 minutos)**
+
+**Professor:**  
+Agora, vocês devem resolver juntos o seguinte exercício:
+
+**Tarefa:**  
+Escreva uma consulta SQL que liste todos os clientes com seus pedidos, usando LEFT JOIN. Inclua os campos: nome do cliente, id do pedido, data do pedido.  
+**Observação:** Os clientes que não tiverem pedidos devem aparecer, com os campos de pedidos como NULL.
+
+**Instruções:**
+- Usar as tabelas **clientes** e **pedidos**.
+- A consulta deve ser escrita em duplas.
+- Após a consulta, vocês devem executá-la no SQLite e gerar a tabela resultante.
+- Identificar os clientes que não tiveram pedidos, com valores NULL nos campos de pedidos.
+
+**Professor:**  
+Vou dar alguns exemplos de dados para vocês usarem se precisarem. Vamos colocar o quadro para que os alunos possam anotar os dados de exemplo.
+
+---
+
+### **IV. Apresentação dos Resultados (10 minutos)**
+
+**Professor:**  
+Agora, cada dupla apresentará sua consulta SQL e a tabela resultante. Vamos verificar se as consultas estão corretas e se os alunos identificaram os clientes com valores NULL.
+
+**Professor:**  
+Agora, vamos analisar juntos os resultados. Quais clientes tiveram pedidos? Quais não tiveram? O que acontece com os campos de pedidos quando não há correspondência?
+
+---
+
+### **V. Conclusão e Avaliação (5 minutos)**
+
+**Professor:**  
+Resumindo, o LEFT JOIN permite que você liste todos os clientes, mesmo que não tenham pedidos. Os clientes sem pedidos terão campos de pedidos como NULL. Hoje, vocês aprendem a usar o LEFT JOIN para combinar dados de duas tabelas, preservando todos os registros da tabela esquerda.
+
+**Avaliação:**  
+- Entregar a consulta SQL escrita em duplas.
+- Entregar a tabela resultante do SQLite.
+- Identificar os clientes com valores NULL nos campos de pedidos.
+
+**Próxima aula:** Vamos abordar o RIGHT JOIN e o FULL OUTER JOIN, que são tipos de junções similares, mas com diferentes comportamentos.
+
+---
+
+### **Materiais Necessários:**
+
+- Computador com SQLite (ou interface de SQL, como DBeaver, ou SQLite Browser).
+- Tabelas de clientes e pedidos com dados de exemplo.
+- Quadro para anotações.
+- Folhas de papel para os alunos escreverem as consultas.
+
+---
+
+**Nota:** O conteúdo e a estrutura da aula podem ser adaptados conforme a realidade do curso e as necessidades dos alunos.

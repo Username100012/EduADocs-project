@@ -1,0 +1,54 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+**Objetivo de Aprendizagem:**
+
+* Implementar uma estrutura if/elif/else que classifique um número inteiro como positivo, negativo ou zero.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada (10 minutos)**
+	* Introduzir o conceito de estruturas condicionais em Python.
+	* Explicar a sintaxe básica da estrutura if/elif/else.
+	* Exemplificar com código simples.
+2. **Resolução de Exercícios em Duplas (20 minutos)**
+	* Distribuir o enunciado do problema: "Implemente uma estrutura if/elif/else que classifique um número inteiro como positivo, negativo ou zero."
+	* Os estudantes deverão trabalhar em duplas para resolver o problema.
+	* O professor deverá circular para ajudar e esclarecer dúvidas.
+3. **Avaliação (15 minutos)**
+	* Os estudantes deverão entregar o código resolvido.
+	* Eles também deverão demonstrar a execução do código com um número positivo, um negativo e zero.
+	* O professor avaliará o código e a apresentação.
+
+**Materiais:**
+
+* Computador com Python 3 instalado
+* Editor de código
+* Enunciado do problema
+* Quadro para anotações
+
+**Conteúdo Programático:**
+
+* Introdução às estruturas condicionais em Python
+* Sintaxe básica da estrutura if/elif/else
+* Exemplo de código simples
+* Implementação de uma estrutura if/elif/else para classificar um número inteiro como positivo, negativo ou zero
+
+**Atividade Complementar:**
+
+* Para os estudantes que concluírem o exercício em tempo hábil, proporcione outros exemplos de estruturas condicionais em Python, como:
+	+ Verificar se um número é par ou ímpar
+	+ Classificar um número como maior ou igual a 10
+	+ Verificar se uma lista está vazia ou não
+
+**EVALUAÇÃO:**
+
+* O estudante deverá entregar o código resolvido.
+* Eles também deverão demonstrar a execução do código com um número positivo, um negativo e zero.
+* O professor avaliará o código e a apresentação.
+
+**Observações:**
+
+* O professor deverá estar atento às necessidades dos estudantes e ajustar o ritmo da aula conforme necessário.
+* É importante que os estudantes tenham acesso a um computador com Python 3 instalado para a realização da aula.

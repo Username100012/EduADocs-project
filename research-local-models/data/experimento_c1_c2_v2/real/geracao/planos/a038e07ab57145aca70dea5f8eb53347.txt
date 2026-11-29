@@ -1,0 +1,82 @@
+# Plano de Aula: Especificação Textual de Casos de Uso (Reserva de Salas)
+
+**Disciplina:** Engenharia de Software / Análise de Requisitos  
+**Público-alvo:** Estudantes de Graduação em Computação  
+**Duração Total:** 50 minutos  
+**Recursos Necessários:** Quadro, marcadores, papel, lápis para os alunos.  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a estrutura padrão da especificação textual de um caso de uso (Ator, Pré-condição, Fluxo Principal, Fluxos Alternativos/Póstimos).
+*   Aplicar essa estrutura para modelar um cenário prático de reserva de salas.
+*   Identificar e descrever corretamente um fluxo alternativo que trate uma exceção (sala indisponível).
+
+---
+
+## 2. Descrição do Sistema (Contexto)
+Antes de iniciar a atividade, o professor apresentará brevemente o sistema fictício **"UniReserva"**:
+*   É um sistema web utilizado pelos departamentos da universidade para reservar salas de aula ou laboratórios.
+*   Usuários podem buscar horários disponíveis e realizar a reserva.
+*   O sistema gerencia conflitos (dois professores tentando reservar a mesma sala no mesmo horário) e indisponibilidades manuais (salas em manutenção).
+
+---
+
+## 3. Desenvolvimento da Aula (Cronograma de 50 min)
+
+### A. Introdução e Exposição Dialogada (15 minutos)
+*   **Ação do Professor:** Apresenta o conceito de *especificação textual*. Explica que, antes de criar diagramas complexos (como UML), é crucial escrever a lógica em linguagem natural para garantir que todos entendam o requisito.
+*   **Estrutura Padrão:** No quadro, o professor escreve e explica os quatro componentes obrigatórios:
+    1.  **Ator:** Quem ou o que inicia a ação.
+    2.  **Pré-condição:** O que deve ser verdade antes que o caso de uso comece (ex: usuário logado).
+    3.  **Fluxo Principal (A):** A sequência ideal de passos (Happy Path). Usa-se "O sistema [ação]" e "O ator [ação]".
+    4.  **Fluxos Alternativos/Póstimos (B, C... ou exceções):** Desvios do fluxo principal, como erros ou condições especiais (ex: sala já ocupada).
+*   **Discussão Dialogada:** O professor pergunta à turma: *"O que acontece se a sala for para manutenção durante o preenchimento do Fluxo Principal?"*. Discute-se a necessidade de um *Fluxo Alternativo* específico para tratar essa exceção, garantindo consistência de dados e feedback claro ao usuário.
+
+### B. Exercício Prático em Duplas (25 minutos)
+*   **Formação:** Os alunos dividem-se em duplas.
+*   **Tarefa:** Solicita-se que descrevam no papel a especificação textual do caso de uso **"Reservar Sala"**.
+    *   Devem definir o Ator.
+    *   Definir a Pré-condição.
+    *   Elaborar o **Fluxo Principal** (sucesso).
+    *   Elaborar um **Fluxo Alternativo** focado especificamente na situação de **"Indisponibilidade da Sala"** (ex: manutenção, limpeza ou reserva conflitante detectada).
+*   **Orientação:** O professor circula pela sala, auxiliando apenas quando necessário para evitar desvios de tema, lembrando que o foco é a lógica textual e não a interface gráfica.
+
+### C. Fechamento e Avaliação (10 minutos)
+*   **Apresentação Rápida:** Duz duplas voluntárias leem sua especificação no quadro (focando na descrição do Fluxo Alternativo).
+*   **Avaliação:** O professor verifica se a entrega atende aos critérios:
+    1.  Existência clara do Ator e Pré-condição.
+    2.  Lógica sequencial correta no Fluxo Principal.
+    3.  Descrição detalhada de como o **Fluxo Alternativo** interrompe o processo, notifica a indisponibilidade e encerra o caso de uso sem perder dados (rollback ou cancelamento).
+*   **Conclusão:** O professor reforça que uma boa especificação textual evita ambiguidades na implementação do sistema.
+
+---
+
+## 4. Material de Apoio Sugerido para o Professor (Exemplo Esperado)
+
+Para orientar a correção da atividade, o professor pode ter em mente um exemplo ideal:
+
+> **Caso de Uso:** Reservar Sala
+> *   **Ator:** Professor Administrador
+> *   **Pré-condição:** O usuário está autenticado e possui permissão para reservar salas.
+> *   **Fluxo Principal (A):**
+>     1.  O professor seleciona a sala desejada e o período de tempo.
+>     2.  O sistema verifica a disponibilidade básica da sala no banco de dados.
+>     3.  Se disponível, o sistema exibe um formulário para inserir detalhes do evento.
+>     4.  O professor preenche os dados e envia a solicitação.
+>     5.  O sistema salva a reserva e exibe uma mensagem de confirmação ao usuário.
+> *   **Fluxo Alternativo (B - Sala Indisponível):**
+>     1.  (Opcional: após passo 2) O sistema detecta que a sala está em manutenção ou já possui outra reserva válida no horário selecionado.
+>     2.  O sistema **não** prossegue para o passo 3.
+>     3.  O sistema exibe uma mensagem de erro clara ao usuário: "Sala indisponível para o período solicitado devido a [motivo]".
+>     4.  O caso de uso termina sem salvar dados intermediários da reserva.
+
+---
+
+## 5. Critérios de Avaliação (Para o Professor)
+
+Ao revisar os trabalhos entregues no final da aula, considere:
+1.  **Completude:** O documento contém as 4 seções exigidas?
+2.  **Lógica do Fluxo Alternativo:** O texto descreve claramente a interrupção do fluxo principal e a notificação de erro? Não basta apenas dizer "erro", deve explicar *como* o sistema trata (ex: cancela a transação atual).
+3.  **Clareza:** A linguagem é precisa e evita ambiguidades típicas de especificações mal feitas.

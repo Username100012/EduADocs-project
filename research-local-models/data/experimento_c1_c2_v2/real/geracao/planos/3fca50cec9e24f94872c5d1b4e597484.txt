@@ -1,0 +1,31 @@
+**Plano de Aula: Specificação Textual de Casos de Uso para Reserva de Salas**
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada:** 10 minutos
+   - O professor apresenta o modelo textual de caso de uso para reserva de salas, explicando os principais elementos envolvidos, como ator, pré-condição, fluxo principal e fluxo alternativo.
+   - O professor apresenta um exemplo de como a reserva de sala está sendo utilizada em um sistema de reserva de salas.
+
+2. **Resolução de Exercícios em Duplas:** 30 minutos
+   - Os alunos são divididos em duplas e recebem um sistema de reserva de salas que os envia para a sala de aula.
+   - O professor os apresenta o sistema de reserva de salas e eles trabalham juntos para especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+   - As duplas trabalham em equipe para encontrar uma solução para a indisponibilidade da sala.
+
+3. **Avaliação:** 20 minutos
+   - O professor recebe a especificação textual de caso de uso de reserva de sala e avalia a solução apresentada.
+   - O professor também avalia a capacidade das duplas de encontrar uma solução adequada para a indisponibilidade da sala.
+
+**Materiais Necessários:**
+
+- Descrição de um sistema de reserva de salas
+- Modelo textual de caso de uso para reserva de salas
+- Papel
+- Lápis
+- Quadro
+- Exemplo de sistema de reserva de salas

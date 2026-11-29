@@ -1,0 +1,60 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Objetivo:**
+
+*   Compreender a sintaxe e a prática de utilizar o `SELECT` e o `WHERE` em SQL.
+*   Aprender a trabalhar com consultas para selecionar dados em bases de dados.
+*   Praticar a aplicação de filtros em consultas para obter resultados mais precisos.
+
+**Duração: 50 minutos**
+
+**Segunda parte: Exposição Dialogada e Resolução de Exercícios em Duplas**
+
+**Preparação:**
+
+1.  Introdução: 5 minutos
+2.  Exposição Dialogada: 15 minutos
+3.  Resolução de Exercícios em Duplas: 15 minutos
+4.  Avaliação: 10 minutos
+
+**Exposição Dialogada:**
+
+1.  **Introdução ao `SELECT` e `WHERE`**
+
+    *   Explicar a sintaxe do `SELECT`: "Selecione os dados a serem retornados"
+    *   Explicar a sintaxe do `WHERE`: "Filtre os dados baseados em condições"
+    *   Exemplo de consulta simples: "Exibir todos os nomes dos produtos com preço inferior a 100"
+2.  **Trabalhando com consultas**
+
+    *   Explicar como usar `SELECT` para selecionar dados em uma tabela
+    *   Explicar como usar `WHERE` para filtrar dados em uma consulta
+    *   Exemplo de consulta com `WHERE`: "Exibir todos os produtos com preço superior a 100"
+3.  **Exemplo de consulta com filtros**
+
+    *   Exibir os produtos com preço inferior a 100 e preço superior a 200
+    *   Explicar como usar `AND` para combinar condições em uma consulta
+    *   Exemplo de consulta com `AND`: "Exibir todos os produtos com preço inferior a 100 e preço superior a 200"
+
+**Resolução de Exercícios em Duplas:**
+
+1.  **Exercício 1: Exibir todos os produtos com preço superior a 100**
+
+    *   Estude a tabela de produtos com os campos `nome` e `preco`
+    *   Escreva uma consulta SQL para exibir todos os produtos com preço superior a 100
+    *   Responda à seguinte pergunta: "Qual é o nome do produto com preço superior a 100?"
+2.  **Exercício 2: Exibir todos os produtos com preço inferior a 50**
+
+    *   Estude a tabela de produtos com os campos `nome` e `preco`
+    *   Escreva uma consulta SQL para exibir todos os produtos com preço inferior a 50
+    *   Responda à seguinte pergunta: "Qual é o nome do produto com preço inferior a 50?"
+
+**Avaliação:**
+
+1.  **Consulta SQL**
+
+    *   Escreva uma consulta SQL para exibir todos os produtos com preço superior a 100 e preço inferior a 200
+    *   Responda à seguinte pergunta: "Qual é o nome do produto com preço superior a 100 e preço inferior a 200?"
+2.  **Tabela resultante**
+
+    *   Escreva a tabela resultante da consulta SQL
+    *   Responda à seguinte pergunta: "Qual é a tabela resultante da consulta SQL?"

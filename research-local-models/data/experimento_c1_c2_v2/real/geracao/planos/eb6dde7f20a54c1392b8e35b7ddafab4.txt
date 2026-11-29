@@ -1,0 +1,129 @@
+# Plano de Aula: Testes Unitários para Função de Cálculo de Desconto
+
+**Disciplina:** Programação Orientada a Objetos / Introdução à Engenharia de Software  
+**Público-alvo:** Graduação em Computação  
+**Tópico:** Testes Unitários com `unittest` (Python)  
+**Duração:** 50 minutos  
+**Recursos necessários:** Computadores com Python 3, IDE (ex: VS Code, PyCharm), Quadro branco.
+
+---
+
+## 1. Objetivos de Aprendizagem
+
+Ao final da aula, o estudante será capaz de:
+1. Compreender a definição de **caso regular**, **caso de fronteira** e **contrato** em testes unitários.
+2. Ler um contrato funcional de uma função matemática (cálculo de desconto).
+3. Implementar testes unitários utilizando a biblioteca padrão `unittest` do Python para verificar múltiplos cenários.
+4. Diagnosticar falhas no código ao basear-se nos resultados dos testes (Pass/Fail).
+
+## 2. Estrutura da Aula
+
+### Fase 1: Introdução e Contextualização (10 minutos)
+**Metodologia:** Exposição dialogada.
+
+*   **Aquecimento:** O professor apresenta um cenário prático: "Você desenvolveu uma função para calcular o preço final de um produto após aplicar um desconto baseado no valor do item. Seu chefe pediu a garantia da qualidade antes da entrega."
+*   **Conceitos Chave (Dialogada):**
+    *   **Contrato:** O que a função deve receber (parâmetros) e entregar (retorno). Exemplo: `(valor_item, taxa_desconto) -> valor_final`.
+    *   **Teste Unitário:** Pequeno teste focado em uma única unidade funcional.
+    *   **Cobertura de Casos:**
+        *   *Caso Regular:* Um cenário comum e esperado dentro do domínio (ex: item de R$ 100,00 com 10% de desconto).
+        *   *Caso de Fronteira:* Situações extremas que definem os limites da validade da lógica (ex: valor mínimo possível, valor máximo permitido, taxa máxima ou zero).
+*   **Exibição no Quadro:** O professor desenha o fluxo esperado da função e define explicitamente quais são os valores de fronteira para esta aula.
+
+### Fase 2: Resolução Guiada em Duplas (20 minutos)
+**Metodologia:** Resolução de exercícios em duplas (Pair Programming).
+
+*   **Organização:** Os estudantes formam pares (um "motorista" e um "navegador", com troca de papéis ao final da sessão).
+*   **Atividade 1: Leitura do Contrato (5 min)**
+    *   O professor distribui um arquivo Python contendo a implementação da função `calcular_desconto` e seu contrato escrito em formato claro.
+    *   *Instrução:* "Identifiquem dois casos de teste críticos para esta função. Um deve ser o caso regular, outro uma fronteira."
+*   **Atividade 2: Implementação dos Testes (15 min)**
+    *   Os alunos recebem um esqueleto do código de testes vazio usando a estrutura `unittest.TestCase`.
+    *   Eles devem:
+        1. Importar `unittest` e criar uma classe de teste herda de `TestCase`.
+        2. Criar dois métodos de teste (`def test_caso_regular(self)` e `def test_fronteira(self)`).
+        3. Chamar a função alvo e verificar o resultado usando assertions (ex: `self.assertEqual`).
+*   **Circulação e Suporte:** O professor circula pela sala, verificando se os alunos estão lendo o contrato corretamente antes de escrever as condições de verificação.
+
+### Fase 3: Execução, Análise e Conclusão (20 minutos)
+**Metodologia:** Execução prática e explicação oral.
+
+*   **Execução dos Testes (10 min):**
+    *   Os alunos rodam seus testes executando o script Python (`python teste_desconto.py`).
+    *   Se houver erros, eles devem identificar qual é a fronteira que está falhando ou qual assertion está incorreta.
+    *   O professor projeta no quadro os resultados esperados (ex: "OK", "FAIL") e explica como interpretar a saída do `unittest`.
+*   **Avaliação Oral (10 min):**
+    *   Cada dupla selecionada aleatoriamente deve explicar oralmente o que foi feito:
+        1. Qual foi o valor esperado no caso regular? Qual o resultado obtido?
+        2. Qual foi a fronteira testada (ex: item de preço zero ou taxa de 100%)? O teste passou ou falhou e por quê?
+    *   O professor corrige eventuais erros de lógica nos testes em tempo real no quadro, se necessário, demonstrando como escrever a assertion correta.
+
+---
+
+## 3. Conteúdo Técnico (Exemplo para uso na aula)
+
+Para fins ilustrativos, o conteúdo técnico trabalhado será:
+
+**Função Alvo (`calculadora.py`):**
+```python
+def calcular_desconto(valor_item, taxa_desconto):
+    """
+    Calcula o valor final após aplicar o desconto.
+    
+    Contrato:
+    - valor_item (float) > 0.0
+    - taxa_desconto (float) entre 0.0 e 1.0 (0% a 100%)
+    Retorna: float (valor_final) = valor_item * (1 - taxa_desconto)
+    """
+    return valor_item * (1 - taxa_desconto)
+```
+
+**Exemplo Esperado de Teste em Duplas:**
+
+```python
+import unittest
+from calculadora import calcular_desconto
+
+class TestarDesconto(unittest.TestCase):
+    
+    # Caso Regular: Item comum e desconto parcial
+    def test_caso_regular(self):
+        valor = 100.0
+        taxa = 0.15  # 15%
+        esperado = 85.0
+        
+        resultado = calcular_desconto(valor, taxa)
+        
+        self.assertEqual(resultado, esperado, 
+                         msg="O cálculo não retornou o valor esperado para um caso regular.")
+
+    # Caso de Fronteira: Taxa máxima (100%)
+    def test_fronteira_taxa_maxima(self):
+        valor = 50.0
+        taxa = 1.0   # 100% de desconto
+        
+        resultado = calcular_desconto(valor, taxa)
+        
+        # Verifica se o item ficou zero após desconto máximo
+        self.assertEqual(resultado, 0.0, 
+                         msg="A fronteira de taxa máxima não retornou zero.")
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+## 4. Critérios de Avaliação
+
+Para que a atividade seja considerada concluída, o estudante deve:
+1.  **Correção do Código:** O script Python conter os testes corretamente estruturados com `unittest`.
+2.  **Execução Sucessosa:** Ao rodar os testes, todos devem apresentar status `OK` (sem erros de sintaxe ou lógica).
+3.  **Capacidade Explicativa:** Durante a fase oral, o aluno conseguir identificar:
+    *   O valor calculado esperado vs. real para o caso regular.
+    *   A definição da fronteira utilizada e por que ela foi escolhida.
+4.  **Aplicação do Contrato:** As verificações (`assertions`) devem refletir diretamente as restrições definidas no contrato da função (ex: garantir que o resultado nunca seja negativo).
+
+## 5. Dicas para o Instrutor
+
+*   **Diferenciação:** Se houver alunos com dificuldade, ofereça um modelo de arquivo `test_desconto.py` parcialmente preenchido na atividade em duplas.
+*   **Foco no Erro:** Incentive os alunos a tentarem escrever testes propositalmente errados para verem a saída do `unittest` falhando e entenderem o conceito de "fail".
+*   **Tempo:** A gestão de tempo é crucial; se os grupos demorarem muito, reduza a complexidade da fronteira testada (ex: testar apenas preço zero em vez de taxa 100%).

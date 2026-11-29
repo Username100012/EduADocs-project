@@ -1,0 +1,51 @@
+**Plano de Aula: Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca**
+
+**Objetivo:** Construir um diagrama entidade-relacionamento que represente entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.
+
+**Nível de Ensenho:** Graduação em Computação
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Introdução (5 minutos)**
+ * Apresentar o tema da aula: modelagem entidade-relacionamento
+ * Discutir a importância do diagrama entidade-relacionamento no desenvolvimento de sistemas de empréstimos de biblioteca
+2. **Exposição Dialogada (15 minutos)**
+ * Apresentar um sistema de empréstimos de biblioteca e seus componentes (entidades, atributos, relacionamentos)
+ * Discutir as regras do sistema e como elas afetam as entidades e seus relacionamentos
+3. **Resolução de Exercícios em Duplas (20 minutos)**
+ * Dividir os alunos em duplas e fornecer uma descrição do sistema de empréstimos de biblioteca
+ * Pedir que as duplas construam um diagrama entidade-relacionamento do sistema apresentado
+ * Circulare as duplas para ajudar e orientar
+4. **Revisão e Ajuste (5 minutos)**
+ * Pedir que as duplas revisem e ajustem seus diagramas
+ * Discutir quaisquer dúvidas ou problemas apresentados
+5. **Avaliação (5 minutos)**
+ * Pedir que os alunos entreguem seus diagramas entidade-relacionamento
+ * Solicitar que dois alunos justifiquem duas cardinalidades com base nas regras do sistema apresentado
+
+**Materiais:**
+
+* Descrição de um sistema de empréstimos de biblioteca
+* Papel
+* Lápis
+* Quadro
+
+**Avaliação:**
+
+* Entrega do diagrama entidade-relacionamento
+* Justificativa de duas cardinalidades com base nas regras do sistema apresentado
+
+**Regras do Sistema:**
+
+* O sistema de empréstimos de biblioteca tem as seguintes entidades: Livro, Usuário, Empréstimo e Reserva
+* As entidades têm os seguintes atributos: Livro (título, autor, ano de publicação); Usuário (nome, endereço, telefone); Empréstimo (data de empréstimo, data de devolução, status do empréstimo); Reserva (data de reserva, data de cancelamento)
+* As entidades têm os seguintes relacionamentos: Livro-Usuário (usuários que emprestam livros); Livro-Empréstimo (livros que são emprestados); Usuário-Empréstimo (usuários que emprestam livros); Usuário-Reserva (usuários que reservam livros); Empréstimo-Reserva (livros que são reservados)
+
+**Regras do Sistema:**
+
+* Um livro pode ser emprestado a um máximo de 3 usuários
+* Um usuário pode emprestar um máximo de 5 livros
+* Um livro pode ser reservado por um máximo de 2 usuários
+* Um usuário pode reservar um máximo de 5 livros

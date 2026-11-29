@@ -1,0 +1,135 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** LEFT JOIN entre clientes e pedidos  
+**Duração da aula:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Objetivo:** Ao final da aula, o estudante deverá escrever uma consulta SQL com LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.  
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Introduzir o conceito de JOIN e, em especial, o LEFT JOIN, com o objetivo de mostrar como ele permite incluir registros de uma tabela, mesmo que não haja correspondência na outra tabela.
+
+**Conteúdo:**
+
+- Explicar o que é um JOIN em SQL.
+- Diferenciar os tipos de JOIN: INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL JOIN.
+- Destacar a importância do LEFT JOIN para recuperar dados de uma tabela, mesmo que não haja correspondência na outra.
+- Apresentar o objetivo da aula: escrever uma consulta que liste todos os clientes e seus pedidos, mantendo os clientes que não possuem pedidos.
+
+**Materiais necessários:**
+- Computador com SQLite
+- Tabelas pré-carregadas: `clientes` e `pedidos`
+- Quadro para ilustrar os conceitos
+- Folhas com exercícios (opcional)
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Objetivo:** Explicar a estrutura da consulta LEFT JOIN com exemplos.
+
+**Conteúdo:**
+
+- Explicar a estrutura da consulta:
+  ```sql
+  SELECT coluna1, coluna2
+  FROM tabela1
+  LEFT JOIN tabela2 ON tabela1.chave = tabela2.chave;
+  ```
+
+- Exemplo de uso: listar todos os clientes e seus pedidos, mesmo que alguns clientes não tenham pedidos.
+- Destacar a existência de valores NULL nos campos da tabela que não possuem correspondência.
+- Mostrar como os registros de clientes sem pedidos aparecem com valores NULL nos campos do pedido.
+
+**Ilustração:**
+- Usar o quadro para mostrar o que acontece com os registros de clientes sem pedidos.
+
+**Exemplo de consulta:**
+```sql
+SELECT clientes.nome, pedidos.id, pedidos.valor
+FROM clientes
+LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id;
+```
+
+**Observação:**  
+- Os clientes sem pedidos aparecerão com `NULL` no campo `pedidos.id` e `pedidos.valor`.
+
+---
+
+### **3. Resolução de Exercícios em Duplas (25 minutos)**
+
+**Objetivo:** Os alunos resolverão em duplas uma consulta SQL com LEFT JOIN, usando as tabelas `clientes` e `pedidos`.
+
+**Instruções:**
+- Cada aluno recebe um conjunto de dados de exemplo com as tabelas `clientes` e `pedidos`.
+- O aluno deve escrever uma consulta SQL que liste todos os clientes e seus pedidos, preservando os clientes sem pedidos.
+- O resultado da consulta deve incluir os campos: `cliente.id`, `cliente.nome`, `pedido.id`, `pedido.valor`.
+- Os alunos devem identificar os registros com valores NULL (clientes sem pedidos).
+- Após a resolução, os alunos devem apresentar suas consultas e resultados para a turma.
+
+**Exemplo de dados:**
+
+**Tabela clientes:**
+| id | nome         |
+|----|--------------|
+| 1  | João Silva   |
+| 2  | Maria Souza  |
+| 3  | Carlos Costa |
+
+**Tabela pedidos:**
+| id | cliente_id | valor |
+|----|------------|-------|
+| 1  | 1          | 100   |
+| 2  | 2          | 200   |
+| 3  | 1          | 150   |
+
+**Resultado esperado:**
+| cliente.id | cliente.nome | pedido.id | pedido.valor|
+|------------|--------------|-----------|-------------|
+| 1          | João Silva   | 1         | 100         |
+| 1          | João Silva   | 3         | 150         |
+| 2          | Maria Souza  | 2         | 200         |
+| 3          | Carlos Costa | NULL      | NULL        |
+
+---
+
+### **4. Avaliação (5 minutos)**
+
+**Objetivo:** Verificar se os alunos conseguiram escrever a consulta correta e identificar os valores NULL.
+
+**Critérios de Avaliação:**
+- A consulta SQL está correta (usando LEFT JOIN).
+- A consulta lista todos os clientes e seus pedidos.
+- Os registros de clientes sem pedidos são identificados com valores NULL.
+- A tabela resultante é apresentada corretamente.
+
+**Atividade:**
+- Os alunos devem entregar:
+  - A consulta SQL escrita.
+  - A tabela resultante da consulta, com os registros de clientes sem pedidos.
+  - Identificação dos valores NULL.
+
+---
+
+### **5. Encerramento (5 minutos)**
+
+**Objetivo:** Revisar os principais pontos da aula e motivar os alunos para a próxima aula.
+
+**Conteúdo:**
+- Resumir a importância do LEFT JOIN para evitar perda de dados.
+- Destacar a importância de identificar os registros com valores NULL.
+- Incentivar os alunos a praticar com dados reais.
+- Oferecer feedback individual sobre os trabalhos em duplas.
+
+---
+
+### **Material Complementar (opcional)**
+
+- Folha com os dados de exemplo.
+- Dica: usar o SQLite para testar as consultas.
+- Dica: usar o comando `.schema` para verificar a estrutura das tabelas.
+
+---
+
+**Nota:** Este plano de aula foi elaborado com base em um ambiente de ensino em que os alunos têm acesso a um banco de dados SQLite, com tabelas pré-carregadas. A aula é prática, com foco em habilidades de consulta SQL.

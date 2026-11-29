@@ -1,0 +1,150 @@
+**Plano de Aula – Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+---
+
+### **Tema da Aula:**  
+**Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+---
+
+### **Nível de Ensino:**  
+Graduação em Computação
+
+---
+
+### **Duração da Aula:**  
+50 minutos
+
+---
+
+## **Objetivos de Aprendizagem:**
+
+1. Entender o conceito de testes unitários e seu papel na verificação de funcionalidade de código.
+2. Implementar uma função de cálculo de desconto com contrato claro.
+3. Criar testes unitários com o módulo `unittest` para verificar casos regulares e de fronteira.
+4. Entender a importância de testes que cobrem diferentes cenários de entrada e saída.
+5. Executar os testes e analisar os resultados obtidos.
+
+---
+
+## **Conteúdo da Aula:**
+
+### **1. Introdução (5 minutos)**
+
+- **Definição de testes unitários:**  
+  São testes que verificam a funcionalidade de uma única unidade de código, como uma função.
+- **Importância dos testes unitários:**  
+  Garantem que a função funciona corretamente em diferentes cenários.
+- **Contrato de uma função:**  
+  Especifica o que a função deve fazer, suas entradas e saídas.
+
+---
+
+### **2. Demonstração (10 minutos)**
+
+- **Criação da função de cálculo de desconto:**
+
+```python
+def calcular_desconto(valor, porcentagem):
+    """
+    Calcula o valor de um desconto com base em uma porcentagem.
+
+    Parâmetros:
+    valor (float): Valor original.
+    porcentagem (float): Porcentagem de desconto (0 <= porcentagem <= 100).
+
+    Retorna:
+    float: Valor após o desconto.
+    """
+    if not (0 <= porcentagem <= 100):
+        raise ValueError("Porcentagem deve estar entre 0 e 100.")
+    return valor * (1 - porcentagem / 100)
+```
+
+- **Explicação do contrato da função:**  
+  - Parâmetros: valor (float), porcentagem (float)
+  - Restrições: porcentagem deve estar entre 0 e 100
+  - Retorno: valor após desconto
+
+---
+
+### **3. Testes Unitários (20 minutos)**
+
+- **Criação de testes com `unittest`:**
+
+```python
+import unittest
+
+class TestCalcularDesconto(unittest.TestCase):
+    def test_desconto_regular(self):
+        self.assertEqual(calcular_desconto(100, 10), 90)
+
+    def test_desconto_0_porcentagem(self):
+        self.assertEqual(calcular_desconto(50, 0), 50)
+
+    def test_desconto_100_porcentagem(self):
+        self.assertEqual(calcular_desconto(200, 100), 0)
+
+    def test_desconto_valor_negativo(self):
+        with self.assertRaises(ValueError):
+            calcular_desconto(-100, 10)
+
+    def test_desconto_porcentagem_invalida(self):
+        with self.assertRaises(ValueError):
+            calcular_desconto(100, 150)
+```
+
+- **Explicação dos testes:**
+  - **Casos regulares:** desconto de 10%, 0%, etc.
+  - **Casos de fronteira:** porcentagem 0, 100, valores negativos.
+  - **Testes de exceção:** verificar se erros são levantados corretamente.
+
+---
+
+### **4. Resolução de Exercícios em Duplas (10 minutos)**
+
+- **Tarefa:**  
+  Os alunos devem implementar os testes unitários em duplas, com base na função `calcular_desconto`.
+
+- **Orientações:**
+  - Criar um módulo com a função.
+  - Criar uma classe `TestCalcularDesconto` com os testes.
+  - Executar os testes e verificar resultados.
+  - Documentar os valores esperados e os resultados obtidos em um caso regular e um caso de fronteira.
+
+---
+
+### **5. Conclusão e Avaliação (5 minutos)**
+
+- **Resumo da aula:**
+  - Testes unitários são essenciais para garantir a corretude de funções.
+  - O contrato da função define o que deve ser verificado nos testes.
+  - Testes cobrem casos regulares e casos de fronteira.
+  - Exceções devem ser tratadas corretamente.
+
+- **Avaliação:**
+  - Entregar o código com os testes unitários.
+  - Executar os testes e explicar os valores esperados e resultados obtidos em um caso regular e em um caso de fronteira.
+  - Entregar a explicação em um documento ou em um bloco de texto.
+
+---
+
+## **Materiais Necessários:**
+
+- Computador com Python 3 instalado.
+- Biblioteca `unittest` (já vem com o Python).
+- Ambiente de desenvolvimento (PyCharm, VSCode, ou terminal).
+
+---
+
+## **Dicas de Aprendizagem:**
+
+- **Revisar o contrato da função antes de escrever os testes.**
+- **Testar valores extremos (fronteira) para garantir que a função não falha.**
+- **Documentar os testes com clareza: o que está sendo testado e o que é esperado.**
+- **Testar o código com `if __name__ == "__main__":` para verificar se os testes são executados corretamente.**
+
+---
+
+**Fim do Plano de Aula**  
+*OBS: Aula pode ser adaptada com base nas necessidades do grupo e nível de conhecimento dos alunos.*

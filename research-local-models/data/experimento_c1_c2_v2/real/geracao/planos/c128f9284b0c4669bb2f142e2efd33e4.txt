@@ -1,0 +1,95 @@
+**PLANO DE AULA EM PORTUGUÊS**  
+**Título:** Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca  
+**Grado:** Computação  
+**Duração:** 50 minutos  
+**Objetivo da aula:** Ao final da aula, o estudante deverá redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca, e apresentar uma tabela com os quatro requisitos, sua classificação, e um critério verificável de atendimento.  
+
+---
+
+### **1. Introdução (5 min)**  
+**Instrutor:** "Hoje vamos falar sobre requisitos de sistemas. Requisitos são como um contrato entre o cliente e o desenvolvedor. O sistema de biblioteca deve atender a essas necessidades para funcionar corretamente."  
+**Exposição:** O professor exibe a definição de *requisito funcional* (o que o sistema deve fazer) e *requisito não funcional* (como o sistema deve funcionar). Mostra um exemplo:  
+- Funcional: "O usuário deve poder reservar um livro."  
+- Não funcional: "O sistema deve permitir a reserva em até 5 minutos."  
+
+---
+
+### **2. Exposição Dialogada (15 min)**  
+**Pergunta ao grupo:** "O que você entende por requisito funcional e não funcional?"  
+**Respostas coletadas:**  
+- Funcional: *O que o sistema deve fazer* (ex: "Permitir empréstimo de livro").  
+- Não funcional: *Como o sistema deve fazer* (ex: "Em 5 minutos").  
+**Exemplo visual:** O professor desenha uma tabela simples no quadro:  
+
+| Tipo             | Exemplo para Sistema de Biblioteca       |  
+|------------------|------------------------------------------|  
+| Funcional        | O usuário deve poder buscar um livro.     |  
+| Não funcional    | O sistema deve responder em 2 segundos.  |  
+
+**Interação:** O professor pergunta: "O que falta para um requisito ser mensurável?"  
+**Respostas:** "Tem que ter um critério de verificação."  
+
+---
+
+### **3. Exercícios em Duplas (20 min)**  
+**Instruções:**  
+"Formem duplas. Cada dupla deve criar **dois requisitos funcionais** e **dois requisitos não funcionais** para um sistema de biblioteca. Use o modelo de tabela abaixo:  
+
+| Tipo             | Requisito                          | Classificação | Critério verificável (ex: tempo, velocidade) |  
+|------------------|------------------------------------|---------------|----------------------------------------------|  
+| Funcional        | O usuário deve poder reservar um livro. | Funcional     | Tempo de resposta ≤ 5 minutos               |  
+| Não funcional    | O sistema deve permitir a reserva em até 5 minutos. | Não funcional | Tempo de resposta ≤ 5 minutos               |  
+
+**Tarefa:**  
+1. Escolha 2 requisitos funcionais (ex: "Buscar livro por título").  
+2. Escolha 2 requisitos não funcionais (ex: "Tempo de busca ≤ 2 segundos").  
+3. Preencha a tabela com a classificação e o critério verificável.  
+
+**Materiais:**  
+- Papel e lápis para cada dupla.  
+- Quadro para o professor anotar exemplos.  
+
+---
+
+### **4. Coleta e Feedback (10 min)**  
+**Instrutor:** "Vamos ouvir as respostas das duplas. O que vocês escolheram para os requisitos não funcionais?"  
+**Exemplo de resposta:** "O sistema deve ser acessível em 100% das telas."  
+**Critério verificável:** "Acessibilidade ≥ 95% em todos os dispositivos."  
+
+**Avaliação:**  
+- A tabela deve ter:  
+  - 2 requisitos funcionais (com critério verificável).  
+  - 2 requisitos não funcionais (com critério verificável).  
+  - Classificação correta (Funcional/Não funcional).  
+
+---
+
+### **5. Conclusão (10 min)**  
+**Instrutor:** "Requisitos bem definidos garantem que o sistema funcione como esperado. A tabela que vocês criaram é a base para o desenvolvimento."  
+**Entrega:** Os estudantes entregam suas tabelas com os quatro requisitos, classificação e critérios verificáveis.  
+
+---
+
+### **MATERIAIS UTILIZADOS**  
+- Quadro e giz.  
+- Papel e lápis (para a tabela).  
+- Descrição do sistema: "Um sistema de biblioteca permite que usuários reservem livros, busquem livros, e acessem informações via interface web."  
+- Modelo de tabela (exibido no quadro).  
+
+### **AVALIAÇÃO**  
+A tabela deve conter:  
+1. Dois requisitos funcionais (ex: "Buscar livro por título").  
+2. Dois requisitos não funcionais (ex: "Tempo de busca ≤ 2 segundos").  
+3. Classificação correta (Funcional/Não funcional).  
+4. Critério verificável para cada requisito.  
+
+**Exemplo final da tabela:**  
+| Tipo             | Requisito                          | Classificação | Critério verificável (ex: tempo) |  
+|------------------|------------------------------------|---------------|----------------------------------|  
+| Funcional        | O usuário pode buscar um livro.     | Funcional     | Tempo de busca ≤ 2 segundos     |  
+| Não funcional    | O sistema responde em até 2 segundos. | Não funcional | Tempo de resposta ≤ 2 segundos  |  
+| Funcional        | O sistema permite reservar um livro. | Funcional     | Tempo de reserva ≤ 5 minutos     |  
+| Não funcional    | O sistema é acessível em 100% das telas. | Não funcional | Acessibilidade ≥ 95%             |  
+
+---  
+**Fim da aula.**

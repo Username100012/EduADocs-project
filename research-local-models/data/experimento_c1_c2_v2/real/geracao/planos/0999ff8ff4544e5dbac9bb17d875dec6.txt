@@ -1,0 +1,172 @@
+**Plano de Aula: Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+---
+
+### **Tema da Aula:**  
+**Testes unitários de uma função de cálculo de desconto em Python**
+
+---
+
+### **Nível de Ensino:**  
+Graduação em Computação
+
+---
+
+### **Duração da Aula:**  
+50 minutos
+
+---
+
+## **Objetivos da Aula:**
+
+1. Apresentar o conceito de testes unitários e sua importância na programação.
+2. Mostrar como implementar testes unitários com o módulo `unittest` do Python.
+3. Orientar os alunos a escrever testes que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto.
+4. Promover a prática colaborativa em duplas para implementar os testes.
+5. Avaliar a capacidade dos alunos de escrever testes unitários e interpretar os resultados.
+
+---
+
+## **Conteúdo da Aula:**
+
+### **1. Introdução (5 minutos)**
+
+- **Definição de testes unitários:**  
+  Testes que verificam se uma função realiza o que foi esperado, isoladamente.
+  
+- **Importância:**  
+  Garantir a correção de código, facilitar a manutenção, e permitir a verificação de comportamentos em diferentes cenários.
+
+- **Ferramenta utilizada:**  
+  Módulo `unittest` do Python.
+
+- **Exemplo de função de cálculo de desconto:**  
+  ```python
+  def calcular_desconto(valor, percentual):
+      return valor * (1 - percentual / 100)
+  ```
+
+---
+
+### **2. Exposição Dialogada (10 minutos)**
+
+- **Contrato da função:**  
+  - Entrada: valor (float) e percentual (float)
+  - Saída: valor com desconto aplicado (float)
+  - Restrições: percentual deve estar entre 0 e 100, valor deve ser positivo.
+
+- **Casos regulares:**  
+  - Exemplo: calcular_desconto(100, 10) → 90  
+  - Outro exemplo: calcular_desconto(200, 25) → 150
+
+- **Casos de fronteira:**  
+  - Percentual 0 → valor sem desconto  
+  - Percentual 100 → valor zero  
+  - Valor zero → desconto zero  
+  - Percentual negativo → erro? (a função pode lidar com isso ou não?)
+
+---
+
+### **3. Implementação da Função (10 minutos)**
+
+- **Explicação da função:**  
+  - O aluno deve implementar a função `calcular_desconto` com base no contrato definido.
+
+- **Exemplo de código:**
+
+  ```python
+  def calcular_desconto(valor, percentual):
+      if percentual < 0 or percentual > 100:
+          raise ValueError("Percentual deve estar entre 0 e 100")
+      if valor < 0:
+          raise ValueError("Valor deve ser positivo")
+      return valor * (1 - percentual / 100)
+  ```
+
+---
+
+### **4. Testes Unitários (15 minutos)**
+
+- **Instruções para os alunos em duplas:**  
+  - Usar o módulo `unittest` para criar testes.
+  - Criar classes de testes com métodos `setUp`, `test_case_regular`, `test_case_fronteira`.
+  - Testar os seguintes casos:
+    - Caso regular 1: valor = 100, percentual = 10 → 90
+    - Caso regular 2: valor = 200, percentual = 25 → 150
+    - Caso de fronteira: percentual = 0 → valor
+    - Caso de fronteira: percentual = 100 → 0
+    - Caso de fronteira: valor = 0 → 0
+    - Caso de fronteira: percentual = -5 → erro
+
+- **Exemplo de código para testes:**
+
+  ```python
+  import unittest
+
+  class TestCalculadoraDesconto(unittest.TestCase):
+      def setUp(self):
+          self.valor = 100
+          self.percentual = 10
+
+      def test_desconto_regular(self):
+          self.assertEqual(calculador_desconto(self.valor, self.percentual), 90)
+
+      def test_desconto_percentual_zero(self):
+          self.assertEqual(calculador_desconto(200, 0), 200)
+
+      def test_desconto_percentual_cem(self):
+          self.assertEqual(calculador_desconto(150, 100), 0)
+
+      def test_desconto_valor_zero(self):
+          self.assertEqual(calculador_desconto(0, 50), 0)
+
+      def test_desconto_percentual_negativo(self):
+          with self.assertRaises(ValueError):
+              calculador_desconto(100, -5)
+
+  if __name__ == '__main__':
+      unittest.main()
+  ```
+
+---
+
+### **5. Apresentação dos Resultados (5 minutos)**
+
+- **Cada dupla apresenta os testes e os resultados obtidos.**
+- **Explicação dos valores esperados e os resultados obtidos.**
+- **Discussão sobre erros possíveis e como os testes validam o comportamento da função.**
+
+---
+
+### **Avaliação:**
+
+- **Entrega:**  
+  - Código da função `calcular_desconto`.
+  - Código dos testes unitários.
+  - Relatório com descrição dos testes realizados, valores esperados e resultados obtidos.
+
+- **Critérios de avaliação:**  
+  - Corretude da função.
+  - Corretude dos testes.
+  - Explicação clara dos testes e resultados.
+
+---
+
+## **Recursos Necessários:**
+
+- Computador com Python 3 instalado.
+- Ambiente de desenvolvimento (como VS Code, PyCharm, ou o terminal).
+- Módulo `unittest`.
+
+---
+
+## **Reflexão Final (1 minuto):**
+
+- **O que aprendemos hoje?**
+  - Como escrever testes unitários com `unittest`.
+  - Como testar casos normais e de fronteira.
+  - Como verificar o comportamento de uma função com diferentes entradas.
+
+---
+
+**Fim da aula.**

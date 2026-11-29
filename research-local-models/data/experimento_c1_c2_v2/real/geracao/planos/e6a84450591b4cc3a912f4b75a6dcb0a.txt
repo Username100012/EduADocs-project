@@ -1,0 +1,55 @@
+**Plano de Aula: Estruturas de Repetição em Python**
+
+**Duração:** 50 minutos
+
+**Objetivo de Aprendizagem:**
+
+* Implementar um laço for em Python que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+* Entender a sintaxe e a lógica de funcionamento dos laços de repetição em Python.
+
+**Materiais:**
+
+* Computador com Python 3 instalado
+* Editor de código (ex: PyCharm, Visual Studio Code)
+* Enunciado do problema
+* Quadro
+
+**Ordem da Aula:**
+
+1. **Introdução (5 minutos)**
+
+* Apresentar o tópico da aula: estruturas de repetição em Python
+* Fazer uma breve revisão da sintaxe básica de Python
+
+2. **Estruturas de Repetição em Python (15 minutos)**
+
+* Explicar a sintaxe básica dos laços de repetição em Python (for, while)
+* Exemplificar a diferença entre os dois tipos de laços
+* Exibir exemplos de uso de laços de repetição em Python
+
+3. **Laço for: Soma dos Inteiros (15 minutos)**
+
+* Exibir um exemplo de laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado
+* Explique a lógica de funcionamento do laço for nesse exemplo
+* Deixe os estudantes tentarem replicar o exemplo no editor de código
+
+4. **Atividade em Duplas (10 minutos)**
+
+* Distribuir a atividade: "Implemente um laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado"
+* Deixe os estudantes trabalhar em duplas para implementar a atividade
+
+5. **Avaliação (5 minutos)**
+
+* Solicitar que os estudantes entreguem o código e uma tabela de rastreamento da soma acumulada para os limites 1 e 5
+* Avaliar o código entregue e a tabela de rastreamento
+
+**Avaliação:**
+
+* O estudante deve entregar o código Python que implementa um laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+* Além disso, o estudante deve entregar uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+
+**Observações:**
+
+* Certifique-se de que os estudantes entendam a lógica de funcionamento dos laços de repetição em Python.
+* Deixe que os estudantes trabalhem em duplas para implementar a atividade, o que ajudará a fomentar a colaboração e a resolução de problemas em equipe.
+* Avalie o código entregue e a tabela de rastreamento para garantir que os estudantes atinjam o objetivo de aprendizado.

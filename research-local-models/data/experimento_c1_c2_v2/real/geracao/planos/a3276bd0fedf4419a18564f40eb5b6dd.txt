@@ -1,0 +1,88 @@
+# Plano de Aula: Estruturas Condicionais em Python
+
+**Disciplina:** Programação I (ou Algoritmos e Lógica)  
+**Curso:** Graduação em Computação  
+**Tópico:** Estruturas condicionais (`if`, `elif`, `else`)  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a lógica de tomada de decisão em programação.
+*   Implementar corretamente uma estrutura composta `if/elif/else` em Python.
+*   Classificar um número inteiro como positivo, negativo ou zero com base no valor digitado.
+
+### 2. Metodologia
+A aula seguirá o modelo de **exposição dialogada** (professor explica conceitos e interage com a turma) seguida de **resolução prática em duplas**. O ambiente será híbrido: parte teórica no quadro/roda-viva e parte prática no laboratório de computadores.
+
+### 3. Recursos Necessários
+*   Computadores equipados com Python 3 instalado (ou via Jupyter Notebook/Google Colab).
+*   Editor de código (VS Code, PyCharm ou IDE padrão da instituição).
+*   Projetor ou quadro branco para exposições.
+*   Enunciado do problema impresso (opcional, caso haja dificuldade visual na tela).
+
+---
+
+### 4. Cronograma Detalhado (50 minutos)
+
+#### **A. Introdução e Contextualização (10 min)**
+*   **Exposição Dialogada:**
+    *   O professor inicia perguntando: *"Como o computador decide qual caminho seguir?"* para introduzir o conceito de fluxo condicional.
+    *   Explicação da sintaxe básica:
+        ```python
+        if condição:
+            # bloco executado se a condição for verdadeira
+        elif outra_condição:
+            # bloco executado se a primeira for falsa e esta for verdadeira
+        else:
+            # bloco executado se nenhuma das anteriores for verdadeira
+        ```
+    *   Discussão sobre indentação (crucial em Python) e a importância do `:`.
+    *   Definição da lógica específica para o dia: Comparar variáveis numéricas (`>`, `<`, `==`).
+
+#### **B. Demonstração Teórica com Código (10 min)**
+*   O professor projeta ou escreve no quadro um exemplo simples de classificação de idade (ex: Criança, Adolescente, Adulto) para fixar o padrão antes do exercício principal.
+*   Apresentação da tarefa do dia: Classificar um número inteiro em **Positivo**, **Negativo** ou **Zero**.
+*   O professor escreve no quadro a estrutura esqueleto que os alunos devem preencher:
+    ```python
+    numero = int(input("Digite um número inteiro: "))
+
+    if numero > 0:
+        print("O número é positivo.")
+    elif numero < 0:
+        print("O número é negativo.")
+    else:
+        print("O número é zero.")
+    ```
+*   Breve análise das condições lógicas (`>`, `<`, `else` implícito ser `== 0`).
+
+#### **C. Atividade Prática em Duplas (20 min)**
+*   Os alunos formam duplas e acessam seus computadores.
+*   **Tarefa:** Implementar o código solicitado no enunciado fornecido.
+*   **Desafio Adicional (Bônus):** Pedir para que a dupla modifique o programa para aceitar números decimais (`float`) e mostre se é positivo, negativo ou zero (mesma lógica), testando também a robustez do código.
+*   O professor circula pela sala, auxiliando nas dúvidas de sintaxe (esquecimento de colchetes, ponto e vírgula desnecessário em Python, erros de indentação) e garantindo que as duplas estejam progredindo.
+
+#### **D. Fechamento e Avaliação (10 min)**
+*   **Entrega:** Cada dupla deve salvar o arquivo com seu nome (ex: `nome1_nome2_condicional.py`).
+*   **Demonstração Rápida:**
+    *   O professor pede a duas duplas voluntárias para irem ao projetor.
+    *   Elas devem rodar o código inserindo:
+        1.  Um número positivo (ex: `5`)
+        2.  Um número negativo (ex: `-3`)
+        3.  O zero (`0`)
+*   **Feedback:** O professor comenta brevemente sobre os erros mais comuns vistos na sala e reforça a importância de testar o caso "zero", que é frequentemente esquecido em implementações amadoras.
+*   Encerramento da aula e aviso sobre a próxima temática (Operadores Lógicos `and`, `or`, `not`).
+
+---
+
+### 5. Critérios de Avaliação
+A avaliação será formativa e ocorre no momento final da aula:
+1.  **Código Funcional:** O código executado sem erros de sintaxe.
+2.  **Lógica Correta:** A mensagem exibida na tela corresponde exatamente ao valor inserido (Positivo para números > 0, Negativo para < 0 e "Zero" para o valor 0).
+3.  **Colaboração:** Observação visual da interação entre os membros das duplas durante a resolução dos exercícios.
+
+### 6. Observações para o Professor
+*   Esteja atento aos alunos que tentam colocar ponto e vírgula (`;`) após as linhas do `if`, comum de linguagens como C ou Java, mas proibido em Python.
+*   Caso haja muitos alunos com dificuldade de digitação rápida, utilize um repositório online onde eles possam copiar o esqueleto do código e apenas alterarem a lógica, focando no conceito em vez da sintaxe mecânica excessiva.

@@ -1,0 +1,74 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** O tópico da aula é refatoração por extração de função em código Python com duplicação.  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Computador com Python 3, código com duplicação, testes de regressão fornecidos, quadro  
+**Avaliação:** Código antes e depois da refatoração, execução dos testes e explicação da duplicação removida  
+
+---
+
+### **1. Contexto e Objetivo da Aula**  
+Na computação, o código duplicado (ou *code duplication*) é um problema comum que dificulta a manutenção e a evolução do software. A *refatoração por extração de função* é uma técnica de refatoração que busca remover essa duplicação, isolando um bloco de código repetido em uma função própria, mantendo o comportamento funcional. O objetivo desta aula é que os estudantes aprendam a identificar a duplicação, extraiam a função redundante e garantam que os testes de regressão continuem passando.
+
+---
+
+### **2. Objetivo de Aprendizagem**  
+Ao final da aula, o estudante deverá:  
+a) Identificar o código duplicado no trecho fornecido.  
+b) Extrair a função redundante, preservando os resultados observados nos testes de regressão.  
+c) Executar os testes e confirmar que todos passam.  
+d) Explicar qual duplicação foi removida e como foi resolvida.
+
+---
+
+### **3. Desenvolvimento da Aula (50 minutos)**  
+
+#### **a) Exposição (10 min)**  
+- **Início:** O professor apresenta brevemente o conceito de código duplicado e sua importância na engenharia de software.  
+- **Apresentação do código:** Mostra o trecho do código com duplicação (ex: repetição de blocos que calculam o mesmo valor).  
+- **Perguntas:**  
+  - O que você acha que está duplicado?  
+  - Por que isso é um problema?  
+  - Como podemos resolver isso?  
+- **Metodologia:** O professor guia o aluno a pensar criticamente sobre a reutilização de código.
+
+#### **b) Resolução em Duplas (30 min)**  
+- **Tarefa:** Cada dupla recebe o código com duplicação, os testes de regressão e o código antes da refatoração.  
+- **Etapas:**  
+  1. Identificar o código duplicado.  
+  2. Extrair o bloco repetido em uma função.  
+  3. Atualizar os testes para rodar corretamente.  
+  4. Compilar e executar os testes.  
+- **Apoio do professor:** Circula na sala para ajudar com dúvidas.  
+- **Critérios de sucesso:** Função extraída, testes passando, código refatorado.
+
+#### **c) Conclusão (10 min)**  
+- Reunião rápida:  
+  - Quem extraiu a função?  
+  - O que foi removido?  
+  - Como os testes estão passando?  
+- O professor resume o conceito de refatoração e sua importância.  
+- Dica final: "A refatoração não é só sobre limpar o código — é sobre manter o software vivo e evoluível."
+
+---
+
+### **4. Avaliação**  
+- **Entrega:** Código antes e depois da refatoração (em um único arquivo ou dois arquivos).  
+- **Execução:** Todos os testes de regressão devem passar.  
+- **Explicação oral:** Cada dupla deve explicar qual duplicação foi removida e como foi feita.  
+- **Critérios de avaliação:**  
+  - Correção do código (0 a 5 pontos)  
+  - Execução dos testes (0 a 5 pontos)  
+  - Clareza da explicação (0 a 5 pontos)  
+  - Total: 15 pontos  
+
+---
+
+### **5. Conclusão**  
+Esta aula reforça a importância da refatoração no desenvolvimento de software, especialmente na graduação em Computação. Ao final, o estudante não só aprendeu a remover código duplicado, mas também entendeu que a qualidade do código está ligada à manutenibilidade e à evolução do sistema. A experiência prática com testes de regressão garante que a refatoração não introduza novos problemas.
+
+---  
+**Professor:** [Seu nome]  
+**Turma:** Computação  
+**Data:** [Data da aula]

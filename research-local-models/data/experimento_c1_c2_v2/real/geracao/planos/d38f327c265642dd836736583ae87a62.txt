@@ -1,0 +1,122 @@
+# Plano de Aula: Manipulação de Listas em Python (Nível Graduação)
+
+**Curso:** Computação  
+**Tópico:** Listas e Compreensão de Listas em Python  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada + Resolução colaborativa em duplas  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Identificar a diferença entre métodos imperativos (loops) e expressões de compreensão de listas (*list comprehensions*) em Python.
+*   Construir dinamicamente uma nova lista filtrando itens baseados em condições específicas (números pares).
+*   Analisar casos de borda, como listas vazias, listas sem elementos que satisfaçam a condição e listas com duplicatas.
+
+## 2. Estrutura da Aula (50 minutos)
+
+### Fase 1: Exposição Dialogada (15 minutos)
+**Atividade:** O professor apresenta o conceito, utilizando o quadro e projeção no computador.
+
+*   **Contextualização (5 min):**
+    *   Retomar brevemente a definição de lista em Python como uma sequência mutável.
+    *   Pergunta ao grupo: *"Como faríamos para criar uma nova lista com apenas os pares do array `[1, 2, 3, 4, 5]` usando um `for` tradicional?"* (Estimular a resposta padrão: loop `if`).
+    *   Mostrar o código imperativo no quadro:
+      ```python
+      numeros = [1, 2, 3, 4, 5]
+      pares = []
+      for i in numeros:
+          if i % 2 == 0:
+              pares.append(i)
+      print(pares) # Output: [2, 4]
+      ```
+
+*   **Apresentação da Solução Avançada (10 min):**
+    *   Introduzir a **Compreensão de Listas** (*List Comprehension*).
+    *   Explicar a sintaxe: `[expressão for elemento in iterável if condição]`.
+    *   Mostrar o código otimizado no quadro:
+      ```python
+      numeros = [1, 2, 3, 4, 5]
+      pares = [x for x in numeros if x % 2 == 0]
+      print(pares) # Output: [2, 4]
+      ```
+    *   **Discussão Chave:** Perguntar *"Qual a principal vantagem de sintaxe e performance desta abordagem em comparação ao loop tradicional?"* (Resposta esperada: Legibilidade e eficiência devido à execução C-level no caso de filtros simples).
+
+### Fase 2: Resolução de Exercícios em Duplas (30 minutos)
+**Atividade:** Trabalho prático guiado. Os estudantes montam as listas no seu editor de código (ex: VS Code, PyCharm ou Thonny).
+
+*   **Instruções para os alunos:**
+    Em grupos de dois, devem escrever e testar o código para a função abaixo chamada `filtrar_pares`:
+
+    ```python
+    def filtrar_pares(input_list):
+        # Utilize list comprehension aqui
+        return [...]
+    ```
+
+*   **Desafios Específicos (Testes de Casos):**
+    Os alunos devem testar sua função manualmente com os seguintes cenários para garantir robustez:
+    1.  **Lista vazia:** `input_list = []`
+    2.  **Sem números pares:** `input_list = [1, 3, 5, 7]`
+    3.  **Com valores repetidos e ordem preservada:** `input_list = [4, 8, 2, 6, 4, 8]`
+
+*   **Circulação do Professor:**
+    O professor circula pelo ambiente (físico ou virtual), verificando:
+    *   Se a sintaxe da compreensão está correta.
+    *   Se a condição `x % 2 == 0` está aplicada corretamente.
+    *   Se a ordem original foi respeitada (ordem de iteração).
+
+### Fase 3: Fechamento e Avaliação (5 minutos)
+**Atividade:** Entrega do código e demonstração rápida.
+
+*   Cada dupla deve projetar ou compartilhar sua tela para mostrar os resultados dos três cenários testados anteriormente.
+*   O professor verifica se o output está exato:
+    *   Casos 1 e 2 devem retornar `[]`.
+    *   Caso 3 deve retornar `[4, 8, 2, 6, 4, 8]` (notar que a duplicata é mantida, apenas os ímpares são removidos).
+
+---
+
+## 3. Detalhamento do Material Didático
+
+### Quadro / Projeção
+*   Definição visual da estrutura: `[item para item em iterável se condição]`.
+*   Comparativo lado a lado entre `append` dentro de `for` vs `[] for ... if ...`.
+*   Diagrama de fluxo simples mostrando a iteração e o teste da condição.
+
+### Editor de Código (Requisito)
+*   Deve ser capaz de rodar Python 3.x.
+*   Idealmente com ferramentas de depuração (breakpoints) para que os alunos possam ver o valor de `x` sendo percorrido em cada etapa da lista.
+
+---
+
+## 4. Critérios de Avaliação
+
+A avaliação será formativa, focada na execução do código e no raciocínio lógico aplicado aos casos específicos solicitados.
+
+| Critério | Descrição |
+| :--- | :--- |
+| **Correção Sintática** | O uso correto da sintaxe de *list comprehension* sem erros de digitação. |
+| **Lógica de Filtragem** | A aplicação correta do operador módulo (`%`) para verificar paridade. |
+| **Preservação de Ordem** | Verificação visual se a nova lista segue exatamente a sequência dos elementos pares originais. |
+| **Manutenção de Duplicatas** | Capacidade de reconhecer que, ao contrário de `set`, listas mantêm duplicatas e o professor exigirá isso especificamente no caso com valores repetidos. |
+| **Casos de Bordas** | Correto tratamento da lista vazia (retorna lista vazia) e lista sem pares (retorna lista vazia). |
+
+### Exemplo Esperado de Saída dos Alunos (Ao projetar):
+
+```python
+# Cenário 1: Lista vazia
+resultado_1 = filtrar_pares([])
+# Esperado: []
+
+# Cenário 2: Sem pares
+resultado_2 = filtrar_pares([1, 3, 5])
+# Esperado: []
+
+# Cenário 3: Com repetidos
+resultado_3 = filtrar_pares([4, 8, 2, 6, 4, 8])
+# Esperado: [4, 8, 2, 6, 4, 8]
+```
+
+## 5. Observações Finais para o Instrutor
+*   **Atenção comum:** Alunos iniciantes frequentemente tentam converter a lista para *set* antes de filtrar para remover duplicatas. É crucial reforçar que a tarefa exige preservar os elementos repetidos se eles forem pares, mantendo apenas os ímpares removidos.
+*   **Tempo:** Se o grupo levar mais tempo na Fase 2, utilize um "Time Out" para discutir brevemente por que o caso da lista vazia não gera erro de execução em Python (diferente de algumas linguagens estritas).

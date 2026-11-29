@@ -1,0 +1,49 @@
+**Plano de Aula: LEFT JOIN entre Clientes e Pedidos**
+
+**Objetivo de Aprendizagem:**
+
+- Escrever uma consulta LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.
+- Entender como usar a LEFT JOIN para combinar dados de clientes e pedidos.
+- Realizar exercícios em duplas para praticar a aplicação da LEFT JOIN.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada:** Introdução ao tema LEFT JOIN, explicando os fundamentos do operador e como ele se combina com a função GROUP BY.
+2. **Exercício Prático:** Utilizar SQLite, tabelas de clientes e pedidos com dados de exemplo, para praticar a aplicação da LEFT JOIN.
+3. **Resolução de Exercícios em Duplas:** Peça que os alunos trabalhem em duplas para resolver exercícios práticos sobre LEFT JOIN, como:
+ * Escrever uma consulta LEFT JOIN que liste todos os clientes com níveis de satisfatção de pedidos.
+ * Identificar os clientes sem pedidos.
+4. **Avaliação:** Utilize a consulta SQL e a tabela resultante para avaliar a aplicação da LEFT JOIN.
+
+**Exercícios Práticos:**
+
+- Escreva uma consulta LEFT JOIN que liste todos os clientes com níveis de satisfatção de pedidos, preservando clientes sem pedidos.
+- Identifique os clientes sem pedidos.
+
+**Exemplo de Dados:**
+
+| Código de Cliente | Nível de Satisfatão | Total de Pedidos |
+| --- | --- | --- |
+| 1 | Satisfatidão Alta | 10 |
+| 1 | Satisfatidão Média | 5 |
+| 2 | Satisfatidão Baixa | 15 |
+| 3 | Satisfatidão Alta | 8 |
+
+**Tabela de Clientes:**
+
+| Código de Cliente | Nome | Telefone |
+| --- | --- | --- |
+| 1 | João | 123-4567 |
+| 2 | Maria | 987-6543 |
+| 3 | Carlos | 111-2222 |
+
+**Tabela de Pedidos:**
+
+| Código de Cliente | Número de Pedidos | Valor do Pedido | Data de Entrega |
+| --- | --- | --- | --- |
+| 1 | 10 | 100,00 | 2023-02-20 |
+| 1 | 5 | 50,00 | 2023-02-15 |
+| 2 | 15 | 150,00 | 2023-02-25 |
+| 3 | 8 | 80,00 | 2023-03-01 |

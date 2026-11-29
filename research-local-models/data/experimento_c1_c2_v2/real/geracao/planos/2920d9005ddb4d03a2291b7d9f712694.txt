@@ -1,0 +1,78 @@
+**Plano de Aula – Computação – Graduação**  
+**Tema:** `GROUP BY` com `COUNT` em SQL  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+
+---
+
+### **1. Introdução (10 minutos)**
+
+**Objetivo:** Apresentar o conceito de agrupamento e contagem de registros em SQL.
+
+**Atividades:**
+- Apresentação do professor (5 min):  
+  - Explicar brevemente o que é SQL e a importância do agrupamento de dados.  
+  - Introduzir o termo "agrupamento" (GROUP BY) e "contagem" (COUNT).  
+  - Apresentar o objetivo da aula: *escrever uma consulta que agrupe pedidos por cliente e conte os pedidos por cliente*.  
+- Pergunta inicial (para engajamento):  
+  - "Quantos pedidos você acha que o cliente 123 fez?" (espera respostas em duplas).  
+
+---
+
+### **2. Exposição Interativa (15 minutos)**
+
+**Atividades:**
+- O professor utiliza o quadro para explicar:  
+  - O que é `GROUP BY`: agrupa registros com valores similares em uma coluna.  
+  - O que é `COUNT`: conta os registros em cada grupo.  
+  - Exemplo visual com a tabela de pedidos (exemplo: tabela com colunas `pedido_id`, `cliente_id`, `data`).  
+- Demonstração em SQLite (com computador):  
+  - Mostra a tabela `pedidos` com 10 registros de exemplo.  
+  - Explica como a consulta `SELECT cliente_id, COUNT(*) FROM pedidos GROUP BY cliente_id;` funciona.  
+- Pergunta guiada:  
+  - "Qual o resultado da contagem para o cliente 123?"  
+
+---
+
+### **3. Resolução em Duplas (20 minutos)**
+
+**Atividades:**
+- Dividir a turma em duplas.  
+- Fornecer uma planilha com:  
+  - Tabela `pedidos` com 8 registros (ex: clientes 100, 200, 300, 100, 200, 100, 400, 200).  
+  - Exercício: "Escreva a consulta SQL que agrupa pedidos por cliente e conta os pedidos por cliente."  
+- As duplas trabalham para:  
+  1. Escrever a consulta correta.  
+  2. Executar a consulta no SQLite.  
+  3. Verificar os resultados na planilha.  
+- Circulando, o professor ajuda dúvidas e corrige erros comuns (ex: uso de `*` no SELECT sem `GROUP BY`, ordem dos campos).  
+
+---
+
+### **4. Encerramento (10 minutos)**
+
+**Atividades:**
+- Reunião rápida:  
+  - Pequena apresentação de cada dupla com a consulta e os resultados.  
+  - Discussão: "Por que o `GROUP BY` é necessário aqui?"  
+- Revisão do objetivo:  
+  - "Hoje aprendemos a usar `GROUP BY` e `COUNT` para resumir dados por grupo."  
+- Entrega:  
+  - O estudante deve entregar:  
+    1. A consulta SQL escrita.  
+    2. A tabela com contagens por cliente (ex: `cliente_id | total_pedidos`).  
+  - *Nota:* A avaliação é baseada na correta aplicação das funções e na clareza da tabela resultante.  
+
+---
+
+**Materiais Utilizados:**  
+- Computador com SQLite (tabela `pedidos` preenchida com dados de exemplo).  
+- Quadro branco.  
+- Planilha com tabela de pedidos e exercício.  
+
+**Avaliação:**  
+- Correção da consulta SQL (uso correto de `GROUP BY` e `COUNT`).  
+- Tabela de contagens com os resultados corretos (ex: cliente 100 → 3 pedidos, cliente 200 → 3 pedidos, etc.).  
+
+---  
+**Observação:** O plano é flexível e adaptável a diferentes níveis de proficiência. O foco é o entendimento conceitual, não apenas a execução técnica.

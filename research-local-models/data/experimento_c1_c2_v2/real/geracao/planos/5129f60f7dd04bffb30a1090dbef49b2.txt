@@ -1,0 +1,77 @@
+**PLANO DE AULA**
+
+**Grado:** Computação  
+**Tópico:** Modelagem Entidade-Relacionamento (ER) – Sistema de Empréstimos de Biblioteca  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Descrição do sistema (cartaz), papel, lápis, quadro branco  
+**Avaliação:** Entrega do diagrama ER e justificativa de duas cardinalidades  
+
+---
+
+### **I. Contexto e Objetivos**
+
+**Contexto:**  
+Os alunos serão expostos a um sistema de empréstimo de biblioteca, onde livros podem ser emprestados por alunos. O sistema deve registrar os empréstimos, devoluções e situações de empréstimos em atraso.
+
+**Objetivo de aprendizagem:**  
+Ao final da aula, o estudante deverá construir um diagrama entidade-relacionamento que represente:  
+- Entidades, atributos, relacionamentos e cardinalidades do sistema.  
+- Duas cardinalidades com justificativa com base nas regras do sistema.
+
+---
+
+### **II. Conteúdo da Aula**
+
+**1. Exposição dialogada (15 minutos)**  
+- O professor apresenta o sistema de empréstimos de biblioteca.  
+- Discussão em grupo (15 min):  
+  - Quais são as principais entidades? (Aluno, Livro, Empréstimo)  
+  - Quais atributos cada entidade possui?  
+  - Como os livros e os empréstimos se relacionam?  
+  - O que é a cardinalidade de um relacionamento?  
+  - Quando um empréstimo pode estar em atraso?
+
+**2. Construção do diagrama ER (20 minutos)**  
+- Em duplas, os alunos recebem um modelo parcial com entidades e atributos.  
+- Eles completam o diagrama, adicionando:  
+  - A entidade *Empréstimo* (com atributos: data_empréstimo, data_devolucao, observacao).  
+  - O relacionamento entre *Aluno* e *Livro* (pelo meio *Empréstimo*).  
+  - O relacionamento entre *Empréstimo* e *Aluno* (com cardinalidade 1:1 ou 1:N).  
+- O professor circula, orienta e corrige dúvidas.
+
+---
+
+### **III. Exercícios em duplas (10 minutos)**  
+- As duplas justificam **duas cardinalidades** no diagrama:  
+  1. **Cardinalidade entre Aluno e Empréstimo:**  
+     - Justificativa: Um aluno pode fazer **múltiplos empréstimos**, mas cada empréstimo é **único** para ele.  
+     - Cardinalidade: 1:N (um aluno tem 1:N empréstimos).  
+  2. **Cardinalidade entre Livro e Empréstimo:**  
+     - Justificativa: Um livro pode ser emprestado **várias vezes**, mas cada empréstimo é **único** para o livro.  
+     - Cardinalidade: 1:N (um livro tem 1:N empréstimos).  
+- As justificativas são escritas no papel e entregues ao professor.
+
+---
+
+### **IV. Encerramento (5 minutos)**  
+- Revisão rápida das principais entidades e cardinalidades.  
+- Responsabilização: os estudantes devem entregar o diagrama e as justificativas até o final da aula.
+
+---
+
+### **V. Avaliação**
+
+**Entrega:**  
+- Diagrama entidade-relacionamento (em papel).  
+- Dois parágrafos justificando duas cardinalidades com base nas regras do sistema.
+
+**Critérios de avaliação:**  
+- Clareza e correção do diagrama.  
+- Precisão e coerência nas justificativas.  
+- Uso correto do conceito de cardinalidade (1:1, 1:N, N:1, N:N).
+
+---
+
+**Observação:**  
+O professor pode adaptar o tempo conforme o ritmo da turma. Se houver dúvidas, o professor deve esclarecer com perguntas guiadas durante a exposição.

@@ -1,0 +1,99 @@
+# Plano de Aula: Testes Unitários para Cálculo de Desconto em Python
+
+**Instituição:** [Nome da Universidade] – Curso de Ciência da Computação  
+**Tópico:** Implementação e execução de testes unitários (casos regulares e fronteira) em Python.  
+**Duração Total:** 50 minutos.  
+**Metodologia:** Exposição dialogada + Resolução prática em duplas.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender o conceito de **Testes Unitários** e sua importância no ciclo de vida do desenvolvimento de software (TDD/Qualidade).
+*   Analisar um contrato de função para identificar casos de teste relevantes.
+*   Implementar testes utilizando a biblioteca padrão `unittest` em Python, cobrindo cenários regulares e valores de fronteira.
+*   Executar os testes, interpretar resultados (Pass/Fail) e documentar a lógica esperada versus obtida.
+
+---
+
+## 2. Estrutura da Aula
+
+### Fase 1: Introdução e Contextualização (10 minutos)
+**Atividade:** Exposição Dialogada com o Instrutor.
+
+*   **Abertura:** O instrutor inicia discutindo brevemente a importância de validar código antes de lançar uma aplicação, evitando erros em produção.
+*   **Conceito Chave:** Definição simples de Teste Unitário (verificar se uma unidade mínima de software funciona corretamente isoladamente).
+*   **O Contrato da Função:** Apresentação do quadro com o exemplo da função `calcular_desconto` e seu contrato formal:
+    *   **Entrada:** `valor_total` (float), `percentual_desconto` (float).
+    *   **Saída:** `desconto_aplicado` (float) ou `valor_final`.
+    *   **Regras de Negócio:**
+        1. Descontagem máxima de 20%.
+        2. Descontagem mínima de 0%.
+        3. Se o pedido for menor que R$ 100,00, não há desconto.
+*   **Discussão Guiada (Preguça):** Perguntar aos alunos: *"Quais situações podem fazer a função falhar ou gerar resultados inesperados?"*. Esperar respostas como: *"O que acontece se o desconto for negativo?", "E se for muito maior que 20%?", "E se for zero?"*.
+
+### Fase 2: Planejamento de Testes (10 minutos)
+**Atividade:** Brainstorming em duplas.
+
+*   Os alunos recebem um fichário com os dados do contrato da função.
+*   **Desafio:** Em grupo, identificar e listar pelo menos dois **casos regulares** e dois **valores de fronteira**.
+    *   *Exemplo sugerido:*
+        *   Regular 1: `100, 5` (Desconto normal).
+        *   Fronteira 1 (Limite Máximo): `500, 20` (Limite do desconto permitido).
+        *   Fronteira 2 (Limite Mínimo/Zero): `30, 10` (Sem desconto por valor baixo).
+*   O instrutor circula pela sala corrigindo a identificação dos valores esperados (`assert` statements) antes que eles digitem o código.
+
+### Fase 3: Implementação Prática (20 minutos)
+**Atividade:** Resolução de exercícios em duplas.
+
+*   **Ambiente:** Computadores com Python 3 e módulos instalados.
+*   **Tarefa:**
+    1.  Criar um arquivo `.py` contendo a função `calcular_desconto`.
+    2.  Importar o módulo `unittest`.
+    3.  Criar uma classe de teste (ex: `TestarDesconto`).
+    4.  Implementar pelo menos duas métodos de teste (`test_caso_regular`, `test_fronteira_maxima`), definindo os valores esperados e usando `self.assertEqual()`.
+*   **Dica do Instrutor:** Lembrar que o valor esperado deve coincidir exatamente com a lógica matemática da função para não gerar erros de sintaxe ou comparação.
+
+### Fase 4: Execução e Análise de Resultados (10 minutos)
+**Atividade:** Execução e Apresentação Rápida.
+
+*   Os alunos executam seus testes usando `unittest.main()`.
+*   **Avaliação em Sala:** O instrutor chama dois grupos diferentes para apresentarem rapidamente no quadro ou projetar seus resultados:
+    1.  Um grupo apresenta o **caso regular** (explicando por que o valor esperado é X e qual foi o resultado obtido).
+    2.  Outro grupo apresenta um **valor de fronteira** (focando em validar a regra de negócio, ex: tentar aplicar 30% de desconto e ver se o sistema impede ou ajusta).
+*   Discussão sobre os resultados: Se os testes falharam, o grupo deve explicar *por que* a função não produziu o valor esperado.
+
+### Fase 5: Encerramento (5 minutos)
+**Atividade:** Feedback e Conclusão.
+
+*   O instrutor resume os pontos-chave: identificação de inputs válidos/inválidos e uso correto da assertiva.
+*   Distribuição da tarefa avaliativa formal (ver abaixo).
+
+---
+
+## 3. Recursos Necessários
+*   Projetor multimídia para apresentação do contrato da função.
+*   Quadro branco para anotações coletivas dos alunos.
+*   Computadores pessoais com Python 3 instalado.
+*   Fichários ou PDFs contendo o contrato da função e instruções da tarefa.
+
+---
+
+## 4. Avaliação de Desempenho
+
+### Critérios de Avaliação
+A avaliação será composta pela entrega e execução dos testes unitários criados pelos alunos durante a aula prática.
+
+1.  **Correção Sintática e Lógica (40%):** O código segue as boas práticas do Python (`unittest`), sem erros de sintaxe e com a estrutura de teste correta.
+2.  **Cobertura de Casos (30%):**
+    *   Inclusão obrigatória de pelo menos um caso regular.
+    *   Inclusão obrigatória de pelo menos um valor de fronteira (limite mínimo ou máximo).
+3.  **Compreensão e Explicação (30%):** Capacidade do aluno/explicador em justificar:
+    *   Qual o valor esperado (`expected`).
+    *   Por que esse caso foi escolhido (ex: "Para verificar se a função respeita o limite de 20%").
+    *   A interpretação correta do resultado obtido (`result`), seja ele Pass ou Fail.
+
+### Entregável
+*   Código Python `.py` contendo a implementação da função e os testes correspondentes.
+*   Execução dos testes com saída visível (console) demonstrando o sucesso ou falha das assertivas.
+*   Breve explicação oral ou escrita durante a sessão de análise de resultados (durante a aula).

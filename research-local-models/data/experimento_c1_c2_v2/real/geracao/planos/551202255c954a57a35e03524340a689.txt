@@ -1,0 +1,90 @@
+## Plano de Aula: LEFT JOIN em SQL (Clientes e Pedidos)
+
+**Curso:** Graduação em Computação
+
+**Disciplina:** Banco de Dados / SQL
+
+**Tópico:** LEFT JOIN (Junção à Esquerda)
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante deverá ser capaz de:
+
+* **Compreender** o conceito e a sintaxe do `LEFT JOIN` em SQL.
+* **Aplicar** o `LEFT JOIN` para combinar dados de duas tabelas (Clientes e Pedidos).
+* **Escrever** uma consulta SQL que liste **todos os clientes**, mesmo aqueles que não possuem pedidos associados (preservando os clientes sem pedidos).
+
+### 2. Conteúdo Programático
+
+1. **Revisão Rápida:** Revisão da estrutura de tabelas (Clientes e Pedidos) e chaves de ligação.
+2. **Introdução ao `JOIN`:** Diferença entre `INNER JOIN` e `LEFT JOIN`.
+3. **Foco no `LEFT JOIN`:** Explicação detalhada da sintaxe e do funcionamento do `LEFT JOIN`.
+4. **Exemplo Prático:** Construção da consulta para listar todos os clientes e seus respectivos pedidos.
+
+### 3. Metodologia
+
+A aula será estruturada em três fases: Exposição Dialogada, Demonstração Prática e Resolução de Exercícios em Duplas.
+
+**Fases:**
+
+1. **Exposição Dialogada (15 minutos):** O professor apresentará o conceito de relacionamento entre as tabelas (chave estrangeira) e explicará a lógica por trás do `LEFT JOIN` (o que acontece quando um registro da esquerda não encontra correspondência na direita). Uso de exemplos visuais no quadro.
+2. **Demonstração Prática (15 minutos):** O professor demonstrará passo a passo a criação das tabelas de exemplo no SQLite, inserção dos dados e a escrita da consulta `LEFT JOIN` correta.
+3. **Resolução de Exercícios em Duplas (20 minutos):** Os estudantes trabalharão em duplas para aplicar o conhecimento. Será fornecido um cenário e eles deverão escrever a consulta e prever o resultado.
+
+### 4. Materiais Necessários
+
+* **Hardware:** Computador com acesso ao SQLite (ou ferramenta de banco de dados similar).
+* **Software:** SQLite (ou outro SGBD).
+* **Recursos Visuais:** Quadro branco/Projetor para anotações e exemplos.
+* **Dados de Exemplo:** Scripts SQL pré-definidos para criar e popular as tabelas `Clientes` e `Pedidos`.
+
+### 5. Desenvolvimento da Aula (Passo a Passo - 50 Minutos)
+
+| Tempo (min) | Atividade | Descrição Detalhada | Recursos |
+| :---: | :--- | :--- | :--- |
+| 0-5 | **Introdução e Revisão** | Apresentação dos objetivos da aula e breve revisão das tabelas (estrutura e colunas). | Quadro, Apresentação |
+| 5-15 | **Exposição Dialogada** | Explicação do conceito de `LEFT JOIN`. Foco na sintaxe (`SELECT... FROM Clientes LEFT JOIN Pedidos ON...`). Ênfase em como o `NULL` é gerado. | Quadro, Explanação Oral |
+| 15-25 | **Demonstração Prática** | O professor executa o script completo: criação das tabelas, inserção de dados e execução da consulta `LEFT JOIN`. Análise do resultado (mostrando clientes sem pedidos). | Computador, SQLite |
+| 25-45 | **Resolução de Exercícios em Duplas** | Distribuição de um cenário prático. As duplas devem escrever a consulta SQL solicitada. O professor circula, auxiliando dúvidas conceituais e sintáticas. | Computador dos alunos, Ficha de Exercícios |
+| 45-50 | **Discussão e Avaliação** | Correção coletiva dos exercícios. Solicitação de que as duplas apresentem sua consulta e a tabela resultante, destacando os registros com valores `NULL` nos campos da tabela `Pedidos`. | Quadro, Discussão |
+
+### 6. Avaliação
+
+A avaliação será formativa e somativa, baseada na entrega dos seguintes itens pelos estudantes em duplas:
+
+1. **Consulta SQL:** A consulta `LEFT JOIN` correta que atende ao objetivo de listar todos os clientes e seus pedidos.
+2. **Tabela Resultante:** A saída gerada pelo banco de dados após a execução da consulta.
+3. **Análise:** Identificação explícita dos registros onde o campo correspondente à tabela `Pedidos` apresenta o valor `NULL` (clientes sem pedidos).
+
+---
+
+### Exemplo de Estrutura de Dados (Para o Professor)
+
+**Tabela: Clientes**
+| ClienteID (PK) | Nome |
+|---|---|
+| 1 | Ana Silva |
+| 2 | Bruno Costa |
+| 3 | Carla Souza |
+
+**Tabela: Pedidos**
+| PedidoID (PK) | ClienteID (FK) | Produto |
+|---|---|---|
+| 101 | 1 | Notebook |
+| 102 | 1 | Mouse |
+| 103 | 3 | Monitor |
+
+**Resultado Esperado com LEFT JOIN:**
+
+| ClienteID | Nome | PedidoID | Produto |
+|---|---|---|---|
+| 1 | Ana Silva | 101 | Notebook |
+| 1 | Ana Silva | 102 | Mouse |
+| 2 | Bruno Costa | **NULL** | **NULL** | $\leftarrow$ *Cliente sem pedidos*
+| 3 | Carla Souza | 103 | Monitor |

@@ -1,0 +1,110 @@
+# Plano de Aula: Especificação Textual de Casos de Uso
+
+**Curso:** Graduação em Computação (Engenharia de Software)
+**Tópico:** Modelagem de Requisitos – Especificação Textual de Casos de Uso
+**Duração Total:** 50 minutos
+**Materiais Necessários:** Quadro, marcadores/canetas coloridas, papel e lápis para os estudantes.
+
+---
+
+### 1. Objetivos da Aula
+*   Compreender a estrutura formal de um caso de uso (ator, pré-condições, fluxo principal, fluxos alternativos).
+*   Aplicar essas estruturas no contexto de um sistema de reserva de salas universitárias.
+*   Desenvolver a capacidade de identificar e modelar cenários de exceção (fluxos alternativos) especificamente para indisponibilidade de recursos.
+
+### 2. Pré-requisitos
+Os alunos devem ter uma noção básica de que sistemas interagem com usuários (atores) e que um caso de uso descreve uma sequência de passos lógicos.
+
+---
+
+### 3. Desenvolvimento da Aula (Cronograma de 50 min)
+
+#### **A. Introdução e Contextualização (10 minutos)**
+*   **Atividade:** *Exposição Dialogada.*
+*   **Ação do Professor:** Iniciar com uma pergunta provocadora: *"Alguém aqui já tentou reservar uma sala universitária online e a reserva foi cancelada na hora, mesmo sem erro no sistema? Por que isso aconteceu?"*
+    *   Ouvir breves respostas (2 min).
+    *   Explicar que sistemas complexos lidam com muitas variáveis. Para garantir robustez, não basta saber o que acontece quando tudo vai bem; é crucial definir o que acontece quando algo dá errado.
+*   **Conceito Chave:** Apresentar a definição de **Caso de Uso** como uma descrição textural da interação entre um **Ator** (humano ou sistema externo) e o sistema, focada em um objetivo específico.
+*   **Estrutura Padrão:** Escrever no quadro os 4 pilares que serão usados hoje:
+    1.  **Título do Caso de Uso.**
+    2.  **Ator(s):** Quem inicia a ação.
+    3.  **Pré-condições:** O que deve ser verdade antes de começar.
+    4.  **Fluxo Principal (Happy Path):** A sequência ideal de sucesso.
+    5.  **Fluxos Alternativos/Opcionais:** Desvios do fluxo principal (erros, exceções).
+
+#### **B. Estudo de Caso e Modelagem Guiada (20 minutos)**
+*   **Atividade:** *Exposição Dialogada + Resolução Coletiva.*
+*   **Cenário:** O sistema "UniReserva". A tarefa é especificar o caso de uso: **"Reservar Sala de Aula"**.
+*   **Passo a Passo no Quadro:**
+
+    1.  **Definir o Ator:**
+        *   Perguntar à turma: *"Quem faz a reserva?"* -> Resposta: Professor ou Aluno (genérico: **Usuário**).
+        *   Escrever no quadro: `Ator: Usuário`.
+
+    2.  **Definir Pré-condições:**
+        *   Perguntar: *"O que precisa acontecer antes de alguém tentar reservar?"*
+        *   Discussão rápida: O usuário deve estar logado? Sim. A sala não pode estar bloqueada permanentemente? Isso é regra de negócio, talvez pré-condição ou validação interna. Vamos focar no login.
+        *   Escrever no quadro:
+            ```text
+            Pré-condições:
+            - Usuário está autenticado no sistema.
+            - O horário solicitado não conflita com outra reserva confirmada (validação lógica implícita, mas podemos simplificar para o fluxo principal assumir salas livres).
+            ```
+
+    3.  **Rascunhar o Fluxo Principal:**
+        *   Pedir que um aluno venha ao quadro e escreva os passos do sucesso com lápis.
+        *   O professor guia a escrita:
+            1.  Usuário seleciona a sala desejada.
+            2.  Usuário seleciona data e horário.
+            3.  Usuário insere nome da disciplina/professor.
+            4.  Sistema verifica disponibilidade (sucesso).
+            5.  Sistema confirma reserva e exibe código de agendamento.
+
+    4.  **Rascunhar o Fluxo Alternativo (O Núcleo do Tópico):**
+        *   Perguntar: *"E se a sala já estiver ocupada no horário selecionado?"*
+        *   Discutir como isso se encaixa na especificação textual. Isso é um **Fluxo Alternativo**.
+        *   Explicar a notação padrão (ex: `< >` para opções do ator, `[ ]` para opções do sistema).
+        *   Escrever no quadro a alternativa para "Indisponibilidade da Sala":
+            ```text
+            Fluxos Alternativos:
+            
+            1A. [Sistema verifica banco de dados]
+                1A.1: Se status da sala for 'Ocupada' ou 'Manutenção':
+                    1A.2: Sistema retorna mensagem: "Sala indisponível".
+                    1A.3: Fluxo encerra sem reserva criada.
+            
+            (Volta ao passo 1 para nova tentativa)
+            ```
+
+#### **C. Exercício em Duplas (15 minutos)**
+*   **Atividade:** *Resolução de Exercícios.*
+*   **Instruções:**
+    *   Dividir a turma em duplas.
+    *   Entregar papel e lápis para cada dupla.
+    *   **Desafio:** Especificar textualmente o caso de uso **"Renovar Reserva"** (uma variação do tema) ou, preferencialmente, reescrever especificamente o caso de uso **"Reservar Sala"** focando na exceção de *"Indisponibilidade da Sala devido a Manutenção Imprevista"* (para variar o cenário levemente).
+    *   **Requisito:** A especificação deve conter:
+        1.  Título.
+        2.  Ator(s).
+        3.  Pré-condições claras.
+        4.  Fluxo Principal passo a passo.
+        5.  Pelo menos um Fluxo Alternativo detalhado que trate a indisponibilidade (explicando o que o sistema faz e como ele notifica o usuário).
+
+*   **Circulação do Professor:** O professor circula pela sala, ajudando as duplas que travam na definição de pré-condições ou na estrutura da notação de alternativas, mas sem dar a resposta pronta. O foco é garantir que eles entendam que o fluxo alternativo *interrompe* o principal.
+
+#### **D. Encerramento e Avaliação (5 minutos)**
+*   **Atividade:** *Demonstração Oral.*
+*   **Ação:** Pedir voluntariamente 2 ou 3 duplas para lerem apenas a parte do **Fluxo Alternativo** do que escreveram no papel.
+*   **Foco da Pergunta:** *"Como vocês lidaram com o fato de a sala estar indisponível? Qual mensagem foi gerada e o que aconteceu com o estado da reserva?"*
+*   **Feedback Rápido:** Corrigir eventuais erros de lógica (ex: criar a reserva mesmo dizendo que está ocupada) ou de sintaxe na especificação textual.
+*   **Encerramento:** Relembrar que essa especificação textual servirá como base para diagramas UML mais complexos ou implementação de código.
+
+---
+
+### 4. Critérios de Avaliação (Entrega Imediata)
+
+No final da aula, cada dupla deve entregar o papel com a especificação. A nota será baseada em:
+1.  **Completude Estrutural:** Presença obrigatória de Título, Ator, Pré-condições, Fluxo Principal e Fluxos Alternativos. (Peso: 40%)
+2.  **Qualidade do Fluxo Alternativo:** O texto descreve claramente o cenário de "Sala Indisponível"? A interrupção do fluxo principal está correta? (Peso: 40%)
+3.  **Clareza e Lógica:** A linguagem é técnica mas compreensível, sem ambiguidades sobre o que o sistema deve responder ao usuário. (Peso: 20%)
+
+*Nota:* Como a entrega é oral e escrita na própria aula, não haverá nota formal de "dever de casa" para esta sessão específica, mas o trabalho serve como base para a próxima atividade prática de modelagem gráfica.

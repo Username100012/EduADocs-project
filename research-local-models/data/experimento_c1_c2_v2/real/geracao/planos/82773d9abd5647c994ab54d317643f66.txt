@@ -1,0 +1,112 @@
+**Plano de Aula – Computação – Graduação**  
+**Tema:** GROUP BY com COUNT em SQL  
+**Duração:** 50 minutos  
+**Nível:** Graduação  
+
+---
+
+### **Objetivos da Aula**  
+Ao final da aula, o estudante deverá:  
+1. Explicar o uso do operador `GROUP BY` para agrupar registros de uma tabela.  
+2. Utilizar o operador `COUNT` para contar o número de registros em cada grupo.  
+3. Escrever uma consulta SQL que agrupe os pedidos por cliente e conte o número de pedidos por cliente.  
+4. Interpretar os resultados e demonstrar como os registros formam grupos lógicos.  
+
+---
+
+### **Materiais Necessários**  
+- Computador com SQLite instalado.  
+- Banco de dados SQLite com a tabela `pedidos` preenchida com dados de exemplo.  
+- Quadro branco ou digital para anotações.  
+- Apresentações de slides (opcional).  
+
+---
+
+### **Conteúdo da Aula**  
+
+#### **1. Exposição Dialogada (15 minutos)**  
+**Objetivo:** Explicar conceitos teóricos com interação com o aluno.  
+
+**Professor:**  
+> "Vamos pensar: como agrupar pedidos por cliente e contar quantos pedidos cada cliente tem? Vamos usar um exemplo prático. Imagine uma tabela chamada `pedidos` com colunas: `id`, `cliente_id`, `valor`, `data`. Queremos saber, por cliente, quantos pedidos foram feitos. Como faríamos isso em SQL?"  
+
+**Aluno:**  
+> "Com GROUP BY?"  
+
+**Professor:**  
+> "Exatamente! Usamos o `GROUP BY cliente_id` para agrupar os pedidos por cliente. Depois, usamos `COUNT(*)` para contar quantos pedidos há em cada grupo."  
+
+**Exemplo visual no quadro:**  
+| id | cliente_id | valor | data       |  
+|----|------------|-------|------------|  
+| 1  | 10         | 100   | 2023-01-01 |  
+| 2  | 10         | 200   | 2023-01-02 |  
+| 3  | 15         | 50    | 2023-01-03 |  
+| 4  | 20         | 75    | 2023-01-04 |  
+
+**Professor:**  
+> "Agora, escreveremos a consulta: `SELECT cliente_id, COUNT(*) FROM pedidos GROUP BY cliente_id;`"  
+
+**Pergunta para o aluno:**  
+> "O que acontece com o `cliente_id = 15`? Ele aparece no resultado?"  
+> "Sim, porque tem um pedido com `cliente_id = 15`."  
+
+**Professor:**  
+> "Ótimo! Vamos rodar essa consulta no SQLite e ver o resultado."  
+
+---
+
+#### **2. Resolução de Exercícios em Duplas (25 minutos)**  
+**Objetivo:** Aplicar o conhecimento em duplas, com apoio do professor.  
+
+**Passo 1: Prepara a tabela SQLite**  
+- Crie o banco e a tabela `pedidos` com os dados acima.  
+- Insira os registros.  
+
+**Passo 2: Exercício em duplas**  
+- Cada dupla recebe um computador com o SQLite instalado.  
+- O professor explica:  
+  > "Sua missão: escrever uma consulta que agrupe os pedidos por cliente e conte o número de pedidos por cliente."  
+
+**Exemplo de consulta esperada:**  
+```sql
+SELECT cliente_id, COUNT(*) AS quantidade_pedidos
+FROM pedidos
+GROUP BY cliente_id;
+```  
+
+**Passo 3: Interpretação dos resultados**  
+- Mostre o resultado no SQLite:  
+  | cliente_id | quantidade_pedidos |  
+  |------------|---------------------|  
+  | 10         | 2                   |  
+  | 15         | 1                   |  
+  | 20         | 1                   |  
+
+**Professor:**  
+> "Agora, digam juntos: qual cliente tem mais pedidos? Qual é o menor? Por que isso acontece?"  
+
+---
+
+### **Avaliação**  
+**Critérios:**  
+1. **Entrega da consulta SQL** (correta, sem erros de sintaxe).  
+2. **Tabela de contagens por cliente** (reflete os dados da tabela `pedidos`).  
+3. **Explicação do grupo**: O aluno demonstra que os registros foram agrupados logicamente (ex: "Cliente 10 tem 2 pedidos, Cliente 15 tem 1, etc.").  
+
+---
+
+### **Conclusão (10 minutos)**  
+**Professor:**  
+> "Hoje, você aprendeu que `GROUP BY` divide os dados em grupos, e `COUNT` conta os registros por grupo. Essa técnica é essencial para resumir dados em SQL. Na próxima aula, vamos aplicar isso para analisar vendas por região."  
+
+---
+
+### **Observações Finais**  
+- **Duração total:** 50 minutos.  
+- **Tempo de exposição:** 15 min.  
+- **Tempo de exercício:** 25 min.  
+- **Avaliação:** Consulta + tabela de contagens + explicação.  
+
+---  
+**Professor:** *Boa aula!* 😊

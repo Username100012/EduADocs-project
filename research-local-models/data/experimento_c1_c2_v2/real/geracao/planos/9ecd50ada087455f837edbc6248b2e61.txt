@@ -1,0 +1,168 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Testes Unitários de uma Função de Cálculo de Desconto em Python  
+**Duração:** 50 minutos  
+**Objetivo:** Implementar testes unitários para verificar casos regulares e valores de fronteira de uma função de cálculo de desconto, com base no seu contrato.  
+**Recursos:** Computador com Python 3 e módulo `unittest`, função de cálculo de desconto com contrato, quadro branco.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+Boa tarde, pessoal! Hoje vamos trabalhar com **testes unitários** em Python, focando em uma função de cálculo de desconto.  
+Vamos ver como garantir que nossa função funcione corretamente em diferentes cenários, como valores normais e valores de fronteira.
+
+**Pergunta para a turma:**  
+- Por que é importante fazer testes unitários em programação?
+
+**Respostas possíveis (esperadas):**  
+- Para garantir que o código funcione conforme o contrato definido.  
+- Para identificar bugs precocemente.  
+- Para facilitar manutenção e atualizações do código.
+
+**Professor:**  
+Exatamente! Hoje vamos implementar testes unitários usando o módulo `unittest` e verificar se nossa função de cálculo de desconto está funcionando como esperado.
+
+---
+
+### **2. Revisão da Função de Cálculo de Desconto (10 minutos)**
+
+**Professor:**  
+Vamos revisar a função que será testada. A função tem o seguinte contrato:
+
+```python
+def calcular_desconto(valor_total, percentual_desconto):
+    """
+    Calcula o desconto de um valor com base em um percentual.
+
+    Parâmetros:
+    - valor_total (float): Valor total da compra.
+    - percentual_desconto (float): Percentual de desconto (0 <= percentual <= 100).
+
+    Retorna:
+    - float: Valor do desconto calculado.
+    - ValueError: Se o percentual de desconto for inválido.
+
+    Exemplos:
+    >>> calcular_desconto(100, 10)
+    10.0
+    >>> calcular_desconto(200, 50)
+    100.0
+    >>> calcular_desconto(50, 200)
+    ValueError: Percentual de desconto inválido.
+    """
+    if percentual_desconto < 0 or percentual_desconto > 100:
+        raise ValueError("Percentual de desconto inválido.")
+    return valor_total * (percentual_desconto / 100)
+```
+
+**Professor:**  
+Vamos entender quais são os **casos regulares** e os **valores de fronteira** para esta função.
+
+**Pergunta para a turma:**  
+- Quais são os casos regulares que devem ser testados?
+- Quais são os valores de fronteira?
+
+**Respostas esperadas:**  
+- Casos regulares: desconto de 10%, 25%, 50%.  
+- Valores de fronteira: desconto de 0%, 100%, e valores inválidos (como -10 ou 150).
+
+---
+
+### **3. Introdução aos Testes Unitários com `unittest` (10 minutos)**
+
+**Professor:**  
+Vamos usar o módulo `unittest` para escrever nossos testes. Cada teste deve verificar se a função retorna o valor esperado ou se lança a exceção correta.
+
+**Exemplo de teste (em tela):**
+
+```python
+import unittest
+
+class TestCalcularDesconto(unittest.TestCase):
+    def test_desconto_regular(self):
+        resultado = calcular_desconto(100, 10)
+        self.assertEqual(resultado, 10.0)
+
+    def test_desconto_fronteira_0(self):
+        resultado = calcular_desconto(200, 0)
+        self.assertEqual(resultado, 0.0)
+
+    def test_desconto_fronteira_100(self):
+        resultado = calcular_desconto(300, 100)
+        self.assertEqual(resultado, 300.0)
+
+    def test_desconto_invalido(self):
+        with self.assertRaises(ValueError):
+            calcular_desconto(100, 150)
+```
+
+**Professor:**  
+Vamos entender cada parte desse teste:
+
+- `setUp()` (não usado aqui, mas opcional) para preparar o ambiente.
+- `test_desconto_regular`: Testa um caso normal.
+- `test_desconto_fronteira_0`: Testa o desconto de 0%.
+- `test_desconto_fronteira_100`: Testa o desconto de 100%.
+- `test_desconto_invalido`: Testa se uma exceção é lançada para um valor inválido.
+
+---
+
+### **4. Atividade em Duplas (20 minutos)**
+
+**Professor:**  
+Agora vocês vão trabalhar em duplas. Cada dupla receberá:
+
+- Um computador com Python 3 e o módulo `unittest` instalado.
+- A função `calcular_desconto` com seu contrato.
+- Um script para rodar os testes.
+
+**Instruções para as duplas:**
+
+1. Crie uma nova pasta para o projeto e crie um arquivo chamado `test_calcular_desconto.py`.
+2. Escreva testes unitários para:
+   - Casos regulares: 10%, 25%, 50%.
+   - Valores de fronteira: 0%, 100%, -10%, 150%.
+3. Adicione também um teste para um valor inválido, como `calcular_desconto(100, -10)` e verifique se uma exceção é lançada.
+4. Execute os testes no terminal com o comando:
+   ```bash
+   python -m unittest test_calcular_desconto.py
+   ```
+5. Faça uma breve análise dos resultados.
+
+---
+
+### **5. Apresentação e Avaliação (5 minutos)**
+
+**Professor:**  
+Vamos escolher 2 duplas para apresentar seus testes e explicar:
+
+- O que foi testado.
+- Os valores esperados.
+- Os resultados obtidos.
+
+**Exemplo de apresentação:**
+
+> "Nossa dupla testou os casos regulares de 10%, 25% e 50%. Por exemplo, para um valor de 100 com desconto de 10%, o resultado esperado foi 10.0. Rodamos os testes e todos passaram. Também testamos o desconto de 100% e o resultado foi 300.0. No caso de um valor inválido, como 150%, o teste esperava que uma exceção fosse lançada, e isso aconteceu."
+
+**Professor:**  
+Vocês estão fazendo um excelente trabalho! Aprender a escrever testes unitários é essencial para garantir que o código funcione conforme o contrato definido. Lembrem-se: testes claros e bem estruturados são a base da qualidade do software.
+
+---
+
+### **6. Encerramento (5 minutos)**
+
+**Professor:**  
+Agradecemos pela participação e pelo esforço em implementar os testes unitários. Lembrem-se de que a prática constante com testes é fundamental para o desenvolvimento de software confiável e bem estruturado.
+
+**Tarefa para casa:**  
+- Revisar os testes implementados.
+- Criar uma versão completa do arquivo `test_calcular_desconto.py`.
+- Executar os testes e documentar os resultados.
+
+**Até a próxima aula!** 🚀
+
+--- 
+
+**Observação:**  
+Este plano de aula pode ser adaptado conforme o ritmo da turma e as necessidades do curso. O objetivo é introduzir os alunos ao conceito de testes unitários e ao uso da biblioteca `unittest` no Python, com foco em uma função real e com contrato bem definido.

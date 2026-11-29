@@ -1,0 +1,116 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** GROUP BY com COUNT em SQL  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Objetivo:** Ao final da aula, o estudante deverá escrever uma consulta SQL que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Introduzir o conceito de agrupamento e contagem em SQL.
+
+- **Aula introdutória:**  
+  - O professor apresenta o conceito de **GROUP BY** como uma cláusula que permite agrupar registros com valores iguais em uma coluna.  
+  - Introduz a função **COUNT()** como uma maneira de contar o número de registros em cada grupo.  
+  - Exemplo: "Com GROUP BY, podemos contar quantos pedidos cada cliente fez."
+
+- **Contexto prático:**  
+  - A tabela "pedidos" contém registros de pedidos feitos por clientes.  
+  - O objetivo é agrupar esses registros pelo identificador do cliente e contar quantos pedidos cada um fez.
+
+---
+
+### **2. Explicação da consulta (10 minutos)**
+
+**Objetivo:** Explicar a estrutura da consulta SQL com GROUP BY e COUNT.
+
+- **Professor:**  
+  - Mostra a estrutura da consulta:  
+    ```sql
+    SELECT cliente_id, COUNT(*) AS quantidade_pedidos
+    FROM pedidos
+    GROUP BY cliente_id;
+    ```
+
+- **Explicação detalhada:**  
+  - **cliente_id:** coluna de agrupamento.  
+  - **COUNT(*) AS quantidade_pedidos:** conta o número de registros em cada grupo.  
+  - **GROUP BY cliente_id:** agrupa os registros com o mesmo valor de cliente_id.
+
+- **Apoio visual:**  
+  - Professor exibe a tabela "pedidos" com dados de exemplo no quadro.  
+  - Ilustra como os registros são agrupados e contados.
+
+---
+
+### **3. Exercício em duplas (20 minutos)**
+
+**Objetivo:** Os alunos aplicam o conhecimento em duplas, escrevendo a consulta e gerando a tabela de contagem.
+
+- **Instruções do professor:**  
+  - Cada dupla recebe um conjunto de dados de exemplo da tabela "pedidos" no SQLite.  
+  - Os alunos devem escrever a consulta SQL que agrupa os pedidos por cliente_id e conta a quantidade de pedidos.  
+  - Após escrever a consulta, os alunos devem executá-la no SQLite e copiar a tabela de contagens.
+
+- **Apoio:**  
+  - Professor disponibiliza a tabela "pedidos" com dados de exemplo no quadro.  
+  - Os alunos podem usar o SQLite para testar suas consultas.
+
+- **Avaliação por parte do professor:**  
+  - Verifica se a consulta está correta (agrupamento e contagem).  
+  - Verifica se a tabela de contagem está correta, com base nos dados da tabela.
+
+---
+
+### **4. Discussão e correção (10 minutos)**
+
+**Objetivo:** Discutir as respostas, corrigir eventuais erros e reforçar o conceito.
+
+- **Professor:**  
+  - Seleciona algumas duplas para compartilhar suas consultas e resultados.  
+  - Explica os erros comuns, se houver (ex.: esquecer de usar GROUP BY, usar COUNT(*) em colunas não agrupadas).  
+  - Destaca a importância do uso de GROUP BY e COUNT() para análise de dados.
+
+- **Reforço:**  
+  - Professor reforça a estrutura da consulta e a diferença entre agrupamento e contagem.  
+  - Apresenta um exemplo de resultado esperado com base nos dados da tabela.
+
+---
+
+### **5. Conclusão (5 minutos)**
+
+**Objetivo:** Consolidar o aprendizado e orientar a entrega final.
+
+- **Resumo:**  
+  - O professor resumem a aula:  
+    - A consulta com GROUP BY e COUNT permite agrupar registros e contar os elementos de cada grupo.  
+    - A estrutura é simples, mas fundamental para análise de dados.  
+    - O resultado da consulta deve mostrar a quantidade de pedidos por cliente.
+
+- **Entrega:**  
+  - Os alunos deverão entregar:  
+    - A consulta SQL escrita.  
+    - A tabela de contagem gerada com os dados da tabela "pedidos".  
+  - O professor orienta que a tabela de contagem deve mostrar o cliente_id e a quantidade de pedidos.
+
+---
+
+### **Recursos utilizados:**
+
+- **Computador com SQLite:** para execução das consultas.  
+- **Tabela "pedidos" com dados de exemplo:** disponibilizada pelo professor.  
+- **Quadro:** para ilustrar a tabela e as consultas.  
+- **Ferramenta de execução de SQL:** SQLite Browser ou outra interface.  
+
+---
+
+### **Avaliação:**
+
+- **Consulta SQL:** correta e com uso adequado de GROUP BY e COUNT.  
+- **Tabela de contagem:** deve conter os dados corretos, com base nos dados da tabela "pedidos".  
+- **Entrega:** realizada dentro do prazo e com clareza.  
+
+--- 
+
+**Fim da aula.**

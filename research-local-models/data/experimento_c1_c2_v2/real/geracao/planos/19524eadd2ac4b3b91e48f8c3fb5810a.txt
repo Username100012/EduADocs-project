@@ -1,0 +1,36 @@
+Aqui está um plano de aula em português para a graduação em Computação, focando no tópico da modelagem entidade-relacionamento de um sistema de empréstimos de biblioteca:
+
+### Tópico: O sistema de empréstimos de biblioteca
+
+#### Objetivos de Aprendizagem:
+
+- Construir um diagrama entidade-relacionamento que represente entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.
+- Entender as regras e princípios que governam o sistema de empréstimos de biblioteca.
+- Avaliar a capacidade do estudante de representar e analisar um sistema complexo.
+
+#### Duração: 50 minutos
+
+#### Metodologia:
+
+1. **Exposição Dialogada (15 minutos):**
+   - Inicie a aula expondo o sistema de empréstimos de biblioteca, mostrando como ele funciona, quais são as principais funções e como ele é implementado.
+   - Em seguida, apresente a ideia de modelagem entidade-relacionamento para o sistema, destacando o que são as entidades, relações, atributos e cardinalidades.
+
+2. **Resolução de Exercícios em Duplas (25 minutos):**
+   - Participe de grupos de dois estudantes, onde cada grupo será representado por um personagem de um sistema de empréstimos de biblioteca.
+   - Os grupos devem construir um diagrama entidade-relacionamento para o sistema de empréstimos de biblioteca, seguindo as regras apresentadas durante a exposição.
+   - Em seguida, os grupos devem justificar duas cardinalidades com base nas regras do sistema, mostrando como elas são aplicadas e justificadas.
+
+3. **Avaliação (10 minutos):**
+   - Os professores ou assessores devem avaliar a construção dos diagramas e justificativas dos grupos, questionando se as cardinalidades foram aplicadas corretamente e se o sistema de empréstimos de biblioteca foi representado de forma clara e precisa.
+
+#### Recursos Utilizados:
+
+- Descrição do sistema de empréstimos de biblioteca (papel e lápis)
+- Quadro para desenhar o diagrama entidade-relacionamento
+- Pôster com as regras e princípios do sistema de empréstimos de biblioteca
+
+#### Avaliação:
+
+- O processo de construção e justificação do diagrama entidade-relacionamento será avaliado.
+- O número e a precisão das justificativas para as cardinalidades serão avaliadas.

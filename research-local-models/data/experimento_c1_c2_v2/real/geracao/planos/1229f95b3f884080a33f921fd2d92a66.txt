@@ -1,0 +1,165 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Testes Unitários de uma Função de Cálculo de Desconto em Python  
+**Duração:** 50 minutos  
+**Objetivo Geral:**  
+Familiarizar os estudantes com a prática de testes unitários em Python, utilizando o framework `unittest`, para validar uma função de cálculo de desconto conforme seu contrato.
+
+---
+
+### **1. Introdução (10 minutos)**
+
+**Professor:**  
+Boa tarde, turma! Hoje vamos falar sobre um aspecto fundamental da programação: **testes unitários**. O que é isso? Bem, testes unitários são pequenos testes que verificam se uma função ou módulo funciona conforme o esperado.
+
+**Pergunta para a turma:**  
+Vocês já ouviram falar em *contrato de uma função*? Qual é a sua definição?
+
+**Resposta esperada:**  
+O contrato de uma função define os **parâmetros de entrada**, o **comportamento esperado** e os **resultados esperados**.
+
+**Professor:**  
+Exatamente! Hoje, vamos aplicar isso em prática. Vamos testar uma função que calcula descontos. Vamos ver como escrever testes unitários para verificar tanto casos regulares quanto casos de fronteira.
+
+---
+
+### **2. Revisão Teórica (10 minutos)**
+
+**Professor:**  
+Vamos relembrar brevemente o que é um teste unitário.
+
+- **Teste unitário** é um teste que verifica se uma **função** funciona como esperado.
+- Usamos o framework `unittest` para isso em Python.
+- Cada teste deve:
+  - Verificar se a função recebe os parâmetros corretos.
+  - Verificar se o resultado é o esperado.
+- **Casos regulares:** valores dentro da faixa esperada.
+- **Casos de fronteira:** valores mínimos, máximos, ou valores que podem gerar erros.
+
+**Professor:**  
+Vamos supor que temos uma função chamada `calcular_desconto(valor, percentual)` que retorna o desconto calculado. O contrato da função é:
+- `valor`: float, deve ser >= 0
+- `percentual`: float, entre 0 e 100
+- Retorna: float, o valor do desconto
+
+**Pergunta para a turma:**  
+Quais são os casos regulares e casos de fronteira que vocês podem pensar?
+
+**Respostas esperadas:**
+- Casos regulares: `valor = 100`, `percentual = 10`
+- Casos de fronteira: `valor = 0`, `valor = 1000`, `percent,ual = 0`, `percentual = 100`
+
+---
+
+### **3. Prática em Duplas (20 minutos)**
+
+**Professor:**  
+Agora, vamos trabalhar em duplas. Cada dupla terá um computador com Python 3 e o módulo `unittest` instalado.
+
+**Passo 1:**  
+Cada dupla vai implementar a função `calcular_desconto(valor, percentual)` com o contrato acima.
+
+**Passo 2:**  
+Depois, elas devem escrever testes unitários com `unittest` para verificar:
+- Casos regulares (ex: valor = 100, percentual = 10)
+- Casos de fronteira (ex: valor = 0, percentual = 100)
+
+**Instruções:**
+- Cada dupla deve criar um arquivo `.py` com a função e os testes.
+- Eles devem executar os testes e observar os resultados.
+- Eles devem explicar os valores esperados e os resultados obtidos.
+
+**Professor:**  
+Vamos ver um exemplo de código.
+
+```python
+def calcular_desconto(valor, percentual):
+    if valor < 0:
+        raise ValueError("Valor não pode ser negativo.")
+    if percentual < 0 or percentual > 100:
+        raise ValueError("Percentual deve estar entre 0 e 100.")
+    return valor * (percentual / 100)
+```
+
+**Professor:**  
+Agora, vamos ver como escrever os testes.
+
+```python
+import unittest
+
+class TestCalcularDesconto(unittest.TestCase):
+    def test_caso_regular(self):
+        resultado = calcular_desconto(100, 10)
+        self.assertEqual(resultado, 10)
+
+    def test_caso_fronteira_valor_0(self):
+        resultado = calcular_desconto(0, 10)
+        self.assertEqual(resultado, 0)
+
+    def test_caso_fronteira_percentual_100(self):
+        resultado = calcular_desconto(100, 100)
+        self.assertEqual(resultado, 100)
+
+    def test_caso_fronteira_percentual_0(self):
+        resultado = calcular_desconto(100, 0)
+        self.assertEqual(resultado, 0)
+
+    def test_erro_valor_negativo(self):
+        with self.assertRaises(ValueError):
+            calcular_desconto(-10, 10)
+
+    def test_erro_percentual_acima_100(self):
+        with self.assertRaises(ValueError):
+            calcular_desconto(100, 101)
+
+    def test_erro_percentual_abaixo_0(self):
+        with self.assertRaises(ValueError):
+            calcular_desconto(100, -5)
+```
+
+---
+
+### **4. Apresentação e Avaliação (10 minutos)**
+
+**Professor:**  
+Agora, as duplas vão apresentar seus testes e resultados.
+
+**Instruções para as duplas:**
+- Explicar o que cada teste verifica.
+- Executar os testes e mostrar os resultados.
+- Explicar o que esperavam e o que obteram.
+
+**Professor:**  
+Avaliação:
+- A entrega será feita em formato de arquivo `.py` com a função e os testes.
+- Os estudantes devem executar os testes e explicar os resultados de um caso regular e um caso de fronteira.
+
+---
+
+### **5. Encerramento (5 minutos)**
+
+**Professor:**  
+Hoje aprendemos a escrever testes unitários para uma função de cálculo de desconto. Isso é essencial para garantir que a nossa lógica está correta e que a função funciona conforme o contrato.
+
+**Pergunta final para a turma:**  
+Por que é importante testar os casos de fronteira?
+
+**Resposta esperada:**  
+Porque é lá que muitos erros podem surgir, e os testes garantem que a função não falhe em situações extremas.
+
+**Professor:**  
+Muito obrigado e até a próxima aula!
+
+---
+
+### **Materiais Necessários:**
+- Computadores com Python 3 e `unittest` instalado
+- Quadro branco ou lousa
+- Acesso à internet (opcional)
+
+### **Avaliação:**
+- Entrega e execução dos testes unitários
+- Explicação dos valores esperados e dos resultados obtidos em um caso regular e um caso de fronteira
+
+---
+
+**Aula concluída com sucesso!** 🚀

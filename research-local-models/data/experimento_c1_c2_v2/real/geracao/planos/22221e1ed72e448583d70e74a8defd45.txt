@@ -1,0 +1,81 @@
+## Plano de Aula: Modelagem Entidade-Relacionamento (MER) para Sistema de Empréstimos de Biblioteca
+
+**Disciplina:** Banco de Dados / Sistemas de Informação
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Modelagem Entidade-Relacionamento (MER) de um Sistema de Empréstimos de Biblioteca
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral:** Capacitar os estudantes a aplicar os conceitos de Modelagem Entidade-Relacionamento (MER) para representar um sistema de informação do mundo real (neste caso, um sistema de empréstimos de biblioteca).
+
+**Objetivo Específico (Aprendizagem):** Ao final da aula, o estudante deverá construir um diagrama Entidade-Relacionamento que represente corretamente as entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.
+
+### 2. Conteúdo Programático
+
+* Revisão de Conceitos Fundamentais de MER (Entidade, Atributo, Chave Primária, Relacionamento, Cardinalidade).
+* Análise do Requisito do Sistema (Sistema de Empréstimos de Biblioteca).
+* Construção do Diagrama MER (Notação escolhida, ex: Chen ou UML simplificado).
+
+### 3. Metodologia
+
+A aula será conduzida em duas fases principais:
+
+1. **Exposição Dialogada (Teoria e Aplicação Guiada):** Apresentação dos conceitos e aplicação imediata ao problema, com interação constante com os alunos.
+2. **Resolução de Exercícios em Duplas (Prática):** Os alunos aplicarão o conhecimento adquirido em um cenário prático, simulando a modelagem real.
+
+### 4. Recursos e Materiais
+
+* **Para o Professor:** Quadro branco/projetor, pincel/giz, slides (opcional, para reforço conceitual).
+* **Para os Alunos:** Papel sulfite/cartolina, lápis, canetas.
+
+---
+
+### 5. Cronograma Detalhado (50 Minutos)
+
+| Tempo (Minutos) | Fase da Aula | Atividade do Professor | Atividade do Aluno | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0 - 10 min** | **Introdução e Revisão Conceitual** | Apresentar o tema (MER). Revisar rapidamente: O que é Entidade? O que é Atributo? Qual a diferença entre 1:1, 1:N e N:M? Apresentar o cenário da Biblioteca. | Participação na revisão, anotações dos conceitos chave. | Quadro, Lápis. |
+| **10 - 25 min** | **Exposição Dialogada (Modelagem Guiada)** | Analisar o sistema de biblioteca passo a passo: Quais são as entidades (Livros, Usuários, Empréstimos)? Quais são os atributos de cada uma? Como o Usuário se relaciona com o Livro (Empréstimo)? Definir as regras de negócio (ex: Um livro pode ser emprestado por vários usuários ao longo do tempo, mas em um dado momento, só um). Desenhar o MER no quadro, justificando as cardinalidades. | Observação atenta, participação em perguntas de clarificação ("Este atributo deve ser chave?"). | Quadro. |
+| **25 - 30 min** | **Transição e Organização** | Instruir os alunos a formarem duplas. Distribuir o enunciado do exercício prático (ou reforçar o cenário inicial). | Formação das duplas e organização dos materiais de trabalho. | Papel, Lápis. |
+| **30 - 45 min** | **Resolução em Duplas (Prática)** | Circular pela sala, atuando como mediador. Sanar dúvidas pontuais sobre o *modelo* (não sobre a sintaxe do software). Incentivar a discussão entre os pares. | Construção do Diagrama MER completo para o sistema de biblioteca, definindo entidades, atributos e relacionamentos. | Papel, Lápis. |
+| **45 - 50 min** | **Conclusão e Avaliação** | Recolher os diagramas. Apresentar o critério de avaliação: "O diagrama deve estar completo e, obrigatoriamente, você deve justificar duas das cardinalidades escolhidas com base nas regras do sistema." Breve fechamento da aula. | Entrega do diagrama e anotações sobre a justificativa. | Diagrama construído. |
+
+---
+
+### 6. Detalhamento do Cenário (Para o Professor Usar)
+
+**Sistema:** Sistema de Empréstimos de Biblioteca.
+
+**Requisitos Mínimos (para guiar a modelagem):**
+
+1.  A biblioteca possui **Livros**, cada um com Título, ISBN (chave primária), Ano de Publicação e Quantidade de Cópias.
+2.  A biblioteca tem **Usuários** (membros), cada um com ID do Usuário (chave primária), Nome, CPF e Email.
+3.  Um **Empréstimo** registra qual Livro foi emprestado, para qual Usuário, a data do empréstimo e a data de devolução prevista.
+4.  **Regras de Negócio:**
+    *   Um Livro pode ter múltiplas cópias.
+    *   Um Usuário pode realizar múltiplos empréstimos.
+    *   Um Empréstimo específico está ligado a *uma* cópia de um Livro e *um* Usuário.
+
+**Espera-se que os alunos identifiquem:**
+
+*   **Entidades:** Usuário, Livro, Empréstimo.
+*   **Relacionamentos:** Usuário $\leftrightarrow$ Empréstimo, Livro $\leftrightarrow$ Empréstimo.
+*   **Cardinalidades Chave para Justificativa:**
+    *   *Exemplo 1:* Um Usuário pode ter **muitos** Empréstimos (1:N).
+    *   *Exemplo 2:* Um Livro pode participar de **muitos** Empréstimos ao longo do tempo (N:M implícito, dependendo de como o Empréstimo é modelado).
+
+### 7. Avaliação (Formativa e Somativa)
+
+**Instrumento:** Entrega do Diagrama MER (Desenho manual).
+
+**Critérios de Avaliação (Peso 100%):**
+
+1. **Estrutura Correta (50%):** Identificação correta das entidades e atributos.
+2. **Relacionamentos e Cardinalidades (30%):** Representação correta dos vínculos e dos tipos de cardinalidade (1:1, 1:N, N:M).
+3. **Justificativa Teórica (20%):** Apresentação de um texto breve justificando duas cardinalidades específicas com base nas regras de negócio fornecidas no cenário.
+
+---
+**Observação ao Professor:** Este plano é denso. Se a turma for iniciante em MER, é crucial dedicar mais tempo na fase de Exposição Dialogada, usando analogias do cotidiano antes de aplicar ao sistema de biblioteca.

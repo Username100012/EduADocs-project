@@ -1,0 +1,67 @@
+**Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+**Objetivo de Aprendizagem:**
+
+- Ao final da aula, o estudante deverá redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+
+**Duração da Aula:** 50 minutos
+
+**Metodologia:**
+
+- **Exposição Dialogada:** Durante a aula, o professor explicará o sistema de biblioteca que será abordado no período.
+- **Resolução de Exercícios em Duplas:** Os alunos trabalharão em duplas para resolver exercícios que incluem a classificação de requisitos funcionais e não funcionais.
+
+**Materiais Necessários:**
+
+- Descrição de um sistema de biblioteca
+- Modelo de Tabela de Requisitos
+- Papel
+- Lápis
+- Quadro
+
+**Plano de Aula:**
+
+**Parte 1: Introdução e Discussão (10 minutos)**
+
+1.  Introdução ao tópico: Requisitos funcionais e não funcionais de um sistema de biblioteca.
+2.  Discussão sobre os requisitos: Importância de requisitos funcionais e não funcionais no desenvolvimento de sistemas.
+
+**Parte 2: Descrição do Sistema de Biblioteca (15 minutos)**
+
+1.  Descrição do sistema de biblioteca: Exponha os componentes principais do sistema, como a biblioteca, o sistema de gerenciamento de bibliotecas e o sistema de gerenciamento de recursos.
+2.  Exemplos de como o sistema de biblioteca poderia ser implementado.
+
+**Parte 3: Requisitos Funcionais (20 minutos)**
+
+1.  Requisitos Funcionais: Explique os requisitos funcionais de um sistema de biblioteca.
+2.  Exemplos de Requisitos Funcionais: Exponha exemplos de requisitos funcionais, como a requisito para a biblioteca, o requisito para a gerenciamento de bibliotecas e o requisito para a gerenciamento de recursos.
+3.  Atuação dos requisitos funcionais no sistema de biblioteca.
+
+**Parte 4: Requisitos Não Funcionais (15 minutos)**
+
+1.  Requisitos Não Funcionais: Explique os requisitos não funcionais de um sistema de biblioteca.
+2.  Exemplos de Requisitos Não Funcionais: Exponha exemplos de requisitos não funcionais, como a requisito para o sistema de gerenciamento de bibliotecas ser responsável para a gerenciamento de bibliotecas de diferentes níveis (instalado, compartilhado e online), o requisito para o sistema de gerenciamento de recursos ser capaz de gerenciar diferentes tipos de recursos, e o requisito para a biblioteca ser capaz de fornecer uma experiência de acesso lógica e segura.
+
+**Parte 5: Classificação dos Requisitos (10 minutos)**
+
+1.  Classificação dos Requisitos: Redigam e classifiquem os requisitos funcionais e não funcionais.
+2.  Exemplos de como classificar os requisitos.
+
+**Parte 6: Resolução de Exercícios em Duplas (20 minutos)**
+
+1.  Os alunos trabalharão em duplas para resolver exercícios que incluem a classificação de requisitos funcionais e não funcionais.
+2.  Exercícios: Os alunos trabalharão em duplas para resolver exercícios que incluem a classificação de requisitos funcionais e não funcionais.
+
+**Parte 7: Avaliação (10 minutos)**
+
+1.  Avaliação: O estudante deverá entregar uma tabela com os quatro requisitos, sua classificação e um critério verificável de atendimento para cada requisito.
+2.  Exemplo: O estudante deverá entregar uma tabela com os seguintes requisitos: 
+ *   Requisito 1: A biblioteca será responsável por gerenciar o acesso e a disponibilidade dos livros.
+ *   Requisito 2: O sistema de gerenciamento de bibliotecas será capaz de gerenciar a quantidade de livros disponíveis na biblioteca.
+ *   Requisito 3: O sistema de gerenciamento de recursos será capaz de gerenciar diferentes tipos de recursos, como livros, acessos e recursos.
+ *   Requisito 4: A biblioteca será capaz de fornecer uma experiência de acesso lógica e segura para os usuários.
+2.  Exemplo: O estudante deverá entregar uma tabela com os seguintes requisitos: 
+ *   Requisito 1: A biblioteca será responsável por gerenciar o acesso e a disponibilidade dos livros.
+ *   Requisito 2: O sistema de gerenciamento de bibliotecas será capaz de gerenciar a quantidade de livros disponíveis na biblioteca.
+ *   Requisito 3: O sistema de gerenciamento de recursos será capaz de gerenciar diferentes tipos de recursos, como livros, acessos e recursos.
+ *   Requisito 4: A biblioteca será capaz de fornecer uma experiência de acesso lógica e segura para os usuários.

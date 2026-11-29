@@ -1,0 +1,53 @@
+**Plano de Aula: Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+**Objetivo:**
+
+*   Aprender a criar testes unitários para uma função de cálculo de desconto em Python utilizando a biblioteca unittest.
+*   Entender a importância dos testes unitários em garantir a qualidade do código.
+*   Aplicar os conhecimentos adquiridos na prática, implementando testes unitários para uma função de cálculo de desconto.
+
+**Duradação:** 50 minutos
+
+**Aula:**
+
+1.  **Introdução aos Testes Unitários (5 minutos)**
+    *   Explique a importância dos testes unitários em garantir a qualidade do código.
+    *   Demonstre como os testes unitários podem ajudar a detectar erros e melhorar a eficiência do código.
+2.  **Implementação da Função de Cálculo de Desconto (10 minutos)**
+    *   Introduza a função de cálculo de desconto, mostrando como ela foi implementada em Python.
+    *   Forneça o contrato e a implementação da função.
+    *   Asegure-se de que os alunos entendam como a função funciona.
+3.  **Introdução ao unittest (10 minutos)**
+    *   Demonstre como instalar a biblioteca unittest.
+    *   Exponha como criar um teste unitário utilizando a classe unittest.TestCase.
+    *   Mostre como criar um teste unitário específico para a função de cálculo de desconto.
+4.  **Resolução de Exercícios em Duplas (25 minutos)**
+    *   Divida os alunos em duplas e forneça quadros de trabalho com a função de cálculo de desconto e os testes unitários.
+    *   As duplas devem criar testes unitários para a função de cálculo de desconto, utilizando os valores esperados e os resultados obtidos em um caso regular e em um caso de fronteira.
+    *   Asegure-se de que os alunos entendam como criar testes unitários e como utilizar os valores esperados e os resultados obtidos.
+5.  **Discussão e Avaliação (10 minutos)**
+    *   Permita que as duplas compartilhem seus testes unitários e discuta os resultados obtidos.
+    *   Avaluem a qualidade dos testes unitários e fornecem feedback aos alunos.
+
+**Quadro de Trabalho:**
+
+|   | Desconto | Valor Esperado | Resultado Obtido |
+|   | --- | --- | --- |
+|   | 0% | 0 | 0 |
+|   | 20% | 0,20 | 0,20 |
+|   | 100% | 0 | 0 |
+|   | -10% | -0,1 | -0,1 |
+|   | 5% | 0,05 | 0,05 |
+
+**Valor de Fronteira:**
+
+*   Desconto de 0%: Não há desconto
+*   Desconto de 100%: Desconto total
+*   Desconto de -10%: Desconto de 10%
+*   Desconto de 5%: Desconto de 5%
+
+**Conclusão:**
+
+*   Reiterate a importância dos testes unitários em garantir a qualidade do código.
+*   Asegure-se de que os alunos entendam como criar testes unitários e como utilizar os valores esperados e os resultados obtidos.
+*   Aprovem os testes unitários e fornecam feedback aos alunos.

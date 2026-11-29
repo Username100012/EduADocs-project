@@ -1,0 +1,118 @@
+# Plano de Aula: Funções em Python – Parâmetros e Retorno
+
+**Disciplina:** Fundamentos de Programação / Algoritmos  
+**Nível:** Graduação em Computação  
+**Duração Total:** 50 minutos  
+**Tópico:** Definição de funções, parâmetros, tipos de dados e retorno de valores.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a sintaxe para definir uma função em Python (`def`).
+*   Diferenciar argumentos (parâmetros) de variáveis locais globais.
+*   Utilizar a palavra-chave `return` para enviar dados de volta ao bloco de código chamador.
+*   Implementar logicamente uma função que calcule a média aritmética de três notas recebidas como entrada.
+
+## 2. Materiais Necessários
+*   Computadores com Python 3 instalado e um editor de código (ex: VS Code, PyCharm ou Jupyter Notebook).
+*   Projetor/data-show para exibição do código no quadro virtual.
+*   Folhas de papel ou ambiente colaborativo (se for presencial) para anotações das duplas.
+
+---
+
+## 3. Cronograma Detalhado
+
+### Fase 1: Introdução e Conceitos Teóricos (15 minutos)
+**Metodologia:** Exposição Dialogada com o professor e participação da turma.
+
+1.  **Contextualização (5 min):**
+    *   O professor inicia perguntando: *"Como reutilizaríamos um código que calcula uma média várias vezes sem duplicar linhas?"*
+    *   Discussão rápida sobre a necessidade de modularidade no software.
+    *   Introdução do conceito de "Caixa Preta": A função recebe entradas, processa internamente e entrega uma saída.
+
+2.  **Sintaxe e Parâmetros (5 min):**
+    *   No quadro ou slide, o professor apresenta a estrutura básica:
+        ```python
+        def nome_funcao(parametro1, parametro2):
+            # corpo da função
+            return valor
+        ```
+    *   Explicação detalhada:
+        *   `def`: início da definição.
+        *   `parametros`: variáveis que existem apenas dentro da função (escopo local).
+        *   `return`: interrompe a execução e envia o valor para onde foi chamada. Sem `return`, a função retorna `None` por padrão.
+
+3.  **Aplicação ao Problema (5 min):**
+    *   Apresentação do desafio: Criar uma função `media_notas(n1, n2, n3)`.
+    *   Debate rápido: Qual seria o valor ideal para as variáveis dentro da função? (`(n1 + n2 + n3) / 3`).
+
+---
+
+### Fase 2: Demonstração Prática e Resolução Guiada (15 minutos)
+**Metodologia:** O professor escreve no quadro/virtual enquanto os estudantes acompanham.
+
+1.  **Implementação da Solução (7 min):**
+    *   O professor digita o código no editor de código projetado na tela:
+        ```python
+        def calcular_media(nota1, nota2, nota3):
+            """Calcula a média aritmética de três notas."""
+            soma = nota1 + nota2 + nota3
+            media = soma / 3
+            return media
+        ```
+    *   **Pontos de Atenção:** O professor destaca que `nota1`, `nota2` e `nota3` não existem fora da função. Se tentarmos usá-los antes de chamar a função, ocorrerá erro (`NameError`).
+
+2.  **Chamada da Função (8 min):**
+    *   Demonstrações ao vivo com diferentes cenários:
+        *   Cenário A: Notas exatas.
+        *   Cenário B: Lista vazia ou valores inválidos (breve menção sobre validação futura, focando agora apenas na lógica matemática).
+    *   Execução no interpretador Python para mostrar o retorno imediato.
+
+---
+
+### Fase 3: Prática em Duplas e Fixação (15 minutos)
+**Metodologia:** Resolução de exercícios em duplas.
+
+1.  **Distribuição da Tarefa:**
+    *   Os estudantes formam duplas.
+    *   **Desafio Principal:** Refazer a implementação da função `calcular_media` no seu próprio editor de código, garantindo que use nomes de parâmetros distintos e claros.
+    *   **Desafio de Expansão (Opcional para grupos mais rápidos):** Criar uma segunda função chamada `aprovado(media)` que retorne `True` se a média for maior ou igual a 6,0, e `False` caso contrário.
+
+2.  **Monitoramento:**
+    *   O professor circula pela sala (ou monitora o chat/canal de voz em ambiente virtual), verificando:
+        *   Se estão usando corretamente os parâmetros na definição.
+        *   Se estão utilizando a palavra `return`.
+        *   Se a lógica matemática está correta.
+
+---
+
+### Fase 4: Encerramento e Avaliação (5 minutos)
+**Metodologia:** Síntese rápida e submissão da tarefa.
+
+1.  **Revisão Rápida:**
+    *   O professor pede para que uma dupla leia seu código em voz alta, explicando o fluxo de dados (Entrada -> Processamento -> Saída).
+    *   Correção comum apontada: Esquecer o `return` ou calcular a média usando variáveis globais incorretas.
+
+2.  **Avaliação Final:**
+    *   Instrução formal: *"Para considerar a aula concluída com sucesso, cada estudante deve enviar (por email, repositório compartilhado ou chat), individualmente:"*
+        1.  O código completo da função `calcular_media`.
+        2.  Um script de teste contendo **três chamadas** à função com argumentos distintos (ex: uma nota alta, uma média baixa e uma média exata).
+        3.  A saída esperada de cada chamada impressa no terminal.
+
+**Exemplo do que será avaliado:**
+```python
+# Código entregue pelo aluno
+def calcular_media(n1, n2, n3):
+    return (n1 + n2 + n3) / 3
+
+print(calcular_media(7, 8, 9))      # Espera: 8.0
+print(calcular_media(5, 6, 7))      # Espera: 6.0
+print(calcular_media(10, 10, 10))   # Espera: 10.0
+```
+
+---
+
+## 4. Recursos Didáticos Complementares
+*   Sugestão de leitura rápida: Documentação oficial do Python (Python.org) sobre a palavra-chave `def`.
+*   Link para um editor online (Replit ou Google Colab) caso algum computador da turma não tenha o ambiente configurado imediatamente.

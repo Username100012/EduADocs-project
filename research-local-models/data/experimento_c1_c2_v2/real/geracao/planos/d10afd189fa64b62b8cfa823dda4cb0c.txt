@@ -1,0 +1,84 @@
+## Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação
+
+**Disciplina:** Programação Orientada a Objetos / Engenharia de Software (ou similar)
+**Tópico:** Refatoração por Extração de Função em Código Python com Duplicação
+**Nível de Ensino:** Graduação em Computação
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral:** Capacitar os estudantes a aplicar técnicas de refatoração de código para melhorar a legibilidade, manutenibilidade e aderência aos princípios de DRY (Don't Repeat Yourself) em Python.
+
+**Objetivo Específico (Ao final da aula):** Ao final da aula, o estudante deverá ser capaz de identificar trechos de código duplicados em um trecho de código Python e extrair uma função para encapsular essa lógica, garantindo que os resultados de testes de regressão permaneçam inalterados.
+
+### 2. Materiais e Recursos
+
+* **Hardware:** Computador com Python 3 instalado (ambiente de desenvolvimento sugerido: VS Code ou Jupyter Notebook).
+* **Software:** Código de exemplo contendo duplicação (fornecido pelo instrutor).
+* **Recursos Didáticos:** Projetor/Quadro branco, canetas/marcadores.
+* **Material de Apoio:** Arquivos de testes de regressão (funções de teste em `unittest` ou `pytest`).
+
+### 3. Metodologia (50 Minutos)
+
+A aula será dividida em três fases: **Exposição Dialogada** (Teoria e Demonstração), **Aplicação Prática em Duplas** (Exercício Guiado) e **Conclusão/Avaliação**.
+
+---
+
+### 4. Cronograma Detalhado (50 Minutos)
+
+| Tempo (Minutos) | Fase da Aula | Atividade do Professor | Atividade do Aluno | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0 - 10** | **Introdução e Conceituação (Exposição Dialogada)** | Apresentar o problema do código repetitivo (duplicação). Definir o conceito de **Refatoração** e o princípio **DRY**. Explicar o *porquê* refatorar (manutenibilidade, clareza). | Ouvir, anotar, fazer perguntas conceituais. | Quadro, Slides. |
+| **10 - 20** | **Demonstração Prática (Exposição Dialogada)** | Apresentar o *código problemático* (com duplicação). Demonstrar *passo a passo* como identificar a lógica repetida. Refatorar o código, extraindo a função, e **executar os testes de regressão** para provar que o comportamento não mudou. | Observar a demonstração, acompanhar a transformação do código. | Computador, Código Exemplo, Testes. |
+| **20 - 45** | **Resolução em Duplas (Prática Guiada)** | Distribuir o novo conjunto de código (mais complexo, mas com a mesma estrutura de duplicação). Orientar os grupos a identificar a duplicação, nomear a função extraída de forma clara e refatorar. Circular pela sala, dando suporte, focando na *qualidade* da extração e na *validação* dos testes. | Trabalhar em duplas, analisar o código, planejar a extração da função, codificar a refatoração e rodar os testes. | Computador, Código Duplicado, Testes de Regressão. |
+| **45 - 50** | **Conclusão e Avaliação (Discussão)** | Conduzir uma discussão rápida sobre as soluções encontradas. Recolher o material para avaliação. Reforçar a importância de **sempre testar** após uma refatoração. | Apresentar brevemente suas soluções (se solicitado) e organizar o material para entrega. | N/A. |
+
+---
+
+### 5. Detalhamento das Atividades
+
+#### 5.1. Exposição Dialogada (Teoria e Demonstração)
+
+**Foco:** Entender o custo da duplicação.
+**Perguntas-Chave para o Diálogo:**
+1. O que acontece se eu precisar mudar a lógica de cálculo em dois lugares diferentes? (Resposta esperada: Tenho que lembrar de mudar em ambos, e posso esquecer um).
+2. O que significa "manutenibilidade" em um código? (Resposta esperada: Facilidade de alterar ou corrigir bugs).
+3. Qual é o princípio DRY e como a extração de função ajuda a cumpri-lo?
+
+**Demonstração:** O instrutor pega um trecho de código onde, por exemplo, dois blocos diferentes calculam `taxa_final = valor * (1 + taxa_imposto)`. O instrutor mostra o processo:
+1. Isolar a lógica em um bloco.
+2. Definir a assinatura da função (`def calcular_taxa(valor, taxa):`).
+3. Substituir os blocos repetidos pela chamada à função.
+4. **Verificação:** Executar `assert`s ou testes unitários para garantir que os resultados são idênticos aos do código original.
+
+#### 5.2. Resolução em Duplas (Prática Guiada)
+
+**Tarefa para as Duplas:**
+Os estudantes receberão um código Python onde duas ou mais seções de lógica (ex: processamento de dados, cálculo de custo) são idênticas ou muito similares.
+
+**Instruções:**
+1. **Identificar:** Marcar visualmente onde a duplicação ocorre.
+2. **Nomear:** Dar um nome significativo para a função que será criada (ex: `processar_item`, `calcular_desconto`).
+3. **Extrair:** Mover o código repetido para dentro da função, garantindo que todos os argumentos necessários sejam passados.
+4. **Substituir:** Substituir os trechos duplicados pela chamada à nova função.
+5. **Validar:** Executar os testes de regressão fornecidos. Se os testes falharem, a refatoração está incorreta.
+
+### 6. Avaliação
+
+A avaliação será feita com base na entrega do trabalho realizado em dupla (ou individualmente, se preferível):
+
+**Critérios de Entrega:**
+1. **Código Original:** O trecho de código antes da refatoração.
+2. **Código Refatorado:** O trecho de código após a aplicação da extração de função.
+3. **Execução dos Testes:** Prova de que os testes de regressão foram executados com sucesso (ou um *print* indicando que passaram).
+4. **Justificativa Escrita (Curta):** Uma explicação clara de qual duplicação foi removida, qual função foi criada e por que essa extração melhora o código (ex: "Removi a duplicação do cálculo de impostos, criando a função `aplicar_imposto`, o que torna o código mais legível e centraliza a regra de negócio.").
+
+---
+
+### Observações do Instrutor
+
+* **Gestão do Tempo:** O tempo de 50 minutos é apertado. É crucial que a demonstração (10-20 min) seja concisa e direta.
+* **Foco:** Reforçar que refatoração **não** é correção de *bugs*. É melhoria estrutural.
+* **Escalabilidade:** Se o tempo permitir, introduzir brevemente o conceito de "funções auxiliares" vs. "métodos de classe" para enriquecer a discussão.

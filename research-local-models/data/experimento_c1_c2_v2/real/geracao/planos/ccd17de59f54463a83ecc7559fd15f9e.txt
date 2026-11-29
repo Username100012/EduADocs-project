@@ -1,0 +1,67 @@
+**Plano de Aula:**
+
+I. Introdução (5 minutos)
+
+- Breve apresentação do tópico: SELECT e WHERE em SQL.
+- Explicação do objetivo da aula: escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100.
+
+II. Exposição Dialogada (15 minutos)
+
+- Explicação detalhada sobre a sintaxe do SELECT:
+  - Qualidade de dados: seleção de dados
+  - Qualidade de consulta: sintaxe básica
+  - O que o WHERE faz?
+- Exemplo de consulta com dados de exemplo em SQLite.
+- Exercício: resolver os seguintes problemas de consultas:
+
+  - Qual é a consulta para selecionar todos os produtos com valor de preço maior que 50?
+  - Qual é a consulta para selecionar todos os produtos com valor de preço maior que 100 e idade maior que 25?
+
+III. Resolução de Exercícios em Duplas (30 minutos)
+
+- Exercícios em duplas:
+  - Estudantes do curso trabalham em duplas para resolver os exercícios.
+  - Exemplo de como trabalhar juntos para resolver o exercício de SQL.
+- Explicação de como trabalhar juntos:
+
+  - Objetivo: trabalhar juntos para resolver os exercícios de SQL.
+  - Exemplo de como trabalhar juntos:
+
+    - Dividem-se em duplas e trabalham juntas para resolver os exercícios.
+    - Exemplos de como o estudo de um problema pode ser dividido em tarefas para trabalhar em duplas.
+
+IV. Tabela de Produtos e Consulta (10 minutos)
+
+- Exposição sobre a tabela de produtos em SQLite.
+- Exemplo de como selecionar os produtos com preço superior a 100.
+- Exemplo de como excluir produtos que não se encaixam nos requisitos da consulta.
+
+V. Conclusão e Avaliação (5 minutos)
+
+- Conclusão: resumo dos pontos da aula.
+- Avaliação: os estudantes responderão à consulta SQL e a tabela resultante, explicando quais registros foram excluídos pelo filtro.
+
+**Exemplo de Consulta SQL:**
+
+```sql
+SELECT nome, preco
+FROM produtos
+WHERE preco > 100;
+```
+
+**Exemplo de Tabela de Produtos:**
+
+| nome | preco | idade | marca |
+| --- | --- | --- | --- |
+| Laticínio 1 | 120 | 20 | Conad |
+| Laticínio 2 | 150 | 30 | Nestlé |
+| Cachorro | 80 | 35 | Estrela Dasa |
+| Frango | 40 | 20 | Frango Peruano |
+
+**Exemplo de Seleção de Produtos com Preço Superior a 100:**
+
+```sql
+SELECT nome, preco
+FROM produtos
+WHERE preco > 100;
+```

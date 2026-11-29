@@ -1,0 +1,75 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Objetivo:**
+
+* Entender a sintaxe e o funcionamento do comando SELECT em SQL
+* Aprender a utilizar o operador WHERE para filtrar registros em uma consulta SQL
+* Aplicar a compreensão do SELECT e WHERE para criar uma consulta SQL que selecione registros com um critério específico
+
+**Duração da Aula:** 50 minutos
+
+**Conteúdo:**
+
+I. Introdução ao SELECT (5 minutos)
+
+* Apresentação do comando SELECT e sua importância em SQL
+* Exemplo de uso básico do comando SELECT
+* Discussão sobre a sintaxe do comando SELECT
+
+II. Funcionamento do SELECT (10 minutos)
+
+* Explicação detalhada do funcionamento do comando SELECT
+* Discussão sobre os tipos de seleção (select, all, distinct)
+* Exemplos de uso do comando SELECT com diferentes tipos de seleção
+
+III. Introdução ao WHERE (10 minutos)
+
+* Apresentação do operador WHERE e sua importância em SQL
+* Explicação detalhada do funcionamento do operador WHERE
+* Discussão sobre a sintaxe do operador WHERE
+
+IV. Uso do WHERE (10 minutos)
+
+* Exemplos de uso do operador WHERE em consultas SQL
+* Discussão sobre como utilizar o operador WHERE para filtrar registros
+* Exemplos de uso do operador WHERE com diferentes critérios
+
+V. Exercícios em Duplas (15 minutos)
+
+* Distribuição dos alunos em duplas
+* Distribuição de um conjunto de dados em um banco de dados SQLite
+* Cada dupla deve criar uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100
+* Duplas devem explicar sua consulta e mostrar a tabela resultante
+
+VI. Avaliação (5 minutos)
+
+* Os alunos devem entregar a consulta SQL e a tabela resultante
+* A avaliação será feita com base na consulta SQL e na explicação da tabela resultante
+* A avaliação também considerará a habilidade dos alunos em explicar por que alguns registros foram excluídos pelo filtro do preço
+
+**Tabela de Produtos com Dados de Exemplo:**
+
+| Nome | Preço |
+| --- | --- |
+| Produto 1 | 50 |
+| Produto 2 | 150 |
+| Produto 3 | 200 |
+| Produto 4 | 300 |
+| Produto 5 | 400 |
+
+**Exemplo de Consulta SQL:**
+
+SELECT Nome, Preço FROM Produtos WHERE Preço > 100
+
+**Resposta Esperada:**
+
+| Nome | Preço |
+| --- | --- |
+| Produto 2 | 150 |
+| Produto 3 | 200 |
+| Produto 4 | 300 |
+| Produto 5 | 400 |
+
+**Explicação:**
+
+A consulta SQL seleciona o nome e o preço dos produtos com preço superior a 100. Os registros de Produto 1 e Produto 4 foram excluídos porque seu preço não é superior a 100.

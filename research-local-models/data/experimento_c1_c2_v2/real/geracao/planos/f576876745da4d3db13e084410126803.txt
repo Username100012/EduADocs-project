@@ -1,0 +1,85 @@
+**Plano de Aula – Computação (Graduação)**  
+**Título:** Estruturas Condicionais em Python  
+**Tópico:** Implementação de `if/elif/else` para classificação de números inteiros  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada + resolução de exercícios em duplas  
+**Materiais:**  
+- Computador com Python 3 instalado  
+- Editor de código (ex: VS Code, PyCharm, IDLE)  
+- Enunciado do problema impresso  
+- Quadro branco  
+
+---
+
+### **1. Introdução (10 minutos)**  
+**Objetivo:** Ativar o conhecimento prévio sobre operações básicas e a necessidade de tomar decisões em programação.  
+**Atividade:**  
+- O professor pergunta: *“Como você decide se um número é maior ou menor que outro?”*  
+- Discussão em voz alta: “Usamos comparações como >, <, ==?”  
+- Explicação breve: “Na programação, usamos estruturas condicionais para tomar decisões com base em comparações.”  
+- Apresentação do enunciado: “Implemente um programa que receba um número inteiro e o classifique como POSITIVO, NEGATIVO ou ZERO.”  
+
+---
+
+### **2. Exposição Dialogada (15 minutos)**  
+**Objetivo:** Explicar a estrutura `if/elif/else` com exemplos no quadro.  
+**Atividade:**  
+- O professor apresenta a estrutura em Python:  
+  ```python
+  if número > 0:
+      print("Positivo")
+  elif número < 0:
+      print("Negativo")
+  else:
+      print("Zero")
+  ```  
+- Explicação:  
+  - `if` → verifica se a condição é verdadeira.  
+  - `elif` → verifica se a condição é verdadeira *após* o `if` anterior.  
+  - `else` → executa quando nenhuma das condições anteriores é verdadeira.  
+- Exemplo de execução:  
+  - Número = 5 → Saída: “Positivo”  
+  - Número = -3 → Saída: “Negativo”  
+  - Número = 0 → Saída: “Zero”  
+- Perguntas ao aluno:  
+  - “O que acontece se o número for 0? Por que não sai ‘Positivo’?”  
+  - “Por que usamos `elif` e não outra `if`?”  
+
+---
+
+### **3. Resolução de Exercícios em Duplas (25 minutos)**  
+**Objetivo:** Aplicar o conceito em pares, promovendo colaboração e prática.  
+**Atividade:**  
+- Formar duplas.  
+- Cada dupla recebe um computador e o editor de código.  
+- Enunciado: “Receba um número inteiro via entrada (`input()`) e imprima:  
+  - 'Positivo' se o número for maior que 0  
+  - 'Negativo' se o número for menor que 0  
+  - 'Zero' se o número for igual a 0”  
+- Dicas:  
+  - Use `int(input(...))` para converter a entrada para inteiro.  
+  - Não esqueça o `else` para o zero.  
+- Monitoramento: O professor circula, ajuda com dúvidas.  
+
+---
+
+### **4. Conclusão (5 minutos)**  
+**Objetivo:** Reforçar o aprendizado e preparar para a avaliação.  
+**Atividade:**  
+- Revisão rápida:  
+  - “Qual a saída do programa com entrada 0?”  
+  - “O que acontece se o número for 0? Por que não é ‘Positivo’?”  
+- Aviso: A avaliação será por entrega do código e execução com os três casos (positivo, negativo, zero).  
+- Mensagem final: “Estruturas condicionais são fundamentais para tomar decisões em programação. Pratique com diferentes entradas!”  
+
+---
+
+**Avaliação:**  
+- **Critério 1:** Código correto (com `if`, `elif`, `else`).  
+- **Critério 2:** Execução demonstrada com:  
+  - Número positivo → Saída “Positivo”  
+  - Número negativo → Saída “Negativo”  
+  - Número zero → Saída “Zero”  
+
+**Fim da aula.**

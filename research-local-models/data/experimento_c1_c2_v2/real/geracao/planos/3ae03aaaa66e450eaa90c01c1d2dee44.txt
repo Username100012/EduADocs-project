@@ -1,0 +1,76 @@
+## Plano de Aula: LEFT JOIN em SQL (Clientes e Pedidos)
+
+**Curso:** Graduação em Computação
+
+**Disciplina:** Banco de Dados / Sistemas de Banco de Dados (ou similar)
+
+**Tópico da Aula:** LEFT JOIN (Junção Esquerda)
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante deverá ser capaz de:
+
+* **Compreender** o conceito e a sintaxe do `LEFT JOIN` em SQL.
+* **Aplicar** o `LEFT JOIN` para combinar dados de duas tabelas (`Clientes` e `Pedidos`) de forma a listar todos os clientes, mesmo aqueles que não possuem pedidos.
+* **Escrever** uma consulta SQL funcional que atenda ao objetivo de listar todos os clientes e seus respectivos pedidos.
+
+### 2. Conteúdo Programático
+
+1. **Revisão Rápida:** Conceitos básicos de JOINs (INNER JOIN, OUTER JOIN).
+2. **Introdução ao LEFT JOIN:** Definição, sintaxe e propósito (preservar todos os registros da tabela da esquerda).
+3. **Exemplo Prático:** Demonstração passo a passo usando o cenário de Clientes e Pedidos.
+4. **Exercícios Guiados:** Prática em duplas para consolidação do conhecimento.
+
+### 3. Metodologia
+
+A aula será estruturada em três fases principais: Exposição Dialogada, Demonstração Prática e Resolução de Exercícios em Duplas.
+
+**Fases:**
+
+1. **Exposição Dialogada (15 minutos):**
+    * **Introdução (5 min):** Revisão breve sobre a necessidade de relacionar dados entre tabelas. Apresentação do problema: Como listar *todos* os clientes, mesmo aqueles sem pedidos?
+    * **Conceituação (10 min):** Explicação detalhada do `LEFT JOIN`. Uso de analogias (ex: lista de alunos vs. lista de disciplinas) para ilustrar como o `LEFT JOIN` funciona e a importância da cláusula `WHERE` (ou a ausência dela) para identificar os `NULLs`.
+
+2. **Demonstração Prática (15 minutos):**
+    * O professor demonstrará a criação das tabelas (ou exibirá as estruturas pré-existentes no SQLite) e a execução da consulta `LEFT JOIN` correta.
+    * Foco na análise do resultado: Destacar visualmente os clientes que aparecem com `NULL` nas colunas de pedidos.
+
+3. **Resolução de Exercícios em Duplas (20 minutos):**
+    * Os alunos serão divididos em duplas.
+    * Será proposto um cenário com dados de exemplo e um desafio específico: "Escreva a consulta SQL que liste todos os clientes e os pedidos correspondentes, garantindo que clientes sem pedidos sejam listados com valores NULL para os campos de pedido."
+    * O professor circulará pela sala, auxiliando na sintaxe e na interpretação dos resultados.
+
+### 4. Materiais Necessários
+
+* **Software:** Computadores com acesso ao **SQLite** (ou outro SGBD compatível).
+* **Dados de Exemplo:** Scripts SQL pré-definidos para a criação das tabelas `Clientes` e `Pedidos`, com dados variados (alguns clientes com pedidos, outros sem).
+* **Quadro/Projetor:** Para a exposição dos conceitos e da sintaxe SQL.
+* **Material Impresso (Opcional):** Folha de exercícios resumida.
+
+### 5. Avaliação
+
+A avaliação será **formativa** durante a resolução de exercícios e **somativa** através da entrega final.
+
+**Critérios de Avaliação:**
+
+1. **Entrega da Consulta SQL:** A consulta deve utilizar a sintaxe correta do `LEFT JOIN` e ser semanticamente correta para o objetivo proposto.
+2. **Tabela Resultante:** A saída da consulta deve ser a tabela completa, demonstrando claramente os registros onde a coluna de pedido está preenchida com `NULL`.
+3. **Identificação Correta:** O estudante deve ser capaz de identificar e justificar por que os registros sem pedidos aparecem com valores `NULL` nas colunas relacionadas.
+
+---
+
+### Roteiro Detalhado (Cronograma de 50 Minutos)
+
+| Tempo (min) | Atividade | Metodologia | Foco Principal |
+| :---: | :--- | :--- | :--- |
+| 0 - 5 | Introdução e Contextualização | Exposição Dialogada | Definir o problema e o objetivo da aula. |
+| 5 - 20 | Conceituação Teórica | Exposição Dialogada | Explicação da sintaxe `LEFT JOIN` e o papel do `NULL`. |
+| 20 - 35 | Demonstração Prática | Exposição + Demonstração | Execução da consulta no SQLite e análise do resultado. |
+| 35 - 45 | Resolução de Exercícios | Resolução em Duplas | Aplicação prática do conhecimento sob supervisão. |
+| 45 - 50 | Discussão e Conclusão | Revisão | Correção dos exercícios e resumo dos pontos-chave. |

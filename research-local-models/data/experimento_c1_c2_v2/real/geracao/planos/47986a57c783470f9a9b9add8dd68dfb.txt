@@ -1,0 +1,72 @@
+## Plano de Aula: SELECT e WHERE em SQL
+
+**Disciplina:** Banco de Dados / Sistemas de Gerenciamento de Banco de Dados (SGBD)
+**Tópico:** Consultas Básicas em SQL: `SELECT` e `WHERE`
+**Nível de Ensino:** Graduação em Computação
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral:** Capacitar o aluno a realizar consultas básicas em bancos de dados relacionais utilizando a linguagem SQL.
+
+**Objetivo Específico (Aprendizagem):** Ao final da aula, o estudante deverá ser capaz de escrever uma consulta SQL (`SELECT` e `WHERE`) que selecione especificamente o nome e o preço dos produtos cujo preço seja superior a 100.
+
+### 2. Conteúdo Programático
+
+* Introdução à linguagem SQL (Recapitulação rápida).
+* A cláusula `SELECT`: Seleção de colunas específicas.
+* A cláusula `WHERE`: Filtragem de registros com base em condições lógicas.
+* Operadores de comparação (`>`, `<`, `=`, etc.).
+
+### 3. Metodologia e Desenvolvimento (Cronograma Detalhado)
+
+| Tempo (Minutos) | Atividade | Metodologia | Detalhamento / Recursos |
+| :---: | :--- | :--- | :--- |
+| **0 - 5 min** | **Introdução e Revisão (Aquecimento)** | Exposição Dialogada | Apresentação do tema. Breve revisão: O que é um Banco de Dados Relacional? O que é uma consulta (query)? |
+| **5 - 15 min** | **Conceituação: `SELECT`** | Exposição Dialogada | Explanação sobre a sintaxe básica: `SELECT coluna1, coluna2 FROM tabela;`. Demonstração prática no SQLite, selecionando todas as colunas (`*`) e depois colunas específicas. |
+| **15 - 25 min** | **Conceituação: `WHERE`** | Exposição Dialogada | Explanação sobre a necessidade de filtragem. Introdução à cláusula `WHERE`. Demonstração de filtros simples (ex: `WHERE categoria = 'Eletrônicos'`). Foco nos operadores de comparação. |
+| **25 - 30 min** | **Sintaxe Combinada** | Exposição Dialogada | Demonstração clara da combinação: `SELECT coluna1, coluna2 FROM tabela WHERE condição;`. **Exemplo chave:** Selecionar Nome e Preço onde Preço > 100. |
+| **30 - 45 min** | **Resolução de Exercícios (Mão na Massa)** | Trabalho em Duplas | Distribuição de um pequeno conjunto de exercícios. Os alunos trabalham em duplas utilizando o computador com SQLite. O professor circula, orientando e corrigindo dúvidas. |
+| **45 - 50 min** | **Conclusão e Avaliação** | Discussão Guiada | Apresentação da solução esperada para o exercício principal. Esclarecimento das regras de avaliação. |
+
+### 4. Recursos e Materiais
+
+* **Hardware:** Computadores com acesso à internet (se necessário para download de dados) e software **SQLite** instalado.
+* **Software:** O console/interface do SQLite.
+* **Dados de Exemplo:** Uma tabela pré-carregada chamada `Produtos` com colunas como `id`, `nome`, `categoria`, `preco`.
+    * *Exemplo de Dados:* (Produto A, 50.00, Eletrônicos), (Produto B, 150.00, Livros), (Produto C, 99.90, Eletrônicos), (Produto D, 220.00, Móveis).
+* **Visual:** Quadro branco ou projetor para anotações da sintaxe e exemplos.
+
+### 5. Detalhamento da Atividade Prática (Exercícios em Duplas)
+
+**Instrução para os Alunos:** Trabalhem em duplas. Utilizem o ambiente SQLite para executar os comandos.
+
+**Exercício Principal (Foco do Objetivo):**
+Escreva a consulta SQL que retorne **apenas o nome e o preço** de todos os produtos que custam **mais de 100**.
+
+**Exercício Secundário (Desafio):**
+Escreva uma consulta que retorne o nome e o preço dos produtos da categoria 'Móveis' que custam mais de 100.
+
+### 6. Avaliação
+
+**Formato:** Entrega de um relatório/documento digital (ou envio do código executado).
+
+**Critérios de Avaliação:**
+
+1. **Entrega da Consulta SQL:** O aluno deve apresentar o código SQL correto para o exercício principal.
+2. **Tabela Resultante:** O aluno deve apresentar a tabela de resultados gerada pela execução da consulta no SQLite.
+3. **Explicação de Exclusões:** O aluno deve redigir um pequeno parágrafo explicando **quais registros foram excluídos pelo filtro `WHERE`** (e, por quê).
+
+**Exemplo de Expectativa na Avaliação:**
+* *Consulta Correta:* `SELECT nome, preco FROM Produtos WHERE preco > 100;`
+* *Tabela Resultante:* (Produto B, 150.00), (Produto D, 220.00)
+* *Explicação:* Os registros "Produto A" e "Produto C" foram excluídos porque seus preços (50.00 e 99.90, respectivamente) são menores ou iguais a 100, não atendendo à condição do filtro.
+
+---
+### Observações do Professor (Reflexão Pós-Aula)
+
+* **Gerenciamento do Tempo:** Se a exposição for muito detalhada, o tempo de prática pode ser comprometido. É crucial manter a exposição concisa e focada na sintaxe essencial.
+* **Diferenciação:** Alunos mais avançados podem ser desafiados a adicionar operadores lógicos (`AND`/`OR`) nos exercícios secundários.
+* **Próxima Aula:** A próxima aula deve introduzir operadores de comparação mais complexos (ex: `BETWEEN`, `LIKE`) e operadores lógicos.

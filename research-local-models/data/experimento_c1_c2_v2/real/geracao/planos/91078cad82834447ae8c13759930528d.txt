@@ -1,0 +1,144 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Estruturas de Repetição em Python – Laço `for`  
+**Duração:** 50 minutos  
+**Objetivo Geral:**  
+Entender e aplicar a estrutura de repetição `for` em Python para resolver problemas que envolvem iteração e acumulação de valores.
+
+---
+
+### **1. Introdução (10 minutos)**
+
+**Objetivo:** Contextualizar o uso de estruturas de repetição com base em exemplos práticos.
+
+**Atividade:**
+- **Diálogo com os alunos:**  
+  - *"Em programação, frequentemente precisamos realizar uma tarefa repetidamente. Por exemplo, calcular a soma dos números de 1 até 100. Como podemos fazer isso sem escrever o código manualmente?"*  
+  - *"Agora, suponha que alguém queira calcular a soma de 1 até N, onde N é um número informado. Como faríamos isso?"*
+
+**Explicação:**  
+- Introduzir o conceito de **laço `for`**, que permite iterar sobre uma sequência (como um intervalo numérico) e executar um bloco de código repetidamente.
+- Destacar que o `for` é ideal quando sabemos **quantas vezes** o código deve ser executado.
+
+---
+
+### **2. Aula Teórica (15 minutos)**
+
+**Objetivo:** Apresentar a sintaxe e o funcionamento do laço `for` em Python.
+
+**Conteúdo:**
+
+#### **Sintaxe do laço `for`:**
+```python
+for variável in sequência:
+    bloco de código
+```
+
+#### **Exemplo:**
+```python
+soma = 0
+for i in range(1, 6):
+    soma += i
+print(soma)  # Saída: 15
+```
+
+#### **Explicação do exemplo:**
+- `range(1, 6)` gera os números 1, 2, 3, 4, 5.
+- `soma += i` acumula o valor de cada número na variável `soma`.
+
+#### **Exercício em duplas (com discussão em sala):**
+- *"Crie um programa que calcule a soma dos números de 1 até 10 usando `for`."*
+- *"Como você faria se o limite fosse um valor informado pelo usuário?"*
+
+**Discussão:**  
+- Como obter o limite do usuário? (`input()` e conversão para inteiro)
+- Como usar o `range()` para gerar os números de 1 até o limite?
+
+---
+
+### **3. Atividade Prática em Duplas (15 minutos)**
+
+**Objetivo:** Implementar um programa que calcule a soma dos inteiros de 1 até um limite informado.
+
+**Instruções:**
+- Cada dupla receberá:
+  - Um computador com Python 3 instalado.
+  - Um editor de código (ex: VS Code, PyCharm, ou o próprio IDLE).
+  - Um enunciado do problema (não revelado antes).
+  - Uma tabela de rastreamento para os limites 1 e 5.
+
+**Enunciado do Problema:**
+> Escreva um programa que solicite ao usuário um número inteiro positivo e calcule a soma dos números inteiros de 1 até esse número.
+
+**Tabela de Rastreamento (exemplo para limites 1 e 5):**
+| Limite | Número | Soma Acumulada |
+|--------|--------|----------------|
+| 1      | 1      | 1              |
+| 5      | 1      | 1              |
+|        | 2      | 3              |
+|        | 3      | 6              |
+|        | 4      | 10             |
+|        | 5      | 15             |
+
+**Expectativa de Saída:**
+- O programa deve imprimir a soma total.
+- Cada dupla deve preencher a tabela de rastreamento para os limites 1 e 5.
+
+---
+
+### **4. Apresentação e Discussão (5 minutos)**
+
+**Objetivo:** Verificar a compreensão e corrigir dúvidas.
+
+- Peça que algumas duplas compartilhem seus códigos.
+- Destaque os pontos importantes:
+  - Uso de `range()` com `start` e `stop`.
+  - Conversão de `input()` para inteiro.
+  - Acumulação com `+=`.
+- Verifique se a tabela de rastreamento foi preenchida corretamente.
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Objetivo:** Verificar se os alunos conseguiram implementar a solução corretamente.
+
+**Requisitos para a avaliação:**
+- **Código:** O programa deve solicitar o limite e calcular a soma com um `for`.
+- **Tabela de rastreamento:** Preenchida corretamente para os limites 1 e 5.
+
+**Entrega:**
+- Cada aluno deve entregar o código e a tabela de rastreamento em formato impresso ou digital.
+
+---
+
+### **6. Encerramento (5 minutos)**
+
+**Objetivo:** Reforçar o conteúdo e motivar para a próxima aula.
+
+**Resumo:**
+- O `for` é útil para iterar sobre uma sequência de números.
+- A estrutura `for` é ideal quando sabemos o número de iterações.
+- A soma de números consecutivos pode ser realizada com `for` e acumulação.
+
+**Pergunta de reflexão:**
+- *"Em quais outros contextos você pode usar o laço `for`?"*
+
+---
+
+### **Materiais Necessários:**
+- Computadores com Python 3 instalado.
+- Editor de código.
+- Enunciado do problema.
+- Quadro para discussões e exemplos.
+- Tabela de rastreamento para cada aluno.
+
+---
+
+### **Avaliação:**
+- **Código:** 70% (correto, legível, com comentários)
+- **Tabela de rastreamento:** 30% (preenchida corretamente)
+
+---
+
+**Observação:**  
+O plano pode ser adaptado conforme o nível de familiaridade dos alunos com Python e com conceitos de programação.

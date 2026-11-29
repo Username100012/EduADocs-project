@@ -1,0 +1,130 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** Funções com parâmetros e retorno em Python  
+**Nível de Ensino:** Graduação em Computação  
+**Duração da Aula:** 50 minutos  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Computador com Python 3, editor de código (como VS Code ou Jupyter Notebook), conjuntos de notas de exemplo, quadro branco e lápis  
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Estimular a reflexão sobre o conceito de função em programação e sua utilidade.
+
+**Atividade:**
+- Iniciar a aula com uma pergunta aberta: *"Como você calcula a média de três números?"*
+- Convidar alguns alunos a explicar o processo de cálculo.
+- Introduzir o conceito de **função** como uma forma de reutilizar código e organizar a lógica.
+- Apresentar o objetivo da aula: *"Criar uma função que calcule a média aritmética de três notas."*
+
+---
+
+### **2. Aula Expositiva (10 minutos)**
+
+**Conteúdo:**
+- **Funções em Python:** Definição, sintaxe e partes principais.
+- **Parâmetros:** Como passar valores para uma função.
+- **Retorno:** O que significa que uma função "retorna" um valor.
+- **Exemplo de função:**  
+  ```python
+  def media(nota1, nota2, nota3):
+      return (nota1 + nota2 + nota3) / 3
+  ```
+
+**Metodologia:**
+- Utilizar exposição dialogada: o professor apresenta o conteúdo, faz perguntas para verificar compreensão e interage com os alunos.
+- Mostrar exemplos no quadro e no editor de código.
+- Demonstrar como a função pode ser chamada e qual seria o resultado.
+
+**Resposta à pergunta:**  
+*"Qual é o retorno da função acima se chamarmos `media(7.5, 8.0, 9.0)`?"*  
+→ Resposta: `8.166666666666666`
+
+---
+
+### **3. Atividade em Duplas (20 minutos)**
+
+**Objetivo:** Aplicar o conhecimento em um exercício prático, promovendo colaboração e reflexão.
+
+**Instruções:**
+- Dividir a turma em duplas.
+- Cada dupla receberá uma folha com os seguintes itens:
+  - Instruções para implementar a função de média.
+  - Exemplos de conjuntos de notas para testar a função.
+  - Um espaço para escrever três chamadas da função com seus argumentos e valores de retorno.
+- As duplas devem:
+  1. Escrever a função.
+  2. Testar a função com os exemplos fornecidos.
+  3. Registrar três chamadas da função com os argumentos e resultados.
+
+**Exemplos de conjuntos de notas:**
+- (6.0, 7.0, 8.0)
+- (5.5, 6.5, 7.0)
+- (8.0, 8.0, 8.0)
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Validar o aprendizado e resolver dúvidas.
+
+**Atividade:**
+- Selecionar algumas duplas para apresentar suas soluções.
+- O professor e os demais alunos analisam as respostas, comparando com a solução ideal.
+- Discutir as diferentes abordagens e resolver eventuais dúvidas.
+- Destacar pontos importantes como:
+  - A necessidade de retornar um valor.
+  - A importância de definir parâmetros com nomes claros.
+  - A reutilização de funções em outros contextos.
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Objetivo:** Verificar se o aluno atingiu o objetivo de aprendizagem.
+
+**Atividade:**
+- Cada aluno deverá entregar:
+  - O código da função `media()` com os três parâmetros.
+  - Três chamadas da função com argumentos e resultados.
+  - Exemplo de entrega:
+    ```python
+    def media(nota1, nota2, nota3):
+        return (nota1 + nota2 + nota3) / 3
+
+    print(media(6.0, 7.0, 8.0))  # Saída: 7.0
+    print(media(5.5, 6.5, 7.0))  # Saída: 6.333333333333333
+    print(media(8.0, 8.0, 8.0))  # Saída: 8.0
+    ```
+
+**Critérios de avaliação:**
+- Implementação correta da função.
+- Uso adequado de parâmetros.
+- Resultados corretos nas chamadas.
+- Formatação e clareza do código.
+
+---
+
+### **6. Encerramento (5 minutos)**
+
+**Objetivo:** Reforçar o conteúdo e motivar para a próxima aula.
+
+**Atividade:**
+- Resumir o que foi aprendido:
+  - Funções são blocos de código reutilizáveis.
+  - Parâmetros permitem passar valores para funções.
+  - Retorno é o valor que a função retorna para o programa.
+- Incentivar os alunos a refletir sobre como funções podem ser usadas em outros contextos (como cálculo de médias ponderadas, por exemplo).
+- Anunciar o conteúdo da próxima aula (ex.: funções com parâmetros múltiplos e funções anônimas).
+
+---
+
+**Observações:**
+- A aula deve ser dinâmica, com interação constante entre professor e alunos.
+- É importante incentivar o uso do editor de código e a prática de testar as funções.
+- A avaliação será formativa, com foco na compreensão e aplicação do conteúdo.
+
+--- 
+
+**Fim da aula.**

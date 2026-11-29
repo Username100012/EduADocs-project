@@ -1,0 +1,87 @@
+## Plano de Aula: Funções com Parâmetros e Retorno em Python
+
+**Curso:** Graduação em Computação
+
+**Disciplina:** Programação Orientada a Objetos / Estruturas de Dados (ou similar)
+
+**Tópico:** Funções com Parâmetros e Retorno em Python
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Informações Gerais
+
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+
+**Pré-requisitos:** Conhecimento básico de sintaxe Python (variáveis, tipos de dados, estruturas de controle simples).
+
+**Metodologia:** Exposição Dialogada seguida de Resolução de Exercícios em Duplas.
+
+**Materiais Necessários:**
+* Computador com Python 3 instalado.
+* Editor de código (VS Code, PyCharm, etc.).
+* Quadro branco ou projetor.
+* Conjuntos de notas de exemplo (para discussão).
+
+---
+
+### 2. Desenvolvimento da Aula (Passo a Passo)
+
+| Tempo Estimado | Etapa | Atividades do Professor | Atividades dos Alunos | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **(0-10 min)** | **Introdução e Contextualização** | Apresentar o conceito de funções: por que usá-las (reutilização de código, modularidade). Introduzir a sintaxe básica de definição de função em Python (`def`). | Participação na discussão, recall dos conceitos prévios. | Quadro, Slides (conceitos básicos de função). |
+| **(10-25 min)** | **Exposição Dialogada: Parâmetros e Retorno** | Explicar detalhadamente: 1. Como definir funções com **parâmetros** (inputs). 2. O uso da palavra-chave `return` para enviar um valor de volta da função. 3. Exemplificar com um caso simples (ex: função que soma dois números). | Anotações, perguntas para esclarecer dúvidas sobre a diferença entre o que a função recebe e o que ela devolve. | Código de exemplo no editor, Quadro. |
+| **(25-35 min)** | **Aplicação ao Objetivo de Aprendizagem** | Apresentar o objetivo da aula: "Implementar uma função que receba três notas e retorne a média aritmética." Guiar a turma na estruturação do código necessário (definição da função, cálculo da média, instrução `return`). | Observação do código guia, tentativa de estruturar a função individualmente. | Editor de código. |
+| **(35-45 min)** | **Resolução de Exercícios em Duplas** | Distribuir ou projetar um conjunto de notas de exemplo. Instruir os alunos a trabalharem em duplas para escreverem a função solicitada e testarem-na. Circular pela sala, oferecendo *coaching* e corrigindo erros conceituais. | Trabalho em duplas para codificar a função, testar com os exemplos fornecidos. | Conjuntos de notas de exemplo. |
+| **(45-50 min)** | **Fechamento e Avaliação** | Solicitar que uma dupla apresente (ou demonstre) sua solução. Reforçar os pontos chave (definição, parâmetros, `return`). Definir claramente a tarefa de avaliação. | Apresentação da solução, esclarecimento de dúvidas finais. | Quadro/Projetor. |
+
+---
+
+### 3. Detalhamento do Conteúdo (Para o Professor)
+
+#### A. Conceitos Chave a Serem Abordados:
+
+1. **Definição de Função (`def`):** Sintaxe básica.
+2. **Parâmetros (Inputs):** Como a função recebe dados externos (ex: `def minha_funcao(param1, param2):`).
+3. **Execução:** O que acontece quando a função é chamada.
+4. **Retorno (`return`):** O mecanismo fundamental para que a função devolva um resultado para o código que a chamou.
+
+#### B. Exemplo de Código Guia (Para a Exposição):
+
+```python
+def calcular_media(nota1, nota2, nota3):
+    """Esta função calcula a média aritmética de três notas."""
+    
+    # 1. Processamento (Cálculo)
+    media = (nota1 + nota2 + nota3) / 3
+    
+    # 2. Retorno do resultado
+    return media
+
+# --- Testando a função ---
+nota_a = 7.0
+nota_b = 8.5
+nota_c = 6.0
+
+resultado = calcular_media(nota_a, nota_b, nota_c)
+
+print(f"A média das notas é: {resultado}")
+```
+
+#### C. Critérios de Avaliação (Para a Avaliação Final):
+
+O estudante deverá entregar (via código ou documento) o seguinte:
+
+1. **Implementação da Função:** A função `calcular_media(n1, n2, n3)` deve estar corretamente definida.
+2. **Demonstração de Chamadas:** Três chamadas distintas da função, incluindo os argumentos fornecidos e o valor de retorno esperado (ex: `print(calcular_media(5, 10, 15))` deve retornar 10.0).
+
+---
+
+### 4. Reflexão Pós-Aula (Para o Professor)
+
+* **Pontos Fortes:** Os alunos compreenderam a diferença crucial entre passagem de parâmetros e o uso explícito de `return`.
+* **Pontos de Atenção:** Alguns alunos podem confundir a *execução* da função com o *valor de retorno*. É vital reforçar que o `return` é o que *sai* da função.
+* **Ajustes Futuros:** Se o tempo permitir, explorar a importância da documentação (docstrings) nas funções.

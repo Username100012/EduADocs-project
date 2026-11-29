@@ -1,0 +1,82 @@
+## Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas
+
+**Curso:** Graduação em Computação
+**Tópico:** Especificação Textual de Casos de Uso para Reserva de Salas
+**Duração:** 50 minutos
+**Público-Alvo:** Estudantes de Computação (Nível Intermediário/Avançado)
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Objetivo Geral:** Capacitar o estudante a modelar requisitos funcionais de um sistema de software por meio da especificação textual de um Caso de Uso.
+
+**Objetivo Específico (Ao final da aula, o estudante deverá):** Especificar um caso de uso de reserva de sala, detalhando claramente:
+1. O Ator envolvido.
+2. As Pré-condições necessárias.
+3. O Fluxo Principal de sucesso.
+4. O Fluxo Alternativo que trata especificamente a indisponibilidade da sala.
+
+### 2. Metodologia
+
+A aula será conduzida utilizando a **Exposição Dialogada** (para apresentar o conceito e o modelo) seguida de **Resolução de Exercícios em Duplas** (para aplicação prática e consolidação do conhecimento).
+
+### 3. Materiais Necessários
+
+* **Apresentação/Quadro Branco:** Para desenhar o modelo textual e discutir os conceitos.
+* **Descrição do Sistema:** Um cenário breve sobre o "Sistema de Reserva de Salas" (ex: Usuários podem visualizar salas, consultar disponibilidade e realizar reservas).
+* **Modelo Textual de Caso de Uso:** Um template padrão para ser preenchido durante a aula.
+* **Material de Apoio para os Alunos:** Papel e lápis para a atividade em duplas.
+
+---
+
+### 4. Cronograma Detalhado (50 Minutos)
+
+| Tempo Estimado | Etapa da Aula | Atividade do Professor | Atividade do Aluno | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-10 min** | **Introdução e Contextualização (Exposição)** | Apresentar o conceito de Requisitos e Casos de Uso. Explicar por que a especificação textual é crucial (clareza, comunicação entre áreas). Apresentar o cenário do "Sistema de Reserva de Salas". | Ouvir, fazer perguntas iniciais sobre a diferença entre requisitos e casos de uso. | Quadro, Descrição do Sistema. |
+| **10-20 min** | **Apresentação do Modelo (Exposição Dialogada)** | Apresentar o *template* de Caso de Uso (Ator, Pré-condições, Fluxo Principal, Fluxo Alternativo). **Focar na importância do Fluxo Alternativo** para cobrir exceções (Ex: Sala já reservada). Discutir exemplos simples. | Anotar o modelo no caderno. Participar da discussão sobre exemplos de falhas. | Modelo Textual de Caso de Uso, Quadro. |
+| **20-25 min** | **Aplicação Guiada (Exemplo Prático)** | Guiar a turma na construção do Caso de Uso: "Realizar Reserva de Sala". Preencher juntos o Ator, Pré-condições e o Fluxo Principal de sucesso. | Acompanhar a construção no quadro, corrigindo dúvidas conceituais. | Quadro, Modelo. |
+| **25-45 min** | **Exercício em Duplas (Prática)** | Distribuir o papel e solicitar que os alunos, em duplas, complementem o Caso de Uso, focando especificamente na **definição clara do Fluxo Alternativo para "Sala Indisponível"**. Circulação pela sala para monitorar e orientar. | Trabalhar em dupla para detalhar o Fluxo Alternativo, seguindo o modelo apresentado. | Papel, Lápis. |
+| **45-50 min** | **Conclusão e Avaliação (Fechamento)** | Pedir que 1 ou 2 duplas apresentem seus fluxos alternativos. Reforçar o critério de avaliação (clareza na tratativa da indisponibilidade). Recolher as especificações para avaliação formal. | Apresentar o resultado do trabalho em dupla e preparar-se para a entrega formal. | N/A |
+
+---
+
+### 5. Detalhamento do Conteúdo Teórico (Para o Professor)
+
+#### A. O que é um Caso de Uso?
+É uma descrição de como um ator (usuário ou sistema externo) interage com o sistema para atingir um objetivo de valor de negócio. Ele foca no *o quê* o sistema deve fazer, e não no *como* (isso é papel do design).
+
+#### B. Elementos do Caso de Uso (Foco da Aula)
+
+1. **Ator:** Quem inicia ou participa da funcionalidade (Ex: Usuário, Administrador, Sistema de Calendário).
+2. **Pré-condições:** O estado que o sistema *deve* ter para que o caso de uso possa começar com sucesso (Ex: Usuário deve estar logado; Sala deve existir no catálogo).
+3. **Fluxo Principal (Happy Path):** A sequência de passos ideal, sem erros, que leva ao sucesso.
+4. **Fluxo Alternativo/Exceção:** Caminhos que podem ocorrer que fogem do sucesso, mas que o sistema deve tratar de forma elegante. **Este é o ponto chave da aula.**
+
+#### C. Estruturando o Fluxo Alternativo (Indisponibilidade)
+
+Quando o fluxo principal chega ao ponto de verificar a disponibilidade, o Fluxo Alternativo entra em cena.
+
+**Exemplo de Estrutura para Indisponibilidade:**
+
+* **Pré-condição:** (Já estabelecida)
+* **Fluxo Principal:**
+    1. Ator seleciona a Sala X e a data Y.
+    2. Sistema consulta o calendário.
+    3. **(Ponto de Decisão)**
+* **Fluxo Alternativo: Reserva Indisponível (Alternativa 3a)**
+    3a. Sistema consulta o calendário e detecta que a Sala X está ocupada em Y.
+    3b. Sistema notifica o Ator: "Sala X está indisponível no horário solicitado."
+    3c. Sistema exibe opções de salas alternativas disponíveis ou permite que o Ator altere o horário.
+    3d. O caso de uso pode terminar aqui (falha na reserva) ou retornar ao passo 1 (tentativa de nova reserva).
+
+---
+
+### 6. Avaliação
+
+A avaliação será **formativa e somativa** (ao final da aula).
+
+**Critério de Avaliação (Entrega):** O estudante deverá entregar a especificação textual completa do caso de uso "Realizar Reserva de Sala".
+
+**Foco da Correção:** Será dada atenção especial à clareza e completude da descrição do **Fluxo Alternativo para indisponibilidade da sala**. A descrição deve ser atômica (cada passo deve ser claro sobre a ação do sistema ou do ator).

@@ -1,0 +1,105 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** `GROUP BY` com `COUNT` em SQL  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+**Turma:** 1º ano – Disciplina: Banco de Dados ou Lógica de Programação  
+**Professor:** [Nome do Professor]  
+**Data:** [Data da aula]  
+
+---
+
+### **1. Objetivo de Aprendizagem**
+Ao final da aula, o estudante deverá ser capaz de:
+- Escrever uma consulta SQL que use `GROUP BY` para agrupar registros de uma tabela de pedidos pelo identificador do cliente.
+- Utilizar a função `COUNT` para contar os pedidos de cada cliente.
+- Entender como os registros são agrupados e contabilizados em diferentes categorias.
+
+---
+
+### **2. Conteúdo Programático**
+- Introdução ao `GROUP BY` em SQL
+- Função `COUNT()` para contagem de registros
+- Estrutura da cláusula `GROUP BY` e `HAVING` (opcional)
+- Aplicação prática com a tabela de pedidos
+
+---
+
+### **3. Metodologia**
+- **Exposição dialogada:** O professor apresentará o conceito de agrupamento e contagem em SQL, interagindo com a turma.
+- **Resolução de exercícios em duplas:** Os estudantes trabalharão em pares para resolver uma consulta SQL e gerar uma tabela de contagem.
+- **Discussão coletiva:** Após a resolução dos exercícios, o professor conduzirá uma discussão para corrigir e aprofundar os conceitos.
+
+---
+
+### **4. Materiais Necessários**
+- Computadores com o SQLite instalado
+- Tabela de pedidos com dados de exemplo (ex: `pedidos` com campos: `id_pedido`, `id_cliente`, `data_pedido`, `valor`)
+- Quadro branco para ilustração de exemplos
+- Folha de atividade com a estrutura da tabela de pedidos e exercícios
+
+---
+
+### **5. Estrutura da Aula**
+
+| **Tempo** | **Atividade** | **Descrição** |
+|----------|---------------|---------------|
+| 0–5 min | **Aquecimento e Revisão** | Relembrar o que foi estudado na aula anterior (ex: SELECT, WHERE, JOIN). |
+| 5–15 min | **Aula Expositiva** | Explicar o funcionamento do `GROUP BY` e da função `COUNT()`. Exemplos no quadro e no SQLite. |
+| 15–35 min | **Atividade Prática em Duplas** | Os estudantes resolvem uma consulta SQL para agrupar pedidos por cliente e contar os registros. Eles devem:
+   - Escrever a consulta SQL
+   - Gerar a tabela de contagem
+   - Entregar o resultado |
+| 35–45 min | **Discussão e Correção** | O professor percorre as respostas, corrige e complementa com explicações. Destaca erros comuns e ressalta a importância da cláusula `GROUP BY`. |
+| 45–50 min | **Encerramento e Avaliação** | Os estudantes entregam as respostas. O professor responde dúvidas e sintetiza o conteúdo da aula. |
+
+---
+
+### **6. Atividade Prática – Exercício em Duplas**
+
+**Tabela de Pedidos (exemplo):**
+
+| id_pedido | id_cliente | data_pedido | valor |
+|-----------|------------|-------------|-------|
+| 1         | 101        | 2023-01-01  | 200.00|
+| 2         | 102        | 2023-01-02  | 150.00|
+| 3         | 101        | 2023-01-03  | 300.00|
+| 4         | 103        | 2023-01-04  | 100.00|
+| 5         | 102        | 2023-01-05  | 250.00|
+| 6         | 101        | 2023-01-06  | 150.00|
+
+**Questão:**
+Escreva uma consulta SQL para agrupar os pedidos pelo `id_cliente` e contar quantos pedidos cada cliente realizou.
+
+**Exemplo de Saída Esperada:**
+
+| id_cliente | total_pedidos |
+|------------|----------------|
+| 101        | 3              |
+| 102        | 2              |
+| 103        | 1              |
+
+---
+
+### **7. Avaliação**
+- **Critérios de Avaliação:**
+  - Corretude da consulta SQL
+  - Exatidão da tabela de contagem
+  - Demonstração de compreensão do conceito de agrupamento e contagem
+- **Entrega:** Cada aluno entregará a consulta SQL e a tabela de contagem em papel ou via digital (se houver acesso).
+- **Feedback:** O professor fornece feedback individualizado após a entrega.
+
+---
+
+### **8. Recursos Complementares**
+- Vídeo explicativo sobre `GROUP BY` e `COUNT`
+- Exercícios adicionais para aprofundamento
+- Documentação oficial do SQLite sobre funções de agregação
+
+---
+
+### **9. Reflexão e Ajustes**
+- Após a aula, o professor poderá coletar feedback dos alunos sobre a compreensão do conteúdo e ajustar o conteúdo da próxima aula conforme necessário.
+
+---
+
+**Fim do Plano de Aula**

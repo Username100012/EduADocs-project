@@ -1,0 +1,158 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Estruturas de repetição em Python  
+**Duração:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Objetivo de aprendizagem:** Ao final da aula, o estudante deverá implementar um laço `for` que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Relembrar o conceito de estruturas de repetição e introduzir a estrutura `for` em Python.
+
+**Conteúdo:**
+
+- Definição de estruturas de repetição (loops).
+- Diferença entre `for` e `while`.
+- Apresentação do ciclo `for` em Python.
+- Exemplo simples: `for i in range(1, 6): print(i)`
+
+**Materiais:**  
+- Quadro com exemplos em Python.  
+- Slides ou anotações com conceitos teóricos.
+
+**Atividade:**  
+- O professor apresenta o conceito de loop `for`, destacando a função `range()` e como ela funciona.
+
+---
+
+### **2. Explicação do Problema (10 minutos)**
+
+**Objetivo:** Compreender o problema que será resolvido na aula.
+
+**Conteúdo:**
+
+- O problema: calcular a soma dos inteiros de 1 até um limite informado pelo usuário.
+- Exemplo: se o limite for 5, a soma será 1+2+3+4+5 = 15.
+- O que é necessário para implementar:
+  - Leitura de entrada do usuário.
+  - Uso de um laço `for` para percorrer os números de 1 até o limite.
+  - Variável acumuladora para somar os valores.
+  - Exibição do resultado.
+
+**Materiais:**  
+- Enunciado do problema (distribuído para os alunos).
+- Quadro com o enunciado e exemplos.
+
+**Atividade:**  
+- O professor explica o problema e o fluxo de execução, destacando as etapas que precisam ser implementadas.
+
+---
+
+### **3. Resolução em Duplas (20 minutos)**
+
+**Objetivo:** Os alunos trabalham em duplas para implementar o código.
+
+**Instruções:**
+
+- Cada dupla recebe um enunciado do problema e um template de código.
+- O template deve conter a estrutura básica de um programa com:
+  - `input()` para ler o limite.
+  - Variável `soma` inicializada em 0.
+  - Laço `for` com `range(1, limite+1)`.
+  - Acumulação da soma.
+  - Exibição do resultado.
+
+**Exemplo de código base:**
+
+```python
+limite = int(input("Digite um número inteiro positivo: "))
+soma = 0
+for i in range(1, limite + 1):
+    soma += i
+print("A soma dos números de 1 até", limite, "é:", soma)
+```
+
+**Atividade:**  
+- Os alunos trabalham em duplas para implementar o código.
+- O professor circula entre as duplas para orientar e corrigir dúvidas.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Os alunos apresentam seus códigos e discutem os resultados.
+
+**Atividade:**
+
+- Cada dupla apresenta o código que foi implementado.
+- O professor verifica se o código está correto.
+- Os alunos respondem às perguntas:
+  - O que acontece se o limite for 0?
+  - Como garantir que o limite seja positivo?
+  - Como fazer para mostrar a soma acumulada em cada etapa?
+
+**Exercício adicional (opcional):**
+
+- Pedir que os alunos criem uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+- Exemplo de tabela:
+
+| Passo | Número | Soma |
+|-------|--------|------|
+| 1     | 1      | 1    |
+| 2     | 2      | 3    |
+| 3     | 3      | 6    |
+| 4     | 4      | 10   |
+| 5     | 5      | 15   |
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Objetivo:** Avaliar o entendimento e a implementação do conceito.
+
+**Critérios:**
+
+- Código correto e funcionando.
+- Tabela de rastreamento para os limites 1 e 5.
+- Entendimento do uso do laço `for`.
+
+**Atividade:**
+
+- Cada aluno entrega o código e a tabela de rastreamento.
+- O professor avalia e fornece feedback individual.
+
+---
+
+### **6. Encerramento (5 minutos)**
+
+**Objetivo:** Revisar o conteúdo e motivar para a próxima aula.
+
+**Conteúdo:**
+
+- Resumo do que foi trabalhado.
+- Perguntas de revisão:
+  - Qual é a função da variável `soma`?
+  - Como o `range()` funciona?
+  - Por que o limite é adicionado com +1?
+- Anúncio da próxima aula (ex: estruturas condicionais).
+
+**Materiais:**
+
+- Quadro com resumo do conteúdo.
+- Slides ou anotações para revisão.
+
+---
+
+### **Bibliografia (opcional)**
+
+- *Python Crash Course* – Eric Matthes
+- *Automate the Boring Stuff with Python* – Al Sweigart
+- Documentação oficial do Python (https://docs.python.org/3/)
+
+---
+
+**Notas Finais:**  
+- A aula tem como foco a aplicação prática da estrutura `for`.
+- O uso de duplas facilita a resolução colaborativa e a correção de erros.
+- A avaliação é formativa e visa verificar o entendimento do conceito.

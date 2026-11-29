@@ -1,0 +1,88 @@
+## Plano de Aula: SELECT e WHERE em SQL
+
+**Curso:** Graduação em Computação
+**Disciplina:** Banco de Dados / Sistemas de Banco de Dados (ou similar)
+**Tópico:** Seleção e Filtragem de Dados com `SELECT` e `WHERE` em SQL
+**Duração:** 50 minutos
+**Público-Alvo:** Estudantes de Graduação em Computação (nível intermediário/avançado em programação e introdução a bancos de dados)
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar o aluno a utilizar as cláusulas `SELECT` e `WHERE` em SQL para recuperar dados específicos de uma tabela, aplicando critérios de filtragem.
+
+**Objetivos Específicos:**
+1. Compreender a sintaxe básica das cláusulas `SELECT` e `WHERE`.
+2. Entender como combinar colunas e condições lógicas (`>`, `<`, `=`, `AND`, `OR`) para filtrar conjuntos de dados.
+3. Desenvolver a habilidade de escrever consultas SQL para atender a requisitos de negócio.
+4. Analisar e interpretar os resultados de uma consulta, identificando quais registros foram filtrados.
+
+### 2. Recursos Necessários
+
+* **Hardware:** Computadores com acesso a um ambiente de desenvolvimento (IDE ou terminal).
+* **Software:**
+    * **Sistema de Banco de Dados:** SQLite (ou MySQL/PostgreSQL, dependendo do currículo).
+    * **Editor de Texto/Terminal:** Para escrita e execução das queries.
+* **Material Didático:**
+    * Quadro branco/Projetor.
+    * Slides (opcional, para introdução teórica).
+    * **Banco de Dados de Exemplo:** Um arquivo SQLite com uma tabela chamada `Produtos` contendo dados de exemplo (Nome, Preço, ID, etc.).
+
+### 3. Estrutura da Aula (50 Minutos)
+
+| Tempo (Minutos) | Etapa | Atividade do Professor | Atividade do Aluno | Método | Foco Principal |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **0-10 min** | **Introdução e Revisão** | Apresentação dos objetivos. Revisão rápida do que é SQL e a função básica do `SELECT`. Introdução conceitual do `WHERE`. | Participação na discussão, esclarecimento de dúvidas iniciais. | Exposição Dialogada | Conceitos Fundamentais |
+| **10-25 min** | **Exposição Dialogada: Sintaxe** | Explicação detalhada da sintaxe: `SELECT coluna(s) FROM tabela WHERE condição`. Exemplos práticos no quadro usando a tabela de produtos de exemplo. Demonstração de operadores de comparação (`>`, `<`, `=`). | Anotação, acompanhamento da demonstração, perguntas sobre a sintaxe. | Exposição Dialogada | Sintaxe e Operadores Lógicos |
+| **25-35 min** | **Resolução de Exercício (Duplas)** | Proposição do desafio: "Escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100." Orientação para que trabalhem em duplas, utilizando o SQLite para testar suas soluções. | Trabalho em duplas. Tentativa de escrever a consulta SQL. Teste da consulta no ambiente SQLite. | Resolução de Exercícios (Duplas) | Aplicação Prática |
+| **35-45 min** | **Discussão e Correção** | Solicitar que algumas duplas apresentem suas consultas. Correção coletiva, focando na lógica da filtragem (`WHERE preço > 100`) e na seleção das colunas (`SELECT nome, preco`). | Apresentação das soluções. Comparação com as soluções da turma. | Discussão Guiada | Feedback e Refinamento |
+| **45-50 min** | **Avaliação e Conclusão** | Distribuição da tarefa de avaliação (escrita da consulta e análise dos registros). Resumo dos pontos chave. Feedback final e próximos passos. | Recebimento da tarefa de casa. Dúvidas finais. | Avaliação Formativa | Consolidação do Aprendizado |
+
+### 4. Desenvolvimento Detalhado das Etapas
+
+#### Etapa 1: Introdução e Revisão (10 min)
+* **Professor:** Inicia perguntando o que os alunos lembram sobre a função principal do SQL. Define o cenário: "Hoje vamos aprender a pedir dados específicos, mas apenas aqueles que atendem a certas regras."
+
+#### Etapa 2: Exposição Dialogada: Sintaxe (15 min)
+* **Professor:** Desenha no quadro a estrutura:
+    ```sql
+    SELECT coluna1, coluna2 FROM NomeTabela WHERE condição;
+    ```
+* **Exemplo Prático:** Utilizando a tabela de `Produtos`, o professor demonstra como selecionar todos os nomes e preços, e depois como adicionar o filtro:
+    ```sql
+    SELECT Nome, Preco FROM Produtos WHERE Preco > 100;
+    ```
+* **Ênfase:** Discutir o papel do `SELECT` (o que queremos ver) e do `WHERE` (quais dados queremos incluir).
+
+#### Etapa 3: Resolução de Exercício em Duplas (10 min)
+* **Desafio Proposto:** "Utilizando a tabela `Produtos`, escrevam a consulta SQL necessária para selecionar o **nome** e o **preço** de todos os produtos cujo **preço seja superior a 100**."
+* **Ação:** Os alunos implementam a lógica aprendida, utilizando o SQLite para confirmar se a sintaxe está correta.
+
+#### Etapa 4: Discussão e Correção (10 min)
+* **Professor:** Solicita que as duplas mostrem suas consultas.
+* **Foco da Correção:** Verificar se a cláusula `WHERE` está corretamente aplicada ao campo `Preco` e se o `SELECT` está retornando apenas as colunas solicitadas.
+* **Análise de Exclusão:** O professor deve guiar a discussão sobre: "Quais produtos foram *excluídos* por este filtro? (Aqueles com preço $\le 100$)."
+
+#### Etapa 5: Avaliação e Conclusão (5 min)
+* **Tarefa de Casa/Avaliação:** Os alunos devem entregar:
+    1. A consulta SQL final.
+    2. A tabela resultante da execução dessa consulta no SQLite.
+    3. Uma breve explicação (em 2-3 linhas) sobre quais registros foram excluídos pelo filtro (`WHERE Preco > 100`).
+
+---
+
+### 5. Avaliação
+
+**Instrumento:** Tarefa de Aplicação Prática (Entrega escrita)
+
+**Critérios de Avaliação:**
+
+1. **Correção da Consulta SQL (50%):** A consulta deve ser sintaticamente correta e funcional, selecionando corretamente as colunas (`Nome` e `Preco`) e aplicando a condição de filtro (`Preco > 100`).
+2. **Resultado da Consulta (25%):** A tabela resultante deve ser precisa, refletindo apenas os registros que satisfazem a condição.
+3. **Análise Crítica (25%):** A explicação sobre quais registros foram excluídos deve demonstrar compreensão sobre o funcionamento do operador `WHERE` (ou seja, entender que o filtro é inclusivo, não exclusivo).
+
+### 6. Notas do Professor (Para uso posterior)
+
+*(Espaço para o professor registrar a participação da turma, dificuldades encontradas e ajustes necessários para a próxima aula.)*

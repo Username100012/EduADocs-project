@@ -1,0 +1,87 @@
+# Plano de Aula: Testes Unitários em Python (Graduação em Computação)
+
+**Disciplina:** Fundamentos de Programação / Engenharia de Software  
+**Tópico:** Testes Unitários – Implementação com `unittest` e conceitos de casos regulares e fronteira.  
+**Duração:** 50 minutos.  
+**Nível:** Graduação em Computação.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Compreender a definição de **caso regular** (comportamento esperado) e **valor de fronteira** (limite do domínio).
+*   Identificar os dados de entrada e saída esperados conforme um contrato funcional.
+*   Implementar testes unitários utilizando o framework nativo `unittest` do Python para validar uma função de cálculo de desconto.
+*   Executar os testes, interpretar resultados e diagnosticar erros simples.
+
+---
+
+## 2. Estrutura da Aula (50 Minutos)
+
+### A. Introdução e Exposição Dialogada (15 minutos)
+**Atividades:**
+1.  **Contextualização (3 min):** O professor introduce o conceito de teste unitário, destacando sua importância na garantia de qualidade do software antes da integração com outros módulos.
+2.  **Análise do Contrato Funcional (7 min):**
+    *   Apresentação no quadro da função alvo: `def calcular_desconto(valor_total, taxa_percentual):`
+    *   Definição clara do contrato (premissas e garantias):
+        *   Entrada: `valor_total` (float > 0), `taxa_percentual` (float entre 0 e 100).
+        *   Saída: O valor final após o desconto aplicado.
+        *   Regra de negócio: `Valor_Final = Valor_Total * (1 - Taxa/100)`.
+    *   **Discussão Dialogada:** Perguntas-chave para os alunos:
+        *   "Qual seria o desconto se a taxa fosse 0%?" (Caso Regular/Bordas).
+        *   "O que acontece se tentarmos aplicar um desconto de 150%?" (Valor de fronteira/impossível).
+        *   "E se o valor total for zero ou negativo?" (Fronteira).
+3.  **Conceituação Técnica (5 min):** Explicação breve sobre a biblioteca `unittest` (`assertEqual`, `assertRaises`, etc.) e a estrutura básica de um arquivo de teste `.py`.
+
+### B. Resolução de Exercícios em Duplas (20 minutos)
+**Atividades:**
+1.  **Distribuição:** Os alunos formam duplas e recebem dois arquivos:
+    *   `funcao_desconto.py` (contendo a implementação da função).
+    *   `testar_desconto.py` (esqueleto vazio com imports do `unittest`).
+2.  **Desenvolvimento Guiado:**
+    *   Os alunos devem escrever os casos de teste focando em:
+        *   Um **caso regular**: Ex: Desconto de 10% sobre R$ 100,00.
+        *   Vários **valores de fronteira**: Ex: Taxa = 0%, Taxa = 100%, Valor total = 0.
+    *   Utilização da sintaxe correta do `unittest` (ex: `self.assertEqual(result, esperado)`).
+3.  **Interação:** O professor circula pela sala, verificando se os alunos estão identificando corretamente quais valores devem ser testados conforme o contrato discutido na etapa anterior.
+
+### C. Execução e Análise de Resultados (10 minutos)
+**Atividades:**
+1.  **Execução dos Testes:** Os alunos rodam seus scripts de teste usando `python nome_do_arquivo.py`.
+2.  **Debriefing em Sala:**
+    *   Se houver testes pendentes (`FAIL` ou `ERROR`), os alunos devem diagnosticar o erro (ex: sintaxe, lógica da função, valor esperado incorreto).
+    *   Discussão coletiva sobre como a biblioteca notificou qual teste falhou e qual foi o valor esperado vs. obtido.
+3.  **Correção Rápida:** Se necessário, correção colaborativa de erros comuns (ex: esquecimento do ponto decimal, divisão inteira em vez de float).
+
+### D. Encerramento e Avaliação (5 minutos)
+**Atividades:**
+1.  **Entrega Formal:** Os alunos entregam seu arquivo `testar_desconto.py` finalizado.
+2.  **Feedback Imediato:** Confirmação de que os casos regular e fronteira estão cobertos.
+
+---
+
+## 3. Materiais Didáticos
+
+*   **Hardware:** Computadores com Python 3 instalado e acesso à internet.
+*   **Software:** Biblioteca padrão `unittest` do Python.
+*   **Quadro/Projetor:** Para exibição da função de cálculo, diagramas de fluxo (opcional) e histórico de execução de testes.
+*   **Documentação:** Contrato funcional impresso ou projetado para as duplas.
+
+---
+
+## 4. Avaliação e Critérios de Sucesso
+
+**Formato:** Prática presencial com entrega de código.
+
+**Critérios para Aprovação:**
+1.  **Código Validado:** O script `.py` deve rodar sem erros de sintaxe.
+2.  **Cobertura de Casos:** O teste deve conter, no mínimo:
+    *   Um caso que verifique um cenário totalmente comum (ex: desconto padrão).
+    *   Pelo menos dois casos de fronteira (ex: limites máximos/mínimos da taxa ou valor zero).
+3.  **Compreensão Conceitual:** O estudante deve ser capaz de explicar oralmente:
+    *   Qual o valor esperado para um caso específico escolhido.
+    *   Por que aquele caso foi considerado uma "fronteira" e não apenas um caso aleatório.
+    *   Como o resultado do teste (Pass/Fail) se relaciona com a corretude da função original.
+
+**Exemplo de Expectativa de Saída Oral:**
+> *"Para o caso regular onde o valor é R$ 100,00 e a taxa é 10%, o valor esperado é R$ 90,00. Para o caso de fronteira onde a taxa é 100%, o valor esperado deve ser R$ 0,00, pois não há produto restante após descontar tudo."*

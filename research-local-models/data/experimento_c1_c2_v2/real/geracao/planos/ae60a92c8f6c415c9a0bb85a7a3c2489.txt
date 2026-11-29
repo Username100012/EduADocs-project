@@ -1,0 +1,148 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** SELECT e WHERE em SQL  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100.  
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Estabelecer o contexto da aula e relembrar o conceito de consultas SQL.
+
+- **Pergunta inicial:**  
+  *“Como você acessa dados específicos em uma tabela?”*  
+  (Apoiar com exemplos de consultas básicas como `SELECT * FROM tabela`.)
+
+- **Explicação breve:**  
+  Introduzir os comandos `SELECT` e `WHERE` como ferramentas essenciais para filtrar e recuperar dados específicos de uma base de dados.
+
+- **Objetivo da aula:**  
+  O aluno deverá escrever uma consulta SQL que selecione apenas os registros de produtos cujo preço seja maior que 100, retornando os campos *nome* e *preço*.
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Conteúdo:**
+
+- **Comando SELECT:**  
+  Permite selecionar colunas específicas de uma tabela.  
+  Exemplo:  
+  ```sql
+  SELECT nome, preco FROM produtos;
+  ```
+
+- **Cláusula WHERE:**  
+  Faz a filtragem de registros com base em condições.  
+  Exemplo:  
+  ```sql
+  SELECT nome, preco FROM produtos WHERE preco > 100;
+  ```
+
+- **Explicação do filtro:**  
+  *“O WHERE filtra os registros da tabela, mantendo apenas aqueles que satisfazem a condição.”*  
+  (Ilustrar com um exemplo de tabela de produtos com preços variados.)
+
+- **Exemplo de tabela de produtos (exemplo):**  
+  | nome         | preco |
+  |--------------|-------|
+  | Notebook     | 800   |
+  | Celular      | 1200  |
+  | Tableta      | 600   |
+  | Monitor      | 400   |
+  | Impressora   | 1500  |
+
+- **Explicação do que acontece com os registros:**  
+  *“O filtro WHERE > 100 exclui os registros com preço menor ou igual a 100.”*
+
+---
+
+### **3. Prática em Duplas (25 minutos)**
+
+**Instruções:**
+
+- Os estudantes trabalham em duplas, com a orientação do professor.
+- Cada grupo recebe uma cópia da tabela *produtos* com dados de exemplo.
+- O professor fornece o banco de dados SQLite (exemplo com a tabela *produtos*).
+- O objetivo é que os alunos escrevam a consulta SQL correta, com base no exemplo da aula.
+
+**Passos:**
+
+1. **Revisar a tabela com os dados.**
+2. **Escrever a consulta SQL correta.**
+3. **Executar a consulta no SQLite.**
+4. **Obter a tabela resultante.**
+5. **Explicar quais registros foram excluídos pelo filtro.**
+
+**Exemplo de consulta esperada:**
+
+```sql
+SELECT nome, preco FROM produtos WHERE preco > 100;
+```
+
+**Resultado esperado:**
+
+| nome     | preco |
+|----------|-------|
+| Celular  | 1200  |
+| Impressora | 1500 |
+
+---
+
+### **4. Apresentação e Discussão (5 minutos)**
+
+- **Cada dupla apresenta a consulta SQL e a tabela resultante.**
+- **O professor questiona:**
+  - *“Por que os registros do Notebook e da Tableta não aparecem?”*
+  - *“Qual é a lógica do filtro WHERE?”*
+  - *“Como você faria para incluir os registros com preço igual a 100?”*
+
+- **Explicação do operador > vs >=:**
+  *“O operador > exclui os registros com preço igual a 100, enquanto >= inclui os registros com preço maior ou igual a 100.”*
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Critérios de Avaliação:**
+
+- **Consulta SQL correta:**  
+  *“A consulta deve conter SELECT nome, preco com WHERE preco > 100.”*
+
+- **Tabela resultante correta:**  
+  *“Os registros com preço acima de 100 devem estar presentes.”*
+
+- **Explicação clara:**  
+  *“O aluno deve explicar quais registros foram excluídos pelo filtro.”*
+
+**Forma de entrega:**  
+- Cada aluno deve entregar:  
+  - A consulta SQL escrita.  
+  - A tabela resultante.  
+  - Uma explicação breve sobre o funcionamento do filtro WHERE.
+
+---
+
+### **6. Conclusão (5 minutos)**
+
+- **Resumo da aula:**  
+  *“Hoje vimos como usar SELECT e WHERE para filtrar registros. A consulta SELECT nome, preco FROM produtos WHERE preco > 100 permite obter apenas os produtos com preço acima de 100.”*
+
+- **Reforço do conceito:**  
+  *“A cláusula WHERE é essencial para filtrar dados, e o SELECT permite selecionar apenas os campos desejados.”*
+
+- **Próxima aula:**  
+  *“A próxima aula abordará a cláusula ORDER BY para ordenar os resultados.”*
+
+---
+
+**Materiais Utilizados:**
+- Computador com SQLite.
+- Tabela de produtos com dados de exemplo.
+- Quadro para anotações e apresentações.
+
+---
+
+**Nota:**  
+Esta aula pode ser adaptada conforme o nível de conhecimento dos alunos, incluindo exemplos mais complexos ou aprofundando a lógica de filtros.

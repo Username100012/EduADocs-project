@@ -1,0 +1,94 @@
+**Plano de Aula: Especificação textual de casos de uso para reserva de salas**
+
+---
+
+### **Disciplina:** Engenharia de Software  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Professor:** [Nome do Professor]  
+**Turma:** [Turma]  
+**Data:** [Data da aula]
+
+---
+
+### **1. Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá ser capaz de:
+- Especificar um caso de uso de reserva de sala com:
+  - **Ator**
+  - **Pré-condição**
+  - **Fluxo principal**
+  - **Fluxo alternativo** para a situação de indisponibilidade da sala
+
+---
+
+### **2. Conteúdo da Aula:**
+
+- Introdução à especificação textual de casos de uso
+- Elementos básicos de um caso de uso (ator, pré-condição, fluxo principal, fluxo alternativo)
+- Aplicação no contexto de um sistema de reserva de salas
+- Exemplo de caso de uso para reserva de sala
+
+---
+
+### **3. Metodologia:**
+
+- **Exposição dialogada:** Introdução teórica sobre casos de uso, com interação e perguntas para envolver os alunos.
+- **Resolução de exercícios em duplas:** Os alunos trabalharão em duplas para elaborar a especificação textual do caso de uso.
+- **Apresentação e avaliação:** Cada dupla apresentará sua especificação, com destaque para o fluxo alternativo de indisponibilidade da sala.
+
+---
+
+### **4. Materiais Necessários:**
+
+- Descrição do sistema de reserva de salas (disponibilizada previamente)
+- Modelo textual de caso de uso (exemplo)
+- Papel e lápis
+- Quadro branco para anotações e exemplos
+
+---
+
+### **5. Estrutura da Aula (50 minutos):**
+
+| **Tempo** | **Atividade** | **Descrição** |
+|----------|----------------|----------------|
+| **0–5 min** | **Introdução** | Apresentação do tema e objetivos da aula. Perguntas para despertar o interesse: "Como um sistema de reserva de salas funciona? Quem são os atores envolvidos? Qual é o objetivo principal do caso de uso?" |
+| **5–15 min** | **Aula Teórica** | Explicação dos elementos de um caso de uso: ator, pré-condição, fluxo principal e fluxo alternativo. Exemplo de caso de uso (exibido no quadro). |
+| **15–35 min** | **Atividade em Duplas** | Os alunos trabalham em duplas para elaborar um caso de uso textual de reserva de sala. A professora circula pela sala para orientar e ajudar. |
+| **35–45 min** | **Apresentação e Discussão** | Cada dupla apresenta sua especificação textual, destacando o fluxo alternativo de indisponibilidade da sala. A turma e a professora comentam e validam o conteúdo. |
+| **45–50 min** | **Avaliação e Encerramento** | Os alunos entregam a especificação textual. A professora ressalta a importância do fluxo alternativo e fornece feedback. Encerramento com recapitulação do conteúdo. |
+
+---
+
+### **6. Avaliação:**
+
+- **Entrega da especificação textual** (com ator, pré-condição, fluxo principal e fluxo alternativo)
+- **Demonstração do fluxo alternativo** (como o sistema trata a situação de sala indisponível)
+
+---
+
+### **7. Recursos Complementares:**
+
+- Exemplo de caso de uso previamente disponibilizado
+- Guia de elaboração de casos de uso
+- Modelo de caso de uso para impressão
+
+---
+
+### **8. Observações:**
+
+- A atividade em duplas promove a colaboração e a troca de ideias.
+- O foco no fluxo alternativo é essencial para que os alunos compreendam como o sistema trata erros ou situações não previstas.
+- A entrega da especificação textual será avaliada em termos de clareza, estrutura e conformidade com os elementos solicitados.
+
+---
+
+### **9. Referências (opcional):**
+
+- Sommerville, I. *Engenharia de Software*. 10ª edição.
+- Sommerville, I. *Software Engineering*. 10th Edition.
+- Guia de Estilo para Especificação de Casos de Uso (disponível em recursos da disciplina)
+
+---
+
+**Fim do plano de aula.**

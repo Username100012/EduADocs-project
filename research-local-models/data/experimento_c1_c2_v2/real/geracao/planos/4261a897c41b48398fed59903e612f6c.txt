@@ -1,0 +1,85 @@
+**Plano de Aula – Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+---
+
+**Disciplina:** Sistemas de Informação  
+**Carga Horária:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Tema da Aula:** Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca  
+**Professor:** [Nome do Professor]  
+**Data:** [Data da Aula]
+
+---
+
+### **Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+
+---
+
+### **Conteúdo da Aula:**
+
+1. **Introdução a Requisitos de Sistemas** (5 minutos)  
+   - Definição de requisitos funcionais e não funcionais.  
+   - Importância de definir requisitos para a construção e avaliação de sistemas.  
+   - Exemplo de sistema de biblioteca como contexto de estudo.
+
+2. **Exposição e Discussão** (15 minutos)  
+   - Exposição dos conceitos de requisitos funcionais e não funcionais.  
+   - Exemplos práticos:  
+     - **Requisitos Funcionais:**  
+       - O sistema deve permitir a busca por livros por título, autor ou assunto.  
+       - O sistema deve permitir a reserva de livros por usuários.  
+     - **Requisitos Não Funcionais:**  
+       - O sistema deve ter resposta rápida (menos de 2 segundos) para consultas.  
+       - O sistema deve ser compatível com dispositivos móveis.  
+
+3. **Atividade em Duplas – Resolução de Exercícios** (20 minutos)  
+   - Os alunos, em duplas, devem:  
+     - Identificar dois requisitos funcionais e dois requisitos não funcionais para um sistema de biblioteca.  
+     - Classificar cada requisito como funcional ou não funcional.  
+     - Definir um critério verificável de atendimento para cada requisito.  
+   - O professor circula entre as duplas para orientar e corrigir dúvidas.
+
+4. **Apresentação e Discussão dos Resultados** (10 minutos)  
+   - Cada dupla apresenta a tabela com os requisitos.  
+   - O professor complementa e orienta sobre a classificação e os critérios de verificação.  
+   - Discussão final sobre a importância da definição clara de requisitos.
+
+---
+
+### **Materiais Utilizados:**
+
+- Descrição de um sistema de biblioteca.  
+- Modelo de tabela de requisitos (exemplo para preenchimento).  
+- Papel, lápis e caneta.  
+- Quadro branco para anotações.
+
+---
+
+### **Avaliação:**
+
+- Os alunos deverão entregar uma **tabela** com os seguintes campos:  
+  - **Requisito**  
+  - **Classificação (funcional/não funcional)**  
+  - **Critério de Verificação**  
+- O professor avaliará a **precisão**, a **classificação correta** e a **clareza dos critérios**.
+
+---
+
+### **Extensão e Recomendação:**
+
+- Os alunos podem ser convidados a apresentar uma versão final da tabela em uma aula subsequente.  
+- Recomenda-se que os alunos revisem os conceitos de requisitos antes de iniciar a atividade.  
+- Para complementar, pode-se sugerir a leitura de artigos ou livros sobre modelagem de requisitos.
+
+---
+
+**Observações:**
+
+- A aula deve ser adaptada conforme o nível de conhecimento dos alunos.  
+- Caso haja tempo extra, pode-se incluir uma breve discussão sobre a diferença entre requisitos funcionais e não funcionais em sistemas de informação.
+
+--- 
+
+**Fim do Plano de Aula**

@@ -1,0 +1,104 @@
+# Plano de Aula: Seleção e Filtros em SQL (SELECT e WHERE)
+
+**Curso:** Graduação em Ciência da Computação  
+**Tópico:** Fundamentos de Banco de Dados – Cláusulas `SELECT`, `WHERE` e operadores de comparação.  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada, resolução colaborativa em duplas.  
+**Recursos:** Quadro branco/magneto, Computadores com SQLite instalado (ou acesso remoto), Tabela de exemplo "Produtos".
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a sintaxe básica da linguagem SQL para recuperação de dados.
+*   Diferenciar as cláusulas `SELECT` (para especificar colunas) e `WHERE` (para filtrar registros).
+*   Utilizar operadores de comparação (`>`, `<`, `=`, etc.) dentro da cláusula `WHERE`.
+*   Interpretar o resultado de uma consulta aplicando filtros lógicos.
+
+## 2. Preparação do Ambiente (Pré-Aula)
+*   **Tabela de Referência:** Criada previamente com os seguintes dados:
+
+| id | nome_produto | categoria | preco | estoque |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | Caneta Azul | Escrita | 5,00 | 100 |
+| 2 | Notebook Dell | Informática | 3.500,00 | 20 |
+| 3 | Caderno A4 | Escritório | 8,90 | 500 |
+| 4 | Mouse Logitech | Informática | 150,00 | 15 |
+| 5 | Lápis Coloridos | Escrita | 3,50 | 200 |
+| 6 | Impressora HP | Eletrônicos | 890,00 | 8 |
+| 7 | Tinta Azul | Escrita | 45,00 | 30 |
+
+## 3. Desenvolvimento da Aula (50 min)
+
+### Fase 1: Introdução e Conceitos (10 min)
+*   **Aula Magistral Dialogada:** O professor inicia explicando que o SQL é uma linguagem declarativa, focada em *o que* se quer obter, não *como*.
+    *   **Explicação de `SELECT`:** Analogia com escolher ingredientes para um prato. É necessário indicar quais colunas queremos visualizar.
+    *   **Explicação de `WHERE`:** Analogia com colocar uma peneira ou filtro na água antes de beber. Serve para reduzir o conjunto de resultados baseando-se em condições específicas.
+*   **Questão Discutida:** "Se eu quiser ver todos os produtos da loja, o que devo escrever na parte inicial?" (Resposta esperada: `SELECT *` ou nomes das colunas).
+
+### Fase 2: Demonstração ao Quadro e Explicação Técnica (15 min)
+*   **Registro no Quadro:** O professor escreve a estrutura básica de uma consulta simples.
+    ```sql
+    SELECT coluna_1, coluna_2
+    FROM tabela_nome
+    WHERE condição;
+    ```
+*   **Análise dos Operadores:** Explica-se o operador `>` (maior que). Destaca-se que o preço deve ser numérico (`REAL` ou `INTEGER`).
+*   **Exemplo Prático no Computador (Projeção):**
+    *   O professor abre o SQLite Shell e mostra a tabela.
+    *   Executa uma consulta básica para mostrar todos os produtos:
+        ```sql
+        SELECT nome_produto, preco FROM Produtos;
+        ```
+    *   **Dialogo com alunos:** "O que acontece aqui? Todos os 7 itens aparecem. Como vou esconder os produtos baratos?"
+
+### Fase 3: Atividades Práticas em Duplas (20 min)
+*   **Distribuição:** Os estudantes são divididos em duplas. Cada dupla recebe um computador com o SQLite pronto e a tabela `Produtos`.
+*   **Tarefa 1 (Indicada):** Escrever uma consulta para selecionar apenas o nome e o preço de produtos que custam mais de R$ 100,00.
+    *   *Ponto de atenção:* A formatação do preço no SQL pode variar conforme a região (vírgula vs ponto), mas o operador lógico é o mesmo. O foco aqui é o uso de `>`.
+*   **Dinâmica:** O professor circula pela sala, verificando se as duplas estão utilizando a sintaxe correta e debatendo os resultados que aparecem na tela.
+    *   *Espera-se:* As duplas identificarem que o Caneta Azul, Caderno A4 e Lápis Coloridos (preço < 100) devem ser excluídos do resultado final.
+
+### Fase 4: Fechamento e Avaliação (5 min)
+*   **Retomada:** O professor pede que uma dupla apresente rapidamente sua consulta.
+    *   Exemplo esperado: `SELECT nome_produto, preco FROM Produtos WHERE preco > 100;`
+*   **Validação:** O professor confirma visualmente no terminal que os produtos com preço inferior a 100 foram filtrados (os registros de id 1, 3 e 5 não devem aparecer).
+*   **Entrega Final:** Os estudantes devem salvar o arquivo `.sql` contendo:
+    1.  A consulta SQL correta.
+    2.  A tabela resultante gerada pela execução da consulta.
+    3.  Um pequeno texto explicando quais registros foram excluídos (ex: "Foram excluídos os itens com preço igual ou inferior a R$ 100,00").
+
+---
+
+## 4. Material de Apoio para o Estudante
+
+**Questão Final:**
+Utilizando o banco de dados SQLite e a tabela `Produtos`, escreva uma consulta que selecione o **nome** e o **preço** dos produtos com preço superior a **100**.
+
+**Entregáveis:**
+1.  Código da Consulta SQL.
+2.  Screenshot ou cópia da Tabela Resultante.
+3.  Breve explicação do filtragem aplicada.
+
+---
+
+## 5. Gabarito Esperado (Para o Professor)
+
+**Consulta Correta:**
+```sql
+SELECT nome_produto, preco
+FROM Produtos
+WHERE preco > 100;
+```
+*(Nota: O valor 100 pode ser escrito como 100 ou 100,00 dependendo da configuração regional do SQLite, mas o lógico é o mesmo).*
+
+**Resultado Esperado (Tabela):**
+
+| nome_produto | preco |
+| :--- | :--- |
+| Notebook Dell | 3500.00 |
+| Mouse Logitech | 150.00 |
+| Impressora HP | 890.00 |
+
+**Explicação Esperada:**
+"Os registros foram excluídos porque a cláusula `WHERE preco > 100` impede que produtos com preço igual ou inferior a 100,00 apareçam no resultado. Portanto, itens como a Caneta Azul (5,00), o Caderno A4 (8,90) e os Lápis Coloridos (3,50) não foram listados."

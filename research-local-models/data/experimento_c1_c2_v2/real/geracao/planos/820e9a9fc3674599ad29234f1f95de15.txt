@@ -1,0 +1,47 @@
+**Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas**
+
+**Objetivos:**
+
+* O estudante será capaz de identificar e descrever os principais atores envolvidos em um sistema de reserva de salas.
+* O estudante será capaz de especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+* O estudante será capaz de analisar e resolver situações de reserva de sala, incluindo a abordagem para caso de uso quando a sala está indisponível.
+
+**Materiais:**
+
+* Papel
+* Lápis
+* Quadro
+* Descrição de um sistema de reserva de salas
+* Modelo textual de caso de uso
+
+**Duração:** 50 minutos
+
+**Aula:**
+
+**Exposição Dialogada (10 minutos)**
+
+1. Apresentação do sistema de reserva de salas: Descreva como funciona o sistema e quem são os principais atores envolvidos (usuários, administradores, etc.).
+2. Introdução ao modelo textual de caso de uso: Mostre como descrever um caso de uso em termos de ator, pré-condição, fluxo principal e fluxo alternativo.
+3. Análise de exemplo de caso de uso: Utilize um exemplo de caso de uso de reserva de sala e discuta como descrevê-lo em termos dos componentes mencionados anteriormente.
+
+**Resolução de Exercícios em Duplas (30 minutos)**
+
+1. Distribua os estudantes em duplas e forneça a eles uma folha de papel e lápis.
+2. Peça que elas escolham um ator e descrevam um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+3. Circule pelas duplas e ajude onde necessário, fornecendo diretrizes e sugestões.
+
+**Avaliação (10 minutos)**
+
+1. Peça que os estudantes entreguem a especificação textual de caso de uso.
+2. Peça que eles demonstrem como o fluxo alternativo trata uma tentativa de reserva de sala indisponível.
+3. Avalie a habilidade dos estudantes em criar especificações de caso de uso e analisar casos de uso complexos.
+
+**Conclusão:**
+
+Ao final da aula, os estudantes deverão ser capazes de:
+
+* Descrever os principais atores envolvidos em um sistema de reserva de salas.
+* Especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+* Analisar e resolver situações de reserva de sala, incluindo a abordagem para caso de uso quando a sala está indisponível.
+
+Essa é uma forma de garantir que os estudantes desenvolvam habilidades e compreensões necessárias para especificar casos de uso de forma eficaz, o que é crucial em qualquer processo de desenvolvimento de software.

@@ -1,0 +1,62 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Objetivo:**
+
+* Entender a sintaxe e o uso do SELECT e WHERE em SQL.
+* Aplicar a sintaxe de SELECT e WHERE para extrair informações de uma tabela.
+
+**Duração:** 50 minutos
+
+**Nível de Ensenho:** Graduação em Computação
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabela de produtos com dados de exemplo
+* Quadro
+
+**Avaliação:**
+
+* Estudante deverá entregar a consulta SQL e a tabela resultante, explicando quais registros foram excluídos pelo filtro.
+
+**Aula:**
+
+**I. Introdução (5 minutos)**
+
+* Apresentação do tópico: SELECT e WHERE em SQL
+* Explicação do objetivo da aula: Entender a sintaxe e o uso do SELECT e WHERE em SQL
+
+**II. Exposição Dialogada (15 minutos)**
+
+* Explicação da sintaxe do SELECT:
+ + Explicação do uso de SELECT para extrair informações de uma tabela
+ + Exemplo de consulta SQL com SELECT
+* Explicação da sintaxe do WHERE:
+ + Explicação do uso de WHERE para filtrar registros
+ + Exemplo de consulta SQL com WHERE
+* Discussão sobre a ordem das clausulas em SQL:
+ + Explicação da importância da ordem das clausulas em SQL
+ + Exemplo de consulta SQL com clausulas em ordem correta
+
+**III. Exercícios em Duplas (20 minutos)**
+
+* Distribuição de alunos em duplas
+* Atribuição de exercícios:
+ + Escrever uma consulta SQL com SELECT e WHERE para extrair o nome e o preço dos produtos com preço superior a 100
+ + Escrever uma consulta SQL com SELECT e WHERE para extrair o nome e o preço dos produtos com preço inferior a 50
+* Monitoria e orientação: Aulas deverão trabalhar em duplas e resolver os exercícios. O monitor irá circulhar pela sala para ajudar e orientar as aulas.
+
+**IV. Resolução de Exercícios (10 minutos)**
+
+* Aulas apresentarão suas respostas às consultas SQL
+* Monitor irá verificar as respostas e fornecer feedback
+
+**V. Avaliação (10 minutos)**
+
+* Estudantes entregarão a consulta SQL e a tabela resultante, explicando quais registros foram excluídos pelo filtro.
+* Monitor irá avaliar as respostas e fornecer feedback.
+
+**Conclusão (5 minutos)**
+
+* Resumo da aula: Entendendo a sintaxe e o uso do SELECT e WHERE em SQL
+* Previsão da próxima aula: Analisando consultas SQL para extrair informações de uma tabela.

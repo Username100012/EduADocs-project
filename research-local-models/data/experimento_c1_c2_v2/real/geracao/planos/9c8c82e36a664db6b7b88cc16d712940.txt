@@ -1,0 +1,92 @@
+# Plano de Aula: Funções com Parâmetros e Retorno em Python
+
+**Disciplina:** Introdução à Programação / Fundamentos de Computação  
+**Público-alvo:** Estudantes do curso de Graduação em Computação  
+**Duração Total:** 50 minutos  
+**Tópico:** Definição, parâmetros e retorno de valores em funções (Python)  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a sintaxe para definir uma função que aceita múltiplos argumentos (`def`).
+*   Utilizar palavras-chave como `return` para enviar dados de volta ao local onde a função foi chamada.
+*   Implementar uma função específica que receba três notas e calcule a média aritmética.
+*   Testar a função com diferentes entradas (casos de teste).
+
+---
+
+## 2. Materiais Necessários
+*   Computadores equipados com Python 3 instalado e um editor de código (ex: VS Code, PyCharm ou Jupyter Notebook).
+*   Projetor/Smartboard para demonstração do quadro virtual.
+*   Folhas de exercícios impressas (opcional) ou acesso a um repositório digital com os dados de exemplo.
+
+---
+
+## 3. Estrutura Temporal e Metodologia
+
+### Introdução e Contextualização (10 minutos)
+**Metodologia:** Exposição Dialogada (Aulas expositivas intercaladas com perguntas rápidas).
+
+*   **Revisão Rápida (5 min):** Breve revisão do conceito de função como um bloco reutilizável de código. Perguntar à turma: *"Como chamamos uma função que já criamos?"* e *"O que acontece se a função não devolver nada explícito?"*
+*   **Conceitos-Chave (5 min):**
+    *   Explicar a diferença entre **parâmetros** (variáveis na definição) e **argumentos** (valores passados na chamada).
+    *   Detalhar a palavra-chave `return`: ela interrompe o fluxo da função e envia um valor para a variável que recebeu a chamada.
+    *   Mostrar no quadro ou no terminal do computador um exemplo simples de erro ao esquecer o `return` vs. usar corretamente.
+
+### Desenvolvimento Prático: A Função de Média (15 minutos)
+**Metodologia:** Demonstração Guiada pelo Professor.
+
+*   **Passo a Passo na Tela:** O professor escreve no editor de código a estrutura básica:
+    ```python
+    def calcular_media(nota1, nota2, nota3):
+        # Lógica aqui
+        return (nota1 + nota2 + nota3) / 3
+    ```
+*   **Discussão da Lógica:**
+    *   Validar que o nome da função deve ser descritivo (`calcular_media`).
+    *   Verificar a sintaxe dos parâmetros.
+    *   Explicar a operação aritmética e o uso do operador de divisão `/`.
+*   **Tratamento de Erros (Bônus Rápido):** Mencionar brevemente que, em nível avançado, poderíamos validar se as notas estão entre 0 e 10, mas focar agora apenas no funcionamento básico solicitado.
+
+### Exercícios em Duplas (20 minutos)
+**Metodologia:** Resolução Prática Colaborativa.
+
+*   **Organização:** Os estudantes formam duplas (ou trabalham individualmente se preferirem).
+*   **Tarefa:**
+    1.  Implementar a função `calcular_media(nota1, nota2, nota3)` no seu editor de código.
+    2.  Criar três chamadas à função utilizando conjuntos de dados diferentes:
+        *   *Caso 1:* Notas perfeitas (10, 10, 10).
+        *   *Caso 2:* Notas variadas (7.5, 8.0, 9.0).
+        *   *Caso 3:* Uma nota zero (4.0, 5.0, 0.0).
+    3.  Imprimir na tela o resultado de cada chamada para verificar a saída correta.
+*   **Papel do Professor:** Circula pela sala observando as duplas, ajudando apenas quando necessário (evitando fazer o código por elas), garantindo que estejam usando `return` corretamente.
+
+### Encerramento e Avaliação (5 minutos)
+**Metodologia:** Verificação de Aprendizagem e Feedback.
+
+*   **Coleta de Entregas:** Pedir que as duplas salvem seu arquivo com o nome `media.py`.
+*   **Revisão Final:** O professor projeta um exemplo de saída esperado no quadro/projetor e compara mentalmente com o que foi visto nas telas dos alunos.
+*   **Critérios de Avaliação Explicitados:**
+    Para ser considerado aprovado na atividade prática, o código deve conter:
+    1.  A definição correta da função com três parâmetros.
+    2.  O cálculo correto da média usando `return`.
+    3.  Três chamadas à função distintas, demonstrando que a função funciona para diferentes entradas.
+
+---
+
+## 4. Critérios de Avaliação (Checklist do Professor)
+
+Durante o fechamento ou via plataforma LMS, o estudante deve ter entregue:
+
+1.  **Código Fonte:** Arquivo contendo a definição da função `def calcular_media(...)`.
+2.  **Comentários/Obs:** Breve explicação no topo do arquivo sobre como foi implementado (opcional, mas bom para reforço).
+3.  **Saídas Demonstradas:** Evidência visual (prints ou terminal visível) das três chamadas:
+    *   Chamada 1: `(10, 10, 10)` -> Retorno esperado: `10.0`
+    *   Chamada 2: `(7.5, 8.0, 9.0)` -> Retorno esperado: `8.166...`
+    *   Chamada 3: Qualquer outro conjunto válido.
+
+---
+
+## 5. Recursos Adicionais (Sugestão para a próxima aula)
+*   Se houver tempo sobrando ou para uma sequência futura, sugerir a criação de uma função que **não retorne** um valor (funções `void` em Python via `None`) e compará-las com funções que retornam dados.

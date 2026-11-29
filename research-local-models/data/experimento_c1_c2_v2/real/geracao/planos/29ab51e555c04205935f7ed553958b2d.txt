@@ -1,0 +1,39 @@
+Aqui está um plano de aula para a graduação em Computação sobre o tópico de refatoração por extração de função em código Python com duplicação:
+
+**Tempo de aula:** 50 minutos
+
+**Objetivos de aprendizagem:**
+
+1. Identificar e extrair uma função de um trecho de código duplicado;
+2. Desenvolver habilidades de análise de código e resolução de problemas;
+3. Escrever e executar código Python para implementar a refatoração;
+4. Executar testes de regressão para verificar a qualidade do código refatorado.
+
+**Metodologia:**
+
+1. **Exposição dialogada** (5 minutos): O professor apresenta o tópico e explora a importância da refatoração por extração de função em código Python com duplicação.
+2. **Resolução de exercícios em duplas** (15 minutos): Os alunos são divididos em duplas e trabalham juntos para encontrar uma função de um trecho de código duplicado. Eles devem analisar o código, identificar a função e extrair a função de forma correta.
+3. **Exposição dialogada** (10 minutos): O professor explica as principais etapas da refatoração por extração de função em código Python com duplicação e como ela se aplica ao desafio apresentado.
+4. **Execução de testes de regressão** (15 minutos): Os alunos executam os testes de regressão fornecidos para verificar a qualidade do código refatorado e identificar quaisquer duplicações.
+5. **Avaliação** (10 minutos): O professor avalia os trabalhos dos alunos, verificando se eles conseguiram extrair uma função de um trecho de código duplicado e se removidas quaisquer duplicações.
+
+**Materiais:**
+
+* Computador com Python 3
+* Código com duplicação
+* Testes de regressão fornecidos
+* Quadro para a apresentação
+
+**Dicas de avaliação:**
+
+* O professor avalia os trabalhos dos alunos com base na qualidade da função extrada, a preservação dos resultados observados nos testes fornecidos e a execução correta dos testes de regressão.
+* O professor também avalia a capacidade dos alunos de analisar o código, identificar a função e extrair a função de forma correta.
+
+**Conclusão:**
+
+Ao final da aula, os alunos deverão ter:
+
+* Extraído uma função de um trecho de código duplicado
+* Desenvolvido habilidades de análise de código e resolução de problemas
+* Executado testes de regressão para verificar a qualidade do código refatorado
+* Exibido a capacidade de trabalhar em equipe e analisar o código para extrair a função de forma correta.

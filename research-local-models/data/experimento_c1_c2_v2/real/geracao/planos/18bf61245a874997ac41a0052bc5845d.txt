@@ -1,0 +1,91 @@
+# Plano de Aula: Testes Unitários para Cálculo de Desconto em Python
+
+**Disciplina:** Engenharia de Software / Qualidade de Software  
+**Público-alvo:** Graduandos em Computação (Nível Intermediário)  
+**Duração Total:** 50 minutos  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a importância dos casos de fronteira e casos regulares na escrita de testes.
+*   Implementar uma *suite* de testes unitários utilizando o framework `unittest` do Python.
+*   Validar que a função de cálculo de desconto respeita seu contrato (tipagem, domínio válido e regras de negócio).
+*   Explicar racionalmente os resultados obtidos em cenários específicos.
+
+---
+
+## 2. Conteúdo Programático
+1.  **Revisão Rápida:** O papel dos testes unitários no ciclo de vida do software.
+2.  **Conceito Central:** Casos Regulares vs. Casos de Fronteira (Boundary Value Analysis).
+3.  **Prática Guiada:** Implementação de testes para uma função de desconto com contrato definido.
+4.  **Discussão e Feedback:** Análise de erros comuns e execução dos testes.
+
+---
+
+## 3. Desenvolvimento da Aula (Cronograma de 50 min)
+
+### Momento 1: Introdução e Contextualização (10 minutos)
+*   **Atividade:** Exposição dialogada com o quadro.
+*   **Conteúdo:**
+    *   O professor apresenta um cenário: "Imagine uma aplicação de e-commerce onde a lógica de desconto está errada em 5% dos casos. Como detectamos isso antes do deploy?"
+    *   Definição rápida de **Contrato da Função**: A função recebe `valor_item` (float/int) e `percentual_desconto` (int entre 0 e 100). Retorna o valor final.
+    *   Introdução ao conceito de **Casos de Fronteira**:
+        *   *Fronteiras Numéricas:* Desconto de 0%, 100% e valores negativos ou > 100%.
+        *   *Fronteiras Lógicas:* Valores muito grandes, zeros, etc.
+    *   Pergunta à turma: "Se a regra for 'desconto máximo de 50%', quais são os casos críticos para testar?" (Esperar respostas sobre 50%, 49%, 51%).
+
+### Momento 2: Definição do Problema e Scaffolding (10 minutos)
+*   **Dinâmica:** O professor projeta no computador o código da função de desconto (simplificada, sem tratamento de erro completo para focar nos testes).
+    ```python
+    def calcular_desconto(valor_item: float, percentual: int) -> float:
+        # Contrato implícito explícito no contrato
+        if percentual < 0 or percentual > 50: 
+            raise ValueError("Percentual de desconto inválido.")
+        desconto_aplicado = valor_item * (percentual / 100)
+        return valor_item - desconto_aplicado
+    ```
+*   **Instrução:** "Nossa missão é escrever testes que provem que esta função honra o contrato acima, cobrindo especificamente os limites."
+
+### Momento 3: Resolução de Exercícios em Duplas (20 minutos)
+*   **Organização:** Os alunos são divididos em duplas. Um compartilha a tela do computador com o professor ou trabalham em máquinas adjacentes.
+*   **Tarefa Prática:** Usando `unittest`, implementar a classe `TestCalculoDesconto`.
+    *   **Passo 1 (Casos Regulares):** Criar um teste onde `valor_item = 100.0` e `percentual = 25`. O esperado é `75.0`.
+    *   **Passo 2 (Casos de Fronteira - Lógica):** Criar testes para:
+        *   `percentual = 0` (Sem desconto).
+        *   `percentual = 50` (Desconto máximo permitido).
+        *   `percentual = 51` (Deve lançar exceção `ValueError`).
+    *   **Passo 3 (Casos de Fronteira - Numéricos):** Criar testes para:
+        *   `valor_item = 0.0`.
+        *   `valor_item = 99999.99` (Teste de estabilidade com números grandes).
+*   **Orientação do Professor:** Circula pela sala, tirando dúvidas sobre sintaxe de `assertEqual`, `assertRaises` e estrutura das classes de teste.
+
+### Momento 4: Encerramento e Avaliação (10 minutos)
+*   **Atividade de Verificação:** As duplas devem executar seus testes via terminal (`python -m unittest nome_do_modulo.py`) e garantir que todos passem.
+*   **Entrega Rápida:** Cada dupla tem até 2 minutos para explicar ao professor ou a outra dupla:
+    1.  Qual foi o resultado esperado no caso de fronteira `percentual = 51`? (Resposta esperada: Lançamento de exceção).
+    2.  Por que testar com `valor_item = 0` é importante, mesmo sendo um caso trivial?
+*   **Feedback Final:** O professor destaca a importância da cobertura de código e como esses testes previnem regressões futuras.
+
+---
+
+## 4. Materiais Necessários
+*   Computadores equipados com Python 3 instalado.
+*   Biblioteca padrão `unittest` (já incluída no Python).
+*   Código fonte da função de cálculo de desconto (projetado no ambiente ou enviado previamente).
+*   Quadro branco e marcadores para anotações conceituais durante a exposição.
+
+---
+
+## 5. Critérios de Avaliação
+A avaliação será processual e baseada na participação prática:
+
+1.  **Execução dos Testes:** O código da dupla deve compilar e todos os testes (`asserts`) devem ser aprovados no terminal.
+2.  **Explicação Oral:** A dupla deve demonstrar compreensão dos conceitos, especificamente justificando por que `percentual = 51` requer um teste de exceção (`assertRaises`) em vez de uma comparação de valores numéricos.
+3.  **Qualidade da Implementação:** Uso correto das classes `unittest.TestCase`, métodos com prefixo `test_` e mensagens de assert claras (opcional, mas recomendado).
+
+---
+
+## 6. Recursos Didáticos Sugeridos para o Professor
+*   *Dica:* Se o tempo apertar no momento prático, fornecer um "esqueleto" do código do teste para que as duplas foquem apenas nos valores de input e nas mensagens de erro esperadas.
+*   *Dica:* Prepare-se para discutir a diferença entre `assertEqual` (comparação direta) e `assertRaises` (verificação de exceções), pois este é o ponto onde alunos iniciantes costumam falhar ao testar contratos que rejeitam inputs inválidos.

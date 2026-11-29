@@ -1,0 +1,53 @@
+**Plano de Aula: Refatoração por Extração de Função em Código Python**
+
+**Título da Aula:** Refatoração por Extração de Função em Código Python com Duplicação
+
+**Nível de Ensenho:** Graduação em Computação
+
+**Objetivo de Aprendizagem:**
+
+* Extrair uma função de um trecho de código duplicado em Python;
+* Preservar os resultados observados nos testes fornecidos;
+* Entender a importância da refatoração em código em Python.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Introdução (5 minutos)**
+ * Apresentação do tópico da aula e importância da refatoração em código Python.
+ * Exemplo de código duplicado e sua necessidade de refatoração.
+2. **Exposição Dialogada (15 minutos)**
+ * Discução sobre as práticas de refatoração em código Python, incluindo a extração de funções.
+ * Explicação dos benefícios da refatoração em código, como melhorias de legibilidade, manutenção e escalabilidade.
+ * Exemplo de código com duplicação e sua necessidade de refatoração.
+3. **Resolução de Exercícios em Duplas (20 minutos)**
+ * Distribuição de computadores com Python 3 e código com duplicação.
+ * Estudantes em duplas trabalharão em equipe para extrair uma função do código duplicado.
+ * Supervisão por parte do professor ou monitor.
+4. **Compartilhamento e Discussão (10 minutos)**
+ * Estudantes compartilharão seus resultados e explicarão como eles extrairam a função.
+ * Discussão sobre os desafios enfrentados e como eles superaram.
+
+**Materiais:**
+
+* Computador com Python 3
+* Código com duplicação
+* Testes de regressão fornecidos
+* Quadro para anotações
+
+**Avaliação:**
+
+* Estudantes devem entregar o código antes e depois da refatoração.
+* Executar os testes fornecidos após a refatoração.
+* Explícita qual duplicação foi removida e por quê.
+
+**Acompanhamento:**
+
+* Monitorar a progressão dos estudantes durante a resolução dos exercícios em duplas.
+* Fornecer feedback e orientação quando necessário.
+* Avaliar o desempenho dos estudantes após a aula.
+
+**Conclusão:**
+
+A refatoração em código Python é uma prática fundamental para melhorar a legibilidade, manutenção e escalabilidade do código. A extração de funções é uma das técnicas mais eficazes para refatorar código duplicado. Ao final da aula, os estudantes deverão ter uma compreensão clara da importância da refatoração em código Python e ser capazes de extrair uma função de um trecho de código duplicado.

@@ -1,0 +1,37 @@
+**Plano de Aula: Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca**
+
+**Objetivos:**
+
+* Compreender as principais características de um sistema de empréstimos de biblioteca.
+* Conhecer como construir um diagrama entidade-relacionamento para representar essas características.
+* Entender as regras para definir cardinalidades em um sistema de empréstimos de biblioteca.
+
+**Duração:** 50 minutos
+
+**Aula 1: Introdução e Exposição Dialogada**
+
+* Apresentação do sistema de empréstimos de biblioteca: um sistema que gerencia informações de empréstimos de livros e materiais, incluindo detalhes como número de empréstimo, data de empréstimo, tipo de empréstimo, livro ou material, responsável e data de devolução.
+* Exposição dialogada: o professor explica como o sistema de empréstimos de biblioteca é projetado, como as principais entidades do sistema (livro, pessoa, data de empréstimo, responsável, etc.) e como os relacionamentos entre essas entidades funcionam.
+* Discussão: os alunos perguntam sobre as principais características do sistema de empréstimos de biblioteca.
+
+**Exercício:** Os alunos trabalham em duplas para criar um diagrama que represente as principais entidades do sistema de empréstimos de biblioteca, incluindo livros, pessoas, datas de empréstimo e responsáveis. Eles devem também incluir os relacionamentos entre essas entidades.
+
+**Aula 2: Construção do Diagrama**
+
+* Exposição dialogada: o professor explica as regras para definir cardinalidades em um sistema de empréstimos de biblioteca, como por exemplo, que um livro pode ser emprestado várias vezes, mas o responsável pode apenas emprestar a vez.
+* Discussão: os alunos trabalham em duplas para construir o diagrama com base nas regras de cardinalidade.
+* Exercício: os alunos trabalham em duplas para construir o diagrama de acordo com as regras de cardinalidade.
+
+**Aula 3: Justificativa das Cardinalidades**
+
+* Exposição dialogada: o professor explica como justificar as cardinalidades de um sistema de empréstimos de biblioteca, como por exemplo, se um livro pode ser emprestado várias vezes, mas o responsável pode apenas emprestar a vez.
+* Discussão: os alunos trabalham em duplas para justificar as cardinalidades do diagrama.
+* Exercício: os alunos trabalham em duplas para justificar as cardinalidades do diagrama.
+
+**Exercício:** Os alunos recebem um exemplo de um sistema de empréstimos de biblioteca e devem justificar as cardinalidades do diagrama que represente o sistema.
+
+**Avaliação:**
+
+* O estudante deverá entregar o diagrama de entidade-relacionamento do sistema de empréstimos de biblioteca.
+* O estudante deverá justificar duas cardinalidades do diagrama com base nas regras do sistema apresentado.
+* O professor avaliará a qualidade do trabalho e a capacidade do estudante de aplicar as regras de cardinalidade em um sistema de empréstimos de biblioteca.

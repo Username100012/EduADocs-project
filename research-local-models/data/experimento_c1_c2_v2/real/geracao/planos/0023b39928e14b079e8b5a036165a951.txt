@@ -1,0 +1,109 @@
+# Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Disciplina:** Fundamentos de Programação  
+**Público-alvo:** Graduação em Computação  
+**Tópico:** Estrutura de repetição `for` e acumulação de valores  
+**Tempo estimado:** 50 minutos  
+**Ferramentas:** Computadores (Python 3), Editor de código, Quadro branco.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o aluno será capaz de:
+*   Compreender a sintaxe e o comportamento interno do laço `for` em Python.
+*   Diferenciar entre iterar sobre listas e iterar com um intervalo (`range`).
+*   Implementar algoritmos de acumulação (soma) utilizando variáveis de controle.
+*   Rastrear a execução passo a passo de um algoritmo para depurar ou entender sua lógica.
+
+---
+
+## 2. Estrutura da Aula
+
+### Fase 1: Exposição Dialogada e Introdução (10 minutos)
+
+**Objetivo:** Ativar o conhecimento prévio e introduzir o conceito de iteração controlada pelo intervalo.
+
+1.  **Recapitulativa Rápida (3 min):**
+    *   O professor pergunta: *"Quem lembra da estrutura `while` que vimos na aula passada?"*
+    *   Breve revisão: Como funciona? (Condição -> Ação -> Verificação).
+    *   Discussão rápida sobre a diferença entre repetir "até acabar" (`while`) e repetir "n X vezes" ou "por um intervalo".
+
+2.  **O Problema da Soma (4 min):**
+    *   O professor projeta no quadro o seguinte problema: *"Precisamos somar todos os números inteiros de 1 até 5."*
+    *   Pergunta guiada: *"Como podemos fazer isso sem escrever 5 linhas de código diferentes? Como sabemos quando parar?"*
+    *   Introdução do conceito de `range(start, stop)`: Explicação da sintaxe `range(início, fim)`. Destacar que o valor "fim" **não** é incluído na iteração.
+
+3.  **Sintaxe do Laço `for` (3 min):**
+    *   O professor escreve no quadro:
+        ```python
+        total = 0
+        for i in range(1, 6):
+            total += i
+        print(total)
+        ```
+    *   Dialogo sobre o fluxo:
+        *   "Qual é a variável de controle?" (`i`)
+        *   "Onde guardamos o resultado?" (`total`)
+        *   "A operação matemática acontece dentro do bloco ou fora?" (Dentro).
+
+### Fase 2: Resolução de Exercícios em Duplas (30 minutos)
+
+**Objetivo:** Aplicar o conhecimento, rastrear a execução e refinar a lógica.
+
+1.  **Organização (2 min):**
+    *   Os alunos se organizam em duplas.
+    *   Cada dupla recebe um pacote contendo: Editor de código (Jupyter ou VS Code), Enunciado do Problema e Quadro individual (papel/carta para anotações).
+
+2.  **Desafio Principal (20 min):**
+    *   **Enunciado:** *"Crie um programa que peça ao usuário um número inteiro positivo `n`. O programa deve calcular a soma dos inteiros de 1 até `n` usando um laço `for`. Ao final, exiba o resultado."*
+    *   **Instrução Específica (Obrigatório):** O aluno não pode simplesmente fazer `sum(range(1, n+1))`. Ele deve usar uma variável acumuladora e imprimir ou anotar a soma após cada iteração.
+    *   **Tarefa de Rastreio:** Enquanto o código roda na tela, os alunos devem preencher em um papel (Tabela de Rastreamento) as seguintes colunas para dois casos específicos:
+        *   Caso A: Limite informado = 1
+        *   Caso B: Limite informado = 5
+
+    *   **Esboço da Tabela de Rastreamento:**
+        | Iteração (i) | Valor Atual (i) | Soma Acumulada (Total) | Comentario |
+        | :--- | :--- | :--- | :--- |
+        | 1 | 1 | 1 | Iniciando... |
+        | ... | ... | ... | ... |
+
+3.  **Monitoramento e Interação (5 min):**
+    *   O professor circula pela sala, verificando a sintaxe do `range`.
+    *   Pontos de atenção comuns: Esquecer o `+1` no `range` (pois range é exclusivo do fim), esquecer de declarar a variável de soma antes do laço.
+
+4.  **Cobrança de Execução e Rastreamento (5 min):**
+    *   As duplas executam o código para os limites 1 e 5.
+    *   Devem preencher a tabela manualmente com base na execução real.
+    *   O professor verifica se a tabela reflete corretamente o que acontece na memória.
+
+### Fase 3: Encerramento e Avaliação (10 minutos)
+
+**Objetivo:** Formalizar a avaliação e consolidar aprendizados.
+
+1.  **Entrega de Trabalho (5 min):**
+    *   Os alunos entregam um arquivo único contendo:
+        1.  O código Python final.
+        2.  A tabela de rastreamento preenchida para os limites **1** e **5**.
+    *   O professor verifica se o código funciona e se a tabela está correta (exemplo esperado para limite 5: soma deve ser 15).
+
+2.  **Feedback Final e Correção Comum (3 min):**
+    *   O professor projeta um exemplo de saída errado no quadro (ex: soma = 10 em vez de 15) e pede que a turma identifique o erro lógico.
+    *   Discussão sobre a importância da tabela de rastreamento para depurar bugs antes do lançamento final.
+
+3.  **Tarefa de Casa (2 min):**
+    *   Implementar um laço `for` que calcule a soma dos números pares entre 1 e 10, exibindo o valor acumulado a cada passo na tela.
+
+---
+
+## 3. Recursos Necessários
+*   **Computadores:** Cada aluno ou dupla deve ter acesso a uma máquina com Python 3 instalado (via Anaconda, VirtualEnv ou instalador oficial).
+*   **Editor de Código:** VS Code, PyCharm ou Jupyter Notebook recomendados.
+*   **Material Impresso:** Enunciado do problema e modelo de tabela de rastreamento (papel/carta).
+*   **Quadro:** Para projeção de exemplos e escrita da sintaxe principal.
+
+## 4. Critérios de Avaliação
+A avaliação será formativa, focada na entrega dos seguintes artefatos:
+1.  **Correção do Código:** O programa deve ler um inteiro, calcular a soma correta e exibi-la sem erros de sintaxe ou lógica (especialmente no `range`).
+2.  **Acurácia da Tabela:** A tabela de rastreamento deve refletir exatamente os valores intermediários da variável de soma para os casos 1 e 5.
+    *   *Caso Limite 1:* Soma final = 1 (Iteração: 1 -> Total: 1)
+    *   *Caso Limite 5:* Soma final = 15 (Iterações: 1->1, 2->3, 3->6, 4->10, 5->15)

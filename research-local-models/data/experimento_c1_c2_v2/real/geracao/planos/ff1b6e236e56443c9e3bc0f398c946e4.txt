@@ -1,0 +1,108 @@
+# Plano de Aula: Funções em Python (Parâmetros e Retorno)
+
+**Disciplina:** Programação I / Fundamentos de Computação  
+**Público-alvo:** Estudantes do curso de Graduação em Computação  
+**Duração Total:** 50 minutos  
+**Tópico:** Funções com parâmetros e retorno em Python  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a sintaxe para definir uma função que aceita múltiplos argumentos (parâmetros).
+*   Diferenciar entre variáveis locais (parâmetros) e valores globais/retornados.
+*   Implementar uma função que calcule a média aritmética de três notas passadas como parâmetros.
+*   Utilizar o comando `return` para devolver o resultado calculado ao código chamador.
+
+---
+
+## 2. Recursos e Materiais Necessários
+*   Computadores com Python 3 instalado (ou ambiente online como Replit/Google Colab).
+*   Editor de código (IDE) configurado (VS Code, PyCharm ou similar).
+*   Quadro branco e marcadores para demonstração conceitual.
+*   Projeção do computador do professor (opcional, para mostrar o código em tempo real).
+
+---
+
+## 3. Metodologia
+A aula seguirá a sequência didática: **Exposição Dialogada** (teoria breve e interativa) seguida de **Resolução Prática em Duplas**. O professor atua como mediador, fazendo perguntas guiadas durante a exposição para garantir a compreensão antes da prática.
+
+---
+
+## 4. Roteiro Detalhado da Aula
+
+### Parte 1: Exposição Dialogada (20 minutos)
+
+**Minuto 0-5: Introdução e Revisão**
+*   **Ação:** O professor projeta um exemplo de código simples onde uma variável é calculada fora de uma função.
+*   **Diálogo:** Perguntar à turma: *"Como reutilizaríamos essa lógica para diferentes grupos de alunos sem repetir o código?"*. Introduzir o conceito de "Encapsulamento" e abstração.
+*   **Conceito Chave:** Explicar que uma função é um bloco de código com um nome que executa uma tarefa específica quando chamado.
+
+**Minuto 5-12: Sintaxe de Parâmetros e Retorno**
+*   **Ação:** No quadro ou no slide, escrever a estrutura básica:
+    ```python
+    def nome_da_funcao(parametro1, parametro2):
+        # corpo da função
+        return valor
+    ```
+*   **Explicação:**
+    *   **Parâmetros:** São variáveis que recebem dados quando chamamos a função. Eles existem apenas dentro do escopo da função.
+    *   **Retorno (`return`):** Indica o fim da execução da função e envia um valor de volta para quem chamou. Tudo após o `return` na mesma função é ignorado.
+*   **Exemplo Visual:** Desenhar uma "caixa preta". Entram 3 notas, sai a média. Não importa como foi calculado internamente (até que o aluno aprenda otimização), mas a interface deve ser clara.
+
+**Minuto 12-20: Problematização do Caso de Uso**
+*   **Desafio:** Apresentar o objetivo da aula: *"Crie uma função `calcular_media(nota1, nota2, nota3)` que retorne a média das três notas."*
+*   **Perguntas Guiadas:**
+    *   "Quantos parâmetros precisamos?" (Resposta: 3).
+    *   "Qual operação matemática faremos?" (`(n1 + n2 + n3) / 3`).
+    *   "Onde colocamos o `return`? Antes ou depois da impressão de um debug?" (Enfatizar que a função deve retornar o valor, mas podemos imprimir para fins didáticos se necessário, embora o foco seja o retorno).
+
+---
+
+### Parte 2: Resolução de Exercícios em Duplas (25 minutos)
+
+**Minuto 20-35: Codificação Guiada**
+*   **Organização:** Os alunos formam duplas. Uma escreve/testa, a outra revisa e comenta.
+*   **Tarefa no Editor:** Implementar a função solicitada.
+    *   *Dica do Professor:* Circule pela sala verificando se eles estão usando `def`, se os parâmetros estão corretos e se o operador de divisão é `/` (divisão real) e não `//`.
+*   **Interação:** Se uma dupla travar, o professor vai até ela, pergunta sobre a sintaxe sem dar a resposta imediata, guiando-a para a solução.
+
+**Minuto 35-42: Teste e Validação**
+*   **Tarefa:** Criar três chamadas de função diferentes no bloco principal (após o `def`) e imprimir os resultados para confirmar se estão corretos.
+    *   Exemplo 1: Notas perfeitas (10, 10, 10) -> Esperado: 10.0
+    *   Exemplo 2: Notas variadas (7.5, 8.0, 9.0) -> Esperado: ~8.16
+    *   Exemplo 3: Nota zero (0, 0, 0) -> Esperado: 0.0
+*   **Verificação:** As duplas executam o código e checam se a saída está correta.
+
+**Minuto 42-47: Roda de Conversão Rápida**
+*   Cada dupla tem 30 segundos para preparar uma "apresentação rápida" (verbal) explicando:
+    1.  Como definiram a função.
+    2.  Por que escolheram `return` e não apenas `print`.
+    3.  Qual foi o resultado da chamada mais complexa.
+
+**Minuto 47-50: Encerramento e Avaliação Formal**
+*   O professor solicita a entrega do código (salvo no computador ou copiado para um arquivo de texto) como avaliação formal da aula.
+*   **Critérios de Entrega:**
+    1.  Código da função completo.
+    2.  Três chamadas com argumentos distintos.
+    3.  Saída (output) correspondente a cada chamada.
+*   O professor coleta os códigos rapidamente para conferência no final do horário ou em uma próxima sessão breve de correção.
+
+---
+
+## 5. Critérios de Avaliação
+
+A avaliação será baseada na entrega prática executada pelos estudantes durante a aula:
+
+1.  **Correção Sintática:** A função possui `def`, parâmetros corretos e indentação válida?
+2.  **Lógica de Negócio:** O cálculo `(nota1 + nota2 + nota3) / 3` está correto?
+3.  **Uso de `return`:** A função retorna o valor numérico correto, permitindo que ele seja atribuído a uma variável ou usado em outra operação?
+4.  **Evidência de Teste:** O arquivo/submissão contém explicitamente as três chamadas solicitadas com seus respectivos argumentos e valores de retorno impressos na tela (ou atribuídos).
+
+**Entrega Final:** Um arquivo `.py` contendo a função e o bloco de testes, ou uma captura de tela/print do terminal mostrando as três execuções bem-sucedidas.
+
+---
+
+## 6. Observações para o Professor
+*   **Dificuldade Comum:** Alunos podem confundir `return` com `print`. Reforce que `return` encerra a função e envia dados, enquanto `print` apenas exibe texto na tela e não "devolve" o valor para a variável chamada.
+*   **Gestão de Tempo:** Se a turma avançar muito rápido no código, use os minutos extras para discutir boas práticas (ex: nomes de variáveis descritivos, tratamento de erros se notas forem strings ou negativos).

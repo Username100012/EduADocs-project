@@ -1,0 +1,80 @@
+## Plano de Aula: Modelagem Entidade-Relacionamento (MER) para Sistema de Empréstimos de Biblioteca
+
+**Curso:** Graduação em Computação
+
+**Disciplina:** Banco de Dados, Modelagem de Dados ou Sistemas de Informação
+
+**Tópico:** Modelagem Entidade-Relacionamento (MER) de um Sistema de Empréstimos de Biblioteca
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Objetivos
+
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá construir um Diagrama Entidade-Relacionamento (DER) que represente entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.
+
+**Objetivos Específicos:**
+
+* Compreender os conceitos fundamentais de Entidade, Atributo, Relacionamento e Cardinalidade no contexto de modelagem de dados.
+* Identificar as entidades principais e seus respectivos atributos em um sistema de biblioteca.
+* Aplicar as regras de notação MER para desenhar um diagrama coerente.
+* Justificar as escolhas de cardinalidade com base nos requisitos do sistema.
+
+### 2. Conteúdo Programático
+
+1. **Introdução à Modelagem de Dados:** O que é o Modelo Entidade-Relacionamento (MER).
+2. **Componentes do MER:**
+    * Entidades (O que são e como identificá-las).
+    * Atributos (Chaves primárias, atributos simples e compostos).
+    * Relacionamentos (Tipos de associações).
+    * Cardinalidades (1:1, 1:N, N:M).
+3. **Estudo de Caso:** Aplicação do MER em um Sistema de Empréstimos de Biblioteca.
+
+### 3. Metodologia
+
+A aula será estruturada em três fases principais: Exposição Dialogada, Aplicação Prática e Discussão/Avaliação.
+
+**Fase 1: Exposição Dialogada (15 minutos)**
+
+* **Introdução (5 min):** Apresentação do tema, contextualizando a importância da modelagem de dados no desenvolvimento de sistemas.
+* **Conceituação (10 min):** Explicação detalhada dos conceitos de Entidade, Atributo, Relacionamento e Cardinalidade, utilizando exemplos simples antes de introduzir o sistema de biblioteca. Uso do quadro para desenhar a notação básica (ou slides).
+
+**Fase 2: Resolução de Exercícios em Duplas (25 minutos)**
+
+* **Apresentação do Cenário (5 min):** Apresentação detalhada do cenário do Sistema de Empréstimos de Biblioteca (recursos necessários: descrição do sistema).
+* **Construção do Diagrama (15 min):** Os alunos serão divididos em duplas. Cada dupla deverá, utilizando papel e lápis, esboçar o Diagrama Entidade-Relacionamento completo para o sistema proposto. O professor circulará pela sala, auxiliando na identificação das entidades e na definição das regras de relacionamento/cardinalidade.
+* **Discussão Inicial (5 min):** Breve rodada de compartilhamento de abordagens iniciais entre as duplas.
+
+**Fase 3: Avaliação e Fechamento (10 minutos)**
+
+* **Entrega e Justificativa (7 min):** Solicitar que cada dupla apresente seu diagrama e justifique **duas** das cardinalidades escolhidas, explicando a lógica por trás daquela relação no contexto da biblioteca.
+* **Feedback e Conclusão (3 min):** Correção pontual dos conceitos e reforço dos pontos chave.
+
+### 4. Materiais Necessários
+
+* **Para o Professor:** Quadro branco/lousa, canetas/giz.
+* **Para os Alunos:** Papel sulfite (ou folhas de rascunho), lápis, canetas.
+* **Material de Apoio:** Descrição detalhada do Sistema de Empréstimos de Biblioteca (material impresso ou projetado).
+
+### 5. Avaliação
+
+A avaliação será **formativa** durante a atividade prática e **somativa** baseada na entrega final:
+
+**Critérios de Avaliação:**
+
+1. **Construção do Diagrama (50%):** Representação correta das entidades, atributos e relacionamentos no diagrama MER.
+2. **Justificativa das Cardinalidades (50%):** Capacidade do estudante de justificar logicamente duas das cardinalidades estabelecidas no diagrama, correlacionando-as com as regras de negócio do sistema de empréstimos (Ex: Por que o relacionamento entre Livro e Empréstimo é 1:N?).
+
+---
+
+### Roteiro Sugerido para o Professor (Tempo Estimado)
+
+| Tempo | Fase | Atividade | Foco Principal |
+| :---: | :--- | :--- | :--- |
+| 0-10 min | Exposição | Revisão dos conceitos (Entidade, Atributo, Relacionamento, Cardinalidade). | Teoria e Notação. |
+| 10-15 min | Introdução ao Caso | Apresentação do cenário da Biblioteca. | Contextualização do problema. |
+| 15-40 min | Aplicação | Trabalho em duplas para desenhar o DER. Monitoramento ativo. | Aplicação prática dos conceitos. |
+| 40-50 min | Avaliação | Apresentação e justificativa das escolhas de cardinalidade. Feedback final. | Verificação da compreensão e raciocínio. |

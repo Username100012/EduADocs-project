@@ -1,0 +1,131 @@
+**Plano de Aula – Graduação em Computação**
+
+---
+
+### **Tópico:**  
+**Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+---
+
+### **Nível de Ensino:**  
+Graduação em Computação
+
+---
+
+### **Objetivo de Aprendizagem:**  
+Ao final da aula, o estudante deverá implementar testes unitários que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto conforme seu contrato.
+
+---
+
+### **Duração:**  
+50 minutos
+
+---
+
+### **Metodologia:**  
+- Exposição dialogada com interação entre o professor e os alunos  
+- Resolução de exercícios em duplas  
+- Discussão em grupo sobre o conceito e a importância dos testes unitários
+
+---
+
+### **Materiais Necessários:**  
+- Computadores com Python 3 instalado  
+- Biblioteca `unittest`  
+- Função de cálculo de desconto com contrato (definição de entrada, saída e regras)  
+- Quadro branco para explicação e discussão
+
+---
+
+### **Conteúdo Programático:**
+
+#### **1. Introdução (10 minutos)**
+- **Contextualização:**  
+  - O que são testes unitários?  
+  - Por que é importante testar funções em programas?  
+  - A função de cálculo de desconto como exemplo de código que pode ser testado.  
+- **Exemplo de contrato da função:**  
+  ```python
+  def calcular_desconto(valor_total: float, percentual_desconto: float) -> float:
+      """
+      Calcula o valor do desconto e subtrai do valor total.
+      Parâmetros:
+          valor_total (float): Valor total da compra.
+          percentual_desconto (float): Percentual de desconto (ex: 10.0 para 10%).
+      Retorna:
+          float: Valor total após o desconto.
+      """
+      if valor_total < 0:
+          raise ValueError("Valor total não pode ser negativo.")
+      if percentual_desconto < 0 or percentual_desconto > 100:
+          raise ValueError("Percentual de desconto deve estar entre 0 e 100.")
+      return valor_total - (valor_total * percentual_desconto / 100)
+  ```
+
+#### **2. Aprendizado e Exposição (15 minutos)**
+- **Explicação sobre testes unitários com `unittest`:**
+  - Como criar uma classe de testes.
+  - Métodos `setUp()` e `tearDown()`.
+  - Métodos `assertEqual()`, `assertRaises()` e `assertTrue()`.
+- **Exemplo de testes unitários para a função:**
+  ```python
+  import unittest
+
+  class TestCalcularDesconto(unittest.TestCase):
+      def test_caso_regular(self):
+          resultado = calcular_desconto(100.0, 10.0)
+          self.assertEqual(resultado, 90.0)
+
+      def test_fronteira_valor_total_zero(self):
+          with self.assertRaises(ValueError):
+              calcular_desconto(0, 10.0)
+
+      def test_fronteira_percentual_cem(self):
+          resultado = calcular_desconto(100.0, 100.0)
+          self.assertEqual(resultado, 0.0)
+
+      def test_fronteira_percentual_negativo(self):
+          with self.assertRaises(ValueError):
+              calcular_desconto(100.0, -10.0)
+  ```
+
+#### **3. Atividade em Duplas (20 minutos)**
+- **Divisão em duplas** para implementar e testar a função.
+- **Tarefas:**
+  1. Implementar os testes unitários para a função `calcular_desconto`.
+  2. Executar os testes e verificar os resultados.
+  3. Explicar os valores esperados e os resultados obtidos em um caso regular e em um caso de fronteira.
+- **Monitoramento:**  
+  O professor circula entre as duplas para orientar e verificar o progresso.
+
+#### **4. Discussão e Avaliação (5 minutos)**
+- **Apresentação de resultados:**  
+  Alguns alunos compartilham seus testes e resultados.
+- **Avaliação:**  
+  - Os alunos devem entregar e executar os testes.
+  - Explicar os valores esperados e os resultados obtidos.
+  - O professor faz uma breve avaliação da implementação e da compreensão do conceito.
+
+---
+
+### **Avaliação:**
+- Entrega e execução dos testes unitários.
+- Explicação clara dos valores esperados e resultados obtidos.
+- Demonstração de compreensão sobre os casos regulares e de fronteira.
+
+---
+
+### **Recursos Complementares:**
+- Documentação da biblioteca `unittest`:  
+  [https://docs.python.org/3/library/unittest.html](https://docs.python.org/3/library/unittest.html)
+- Exemplos de testes unitários em Python
+
+---
+
+### **Observações:**
+- A atividade deve ser adaptada conforme o nível de conhecimento dos alunos.
+- Incentivar a reflexão sobre a importância da validação de entradas e da cobertura de testes.
+
+--- 
+
+**Fim da aula.**

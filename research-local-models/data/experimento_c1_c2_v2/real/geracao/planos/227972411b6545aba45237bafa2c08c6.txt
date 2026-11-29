@@ -1,0 +1,99 @@
+# Plano de Aula: Listas em Python (Grade 2)
+
+**Disciplina:** Programação I / Estruturas de Dados  
+**Nível:** Graduação em Computação  
+**Tópico:** Manipulação de Listas e Compreensão por Expressão (List Comprehension)  
+**Duração:** 50 minutos  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Identificar a sintaxe correta para criar listas em Python.
+*   Utilizar expressões de compreensão (`list comprehension`) para filtrar e transformar elementos de uma lista existente.
+*   Analisar e corrigir códigos que gerenciem cenários específicos (lista vazia, ausência do alvo, duplicidades).
+
+## 2. Metodologia Didática
+A aula seguirá a abordagem **Exposição Dialogada** seguida de **Estudo Dirigido em Duplas**.
+
+*   **Fase 1 (Diálogo):** O professor apresenta o problema conceitual através de perguntas retóricas, estimulando os alunos a pensarem sobre a eficiência do código antes da implementação.
+*   **Fase 2 (Prática):** Alunos trabalham em duplas para resolver exercícios práticos no ambiente de desenvolvimento.
+*   **Fase 3 (Feedback):** O professor circula pela sala corrigindo erros comuns e discutindo as soluções das duplas.
+
+## 3. Recursos Necessários
+*   Computadores com Python 3 instalado.
+*   Editor de código (ex: VS Code, PyCharm ou Thonny).
+*   Quadro branco para anotações da turma.
+*   Lista impressa de exemplos de listas (caso necessário para visualização rápida).
+
+## 4. Roteiro da Aula (50 minutos)
+
+### A. Introdução e Contextualização (10 min)
+**Objetivo:** Ativar o conhecimento prévio e apresentar o desafio.
+
+1.  **Aquecimento (3 min):** O professor exibe no quadro a seguinte estrutura lógica: *"Tenho uma lista de inteiros `[1, 2, 3, 4, 5]`. Preciso criar uma nova lista contendo apenas os pares."*
+    *   Pergunta aos alunos: *"Qual seria a abordagem mais lenta que todos conhecemos para isso?"* (Resposta esperada: Loop `for` com condicional `if`).
+2.  **O Desafio do Dia (7 min):** O professor introduz o conceito de **Compreensão por Expressão**.
+    *   Apresenta o código eficiente: `[x for x in lista if x % 2 == 0]`.
+    *   Explica a sintaxe sintática: `[explicação | condição para cada elemento]`.
+    *   Dialoga sobre a ordem de execução (iterar, verificar condição, adicionar se válido).
+
+### B. Desenvolvimento e Prática em Duplas (30 min)
+**Objetivo:** Aplicação prática e resolução de cenários complexos.
+
+1.  **Instrução Inicial (2 min):** Os alunos abrem seus editores de código. O professor distribui ou projeta três casos de teste no quadro:
+    *   Caso A: Lista vazia (`[]`).
+    *   Caso B: Lista sem pares (`[1, 3, 5]`).
+    *   Caso C: Lista com duplicatas (`[2, 4, 6, 4, 2]`).
+
+2.  **Trabalho em Duplas (28 min):**
+    *   Os alunos devem escrever uma função chamada `filtrar_pares(lista)` que retorna a nova lista preservando a ordem original.
+    *   **Requisito:** O código deve lidar corretamente com os três cenários acima sem gerar erros de execução ou lógica incorreta.
+    *   *Dica do professor durante o círculo:* *"Lembrem-se: a compreensão por expressão não altera a lista original, ela cria uma nova estrutura de dados."*
+
+3.  **Rodada de Demonstração (10 min):**
+    *   Escolha voluntária de duas duplas para projetar ou apresentar sua solução.
+    *   Discussão coletiva sobre o tratamento da lista vazia (o código funciona? Sim, retorna `[]`).
+    *   Discussão sobre a ordem original (a compreensão mantém a ordem em que os elementos são visitados).
+
+### C. Avaliação e Fechamento (10 min)
+**Objetivo:** Verificação de aprendizagem e entrega formal.
+
+1.  **Entrega Formal (5 min):**
+    *   O estudante deve entregar o arquivo `.py` contendo:
+        *   A função `filtrar_pares`.
+        *   As chamadas à função com os três casos de teste especificados na avaliação inicial.
+        *   A impressão dos resultados esperados e obtidos.
+2.  **Feedback e Encerramento (5 min):**
+    *   O professor valida o código das entregas selecionadas aleatoriamente.
+    *   Critérios de correção:
+        *   Código sintaticamente correto.
+        *   Saída correta para lista vazia (`[]`).
+        *   Saída correta quando nenhum elemento atende à condição.
+        *   Preservação da ordem original mesmo com valores repetidos (ex: `[2, 4, 6]` se a entrada for `[2, 1, 4, 1, 6]`).
+    *   Retorno de materiais e organização da sala.
+
+---
+
+## 5. Critérios de Avaliação
+A avaliação será **formativa**, focada no processo de desenvolvimento do código:
+
+| Critério | Descrição | Peso |
+| :--- | :--- | :--- |
+| **Correção Sintática** | O código roda sem erros de sintaxe ou tempo de execução infinito. | 30% |
+| **Lógica de Filtragem** | A lista resultante contém apenas números pares da entrada original. | 30% |
+| **Tratamento de Casos Especiais** | Funciona corretamente para listas vazias, listas sem pares e com duplicatas. | 25% |
+| **Preservação de Ordem** | O índice do elemento na lista original coincide com o índice na nova lista (quando presente). | 15% |
+
+## 6. Exemplo de Esperado no Código do Aluno
+
+```python
+# Função solicitada
+def filtrar_pares(lista):
+    return [x for x in lista if x % 2 == 0]
+
+# Testes de Caso
+print(filtrar_pares([]))                              # Esperado: []
+print(filtrar_pares([1, 3, 5]))                       # Esperado: []
+print(filtrar_pares([2, 4, 6, 4, 2]))                 # Esperado: [2, 4, 6, 4, 2] (ordem preservada)
+```

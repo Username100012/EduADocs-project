@@ -1,0 +1,137 @@
+**Plano de Aula – Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+---
+
+### **Tema da Aula:**  
+**Testes unitários de uma função de cálculo de desconto em Python**
+
+---
+
+### **Nível de Ensino:**  
+Graduação em Computação
+
+---
+
+### **Objetivo de Aprendizagem:**  
+Ao final da aula, o estudante deverá implementar testes unitários que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto conforme seu contrato.
+
+---
+
+### **Duração da Aula:**  
+50 minutos
+
+---
+
+### **Metodologia:**  
+Aula com metodologia de **exposição dialogada**, seguida de **resolução de exercícios em duplas**, com apoio de **exemplos e demonstrações em tempo real**.
+
+---
+
+### **Materiais Necessários:**  
+- Computadores com Python 3 instalado  
+- Biblioteca `unittest`  
+- Função de cálculo de desconto com contrato  
+- Quadro branco ou tela para anotações  
+- Exemplo de código para ser analisado
+
+---
+
+### **Estrutura da Aula:**
+
+#### **1. Introdução (5 minutos)**  
+- Apresentação do tema: testes unitários em Python  
+- Explicação de que é um **contrato** de função: entrada, saída e comportamento esperado  
+- Exemplo de uma função de cálculo de desconto:  
+  ```python
+  def calcular_desconto(valor, percentual):
+      """
+      Calcula o valor com desconto de um percentual.
+      
+      Args:
+          valor (float): Valor original.
+          percentual (float): Percentual de desconto (0 <= percentual <= 100).
+          
+      Returns:
+          float: Valor com desconto aplicado.
+      """
+      return valor * (1 - percentual / 100)
+  ```
+
+- Questões de reflexão:  
+  - O que acontece se o percentual for maior que 100?  
+  - O que acontece se o valor for negativo?  
+  - Como testar casos normais e de fronteira?
+
+---
+
+#### **2. Apresentação de Testes Unitários (10 minutos)**  
+- Introdução ao módulo `unittest`  
+- Exemplo de teste unitário para a função acima:  
+  ```python
+  import unittest
+
+  class TestCalculoDesconto(unittest.TestCase):
+      def test_desconto_normal(self):
+          self.assertEqual(calcular_desconto(100, 10), 90)
+          
+      def test_desconto_zero(self):
+          self.assertEqual(calcular_desconto(100, 0), 100)
+          
+      def test_desconto_maximo(self):
+          self.assertEqual(calcular_desconto(100, 100), 0)
+          
+      def test_desconto_negativo(self):
+          self.assertEqual(calcular_desconto(100, -10), 110)
+  ```
+
+- Discussão sobre **casos regulares** e **valores de fronteira**  
+- Apresentação de **erros esperados** e **erros não esperados**
+
+---
+
+#### **3. Prática em Duplas (25 minutos)**  
+- Os alunos trabalham em duplas para:  
+  1. Implementar os testes unitários para a função `calcular_desconto`  
+  2. Testar os seguintes casos:  
+     - Caso regular (ex: 100, 10 → 90)  
+     - Caso de fronteira (ex: 100, 0 → 100; 100, 100 → 0)  
+     - Caso de valor negativo (ex: 100, -10 → 110)  
+  3. Explicar os valores esperados e os resultados obtidos  
+  4. Analisar o comportamento da função em cada caso
+
+---
+
+#### **4. Apresentação e Discussão (10 minutos)**  
+- Cada dupla apresenta seus testes  
+- Discussão sobre:  
+  - Como os testes validam o comportamento da função  
+  - O que acontece se o percentual for maior que 100  
+  - Como lidar com entradas inválidas  
+  - Como melhorar os testes para cobrir mais cenários
+
+---
+
+### **Avaliação:**  
+- Os alunos deverão entregar e executar os testes unitários  
+- Eles devem explicar:  
+  - Os valores esperados  
+  - Os resultados obtidos  
+  - O comportamento da função em cada caso  
+
+---
+
+### **Conclusão (5 minutos)**  
+- Revisão dos conceitos de testes unitários e contrato de função  
+- Relembrar a importância de testar casos normais e de fronteira  
+- Incentivo para aplicar os conhecimentos em projetos futuros
+
+---
+
+### **Referências (opcional):**  
+- Documentação oficial do `unittest`  
+- Livros de programação e testes automatizados  
+- Artigos sobre testes unitários e boas práticas de código
+
+--- 
+
+**Fim do plano de aula** 🚀

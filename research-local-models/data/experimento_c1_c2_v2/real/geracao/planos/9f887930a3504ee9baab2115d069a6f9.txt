@@ -1,0 +1,72 @@
+**Plano de Aula: LEFT JOIN entre Clientes e Pedidos**
+
+**Duração:** 50 minutos
+
+**Objetivo:**
+
+* Entender a conceita de LEFT JOIN e como aplicá-la para combinar tabelas de clientes e pedidos.
+* Aprender a criar uma consulta SQL que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.
+
+**Estrutura da Aula:**
+
+**I. Introdução e Explicação (10 minutos)**
+
+* Apresente a conceita de LEFT JOIN e como ela difere do INNER JOIN.
+* Explique como a LEFT JOIN pode ser usada para combinar tabelas de clientes e pedidos.
+
+**II. Exemplo Prático (15 minutos)**
+
+* Crie um banco de dados SQLite com tabelas de clientes e pedidos.
+* Insira dados de exemplo nas tabelas.
+* Mostre como executar uma consulta SQL que faça um INNER JOIN entre as duas tabelas.
+
+**III. Resolução de Exercícios (15 minutos)**
+
+* Divida os alunos em duplas e forneça-lhes um conjunto de dados de exemplo para trabalhar.
+* Peça que cada dupla crie uma consulta SQL que faça um LEFT JOIN entre a tabela de clientes e a tabela de pedidos.
+
+**IV. Respostas e Avaliação (10 minutos)**
+
+* Peça que cada dupla compartilhe sua consulta SQL e a tabela resultante.
+* Verifique se a consulta está correta e se a tabela resultante contém todos os clientes e seus pedidos.
+* Identifique os valores NULL dos clientes sem pedidos.
+
+**V. Conclusão e Feedback (10 minutos)**
+
+* Feche a aula e peça aos alunos para refletir sobre o que aprendeu.
+* Forneça feedback e sugestões para futuras aulas.
+
+**Tabela de Dados de Exemplo:**
+
+**Clientes**
+
+| ID | Nome | Endereço |
+| --- | --- | --- |
+| 1  | João | Rua 1 |
+| 2  | Maria | Rua 2 |
+| 3  | Pedro | Rua 3 |
+
+**Pedidos**
+
+| ID | ID_Ciente | Data |
+| --- | --- | --- |
+| 1  | 1        | 2022-01-01 |
+| 2  | 1        | 2022-01-15 |
+| 3  | 2        | 2022-02-01 |
+
+**Consulta SQL:**
+
+```sql
+SELECT C.ID, C.Nome, C.Endereço, P.ID AS ID_Pedido, P.Data AS Data_Pedido
+FROM Clientes C
+LEFT JOIN Pedidos P ON C.ID = P.ID_Ciente;
+```
+
+**Tabela Resultante:**
+
+| ID | Nome | Endereço | ID_Pedido | Data_Pedido |
+| --- | --- | --- | --- | --- |
+| 1  | João | Rua 1 | 1        | 2022-01-01 |
+| 1  | João | Rua 1 | 2        | 2022-01-15 |
+| 2  | Maria | Rua 2 | 3        | 2022-02-01 |
+| 3  | Pedro | Rua 3 | NULL     | NULL     |

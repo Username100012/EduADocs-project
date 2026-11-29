@@ -1,0 +1,76 @@
+## Plano de Aula: Modelagem Entidade-Relacionamento (MER) para Sistema de Empréstimos de Biblioteca
+
+**Curso:** Graduação em Ciência da Computação
+**Disciplina:** Modelagem de Dados / Engenharia de Software / Banco de Dados
+**Tópico:** Modelagem Entidade-Relacionamento (MER)
+**Duração:** 50 minutos
+**Público-Alvo:** Estudantes de Graduação em Computação
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar os alunos a modelar um sistema de informação utilizando o modelo Entidade-Relacionamento (MER), identificando entidades, atributos, relacionamentos e cardinalidades.
+
+**Objetivos Específicos:**
+* Compreender os conceitos fundamentais do Modelo Entidade-Relacionamento.
+* Analisar um cenário de negócio (sistema de empréstimos de biblioteca) e traduzi-lo em um modelo conceitual.
+* Desenvolver a habilidade de desenhar um Diagrama Entidade-Relacionamento (DER) completo.
+* Justificar as escolhas de cardinalidade com base nas regras do sistema.
+
+### 2. Recursos Necessários
+
+* **Material de Apoio:** Papel (sulfite ou A4), Lápis, Quadro branco/lousa e giz/pincel.
+* **Apoio Digital (Opcional):** Projetor para exibir exemplos visuais (opcional, mas recomendado).
+* **Material de Apoio Impresso:** Folha de exercícios (se disponível).
+
+### 3. Conteúdo Programático
+
+1. **Introdução ao MER:** O que é, por que é importante (transição do problema para a solução de dados).
+2. **Conceitos Chave:** Entidades, Atributos, Relacionamentos e Cardinalidades.
+3. **Estudo de Caso:** Descrição detalhada do Sistema de Empréstimos de Biblioteca.
+4. **Modelagem Prática:** Construção do Diagrama Entidade-Relacionamento.
+
+### 4. Metodologia de Ensino (50 Minutos)
+
+| Tempo (min) | Etapa | Atividades do Professor | Atividades do Alunos | Recursos/Foco |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-10 min** | **Introdução e Revisão** | Apresentar os objetivos. Revisar brevemente os conceitos de Entidade e Atributo. Introduzir o conceito de Cardinalidade. | Participação na discussão, perguntas sobre conceitos básicos. | Quadro: Definições chave. |
+| **10-20 min** | **Exposição Dialogada (Estudo de Caso)** | **Descrição Detalhada do Sistema:** O professor descreve passo a passo o funcionamento do sistema de empréstimos (quem são os atores, o que é gerenciado, quais informações são necessárias). Incentivar perguntas para esclarecer dúvidas conceituais. | Escuta ativa, formulação de dúvidas sobre as entidades e os dados envolvidos. | Quadro: Esboço inicial das entidades. |
+| **20-35 min** | **Modelagem Guiada (Construção do DER)** | Guia a turma na transição da descrição para o diagrama. Sugerir a identificação das entidades principais (Livro, Usuário, Empréstimo) e dos relacionamentos entre elas. Focar na definição das cardinalidades (1:N, N:M, 1:1). | Participação ativa na identificação dos componentes do modelo. Início do esboço do DER no papel. | Papel e Lápis: Desenho colaborativo do DER. |
+| **35-45 min** | **Resolução de Exercícios em Duplas** | Dividir a turma em duplas. Distribuir o desafio final (construir o DER completo). Circular pela sala, auxiliando nas dificuldades, focando na justificativa das cardinalidades. | Trabalho em dupla para finalizar o Diagrama Entidade-Relacionamento. Discussão interna sobre as regras de negócio aplicadas. | Papel e Lápis: Execução do exercício. |
+| **45-50 min** | **Fechamento e Avaliação** | Solicitar que duas duplas apresentem seu diagrama e justifiquem duas cardinalidades escolhidas. Recolher os trabalhos ou pedir que sejam entregues ao final da aula. Retomar os pontos principais. | Apresentação dos resultados e justificativas. Dúvidas finais. | Avaliação: Entrega do diagrama e justificativas. |
+
+### 5. Descrição do Sistema de Empréstimos de Biblioteca (Para Exposição Dialogada)
+
+**Contexto:** Uma biblioteca universitária precisa de um sistema para gerenciar o acervo de livros e o controle de empréstimos feitos por estudantes.
+
+**Entidades Sugeridas (Guia para o Professor):**
+
+1. **Livro:** Informações sobre cada item no acervo (ISBN, Título, Autor, Ano de Publicação, Quantidade disponível).
+2. **Usuário (Aluno/Professor):** Informações dos indivíduos que podem fazer empréstimos (ID do Usuário, Nome, Matrícula, E-mail).
+3. **Empréstimo:** O registro da transação de empréstimo (Data do Empréstimo, Data de Devolução Prevista, Data de Devolução Real, Multa).
+
+**Relacionamentos Chave (Guia para o Professor):**
+
+* **Usuário $\leftrightarrow$ Empréstimo:** Um usuário pode ter *vários* empréstimos, mas um empréstimo pertence a *apenas um* usuário.
+* **Livro $\leftrightarrow$ Empréstimo:** Um livro pode estar envolvido em *vários* empréstimos ao longo do tempo, mas cada registro de empréstimo se refere a *um* livro específico.
+
+### 6. Avaliação
+
+**Instrumento de Avaliação:** Entrega do Diagrama Entidade-Relacionamento (DER) e Justificativa Escrita.
+
+**Critérios de Avaliação:**
+
+1. **Representação Correta:** O diagrama deve conter entidades, atributos e relacionamentos claramente definidos.
+2. **Cardinalidade Adequada:** O diagrama deve representar corretamente as restrições de negócio (Ex: Um aluno pode ter múltiplos empréstimos, um empréstimo é de um único livro).
+3. **Justificativa:** O estudante deve **justificar detalhadamente duas cardinalidades** escolhidas no diagrama, explicando por que aquela relação é 1:N, N:M ou 1:1, baseando-se nas regras do sistema de empréstimos apresentado.
+
+---
+
+### Notas do Professor (Checklist Rápido)
+
+* **Gerenciamento do Tempo:** O tempo é apertado. Mantenha a exposição dialogada focada na *aplicação* dos conceitos, e não apenas na teoria.
+* **Foco na Prática:** O sucesso da aula será medido pela capacidade do aluno de *desenhar* e *justificar*, não apenas pela memorização de termos.
+* **Diferenciação:** Para alunos que avançarem rápido, peça para que considerem entidades como "Editora" ou "Tipo de Livro" (para expandir o modelo N:M).

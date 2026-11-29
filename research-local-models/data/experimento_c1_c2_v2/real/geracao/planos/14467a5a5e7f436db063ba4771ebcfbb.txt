@@ -1,0 +1,92 @@
+**Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+---
+
+**Disciplina:** Sistemas de Informação  
+**Carga horária:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Tema da aula:** Requisitos funcionais e não funcionais de um sistema de biblioteca  
+**Data:** [Inserir data]  
+**Professor:** [Inserir nome do professor]  
+**Turma:** [Inserir turma]
+
+---
+
+### **Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+
+---
+
+### **Conteúdo da Aula:**
+
+1. **Introdução (5 minutos):**  
+   - Definição de requisitos em sistemas de informação.  
+   - Diferença entre requisitos funcionais e não funcionais.  
+   - Exemplo prático de um sistema de biblioteca.  
+
+2. **Explicação teórica (10 minutos):**  
+   - **Requisitos funcionais:**  
+     - Descrevem o que o sistema deve fazer.  
+     - Exemplos: buscar livros, emprestar livros, registrar devoluções, etc.  
+   - **Requisitos não funcionais:**  
+     - Descrevem como o sistema deve funcionar.  
+     - Exemplos: velocidade de resposta, segurança, disponibilidade, etc.  
+   - Diferença entre os dois tipos de requisitos.  
+
+3. **Exemplo prático do sistema de biblioteca (10 minutos):**  
+   - Descrição resumida do sistema:  
+     - Permite a busca de livros por título, autor, assunto, etc.  
+     - Permite empréstimo e devolução de livros.  
+     - Permite a criação de perfis de usuários.  
+     - Permite a visualização de histórico de empréstimos.  
+   - Apresentação de uma tabela de requisitos (modelo a ser utilizado pelos alunos).
+
+4. **Atividade em duplas (20 minutos):**  
+   - Os alunos, em duplas, devem identificar e classificar dois requisitos funcionais e dois não funcionais mensuráveis.  
+   - Cada dupla deve preencher uma tabela com as seguintes colunas:  
+     - Requisito  
+     - Classificação (funcional ou não funcional)  
+     - Critério de verificação (mensurável)  
+
+5. **Apresentação e discussão (5 minutos):**  
+   - Cada dupla apresenta seus requisitos.  
+   - Professor faz correção e complementação.  
+   - Discussão sobre critérios de verificação.
+
+6. **Conclusão e avaliação (5 minutos):**  
+   - Revisão dos conceitos.  
+   - Entrega da tabela de requisitos como avaliação.  
+   - Encerramento da aula.
+
+---
+
+### **Materiais Necessários:**
+
+- Descrição de um sistema de biblioteca (texto ou apresentação).  
+- Modelo de tabela de requisitos (disponível no quadro ou impresso).  
+- Papel, lápis e caneta.  
+- Quadro para anotações e apresentações.
+
+---
+
+### **Avaliação:**
+
+- O estudante deverá entregar uma **tabela com os quatro requisitos**, incluindo:  
+  - **Requisito**  
+  - **Classificação (funcional ou não funcional)**  
+  - **Critério de verificação (mensurável)**  
+
+- A avaliação será baseada na **correção dos requisitos** e na **capacidade de identificar e classificar corretamente** os tipos de requisitos.
+
+---
+
+### **Referências (opcional):**
+
+- **Boehm, B.** (2002). *Software Engineering: Concepts and Principles*.  
+- **Sommerville, I.** (2010). *Software Engineering*.  
+- **Parnas, M.** (1970). *Software Errors*.  
+
+---
+
+**Nota:** Este plano de aula pode ser adaptado conforme a necessidade da turma e do contexto do curso.

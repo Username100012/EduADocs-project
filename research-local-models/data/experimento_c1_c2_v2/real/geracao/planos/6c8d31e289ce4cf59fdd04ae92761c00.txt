@@ -1,0 +1,66 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+* Compreender o conceito de agrupamento de registros em SQL utilizando GROUP BY;
+* Aprender a utilizar o comando COUNT para contar os registros em cada grupo;
+* Desenvolver habilidades em escrita de consultas SQL eficazes.
+
+**Materiais:**
+
+* Computador com SQLite instalado;
+* Tabela de pedidos com dados de exemplo;
+* Quadro de exposição;
+* Folha de exercícios.
+
+**Aula:**
+
+**Introdução (5 minutos)**
+
+Professor: "Hoje vamos aprender a agrupar registros em SQL utilizando o comando GROUP BY. Isso é útil quando precisamos contar o número de registros que pertencem a cada grupo. Vamos começar com um exemplo."
+
+**Exposição Dialogada (15 minutos)**
+
+Professor: "Imagine que você é um gerente de loja e precisa saber quantos pedidos cada cliente fez. Qual consulta SQL você faria para isso?"
+
+Alunos: "GROUP BY cliente, COUNT(pedido)"
+
+Professor: "Exatamente! Agora, vamos criar essa consulta em SQLite e ver como ela funciona. Abra o editor de consultas e vamos começar."
+
+Professor apresenta a tabela de pedidos e os dados de exemplo no quadro.
+
+Professor: "Aqui está a tabela de pedidos. Cada linha representa um pedido. A coluna 'cliente' é o identificador do cliente que fez o pedido. Vamos criar a consulta para agrupar esses pedidos pelo cliente e contar os pedidos de cada grupo."
+
+Professor escreve a consulta no quadro.
+
+**Resolução de Exercícios em Duplas (20 minutos)**
+
+Professor: "Agora é sua vez de tentar. Vamos trabalhar em duplas e criar a consulta para agrupar os pedidos pelo cliente e contar os pedidos de cada grupo. Lembre-se de utilizar o comando GROUP BY e COUNT."
+
+Alunos trabalham em duplas, criando a consulta e executando-a em SQLite.
+
+**Avaliação (10 minutos)**
+
+Professor: "Agora é hora de entregar a sua consulta e a tabela de contagens por cliente. Lembre-se de demonstrar como os registros formam cada grupo. A entrega deve incluir:"
+
+1. A consulta SQL escrita para agrupar os pedidos pelo cliente e contar os pedidos de cada grupo;
+2. A tabela de contagens por cliente, demonstrando como os registros formam cada grupo.
+
+**Conclusão (5 minutos)**
+
+Professor: "E pronto! Agora vocês sabem como agrupar registros em SQL utilizando GROUP BY e COUNT. Isso é uma habilidade importante em SQL e pode ser aplicada em muitos cenários. Continue praticando e vocês serão mestres em SQL em breve!"
+
+**Folha de Exercícios:**
+
+1. Crie a consulta SQL para agrupar os pedidos pelo cliente e contar os pedidos de cada grupo.
+2. Execute a consulta em SQLite e anote a tabela de contagens por cliente.
+3. Demonstre como os registros formam cada grupo.
+
+**Observações:**
+
+* Certifique-se de que os alunos tenham acesso a um computador com SQLite instalado.
+* Use um quadro para exibir a tabela de pedidos e os dados de exemplo.
+* Encoraje os alunos a trabalhar em duplas para criar a consulta.
+* Avalie as entregas dos alunos, verificando se eles conseguiram criar a consulta correta e entender como os registros formam cada grupo.

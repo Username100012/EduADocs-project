@@ -1,0 +1,133 @@
+# Plano de Aula: Unindo Tabelas com LEFT JOIN em SQLite
+
+**Curso:** Graduação em Computação  
+**Tópico:** Uso da cláusula `LEFT JOIN` para unir tabelas (Clientes e Pedidos)  
+**Duração Total:** 50 minutos  
+**Metodologia:** Exposição dialogada e resolução de exercícios em duplas.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Explicar a diferença semântica entre `INNER JOIN`, `LEFT JOIN` e `RIGHT JOIN`.
+*   Escrever uma consulta SQL correta utilizando `LEFT JOIN` para listar todos os clientes e seus pedidos associados.
+*   Identificar e interpretar valores `NULL` no resultado de um `LEFT JOIN`, entendendo-os como ausência de correspondência na tabela secundária (pedidos).
+
+## 2. Estrutura da Aula (50 Minutos)
+
+### Fase 1: Exposição Dialogada e Conceituação (15 min)
+
+**Atividade:** O professor apresenta o conceito, usando a técnica do quadro para diagramar as tabelas e o resultado esperado.
+
+1.  **Contextualização (3 min):**
+    *   Revisão rápida das tabelas criadas na aula anterior (`clientes` e `pedidos`).
+    *   Apresentação visual no quadro:
+        ```sql
+        TABELA CLIENTES       | TABELA PEDIDOS
+        ---------------------|----------------------
+        id_cliente            | id_pedido
+        nome                  | id_cliente
+        email                 | valor
+        cidade                | data
+        ```
+    *   *Pergunta ao aluno:* "Se um cliente nunca fez pedido, ele aparece na tabela de pedidos? Como recuperamos o nome dele mesmo assim?"
+
+2.  **Explicação do LEFT JOIN (7 min):**
+    *   Definição: `LEFT JOIN` retorna todas as linhas da tabela à esquerda (`clientes`) e as linhas correspondentes da tabela à direita (`pedidos`). Se não houver correspondência, os campos da tabela à direita ficam vazios (NULL).
+    *   **Diagrama no Quadro:**
+        ```text
+        Cliente A | Pedido X  -> Mostra Nome + Valor
+        Cliente B  | NULL      -> Mostra "João" + NULL (não fez pedido)
+        Cliente C  | Pedido Y  -> Mostra Maria + R$100,00
+        Cliente D  | NULL      -> Mostra Pedro + NULL (não fez pedido)
+        ```
+    *   Comparação breve: `INNER JOIN` filtraria os clientes sem pedidos; `LEFT JOIN` mantém todos os clientes.
+
+3.  **Cuidados Sintáticos e Lógicos (5 min):**
+    *   Mostrar a sintaxe padrão: `SELECT ... FROM clientes LEFT JOIN pedidos ON clientes.id_cliente = pedidos.id_cliente`.
+    *   **Erro Comum:** Escrever `LEFT JOIN pedidos WHERE clientes.nome <> NULL` (explicar que não se compara com NULL dessa forma) ou tentar filtrar explicitamente por `pedidos.valor IS NOT NULL` antes da junção, o que transformaria o LEFT em um INNER.
+    *   Destacar a importância da cláusula `ON` para evitar cartesian product acidental.
+
+### Fase 2: Prática Guiada e Resolução de Exercícios (30 min)
+
+**Atividade:** Trabalho em duplas com computadores acessando o banco de dados SQLite local.
+
+1.  **Preparação do Ambiente (2 min):**
+    *   Inserir a seguinte estrutura no SQLite para os alunos:
+        ```sql
+        -- Tabela clientes
+        CREATE TABLE clientes (
+            id INTEGER PRIMARY KEY,
+            nome TEXT,
+            email TEXT,
+            cidade TEXT
+        );
+
+        -- Tabela pedidos
+        CREATE TABLE pedidos (
+            id INTEGER PRIMARY KEY,
+            id_cliente INTEGER,
+            valor REAL,
+            data DATE
+        );
+
+        -- Inserção de dados (Simulação)
+        INSERT INTO clientes VALUES (1, 'Ana Silva', 'ana@email.com', 'SP'),
+                                   (2, 'Carlos Souza', 'carlos@email.com', 'RJ'),
+                                   (3, 'Beatriz Lima', 'beatriz@email.com', 'MG');
+
+        INSERT INTO pedidos VALUES (101, 1, 150.00, '2023-01-15'),
+                                  (102, 1, 80.00, '2023-02-20'),
+                                  (103, 2, 200.00, '2023-03-10');
+        -- Nota: O cliente Beatriz Lima (id=3) não tem pedidos.
+        ```
+
+2.  **Exercício 1: Escrever a Consulta (10 min):**
+    *   Os alunos devem escrever uma consulta que retorne: `id_cliente`, `nome`, `email` e `valor_total`.
+    *   Requisito: Deve aparecer Ana, Carlos e Beatriz, mesmo sem pedidos para Beatriz.
+    *   Dúvidas rápidas em duplas (5 min).
+
+3.  **Exercício 2: Análise de NULLs (10 min):**
+    *   Executar a consulta gerada.
+    *   Discutir o resultado no quadro (escrever os dados resultantes):
+        ```text
+        | id | nome       | email      | valor_total |
+        |----|------------|------------|-------------|
+        | 1  | Ana Silva  | ana@email  | 230.00      |
+        | 2  | Carlos     | carlos@email| 200.00      |
+        | 3  | Beatriz    | beatriz@email| NULL       |
+        ```
+    *   Pergunta chave: "Como interpretamos o valor `NULL` para a Beatriz?" (Resposta esperada: Indica que não há registro de pedido nessa tabela).
+
+4.  **Refinamento e Depuração (10 min):**
+    *   Desafio avançado opcional: "Se adicionarmos uma cláusula `WHERE pedidos.id_cliente IS NOT NULL`, o que acontece com Beatriz?" (Ela some da lista, revertendo o LEFT para um comportamento interno).
+    *   Correção de erros comuns identificados pelas duplas.
+
+### Fase 3: Avaliação e Encerramento (5 min)
+
+**Atividade:** Entrega e feedback imediato.
+
+1.  **Entrega (2 min):**
+    *   Os alunos imprimem ou salvam no arquivo o resultado final:
+        1.  O código SQL completo utilizado.
+        2.  A tabela resultante com os dados de exemplo.
+    *   Destacar explicitamente onde aparecem os valores `NULL`.
+
+2.  **Feedback do Professor (3 min):**
+    *   Confirmação da compreensão sobre a preservação de registros da tabela esquerda.
+    *   Feedback sobre a sintaxe e a interpretação semântica dos dados vazios.
+    *   Preparação para a próxima aula (possível introdução a agrupamento ou agregações).
+
+---
+
+## 3. Materiais Necessários
+*   Computadores com sistema operacional Linux/Windows/Mac.
+*   Software SQLite instalado (ou via comando `sqlite3` no terminal).
+*   Quadro branco e marcadores para diagramas visuais.
+*   Projetor multimídia para exibição do código SQL durante a exposição.
+
+## 4. Critérios de Avaliação
+A avaliação será formativa, focada na capacidade prática:
+1.  **Correção da Sintaxe:** A consulta utiliza corretamente `LEFT JOIN` e as colunas unidas são especificadas no `ON`.
+2.  **Integridade dos Dados:** A tabela resultante contém todos os clientes inseridos na tabela fonte, independentemente de terem pedidos ou não.
+3.  **Interpretação Semântica:** O aluno consegue identificar e explicar que campos vazios representam a condição "Cliente sem Pedidos", utilizando o conceito de `NULL`.

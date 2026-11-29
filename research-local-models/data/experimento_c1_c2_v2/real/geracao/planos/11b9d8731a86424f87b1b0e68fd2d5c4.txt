@@ -1,0 +1,148 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Estruturas Condicionais em Python  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá implementar uma estrutura `if/elif/else` que classifique um número inteiro como positivo, negativo ou zero.  
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Estabelecer o contexto do tópico e motivar os alunos para a aula.
+
+- **Conversa inicial com os alunos:**
+  - "Você já imaginou como um programa pode tomar decisões com base em condições?"
+  - "Como podemos classificar um número inteiro com base em seu valor?"
+
+- **Definição de estrutura condicional:**
+  - Em Python, as estruturas condicionais permitem que o programa execute um bloco de código com base em uma condição lógica.
+  - Exemplo: `if`, `elif`, `else`.
+
+- **Relacionar com a prática:**
+  - "Hoje vamos aprender a usar estruturas condicionais para classificar números."
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Objetivo:** Apresentar a sintaxe e funcionamento das estruturas condicionais.
+
+- **Sintaxe básica:**
+  ```python
+  if condição:
+      # bloco de código se a condição for verdadeira
+  elif outra_condição:
+      # bloco de código se a outra condição for verdadeira
+  else:
+      # bloco de código se nenhuma das condições anteriores for verdadeira
+  ```
+
+- **Exemplo simples:**
+  ```python
+  numero = int(input("Digite um número: "))
+  if numero > 0:
+      print("Positivo")
+  elif numero < 0:
+      print("Negativo")
+  else:
+      print("Zero")
+  ```
+
+- **Explicação do exemplo:**
+  - O programa pede ao usuário que digite um número.
+  - Depende do valor do número, imprime uma mensagem.
+
+- **Perguntas orientadoras:**
+  - "O que acontece se o número for zero?"
+  - "Como a estrutura `elif` funciona?"
+
+---
+
+### **3. Prática em Duplas (25 minutos)**
+
+**Objetivo:** Os alunos aplicam o conceito em prática, criando um programa que classifica números.
+
+**Instruções:**
+- Dividir os alunos em duplas.
+- Distribuir o enunciado do problema.
+- Cada dupla deve:
+  1. Criar um programa em Python que leia um número inteiro do usuário.
+  2. Usar estruturas condicionais para classificar o número.
+  3. Testar o programa com números positivos, negativos e zero.
+
+**Materiais necessários:**
+- Computadores com Python 3 instalado.
+- Editor de código (ex: VS Code, PyCharm ou IDLE).
+- Enunciado do problema.
+- Quadro para anotações.
+
+**Acompanhamento do professor:**
+- Circulação entre as duplas para orientar.
+- Correção de dúvidas.
+- Verificação do entendimento.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Apresentar os resultados e discutir os programas.
+
+- **Cada dupla apresenta seu código:**
+  - Alguém lê o código.
+  - Alguém demonstra a execução com três valores diferentes (positivo, negativo, zero).
+
+- **Discussão:**
+  - "O que aconteceria se colocássemos `else` antes do `elif`?"
+  - "Como podemos melhorar o código?"
+  - "O que é mais eficiente: usar `elif` ou múltiplas condições `if`?"
+
+- **Reforço dos conceitos:**
+  - O uso correto de `if/elif/else`.
+  - Importância da ordem das condições.
+  - Leitura e escrita de código.
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Objetivo:** Verificar o domínio do conteúdo.
+
+- **Entrega de código:**
+  - Cada aluno deve entregar o código desenvolvido.
+  - O professor verifica a estrutura condicional e a execução do programa.
+
+- **Demonstração:**
+  - Os alunos devem demonstrar a execução do código com os três tipos de números.
+
+- **Avaliação:**
+  - Compreensão do uso de `if/elif/else`.
+  - Funcionamento correto do programa.
+  - Prática em duplas e participação.
+
+---
+
+### **6. Conclusão (5 minutos)**
+
+**Objetivo:** Reforçar o conteúdo e motivar para a próxima aula.
+
+- **Resumo:**
+  - "Hoje aprendemos a usar estruturas condicionais para classificar números."
+  - "A estrutura `if/elif/else` é essencial para decisões em programas."
+
+- **Próxima aula:**
+  - Introdução a loops (`for` e `while`).
+  - Exercícios com repetição de cálculos.
+
+- **Encerramento:**
+  - "Qualquer dúvida, pode perguntar. Estamos aqui para ajudar!"
+
+---
+
+**Bibliografia (opcional):**
+- *Python Crash Course* – Eric Matthes
+- *Automate the Boring Stuff with Python* – Al Sweigart
+- Aulas do curso de Python da Universidade de São Paulo (USP)
+
+---
+
+**Nota:** Este plano de aula pode ser adaptado conforme o nível de conhecimento dos alunos e as necessidades da turma.

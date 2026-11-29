@@ -1,0 +1,46 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**
+
+**Objetivo:**
+
+* Compreender a utilização do comando GROUP BY em conjunto com o COUNT para agrupar registros e contar pedidos de cada grupo.
+* Desenvolver habilidade em escrever consultas SQL eficazes para análise de dados.
+
+**Duração:** 50 minutos
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabela de pedidos com dados de exemplo
+* Quadro para anotações
+
+**Estrutura da Aula:**
+
+1. **Introdução (5 minutos)**
+   - Recapitulação rápida sobre o comando SELECT e a importância dos comandos de agregação.
+   - Apresentação do objetivo da aula: aprender a usar GROUP BY com COUNT para agrupar registros e contar pedidos.
+
+2. **Exposição Dialogada (15 minutos)**
+   - Explicação do comando GROUP BY e sua sintaxe básica.
+   - Discussão sobre como GROUP BY é usado em conjunto com COUNT para obter o número de registros em cada grupo.
+   - Exemplos de como essa combinação pode ser útil para análises de dados, como encontrar o número de pedidos de cada cliente.
+
+3. **Resolução de Exercícios em Duplas (20 minutos)**
+   - Distribuição de exercícios onde os alunos devem escrever consultas SQL para agrupar registros de uma tabela de pedidos pelo identificador do cliente e contar os pedidos de cada grupo.
+   - Orientação e apoio durante a resolução dos exercícios.
+   - Encorajamento à discussão em duplas sobre como resolver os problemas.
+
+4. **Avaliação (10 minutos)**
+   - Pequeno tempo de revisão final para que os alunos possam esclarecer dúvidas adicionais.
+   - Distribuição de um exemplo de tabela de pedidos para que os alunos possam aplicar o conhecimento aprendido.
+
+**Avaliação:**
+
+* **Consulta SQL:** O aluno deve entregar a consulta SQL escrita durante a aula.
+* **Tabela de Contagens por Cliente:** A partir da consulta SQL entregue, o aluno deve gerar a tabela com as contagens por cliente, demonstrando como os registros formam cada grupo.
+* **Análise:** A avaliação será baseada na capacidade do aluno de aplicar corretamente GROUP BY com COUNT, bem como na clareza e organização da tabela de contagens.
+
+**Observações:**
+
+- Utilizar exemplos práticos e tabelas de dados para ilustrar melhor a aplicação do GROUP BY com COUNT.
+- Fornecer feedback claro e construtivo durante a resolução dos exercícios para que os alunos possam se beneficiar da orientação.
+- Encorajar a discussão e a colaboração em grupo para desenvolver habilidades sociais e trabalhar em equipe.

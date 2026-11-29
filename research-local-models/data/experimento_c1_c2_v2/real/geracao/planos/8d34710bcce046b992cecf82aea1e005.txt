@@ -1,0 +1,63 @@
+**Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas**
+
+**Duração:** 50 minutos
+
+**Objetivo:**
+
+* Entender a importância da especificação textual de casos de uso em sistemas de computação;
+* Aprender a modelar casos de uso para reserva de salas;
+* Desenvolver habilidades de comunicação e resolução de problemas.
+
+**Materiais:**
+
+* Papel
+* Lápis
+* Quadro
+* Sistema de reserva de salas (descrição)
+
+**Avaliação:**
+
+* Entrega de especificação textual de caso de uso para reserva de sala;
+* Demonstração de como o fluxo alternativo trata uma tentativa de reserva de sala indisponível.
+
+**Plano da Aula:**
+
+**Parte 1: Introdução e Contextualização (5 minutos)**
+
+* Apresentar o sistema de reserva de salas e sua importância;
+* Discutir a importância da especificação textual de casos de uso em sistemas de computação;
+
+**Parte 2: Modelagem de Casos de Uso (20 minutos)**
+
+* Apresentar o modelo textual de caso de uso para reserva de salas;
+* Guiar os alunos na modelagem de casos de uso para reserva de sala, incluindo:
+ + Ator: quem faz a ação de reservar a sala;
+ + Pré-condição: condições necessárias para realizar a ação de reservar a sala;
+ + Fluxo principal: sequência de ações para realizar a ação de reservar a sala;
+ + Fluxo alternativo: sequência de ações para lidar com tentativas de reserva de sala indisponível.
+
+**Parte 3: Exercícios em Duplas (20 minutos)**
+
+* Dividir os alunos em duplas e distribuir o papel, lápis e quadro;
+* Pedir que as duplas trabalhem em equipe para modelar um caso de uso para reserva de sala, incluindo:
+ + Ator;
+ + Pré-condição;
+ + Fluxo principal;
+ + Fluxo alternativo;
+* Circular pela sala para ajudar e oferecer orientação;
+
+**Parte 4: Aula de Discussão (5 minutos)**
+
+* Chamar a atenção dos alunos para discutir os casos de uso modelados;
+* Perguntar se os alunos tiveram alguma dificuldade em modelar os casos de uso;
+
+**Parte 5: Avaliação (10 minutos)**
+
+* Pedir que os alunos entreguem a especificação textual de caso de uso para reserva de sala;
+* Demorar a demonstrar como o fluxo alternativo trata uma tentativa de reserva de sala indisponível;
+* Acompanhar a avaliação e oferecer feedback.
+
+**Conclusão:**
+
+* Recapitar a importância da especificação textual de casos de uso em sistemas de computação;
+* Conceder a aprovação ou identificar áreas de melhoria para os alunos.

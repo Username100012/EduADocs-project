@@ -1,0 +1,127 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Estruturas condicionais em Python  
+**Duração:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Objetivo de aprendizagem:** Ao final da aula, o estudante deverá implementar uma estrutura `if/elif/else` que classifique um número inteiro como positivo, negativo ou zero.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Introduzir o conceito de estruturas condicionais e seu uso em programação.
+
+**Conteúdo:**
+
+- Definição de estruturas condicionais.
+- Explicação do funcionamento do `if`, `elif`, e `else` em Python.
+- Exemplo simples de uso de condicionais para classificar números.
+
+**Materiais:**
+- Quadro para anotações.
+- Slides ou apresentação com exemplos.
+- Enunciado do problema.
+
+**Ação do professor:**
+- Apresenta o conceito de tomada de decisão em programação.
+- Mostra um exemplo básico de estrutura condicional.
+- Discute o propósito de usar `if/elif/else`.
+
+---
+
+### **2. Explicação e Demonstração (10 minutos)**
+
+**Objetivo:** Explicar a estrutura `if/elif/else` com base no problema proposto.
+
+**Conteúdo:**
+
+- Problema: Classificar um número inteiro como positivo, negativo ou zero.
+- Estrutura de código:
+  ```python
+  numero = int(input("Digite um número inteiro: "))
+  if numero > 0:
+      print("Positivo")
+  elif numero < 0:
+      print("Negativo")
+  else:
+      print("Zero")
+  ```
+
+**Ação do professor:**
+- Explica cada parte da estrutura de código.
+- Mostra como o programa funciona com diferentes entradas.
+- Destaca a importância do `elif` para verificar múltiplas condições.
+- Pergunta: "Como faria você se o número fosse zero? O que aconteceria se não tivesse a cláusula `else`?"
+
+---
+
+### **3. Resolução de Exercícios em Duplas (20 minutos)**
+
+**Objetivo:** Os alunos trabalham em duplas para implementar a estrutura condicional.
+
+**Instruções:**
+
+- Cada dupla recebe o enunciado do problema.
+- Eles devem escrever o código no editor de código.
+- Testar o programa com três valores diferentes: um positivo, um negativo e zero.
+- Documentar os resultados.
+- Entregar o código ao professor.
+
+**Ação do professor:**
+- Circula entre as duplas para orientar e corrigir erros.
+- Observa a compreensão dos conceitos.
+- Ajuda nas duplas que estão com dificuldades.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Os alunos apresentam seus códigos e explicam como funciona.
+
+**Atividade:**
+
+- Cada dupla apresenta seu código.
+- Explicam como o programa funciona com diferentes entradas.
+- O professor comenta sobre a corretude do código e aponta eventuais erros.
+
+**Ação do professor:**
+- Avalia a compreensão dos alunos.
+- Pergunta: "Por que usamos `elif` e não apenas `if`?"
+- Destaca a importância da ordem das condições.
+- Comentários sobre a execução com valores positivo, negativo e zero.
+
+---
+
+### **5. Conclusão e Avaliação (5 minutos)**
+
+**Objetivo:** Consolidar o conteúdo e orientar a entrega dos códigos.
+
+**Conteúdo:**
+
+- Resumo do que foi trabalhado.
+- Relembrar a estrutura `if/elif/else`.
+- Instruir os alunos a entregar o código e demonstrar a execução com os três valores.
+
+**Ação do professor:**
+- Pergunta: "O que aconteceria se colocássemos o `else` antes do `elif`?"
+- Encerra com uma pergunta de reflexão: "Como você usaria essa estrutura em um programa real?"
+
+---
+
+### **Avaliação**
+
+- **Entrega de código:** Os alunos devem entregar o código implementado.
+- **Demonstração:** Os alunos devem executar o programa com três valores (positivo, negativo, zero) e mostrar os resultados.
+- **Avaliação:** Baseada na corretude do código, compreensão do uso das estruturas condicionais e na execução correta do programa.
+
+---
+
+**Materiais necessários:**
+
+- Computadores com Python 3 instalado.
+- Editor de código (ex: PyCharm, VS Code, Thonny).
+- Enunciado do problema.
+- Quadro para anotações e apresentação.
+
+---
+
+**Nota:** Este plano de aula é flexível e pode ser adaptado conforme o nível de familiaridade dos alunos com o tema.

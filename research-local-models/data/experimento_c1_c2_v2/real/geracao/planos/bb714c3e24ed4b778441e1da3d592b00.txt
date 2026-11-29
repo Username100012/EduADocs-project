@@ -1,0 +1,81 @@
+**Plano de Aula: Testes Unitários de Função de Cálculo de Desconto em Python**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+- Implementar testes unitários para a função de cálculo de desconto em Python.
+- Verificar casos regulares e valores de fronteira da função de cálculo de desconto.
+- Desenvolver habilidades de programação e testes unitários.
+
+**Materiais Necessários:**
+
+- Computador com Python 3 e unittest.
+- Quadro de trabalho com espaço para trabalho em duplas.
+- Documentação de contato para avaliação.
+
+**Estrutura da Aula:**
+
+### Parte 1: Introdução e Exposição Dialogada (15 minutos)
+
+- Introdução ao tópico: Função de Cálculo de Desconto em Python.
+- Explicação das principais etapas da função de cálculo de desconto.
+- Exposição dialogada com exemplos e casos regulares.
+- Discussão sobre os valores de fronteira e suas importância na aplicação da função de cálculo de desconto.
+
+### Parte 2: Implementação dos Testes Unitários (30 minutos)
+
+- Introdução aos testes unitários e ao uso do framework unittest.
+- Demonstração de como implementar testes unitários para a função de cálculo de desconto.
+- Desenvolvimento de testes unitários para casos regulares e valores de fronteira.
+- Discussão sobre a importância da qualidade dos testes unitários.
+
+### Parte 3: Implementação e Execução dos Testes (30 minutos)
+
+- Exemplo prático de implementação dos testes unitários.
+- Demonstração de como executar os testes unitários com o quadro de trabalho.
+- Discussão sobre os resultados dos testes unitários e possíveis áreas de melhoria.
+
+### Parte 4: Avaliação e Discussão (10 minutos)
+
+- Avaliação dos testes unitários implementados.
+- Discussão sobre os valores esperados e os resultados obtidos em casos regulares e fronteiras.
+- Avaliação do desempenho do estudante.
+
+**Ejemplo Prático de Implementação dos Testes Unitários:**
+
+```python
+import unittest
+from calculador_desconto import CalculadorDesconto
+
+class TestCalculadorDesconto(unittest.TestCase):
+    def setUp(self):
+        self.calculador_desconto = CalculadorDesconto()
+
+    def test_desconto_normal(self):
+        valor_inicial = 1000
+        valor_final = 900
+        desconto = self.calculador_desconto.calcular_desconto(valor_inicial, valor_final)
+        self.assertAlmostEqual(desconto, valor_final - (valor_final * 0.1))
+
+    def test_desconto_parcial(self):
+        valor_inicial = 1000
+        valor_final = 1500
+        desconto = self.calculador_desconto.calcular_desconto(valor_inicial, valor_final)
+        self.assertAlmostEqual(desconto, valor_final - (valor_final * 0.05))
+
+    def test_desconto_muito_bajo(self):
+        valor_inicial = 1000
+        valor_final = 800
+        desconto = self.calculador_desconto.calcular_desconto(valor_inicial, valor_final)
+        self.assertAlmostEqual(desconto, valor_final - (valor_final * 0.001))
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+**Conclusão:**
+
+- O estudo de casos regulares e fronteiras é crucial para garantir a qualidade dos testes unitários.
+- A implementação de testes unitários pode ser feita de forma eficiente utilizando frameworks como unittest.
+- A discussão sobre os resultados dos testes unitários e possíveis áreas de melhoria é fundamental para o desenvolvimento de testes mais robustos.

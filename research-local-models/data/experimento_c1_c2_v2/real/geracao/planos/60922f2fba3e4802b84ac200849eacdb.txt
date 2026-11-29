@@ -1,0 +1,59 @@
+**Plano de Aula: Testes Unitários em Python**
+
+**Objetivo:**
+
+* Entender a importância dos testes unitários em desenvolvimento de software
+* Aprender a implementar testes unitários para uma função de cálculo de desconto em Python
+* Analisar casos regulares e valores de fronteira de uma função de cálculo de desconto conforme seu contrato
+
+**Tempo estimado: 50 minutos**
+
+**Materiais:**
+
+* Computadores com Python 3 e unittest instalados
+* Função de cálculo de desconto com contrato e quadro
+* Unittest framework para Python
+
+**Estrutura da Aula:**
+
+1. **Introdução (5 minutos)**
+	* Exposição dialogada sobre a importância dos testes unitários em desenvolvimento de software
+	* Explicação sobre como os testes unitários podem ser utilizados para garantir a correção e a manutenibilidade do código
+2. **Implementação de Testes Unitários (20 minutos)**
+	* Explicação sobre como criar testes unitários utilizando o unittest framework em Python
+	* Exemplo prático de implementação de testes unitários para uma função de cálculo de desconto
+	* Discussão sobre como os testes unitários podem ser utilizados para verificar casos regulares e valores de fronteira de uma função
+3. **Resolução de Exercícios em Duplas (20 minutos)**
+	* Distribuição de exercícios para os estudantes trabalharem em duplas
+	* Exercícios devem incluir a implementação de testes unitários para a função de cálculo de desconto, incluindo casos regulares e valores de fronteira
+4. **Avaliação (5 minutos)**
+	* Avaliação dos estudantes sobre a implementação dos testes unitários
+	* Entrega e execução dos testes pelos estudantes, explicando os valores esperados e os resultados obtidos em um caso regular e em um caso de fronteira
+
+**Exemplo de Exercício:**
+
+Implemente testes unitários para a função de cálculo de desconto abaixo:
+
+```python
+def calcula_desconto(valor, taxa):
+    """
+    Calcula o desconto de um valor com base em uma taxa de desconto.
+
+    :param valor: Valor que será calculado o desconto
+    :param taxa: Taxa de desconto
+    :return: Desconto calculado
+    """
+    return valor * (1 - taxa / 100)
+```
+
+Crie testes unitários para verificar os seguintes casos:
+
+* Valor regular: valor = 100, taxa = 10
+* Valor de fronteira: valor = 0, taxa = 10
+* Valor de fronteira: valor = 100, taxa = 0
+
+**Observações:**
+
+* O plano de aula deve ser adaptado às necessidades e habilidades dos estudantes.
+* É importante que os estudantes entenda o contrário da função de cálculo de desconto e os valores esperados em cada caso.
+* A avaliação deve ser criteriosa e objetiva, avaliando a implementação dos testes unitários e a explicação dos valores esperados e resultados obtidos.

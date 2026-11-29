@@ -1,0 +1,92 @@
+**Plano de Aula – Estruturas Condicionais em Python**  
+**Graduação em Computação**  
+**Tópico:** `if`, `elif`, `else` – Classificação de Números  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada + Resolução em duplas  
+**Materiais:** Computador com Python 3, editor de código, enunciado do problema, quadro  
+
+---
+
+### **1. Introdução (5 minutos)**  
+**Objetivo:** Ativar o conhecimento prévio e apresentar o tema.  
+**Procedimento:**  
+- No quadro, escreva:  
+  > "Se um número é maior que zero, é **positivo**.  
+  > Se é menor que zero, é **negativo**.  
+  > Se é igual a zero, é **zero**."  
+- Pergunte:  
+  - "Como você faria isso em Python?"  
+  - "O que acontece se o número for igual a zero?"  
+  - "Como você sabe se um número é positivo, negativo ou zero?"  
+- Responda brevemente com palavras-chave: `>`, `<`, `==`, `if`, `elif`, `else`.
+
+---
+
+### **2. Exposição Interativa (10 minutos)**  
+**Objetivo:** Explicar o funcionamento do `if`, `elif` e `else` com exemplos.  
+**Procedimento:**  
+- Use o quadro para desenhar um **fluxograma simples**:  
+  > Número → Comparação → `if num > 0` → "Positivo"  
+  > `elif num < 0` → "Negativo"  
+  > `else` → "Zero"  
+- Explique o funcionamento com um exemplo:  
+  ```python
+  num = 5
+  if num > 0:
+      print("Positivo")
+  elif num < 0:
+      print("Negativo")
+  else:
+      print("Zero")
+  ```
+- Pergunte:  
+  - "O que acontece se `num` for -3?"  
+  - "Por que não usamos `if num == 0` no início?"  
+- Destaque: os `if`, `elif` e `else` são **exclusivos**: apenas uma seção é executada.
+
+---
+
+### **3. Exercício em Duplas (25 minutos)**  
+**Objetivo:** Aplicar o conceito em duplas e resolver o problema.  
+**Enunciado do problema (no quadro e no computador):**  
+> "Crie um programa em Python que pede um número inteiro ao usuário e, com base na comparação, imprima:  
+> - 'Positivo' se o número for > 0  
+> - 'Negativo' se o número for < 0  
+> - 'Zero' se o número for == 0"  
+
+**Procedimento:**  
+- Distribua o computador em duplas.  
+- Cada dupla deve:  
+  1. Escrever o código corretamente.  
+  2. Testar com **um número positivo**, **um negativo** e **zero**.  
+  3. Corrigir erros comuns (ex: usar `== 0` no lugar de `else`, ou esquecer `input()`).  
+- Circule pela sala, ajudando com dúvidas.  
+- Após 15 minutos, peça que cada dupla apresente seu código (2 minutos por dupla).  
+
+---
+
+### **4. Conclusão (5 minutos)**  
+**Objetivo:** Reforçar o aprendizado e conectar ao objetivo da aula.  
+**Procedimento:**  
+- No quadro, peça que escrevam:  
+  > "O que aprendemos hoje?"  
+  > "Por que usamos `if`, `elif` e `else`?"  
+- Resuma:  
+  > "Hoje aprendemos a **classificar números** usando estruturas condicionais. O `if` verifica o primeiro caso, o `elif` o segundo e o `else` o restante. É fundamental para programação!"  
+- Entregue a tarefa:  
+  > "Salve seu código como `classificador_numero.py` e entregue no final da aula."  
+
+---
+
+**Avaliação Final:**  
+- **Código entregue:** Correto, com `if`, `elif`, `else` e `print`.  
+- **Execução:** Demonstrada com os três casos (positivo, negativo, zero).  
+- **Critérios:**  
+  - Boas práticas (variáveis claras, `input()`).  
+  - Correção do enunciado.  
+  - Uso adequado das estruturas condicionais.  
+
+**Nota:** 20 pontos (10 por código correto, 10 por execução bem-sucedida).  
+
+---  
+**Total da aula:** 50 minutos.

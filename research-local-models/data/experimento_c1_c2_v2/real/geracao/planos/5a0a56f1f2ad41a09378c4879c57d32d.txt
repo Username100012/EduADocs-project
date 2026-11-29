@@ -1,0 +1,145 @@
+**PLANO DE AULA EM PORTUGUÊS**  
+**GRADE:** Graduação em Computação  
+**TÉCNICO:** Python 3  
+**TÓPICO:** Listas em Python  
+**DURAÇÃO:** 50 minutos  
+**MÉTODO DE APRESENTAÇÃO:** Exposição dialogada e resolução de exercícios em duplas  
+**AVALIAÇÃO:** Entrega do código e demonstração dos resultados com três casos  
+
+---
+
+### **1. MATÉRIA E OBJETIVOS**
+
+**Matéria:** Programação – Python 3  
+**Tópico:** Listas em Python  
+**Duração:** 50 minutos  
+
+**Objetivo geral:**  
+O estudante será capaz de construir uma nova lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+**Objetivos específicos:**  
+- Compreender a estrutura e os operadores em Python.  
+- Utilizar iterações para percorrer listas.  
+- Aplicar condições condicionais (if) para verificar números pares.  
+- Construir listas filtradas preservando a ordem.  
+- Trabalhar em duplas para resolver exercícios.  
+
+**Competências desenvolvidas:**  
+- Raciocínio lógico.  
+- Pensamento computacional.  
+- Colaboração em duplas.  
+- Apresentação de resultados.  
+
+---
+
+### **2. MATERIALIZAÇÃO**
+
+- Quadro branco ou projetor com a aula.  
+- Computador com Python 3 instalado (ideator recomenda-se o **IDEA** ou **VS Code**).  
+- Editor de código com suporte a Python 3.  
+- Listas de exemplo:  
+  - Lista vazia: `[]`  
+  - Lista sem números pares: `[1, 3, 5, 7]`  
+  - Lista com valores repetidos: `[2, 4, 2, 6, 8, 4]`  
+- Questões para duplas (impressas ou no quadro).  
+
+---
+
+### **3. SEQUÊNCIA DO AULA**
+
+#### **A. Exposição Dialogada (15 minutos)**
+
+**1. Boas-vindas e revisão rápida (3 min)**  
+- Pergunta inicial: *"Como podemos filtrar elementos de uma lista em Python?"*  
+- Discussão: alunos respondem com ideias. Instruções: *"Usaremos 'if' para verificar se um número é par."*  
+
+**2. Estrutura da lista e elementos (4 min)**  
+- Exemplo: `lista = [1, 2, 3, 4, 5]`  
+- Discussão: *"Como acessar cada elemento?"*  
+- Mostrar: `lista[0]`, `lista[1]`, etc.  
+
+**3. Conceito de número par e condição (3 min)**  
+- Explicar: *"Um número é par se for divisível por 2 sem resto."*  
+- Usar operador módulo: `n % 2 == 0`  
+- Exemplo: `4 % 2 == 0` → True  
+
+**4. Construção de nova lista com iteração (4 min)**  
+- Mostrar código:  
+  ```python
+  lista = [1, 2, 3, 4, 5]
+  pares = []
+  for numero in lista:
+      if numero % 2 == 0:
+          pares.append(numero)
+  print(pares)  # Saída: [2, 4]
+  ```  
+- Explicar: `for` percorre a lista; `if` filtra; `append` adiciona ao novo.  
+
+**5. Preservação da ordem (2 min)**  
+- Destaque: *"O `append` adiciona na ordem da iteração, então a ordem original é mantida."*  
+
+---
+
+#### **B. Resolução de Exercícios em Duplas (30 minutos)**
+
+**Instruções para duplas:**  
+1. Trabalhem juntas para resolver as questões abaixo.  
+2. Use o computador para testar o código.  
+3. Apresentem os resultados no quadro.  
+
+**Exercícios:**  
+1. Dada a lista `lista = [10, 15, 20, 25, 30]`, crie uma função `obter_pares(lista)` que retorne apenas os números pares.  
+2. Teste com:  
+   - Lista vazia: `[]`  
+   - Lista sem números pares: `[1, 3, 5]`  
+   - Lista com valores repetidos: `[2, 4, 2, 6]`  
+
+**Critérios de avaliação do exercício:**  
+- Código correto e funcional.  
+- Resultados corretos para os três casos.  
+- Explicação simples dos resultados.  
+
+---
+
+#### **C. Encerramento e Apresentação dos Resultados (15 minutos)**
+
+1. **Revisão rápida (5 min):**  
+   - Pergunta: *"Por que a ordem da lista original é preservada?"*  
+   - Resposta: *"Porque a iteração segue a ordem da lista e adicionamos os elementos na mesma sequência."*  
+
+2. **Apresentação dos casos (5 min):**  
+   - Duplas apresentam:  
+     - Código funcional.  
+     - Saída para cada lista de exemplo.  
+     - Explicação do que aconteceu.  
+
+3. **Tarefa final (5 min):**  
+   - Cada aluno entrega o código no editor.  
+   - O professor verifica:  
+     - Código correto.  
+     - Resultados:  
+       - `[]` → `[]`  
+       - `[1, 3, 5]` → `[]`  
+       - `[2, 4, 2, 6, 8, 4]` → `[2, 4, 2, 6, 8, 4]`  
+
+---
+
+### **4. AVALIAÇÃO**
+
+| Critério | Peso | Indicador de sucesso |
+|---------|------|------------------------|
+| Código entregue | 50% | Código funciona e filtra pares corretamente |
+| Apresentação dos resultados | 30% | Resultados corretos para os três casos |
+| Explicação do funcionamento | 20% | Justifica a preservação da ordem |
+
+---
+
+### **5. REFERÊNCIAS**
+
+- Python 3.10 – [python.org](https://www.python.org/)  
+- IDE IDEA – [idea.codes](https://idea.codes/)  
+- Documentação: `for` loops e `if` conditions  
+
+--- 
+
+**FIM DO PLANO DE AULA**

@@ -1,0 +1,141 @@
+**Plano de Aula: Estruturas de Repetição em Python**
+
+---
+
+### **Disciplina:** Computação  
+**Tema da aula:** Estruturas de repetição em Python  
+**Nível de ensino:** Graduação em Computação  
+**Duração da aula:** 50 minutos  
+**Objetivo da aula:**  
+- Introduzir os conceitos de estruturas de repetição (laços de repetição).  
+- Mostrar a aplicação prática de um **for** em Python.  
+- Capacitar os alunos a implementar um algoritmo que calcule a soma dos inteiros de 1 até um limite informado.  
+- Promover a resolução de exercícios em duplas, com orientação do professor.  
+
+---
+
+## **1. Introdução (5 minutos)**
+
+**Professor:**  
+- Olá, alunos. Hoje vamos falar sobre estruturas de repetição em Python.  
+- Em programação, as estruturas de repetição são essenciais para realizar tarefas que envolvem processamento de dados repetitivo.  
+- Vamos focar no **laço for**, que é usado para iterar sobre uma sequência de valores.  
+- O objetivo é que vocês entendam como utilizar o **for** para calcular a soma dos inteiros de 1 até um limite informado.  
+
+**Quadro:**  
+- Exibir o código básico de um laço for em Python:  
+  ```python
+  for i in range(1, 6):
+      print(i)
+  ```
+
+---
+
+## **2. Exposição e Explicação (10 minutos)**
+
+**Professor:**  
+- Vamos explicar o funcionamento do laço **for**.  
+- O **range** define os valores que o loop percorrerá.  
+- O **range(1, 6)** inclui os números 1, 2, . . ., 5.  
+- Vamos aplicar isso para calcular a soma dos inteiros de 1 até um limite informado.  
+- O algoritmo precisa:  
+  1. Pedir ao usuário que informe um número inteiro positivo (limite).  
+  2. Usar um **for** para somar todos os números de 1 até esse limite.  
+  3. Mostrar a soma resultante.  
+
+**Quadro:**  
+- Exibir o esboço do código:  
+  ```python
+  limite = int(input("Digite um número inteiro positivo: "))
+  soma = 0
+  for i in range(1, limite + 1):
+      soma += i
+  print("A soma dos números de 1 até", limite, "é:", soma)
+  ```
+
+**Professor:**  
+- Perguntar aos alunos:  
+  - "Como o laço for está sendo usado aqui?"  
+  - "Por que o limite é adicionado a 1 no range?"  
+  - "O que aconteceria se o limite fosse 0 ou negativo?"  
+
+---
+
+## **3. Resolução de Exercícios em Duplas (20 minutos)**
+
+**Professor:**  
+- Dividir os alunos em duplas.  
+- Distribuir o **enunciado do problema** e o **código básico**.  
+- Cada dupla deve implementar o algoritmo para calcular a soma dos inteiros de 1 até um limite informado.  
+- Atribuir como tarefa:  
+  - Entregar o código no editor de código.  
+  - Criar uma **tabela de rastreamento** para os limites **1** e **5**.  
+
+**Quadro:**  
+- Exibir o **enunciado do problema** (para os alunos):  
+  > Escreva um programa em Python que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado pelo usuário.  
+  > Exemplo:  
+  > - Se o limite for 5, a soma é 1 + 2 + 3 + 4 + 5 = 15.  
+  > - Se o limite for 1, a soma é 1.  
+
+**Professor:**  
+- Acompanhar as duplas, respondendo dúvidas.  
+- Aos alunos que terminarem, pedir que apresentem o código e a tabela de rastreamento.  
+
+---
+
+## **4. Apresentação e Discussão (10 minutos)**
+
+**Professor:**  
+- Chamar algumas duplas para apresentar seus códigos.  
+- Verificar se os alunos conseguiram implementar o laço for corretamente.  
+- Pedir que mostrem a **tabela de rastreamento** para os limites **1** e **5**.  
+- Exemplificar:  
+
+| Passo | Valor de i | Valor de soma |  
+|-------|------------|---------------|  
+| 1     | 1          | 1             |  
+| 2     | 2          | 3             |  
+| 3     | 3          | 6             |  
+| 4     | 4          | 10            |  
+| 5     | 5          | 15            |  
+
+**Professor:**  
+- Perguntar:  
+  - "Como a variável 'soma' é atualizada em cada iteração?"  
+  - "Por que o loop começa em 1 e termina em limite?"  
+
+---
+
+## **5. Encerramento e Avaliação (5 minutos)**
+
+**Professor:**  
+- Resumir os principais pontos da aula:  
+  - O **for** é usado para iterar sobre uma sequência.  
+  - O **range(1, limite + 1)** garante que o laço inclua o limite.  
+  - A variável **soma** acumula os valores.  
+- Atribuir como tarefa:  
+  - Entregar o código escrito e a tabela de rastreamento para os limites **1** e **5**.  
+  - A entrega será feita no quadro ou via plataforma digital.  
+- Agradecer a participação e convidar para a próxima aula.  
+
+---
+
+### **Materiais Necessários:**
+
+- Computadores com Python 3 instalado.  
+- Editor de código (ex.: VS Code, Thonny, PyCharm).  
+- Quadro físico ou digital para anotações.  
+- Enunciado do problema para os alunos.  
+- Papeis para anotações (opcional).  
+
+---
+
+### **Avaliação:**
+
+- **Entrega do código em Python.**  
+- **Tabela de rastreamento para os limites 1 e 5.**  
+
+---
+
+**Fim da aula.**

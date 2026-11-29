@@ -1,0 +1,131 @@
+**Plano de Aula – Funções com Parâmetros e Retorno em Python**
+
+**Disciplina:** Computação  
+**Carga horária:** 50 minutos  
+**Tema:** Funções com parâmetros e retorno em Python  
+**Nível:** Graduação em Computação  
+**Objetivo:** O aluno deverá compreender o conceito de funções em Python, incluindo a definição de funções com parâmetros e retorno de valores, e implementar uma função que calcule a média aritmética de três notas.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+- Apresenta o conceito de função como bloco de código reutilizável.  
+- Explica a estrutura básica de uma função em Python:  
+  ```python
+  def nome_funcao(parametro1, parametro2):
+      # corpo da função
+      return valor
+  ```
+- Destaca a importância de parâmetros e retorno de valores.  
+- Compartilha exemplos simples de funções com parâmetros, como `soma(a, b)`.
+
+**Apoio Visual:**  
+- Quadro com a estrutura da função.  
+- Exemplo de função de soma em branco para ilustração.
+
+---
+
+### **2. Exposição Dialogada (10 minutos)**
+
+**Professor:**  
+- Pergunta: “Como você faria uma função que calcule a média de três notas?”  
+- Explica passo a passo:  
+  1. Definir a função com três parâmetros (n1, n2, n3).  
+  2. Calcular a soma dos três parâmetros.  
+  3. Dividir a soma por 3.  
+  4. Retornar o resultado.  
+- Mostra o exemplo de código em branco no quadro:
+
+```python
+def media(n1, n2, n3):
+    return (n1 + n2 + n3) / 3
+```
+
+- Pergunta: “O que aconteceria se os parâmetros fossem números reais?”  
+- Explica que Python aceita números reais como parâmetros, e que o retorno será um número real.
+
+**Apoio Visual:**  
+- Quadro com o exemplo da função de média.  
+- Exemplo de valores de entrada e saída.
+
+---
+
+### **3. Resolução em Duplas (25 minutos)**
+
+**Professor:**  
+- Distribui aos alunos um conjunto de notas de exemplo:  
+  - [7.0, 8.5, 6.2]  
+  - [5.0, 6.0, 7.0]  
+  - [9.5, 9.0, 8.5]  
+
+- Instrui os alunos a:  
+  1. Implementar a função `media(n1, n2, n3)`.  
+  2. Chamar a função com os valores fornecidos.  
+  3. Imprimir os resultados.  
+  4. Entregar a função e as três chamadas com seus argumentos e valores de retorno.
+
+**Apoio Visual:**  
+- Quadro com as notas de exemplo.  
+- Editor de código (Python 3) para os alunos usarem.  
+- Exemplo de código para os alunos usar como referência.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Professor:**  
+- Peça que os alunos apresentem suas soluções.  
+- Verifica se todos implementaram corretamente a função.  
+- Verifica se todos realizaram as três chamadas com os valores de exemplo.  
+- Pergunta: “O que aconteceria se um dos valores fosse um caractere?”  
+- Discute a validação de tipos (opcional, dependendo do nível de detalhe).
+
+**Apoio Visual:**  
+- Quadro com exemplos de chamada e resultado.  
+- Exemplo de saída esperada:
+
+```python
+print(media(7.0, 8.5, 6.2))  # 7.233333333333333
+print(media(5.0, 6.0, 7.0))  # 6.0
+print(media(9.5, 9.0, 8.5))  # 9.0
+```
+
+---
+
+### **5. Conclusão (5 minutos)**
+
+**Professor:**  
+- Resuma os principais pontos da aula.  
+- Destaca a importância de parâmetros e retorno em funções.  
+- Peça que os alunos revisem a função e as chamadas para entregar como tarefa.  
+- Incentiva a prática com mais exemplos no futuro.
+
+**Apoio Visual:**  
+- Quadro com os pontos principais.  
+- Exemplo da função e chamadas.
+
+---
+
+### **Avaliação**
+
+- **Entrega:**  
+  - O aluno deverá entregar a função `media(n1, n2, n3)` e três chamadas com os valores de exemplo fornecidos.  
+- **Demonstração:**  
+  - O aluno deverá demonstrar o uso da função com os valores de exemplo e mostrar os valores de retorno.
+
+---
+
+### **Materiais Necessários**
+
+- Computador com Python 3 instalado.  
+- Editor de código (ex: VS Code, PyCharm, Thonny).  
+- Quadro para apresentação.  
+- Notas de exemplo (em papel ou eletronicamente).  
+- Páginas de anotação para os alunos.
+
+---
+
+**Duração total da aula:** 50 minutos  
+**Resultado esperado:** Os alunos compreenderam e implementaram corretamente uma função com parâmetros e retorno em Python, calculando a média aritmética de três notas.

@@ -1,0 +1,102 @@
+# Plano de Aula: Agrupamento de Dados com SQL (GROUP BY e COUNT)
+
+**Curso:** Graduação em Computação  
+**Tópico:** Uso da cláusula `GROUP BY` combinada com a função agregadora `COUNT()` no SQLite.  
+**Duração Total:** 50 minutos  
+**Metodologia:** Exposição dialogada → Prática guiada em duplas → Exercícios independentes → Avaliação.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Compreender a lógica de agrupamento de registros por uma chave específica (`GROUP BY`).
+*   Utilizar a função agregadora `COUNT()` para quantificar elementos dentro de cada grupo formado.
+*   Escrever consultas SQL que retornem tabelas de resumo (ex: número de pedidos por cliente).
+*   Interpretar o resultado como um conjunto de grupos, onde cada linha representa uma chave única e seu respectivo total.
+
+---
+
+## 2. Estrutura da Aula (50 Minutos)
+
+### Fase 1: Exposição Dialogada e Contextualização (10 min)
+**Atividade:** O professor introduz o conceito de agrupamento através de um problema do mundo real, dialogando com a turma sobre como organizamos dados manualmente.
+
+*   **Discurso do Professor:**
+    *   "Imaginem que são gerentes de vendas e receberam um relatório bruto com milhares de linhas mostrando todos os pedidos de cada cliente. Como saberiam quantos pedidos cada cliente fez sem ler tudo linha por linha?"
+    *   Introduz a necessidade de transformar uma lista plana em tabelas de resumo.
+*   **Conceitos-Chave Explicados:**
+    *   O que é um "grupo" no contexto de banco de dados (registros com o mesmo valor na coluna de chave).
+    *   A sintaxe básica: `SELECT <chave>, <funcao_agregadora>(<coluna>) FROM <tabela> GROUP BY <chave>;`.
+    *   Diferença entre contar linhas (`COUNT(*)`) e contar valores não nulos (`COUNT(coluna)`), focando inicialmente no uso de `COUNT(*)` ou `COUNT(id_pedido)` para totalizar pedidos.
+
+### Fase 2: Demonstração Prática com SQLite (10 min)
+**Atividade:** O professor projeta a estrutura da tabela e executa a consulta na tela, explicando passo a passo o que cada parte faz.
+
+*   **Ambiente:** Computador projetado com SQLite instalado.
+*   **Dados de Exemplo (Tabela `pedidos`):**
+    *   Coluna: `id_pedido`, `cliente_id`, `valor`.
+    *   Dados simulados:
+        | id_pedido | cliente_id | valor |
+        | :--- | :--- | :--- |
+        | 101 | C01 | 50,00 |
+        | 102 | C02 | 120,00 |
+        | 103 | C01 | 80,00 |
+        | 104 | C03 | 90,00 |
+        | 105 | C02 | 45,00 |
+        | 106 | C01 | 200,00 |
+
+*   **Execução da Consulta (Passo a Passo):**
+    ```sql
+    -- Selecionar o ID do cliente e contar quantos pedidos ele fez
+    SELECT cliente_id, COUNT(*) as quantidade_pedidos
+    FROM pedidos
+    GROUP BY cliente_id;
+    ```
+*   **Diálogo:** Perguntar à turma: "O que acontece se tentarmos agrupar por `valor`? O resultado seria útil?" (Discutir a ambiguidade de agrupar por valor numérico).
+
+### Fase 3: Prática em Duplas (20 min)
+**Atividade:** Os estudantes dividem-se em duplas e executam tarefas práticas nos seus computadores.
+
+*   **Distribuição de Materiais:** Acesso remoto ou local ao SQLite com a tabela `pedidos` pronta.
+*   **Desafio 1 (Básico):** Replicar a aula criando uma consulta que agrupe por `cliente_id` e mostre o total de pedidos.
+    *   *Requisito:* O resultado deve conter exatamente 3 linhas (uma para cada cliente único).
+*   **Desafio 2 (Expansão):** Adicionar um segundo campo à consulta: a soma do valor total gasto por cada cliente.
+    *   *Consulta esperada:* `SELECT cliente_id, COUNT(*) as qtd_pedidos, SUM(valor) as total_gasto FROM pedidos GROUP BY cliente_id;`
+*   **Papel do Professor:** Circula pela sala, auxiliando nas dúvidas de sintaxe e verificando se os alunos estão entendendo a lógica de "uma linha por grupo".
+
+### Fase 4: Resolução de Exercícios e Avaliação (10 min)
+**Atividade:** Entrega formal da tarefa individual.
+
+*   **Instruções:** Cada estudante deve abrir um novo script SQL ou janela no SQLite e resolver o seguinte caso específico:
+    *   Tabela: `clientes` (com colunas `id`, `nome`, `cidade`) e `pedidos` (com colunas `id`, `cliente_id`).
+    *   **Tarefa:** Criar uma consulta que liste o nome do cliente, sua cidade e a quantidade total de pedidos realizados por esse cliente.
+*   **Formato da Entrega:**
+    1.  O código SQL completo.
+    2.  A captura de tela ou impressão da tabela resultante (Tabela de Contagens).
+    3.  Um breve comentário explicando como os registros foram agrupados (ex: "Todos os pedidos do cliente 'Ana' na cidade 'São Paulo' foram somados em uma única linha").
+
+---
+
+## 3. Critérios de Avaliação
+
+A avaliação será baseada no produto final (código + resultado) e na clareza da explicação escrita:
+
+1.  **Correção Sintática (40%):**
+    *   Uso correto das cláusulas `SELECT`, `FROM`, `GROUP BY` e `COUNT`.
+    *   A consulta deve retornar dados sem erros de banco de dados.
+2.  **Validade dos Dados (30%):**
+    *   A tabela de resultados deve conter exatamente um registro para cada combinação única de clientes/cidades (`DISTINCT`).
+    *   Os valores de `COUNT` devem corresponder ao número real de linhas na tabela original para aquele grupo específico.
+3.  **Explicação do Agrupamento (30%):**
+    *   O estudante deve descrever verbalmente ou por escrito como o banco de dados identificou os grupos e realizou a soma/agrupamento dos registros.
+
+---
+
+## 4. Recursos Necessários
+*   Computadores com sistema operacional configurado.
+*   Software SQLite instalado (ou acesso via linha de comando/IDE).
+*   Dados de exemplo pré-carregados nas tabelas `clientes` e `pedidos`.
+*   Quadro branco ou quadro digital para anotações rápidas durante a exposição.
+
+## 5. Dica Pedagógica para o Professor
+Durante a Fase 3, é comum os alunos confundirem `GROUP BY` com uma função de contagem automática simples. Reforce que **o banco de dados não sabe quais campos agrupar automaticamente**; é o programador quem deve declarar explicitamente em qual coluna se baseia o agrupamento (`GROUP BY`). Se houver múltiplas colunas de agrupamento, lembre-os que o resultado será um grupo formado pela combinação de valores nessas colunas.

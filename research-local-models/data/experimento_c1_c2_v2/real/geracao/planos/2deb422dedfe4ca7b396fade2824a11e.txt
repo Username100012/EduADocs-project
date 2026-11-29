@@ -1,0 +1,114 @@
+# Plano de Aula: Estruturas Condicionais em Python
+
+**Disciplina:** Programação I  
+**Nível:** Graduação em Computação  
+**Tópico:** Estruturas Condicionais (`if`, `elif`, `else`)  
+**Duração:** 50 minutos  
+**Ferramentas:** Computador com Python 3, Editor de Código (ex: VS Code ou Thonny), Quadro, Enunciado Impresso/Eletrônico  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Compreender a sintaxe básica das estruturas condicionais em Python.
+*   Diferenciar entre testes simples e compostos.
+*   Implementar uma lógica de triagem (positivo, negativo ou zero) utilizando `if`, `elif` e `else`.
+*   Validar o funcionamento do código executando-o com múltiplos casos de teste.
+
+## 2. Estrutura da Aula
+
+### A. Introdução e Contextualização (5 min)
+*   **Objetivo:** Ativar conhecimentos prévios e apresentar o problema.
+*   **Ação:** O professor exibe no quadro um cenário simples: "Como saber se uma temperatura é positiva ou negativa?".
+*   **Dialogação:**
+    *   Pergunta ao grupo: "Qual a diferença entre uma variável sendo igual a 0, maior que 0 e menor que 0?"
+    *   Retoma brevemente o conceito de *verdadeiro* e *falso* em Python (booleanos).
+    *   Apresenta a estrutura básica do `if` já trabalhada na aula anterior.
+
+### B. Exposição Dialogada – A Lógica da Decisão (10 min)
+*   **Objetivo:** Introduzir o fluxo de decisão múltipla (`elif` e `else`).
+*   **Ação:** O professor projeta no quadro a estrutura genérica:
+    ```python
+    if condição1:
+        ação1
+    elif condição2:
+        ação2
+    else:
+        ação3
+    ```
+*   **Dialogação:**
+    *   Discute-se por que usamos `elif`? (Para checar múltiplas condições sequenciais, onde apenas uma pode ser verdadeira).
+    *   Discute-se o papel do `else` (Captura qualquer caso restante).
+    *   Destaca a ordem de avaliação: "Se a primeira condição for falsa, verifica a segunda; se ambas forem falsas, executa o `else`".
+*   **Exemplo Rápido:** Comparação de duas notas para verificar aprovação ou reprovação.
+
+### C. Resolução Guiada do Exercício (15 min)
+*   **Objetivo:** Aplicar o conhecimento em um problema prático.
+*   **Enunciado do Problema (exibido no quadro):**
+    > "Desenvolva um programa que receba um número inteiro (`n`) do usuário e classifique-o como:
+    > 1. Positivo se `n > 0`
+    > 2. Negativo se `n < 0`
+    > 3. Zero se `n == 0`"
+
+*   **Dinâmica (Duplas):**
+    *   Os estudantes formam duplas e abrem seu editor de código.
+    *   O professor circula pela sala, observando as duplas e respondendo dúvidas pontuais.
+    *   **Passo a passo sugerido pelo professor:**
+        1.  Ler um número inteiro (`n`).
+        2.  Escrever o `if` para verificar se é positivo.
+        3.  Escrever o `elif` para verificar se é negativo.
+        4.  Escrever o `else` para capturar o zero.
+        5.  Imprimir a mensagem correspondente na tela.
+
+*   **Exemplo de Código Projetado (para referência):**
+    ```python
+    # Entrada
+    try:
+        n = int(input("Digite um número inteiro: "))
+    except ValueError:
+        print("Erro: Por favor, digite apenas números inteiros.")
+        exit()
+
+    # Lógica Condicional
+    if n > 0:
+        print(f"O número {n} é positivo.")
+    elif n < 0:
+        print(f"O número {n} é negativo.")
+    else:
+        print(f"O número {n} é zero.")
+    ```
+
+### D. Avaliação e Demonstração (15 min)
+*   **Objetivo:** Verificar a execução correta do código com diversos casos.
+*   **Ação:**
+    *   Cada dupla deve rodar seu código três vezes, inserindo diferentes valores:
+        1.  Um número positivo (ex: `10`, `3.5` não é aceito pois é inteiro).
+        2.  Um número negativo (ex: `-5`).
+        3.  O número zero (`0`).
+    *   **Requisito de Entrega:** No final da aula, cada dupla deve enviar uma captura de tela ou um vídeo curto de 30 segundos demonstrando as três execuções bem-sucedidas, ou entregar o código completo em um arquivo `.py` via ambiente virtualizado (se disponível) ou e-mail.
+
+### E. Encerramento e Feedback (5 min)
+*   **Objetivo:** Consolidar aprendizado e correção de erros comuns.
+*   **Atividade:** O professor projeta dois códigos com erros deliberados no quadro:
+    1.  Falta do `elif` (deixando o zero cair em um `if` ou sem mensagem).
+    2.  Verificação incorreta (`n == 0` dentro de múltiplos `if` consecutivos sem `else`).
+*   Os estudantes devem identificar rapidamente qual está errado e por que, explicando a necessidade da ordem lógica correta.
+*   **Tarefa Opcional (para casa):** Criar um programa que calcule o dobro do número digitado apenas se ele for positivo; caso contrário, imprime "Operação restrita".
+
+---
+
+## 3. Critérios de Avaliação
+A avaliação será formativa e baseada na prática:
+1.  **Correção Sintática:** O código compila sem erros no Python 3.
+2.  **Lógica Condicional:** Uso correto da cadeia `if` -> `elif` -> `else`.
+3.  **Comportamento Esperado:**
+    *   Entrada `> 0` $\rightarrow$ Saída: "Positivo".
+    *   Entrada `< 0` $\rightarrow$ Saída: "Negativo".
+    *   Entrada `== 0` $\rightarrow$ Saída: "Zero".
+4.  **Demonstração:** O estudante apresenta fisicamente ou digitalmente a execução dos três cenários solicitados.
+
+## 4. Recursos Necessários
+*   Projetor multimídia para exibição do quadro e exemplos.
+*   Ambiente de desenvolvimento local em cada estação (Python 3 instalado).
+*   Enunciado do problema impresso (ou disponível na tela do computador).
+*   Lista de verificação rápida para o professor durante a rodada de duplas.

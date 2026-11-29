@@ -1,0 +1,88 @@
+## Plano de Aula: GROUP BY com COUNT em SQL
+
+**Disciplina:** Banco de Dados / Programação com SQL
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Agregação de Dados com `GROUP BY` e `COUNT()` em SQL
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Objetivo Geral:** Capacitar o estudante a utilizar as funções de agregação SQL, especificamente `COUNT()` em conjunto com a cláusula `GROUP BY`, para resumir e analisar dados em grandes conjuntos de registros.
+
+**Objetivo Específico (Alcançável em 50 minutos):** Ao final da aula, o estudante deverá ser capaz de escrever uma consulta SQL que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte o número total de pedidos realizados por cada cliente.
+
+### 2. Materiais Necessários
+
+* **Hardware:** Computadores com acesso a um ambiente de banco de dados (SQLite recomendado).
+* **Software:** Cliente SQLite (ou similar).
+* **Dados de Exemplo:** Uma tabela pré-carregada chamada `Pedidos` (ou similar), contendo, no mínimo, os campos `ID_Pedido` e `ID_Cliente`.
+* **Visual:** Quadro branco ou projetor.
+
+### 3. Estrutura e Cronograma (50 Minutos)
+
+| Tempo (min) | Etapa | Atividade Principal | Metodologia | Foco |
+| :---: | :--- | :--- | :--- | :--- |
+| 0 - 5 | **Introdução e Revisão** | Apresentação do contexto: Por que precisamos resumir dados? Revisão rápida de `SELECT` e `WHERE`. | Exposição Dialogada | Contextualização |
+| 5 - 15 | **Desenvolvimento Conceitual** | Explicação detalhada de `COUNT()`, `GROUP BY` e a relação entre eles. Demonstração prática no quadro. | Exposição Dialogada | Teoria e Demonstração |
+| 15 - 35 | **Prática Guiada (Duplas)** | Resolução de exercícios práticos em duplas. O professor circula, mediando e corrigindo. | Exercícios em Duplas | Aplicação Prática |
+| 35 - 45 | **Discussão e Consolidação** | Apresentação das soluções corretas. Esclarecimento de dúvidas complexas (e.g., ordem dos campos). | Debate/Discussão | Reforço do Conhecimento |
+| 45 - 50 | **Avaliação e Fechamento** | Definição da tarefa de entrega (Avaliação). Resumo dos pontos chave da aula. | Orientação | Síntese |
+
+---
+
+### 4. Desenvolvimento Metodológico Detalhado
+
+#### A. Exposição Dialogada (0-15 minutos)
+
+**4.1. Contextualização (5 min):**
+* **Diálogo Inicial:** Comece perguntando aos alunos: "Se tivéssemos um banco de dados com 1 milhão de pedidos, como saberíamos rapidamente quantos pedidos cada cliente fez sem olhar linha por linha?"
+* **Introdução ao Problema:** Apresentar a necessidade de *agregação* de dados.
+* **Revisão Rápida:** Breve menção ao `SELECT` e `FROM` (o que estamos vendo) e ao `WHERE` (o que estamos filtrando).
+
+**4.2. Apresentação dos Conceitos (10 min):**
+* **Função `COUNT()`:** Explicar que `COUNT()` é uma função de agregação que conta o número de linhas (ou valores não nulos).
+    * *Exemplo simples no quadro:* `SELECT COUNT(*) FROM Pedidos;` (Conta todos os pedidos).
+* **A Necessidade do `GROUP BY`:** Explicar que, se usarmos `COUNT()`, mas quisermos o total *por cliente*, o SQL não sabe como agrupar os resultados.
+* **A Cláusula `GROUP BY`:** Definir que `GROUP BY` instrui o SGBD a colapsar as linhas que possuem o mesmo valor no campo especificado (neste caso, `ID_Cliente`) em um único "grupo".
+* **Demonstração Integrada (O Ponto Chave):** Mostrar a sintaxe final no quadro:
+    ```sql
+    SELECT ID_Cliente, COUNT(ID_Pedido) AS TotalPedidos
+    FROM Pedidos
+    GROUP BY ID_Cliente;
+    ```
+* **Execução em Tempo Real:** Executar este comando no SQLite com os dados de exemplo, mostrando o resultado esperado.
+
+#### B. Resolução de Exercícios em Duplas (15-35 minutos)
+
+**4.3. Aplicação Prática:**
+* **Divisão:** Dividir a turma em duplas.
+* **Exercício 1 (Foco Principal):** "Usando a tabela `Pedidos`, escrevam a consulta SQL que mostra cada `ID_Cliente` e a contagem total de pedidos que ele realizou." (Reforço do objetivo de aprendizagem).
+* **Exercício 2 (Desafio Leve):** "Agora, adicione uma condição para mostrar apenas os clientes que fizeram mais de 5 pedidos. (Introdução sutil ao `HAVING`, caso o tempo permita, ou apenas para discussão)."
+* **Monitoramento:** O professor circula pela sala, garantindo que as duplas estejam implementando corretamente a sintaxe, corrigindo erros comuns (ex: tentar usar `WHERE` em vez de `GROUP BY` para filtrar grupos).
+
+#### C. Discussão e Consolidação (35-45 minutos)
+
+* **Correção Coletiva:** Pedir a 2 ou 3 duplas para projetarem (ou escreverem no quadro) suas soluções.
+* **Validação:** Comparar as soluções com a versão ideal.
+* **Discussão de Detalhes:** Reforçar:
+    1. Por que o `ID_Cliente` deve estar no `SELECT` e no `GROUP BY`? (Porque estamos pedindo informação específica de cada grupo).
+    2. Qual a diferença entre `WHERE` (filtra linhas *antes* do agrupamento) e `HAVING` (filtra grupos *depois* do agrupamento)? (Breve menção).
+
+### 5. Avaliação (45-50 minutos)
+
+**Formato:** Entrega de Tarefa (Pode ser entregue no final da aula ou como dever de casa).
+
+**Instrução para o Estudante:**
+1. **Entregar a Consulta SQL:** O código exato que você escreveu para resolver o problema.
+2. **Entregar a Tabela de Contagens:** Apresentar a saída esperada do banco de dados, mostrando, lado a lado, o `ID_Cliente` e a contagem correta de seus pedidos.
+
+**Critérios de Sucesso:** O estudante demonstra domínio da sintaxe `SELECT ... FROM ... GROUP BY ...` e aplica corretamente a função de agregação `COUNT()`.
+
+---
+### Notas do Professor para Implementação
+
+* **Gestão do Tempo:** O tempo é apertado. Seja rigoroso na transição entre a teoria e a prática. Se a discussão do Exercício 2 consumir muito tempo, corte-o e foque na consolidação do Exercício 1.
+* **Foco no Conceito:** O objetivo primário não é apenas que o código rode, mas que o aluno *entenda por que* o `GROUP BY` é necessário para que o `COUNT` funcione em nível de subconjunto de dados.
+* **Ambiente de Teste:** Tenha o script de criação da tabela e inserção de dados prontos no SQLite para evitar perda de tempo na configuração inicial.

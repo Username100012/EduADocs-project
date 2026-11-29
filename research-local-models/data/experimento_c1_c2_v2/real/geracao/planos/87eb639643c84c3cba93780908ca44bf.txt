@@ -1,0 +1,34 @@
+**Plano de Aula: Grupo by com Count em SQL**
+
+**Objetivos de Aprendizagem:**
+
+1. Entender o conceito de GROUP BY e COUNT em SQL.
+2. Aprender a escrever consultas para agrupar registros por identificador de cliente.
+3. Desenvolver habilidades em resolver problemas de SQL.
+
+**Metodologia:**
+
+1. **Exposição Dialogada:** Inicie a aula com uma explicação geral sobre GROUP BY e COUNT em SQL, destacando a importância de agrupar registros por identificador de cliente.
+2. **Exercícios em Duplas:** Divida a aula em grupos de dois estudantes, com cada grupo trabalhando em equipe para resolver um problema de SQL relacionado ao grupo BY e COUNT.
+3. **Avaliação:** Após os exercícios, agradeça aos estudantes e entregue a cada um uma consulta SQL que eles escreveram para agrupar os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+4. **Quadro de Aprendizagem:** Crie um quadro de aprendizagem no final da aula, com as seguintes perguntas:
+ * Como escrever uma consulta para agrupar os registros de uma tabela de pedidos pelo identificador do cliente?
+ * Como contar os pedidos de cada grupo?
+ * Como usar o GROUP BY e COUNT em um conjunto de dados real?
+
+**Exercícios em Duplas:**
+
+1. **Exercício 1:** Escreva uma consulta SQL para agrupar os registros de uma tabela de pedidos pelo identificador do cliente. Exemplo: "SELECT cliente_id, total FROM pedidos GROUP BY cliente_id"
+2. **Exercício 2:** Escreva uma consulta SQL para contar os pedidos de cada grupo. Exemplo: "SELECT cliente_id, COUNT(*) FROM pedidos GROUP BY cliente_id"
+3. **Exercício 3:** Escreva uma consulta SQL para agrupar os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo. Exemplo: "SELECT cliente_id, total, COUNT(*) FROM pedidos GROUP BY cliente_id"
+
+**Dicas e Revisão:**
+
+* Agradeça aos estudantes por participar da aula.
+* Revise as consultas escritas pelos estudantes para garantir que elas sejam corretas.
+* Sugira que os estudantes revisem o quadro de aprendizagem para entender melhor o que foi aprendido.
+
+**Risco e Responsabilidade:**
+
+* É responsável por garantir que a aula seja bem-sucedida e que os estudantes sejam ouvidos e ajudados.
+* É responsável por revisar as consultas escritas pelos estudantes para garantir a precisão e a correta implementação do conceito de GROUP BY e COUNT em SQL.

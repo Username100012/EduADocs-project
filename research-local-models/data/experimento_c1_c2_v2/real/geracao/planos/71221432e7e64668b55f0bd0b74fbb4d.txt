@@ -1,0 +1,127 @@
+**PLANO DE AULA – GRADUAÇÃO EM COMPUTAÇÃO**
+
+---
+
+### **Tema da Aula:**  
+**Requisitos funcionais e não funcionais de um sistema de biblioteca**
+
+---
+
+### **Objetivo Geral:**
+Identificar e classificar requisitos funcionais e não funcionais de um sistema de biblioteca, com base em critérios mensuráveis.
+
+---
+
+### **Objetivos Específicos:**
+- Compreender a diferença entre requisitos funcionais e não funcionais.
+- Descrever, classificar e elaborar requisitos para um sistema de biblioteca.
+- Utilizar um modelo de tabela para organizar e documentar os requisitos.
+- Entregar uma tabela com quatro requisitos (dois funcionais e dois não funcionais), classificados e com critérios verificáveis.
+
+---
+
+### **Duração da Aula:**  
+50 minutos
+
+---
+
+### **Materiais Necessários:**
+- Lousa e giz
+- Papel para cada aluno
+- Lápis e borracha
+- Modelo de tabela de requisitos (distribuído previamente)
+- Descrição de um sistema de biblioteca (distribuída previamente)
+
+---
+
+### **Metodologia:**
+- **Exposição dialogada** (15 minutos)
+- **Resolução de exercícios em duplas** (25 minutos)
+- **Apresentação e correção coletiva** (10 minutos)
+
+---
+
+### **Conteúdo Programático:**
+
+#### **1. Introdução (5 minutos)**
+- Abertura da aula com perguntas para estimular a reflexão:
+  - "Você já utilizou um sistema de biblioteca online? Quais funcionalidades você espera?"
+  - "Como você acredita que um sistema de biblioteca deve se comportar?"
+
+#### **2. Exposição Dialogada (15 minutos)**
+- **Definição de requisitos funcionais:**
+  - Requisitos que descrevem ações que o sistema deve realizar.
+  - Exemplo: "O sistema deve permitir que os usuários pesquisem livros por autor."
+  
+- **Definição de requisitos não funcionais:**
+  - Requisitos que descrevem características do sistema, como desempenho, segurança, usabilidade, etc.
+  - Exemplo: "O sistema deve ter uma resposta de 2 segundos para cada consulta."
+
+- **Exemplo de sistema de biblioteca:**
+  - Funcionalidades: cadastro de usuários, empréstimo de livros, devolução, pesquisa por título ou autor, histórico de empréstimos.
+  - Características não funcionais: segurança dos dados, velocidade de resposta, usabilidade do sistema, escalabilidade.
+
+- **Exemplo de tabela de requisitos:**
+  | Tipo de Requisito | Descrição | Critério de Verificação |
+  |------------------|----------|-------------------------|
+  | Funcional        | Permitir que usuários pesquisem livros por autor | A pesquisa deve retornar resultados em até 5 segundos |
+  | Não Funcional    | O sistema deve garantir a segurança dos dados dos usuários | A senha do sistema deve ter no mínimo 8 caracteres e conter letras e números |
+
+---
+
+### **3. Atividade em Duplas (25 minutos)**
+- **Divisão em duplas**.
+- **Distribuição de materiais:**
+  - Descrição de um sistema de biblioteca.
+  - Modelo de tabela de requisitos.
+- **Instruções:**
+  - Cada dupla deve:
+    - Identificar **dois requisitos funcionais**.
+    - Identificar **dois requisitos não funcionais**.
+    - Classificá-los.
+    - Definir um **critério verificável** para cada requisito.
+
+**Exemplo de atividade:**
+- "Vamos imaginar que você é um desenvolvedor do sistema de biblioteca. Qual funcionalidade você acha que é essencial? E quais características do sistema você acredita que devem ser garantidas?"
+
+---
+
+### **4. Apresentação e Correção Coletiva (10 minutos)**
+- **Cada dupla apresenta** sua tabela de requisitos.
+- **Discussão da turma**:
+  - Comparação entre os requisitos apresentados.
+  - Verificação da clareza e mensurabilidade dos critérios.
+- **Correção e feedback** do professor.
+
+---
+
+### **Avaliação:**
+- **Entrega da tabela de requisitos** com os quatro requisitos (dois funcionais e dois não funcionais), classificados e com critério verificável.
+- **Critérios de avaliação:**
+  - Clareza e precisão dos requisitos.
+  - Correta classificação (funcional/não funcional).
+  - Critério verificável e mensurável.
+  - Conformidade com o modelo de tabela.
+
+---
+
+### **Recursos Complementares:**
+- Exemplos de requisitos em sistemas de biblioteca.
+- Vídeo curto (opcional) sobre requisitos de sistemas.
+
+---
+
+### **Encerramento (5 minutos)**
+- Resumo da aula.
+- Questão para reflexão: "Por que é importante definir requisitos não funcionais em um sistema?"
+- Agradecimento e orientação para a próxima aula.
+
+---
+
+### **Anexos (para distribuir):**
+1. **Descrição de um sistema de biblioteca**
+2. **Modelo de tabela de requisitos**
+
+---
+
+Se precisar de versões dos anexos em PDF ou em formato de texto, posso fornecê-los também.

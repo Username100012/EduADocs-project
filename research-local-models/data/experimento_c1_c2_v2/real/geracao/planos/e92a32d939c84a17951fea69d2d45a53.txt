@@ -1,0 +1,105 @@
+**PLANO DE AULA EM PORTUGUÊS – GRADUAÇÃO EM COMPUTAÇÃO**  
+**Tema:** Funções com parâmetros e retorno em Python  
+**Duração:** 50 minutos  
+**Nível:** Graduação  
+**Metodologia:** Exposição dialogada + resolução de exercícios em duplas  
+
+---
+
+### **1. INTRODUÇÃO (5 minutos)**  
+**Objetivo:** Contextualizar o tema e engajar o aluno.  
+**Professor:**  
+- "Bom dia, pessoal! Hoje vamos aprofundar em uma das bases do programação em Python: **funções com parâmetros e retorno**. Já sabem que uma função é um bloco de código reutilizável que faz algo específico?"  
+- Pergunta ao grupo: "Já imaginaram uma função que, se entregarmos três notas, ela devolve a média? Vamos ver como isso funciona!"  
+**Ação:** Anotar em quadro: "função que recebe 3 notas → devolve média".
+
+---
+
+### **2. EXPOSIÇÃO DIALOGADA (10 minutos)**  
+**Objetivo:** Explicar conceitos teóricos de forma interativa.  
+**Professor:**  
+- "Vamos definir: uma **função** em Python tem:  
+  - **Parâmetros**: os valores que você dá para a função.  
+  - **Retorno**: o que a função devolve.  
+  - Exemplo: `def calcular_media(a, b, c):` → parâmetros `a`, `b`, `c`. Retorno: `(a + b + c) / 3`."  
+- Mostrar no editor de código (Python 3):  
+  ```python
+  def calcular_media(a, b, c):
+      return (a + b + c) / 3
+  ```  
+- Perguntar: "O que acontece se chamarmos `calcular_media(9, 8, 7)`? Qual o resultado?"  
+  - Aluno: "20/3 → 6,666..."  
+- Explicar: "O **retorno** é o valor que a função entrega. A função é chamada com argumentos (parâmetros) e devolve um valor."
+
+---
+
+### **3. RESOLUÇÃO DE EXERCÍCIOS EM DUplas (20 minutos)**  
+**Objetivo:** Aplicar o conceito em prática colaborativa.  
+**Atividades:**  
+- Formar duplas.  
+- Distribuir em cada dupla:  
+  - **Conjunto A:**  
+    ```python
+    def calcular_media(a, b, c):
+        return (a + b + c) / 3
+    ```  
+  - **Conjunto B:**  
+    ```python
+    def calcular_media(a, b, c):
+        return (a + b + c) / 3
+    ```  
+- **Instruções:**  
+  1. Verificar se a função está **chamando** os parâmetros e **retornando** a média.  
+  2. Executar o código com os valores: `9, 8, 7`.  
+  3. Anotar o resultado no quadro.  
+- **Professor circula, ajuda dúvidas.**
+
+---
+
+### **4. DEMONSTRAÇÃO DE CHAMADAS (10 minutos)**  
+**Objetivo:** Mostrar a aplicação prática da função.  
+**Professor:**  
+- No quadro:  
+  ```python
+  resultado1 = calcular_media(9, 8, 7)
+  print("Média 1:", resultado1)  # Saída: Média 1: 6.666666666666667
+  resultado2 = calcular_media(10, 9, 8)
+  print("Média 2:", resultado2)  # Saída: Média 2: 9.0
+  resultado3 = calcular_media(7, 6, 5)
+  print("Média 3:", resultado3)  # Saída: Média 3: 6.0
+  ```  
+- Perguntar: "O que acontece se a média for inteira? O Python mantém o ponto decimal?"  
+  - Aluno: "Sim, o resultado é float. Podemos usar `int()` para converter, mas não é necessário aqui."
+
+---
+
+### **5. AVALIAÇÃO (5 minutos)**  
+**Objetivo:** Verificar compreensão final.  
+**Professor:**  
+- "Para a sua entrega, você deve:  
+  1. Encontrar uma função que recebe 3 notas e devolve a média.  
+  2. Mostrar **três chamadas** com seus argumentos e os valores de retorno.  
+  Exemplo:  
+  ```python
+  print(calcular_media(9, 8, 7))  # Retorna 6.666...
+  print(calcular_media(10, 9, 8))  # Retorna 9.0
+  print(calcular_media(7, 6, 5))  # Retorna 6.0
+  ```  
+- "Se não tiver, sua função não será aceita."
+
+---
+
+### **MATERIAIS UTILIZADOS**  
+- Computador com Python 3 e editor (ex: VS Code).  
+- Quadro branco.  
+- Conjuntos de notas de exemplo (9, 8, 7; 10, 9, 8; 7, 6, 5).  
+
+### **REFORÇO E CONCLUSÃO (5 minutos)**  
+**Professor:**  
+- "Hoje aprendemos que funções com parâmetros e retorno são fundamentais para programação. Elas nos permitem **reutilizar código** e **organizar tarefas**.  
+- Lembre-se: **parâmetros** são o que a função recebe, **retorno** é o que ela devolve.  
+- Boa prática: sempre testar suas funções com diferentes valores!"
+
+---
+
+**FIM DA AULA** ✅

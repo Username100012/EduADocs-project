@@ -1,0 +1,128 @@
+**PLANO DE AULA**  
+**Tema:** Refatoração por Extração de Função em Código Python com Duplicação  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Método:** Exposição dialogada + Resolução de exercícios em duplas  
+**Ferramentas:** Computador com Python 3, quadro, testes de regressão fornecidos  
+
+---
+
+### **1. Objetivos da Aula**
+
+Ao final da aula, o estudante deverá:
+
+- Identificar e localizar a duplicação de código redundante em trechos de código Python.  
+- Extrair uma função de um código duplicado, preservando os resultados observados nos testes de regressão.  
+- Entender a importância da refatoração para melhorar a legibilidade, manutenibilidade e escalabilidade do código.  
+- Apresentar o código **antes** e **depois** da refatoração, e explicar qual duplicação foi removida.
+
+---
+
+### **2. Materiais Necessários**
+
+- Projetor ou quadro branco  
+- Computador com Python 3 instalado  
+- Código Python com duplicação (ex: 3x ou 4x o mesmo bloco de código)  
+- Teste de regressão fornecido (ex: `test_refator.py`)  
+- Copiadora ou impressão de cópias do código  
+
+---
+
+### **3. Estrutura da Aula (50 minutos)**
+
+#### **A. Exposição Dialogada (15 minutos)**
+
+**Início (5 min):**  
+- O professor apresenta o tema: *"Refatoração por extração de função em código Python com duplicação"*.  
+- Pergunta inicial: *"Vocês já viram código com o mesmo bloco sendo repetido várias vezes? Por que isso é ruim?"*  
+  - Respostas esperadas: dificuldade de manutenção, erros de depuração, dificuldade de leitura.
+
+**Desenvolvimento (10 min):**  
+- Apresenta um exemplo simples de duplicação:  
+  ```python
+  def calcular_media_1(a, b, c):
+      return (a + b + c) / 3
+
+  def calcular_media_2(a, b, c):
+      return (a + b + c) / 3
+
+  print(calcular_media_1(10, 20, 30))
+  print(calcular_media_2(10, 20, 30))
+  ```
+  - Explica que ambas as funções fazem a mesma coisa: calcular a média.  
+  - Mostra o teste de regressão:  
+    ```python
+    assert calcular_media_1(10, 20, 30) == 20
+    assert calcular_media_2(10, 20, 30) == 20
+    ```
+  - Pergunta: *"Como podemos simplificar isso?"*  
+  - Introduz a ideia de **refatoração por extração de função**.
+
+**Conclusão (0 min):**  
+- Aula termina com: *"Hoje, vocês vão refatorar esse código removendo a duplicação, extraindo uma única função."*
+
+---
+
+#### **B. Atividade em Duplas (25 minutos)**
+
+**Divisão:**  
+- Cada dupla recebe um computador com o código duplicado e o teste de regressão.  
+- Recebem o código original (antes da refatoração) e o código refatorado (após a extração).
+
+**Tarefas:**
+
+1. **Localizar a duplicação:**  
+   - Identificar as duas funções que fazem a mesma coisa (ex: `calcular_media_1` e `calcular_media_2`).  
+   - Definir qual será a função extraída (ex: `calcular_media`).
+
+2. **Extrair a função:**  
+   - Copiar o conteúdo de `calcular_media_1` e `calcular_media_2` para uma única função `calcular_media(a, b, c)`.  
+   - Substituir as chamadas `calcular_media_1(...)` e `calcular_media_2(...)` por `calcular_media(...)`.
+
+3. **Verificar os testes:**  
+   - Executar `python test_refator.py` para confirmar que os testes ainda passam.
+
+4. **Preparar a entrega:**  
+   - Salvar o código **antes** (original) e **depois** (refatorado) em arquivos diferentes:  
+     - `código_fora_refator.py`  
+     - `código_dentro_refator.py`
+
+5. **Apresentar:**  
+   - Cada dupla deve escrever no quadro:  
+     - Qual duplicação foi removida?  
+     - O que mudou no código?
+
+---
+
+#### **C. Encerramento (0 min)**
+
+- Reforço final:  
+  - A refatoração melhora a **manutenibilidade** do código.  
+  - O teste de regressão garante que a funcionalidade não foi alterada.  
+  - A extensão do código é menor e mais legível.
+
+---
+
+### **4. Avaliação**
+
+| Critério | Descrição |
+|--------|----------|
+| **Identificação da duplicação** | A dupla localizou corretamente as funções repetidas. |
+| **Extração correta da função** | A função extraída contém o mesmo código das duplicadas. |
+| **Preservação dos testes** | Todos os testes de regressão passam após a refatoração. |
+| **Entrega dos códigos** | Código antes e depois da refatoração entregue. |
+| **Explicação** | A dupla justificou qual duplicação foi removida e por quê. |
+
+---
+
+### **5. Dicas para o Professor**
+
+- Use o quadro para mostrar o código antes e depois da refatoração.  
+- Permita que as duplas compartilhem o que fizeram.  
+- Verifique os testes manualmente (ou via script) para garantir que todos passam.  
+- Valorize a clareza da explicação: "A duplicação foi removida porque as duas funções faziam o mesmo, e agora só usamos uma."
+
+---
+
+**Conclusão:**  
+A aula promove uma abordagem ativa ao aprendizado de refatoração, combinando diálogo, prática e avaliação. Os estudantes não apenas refatoram código, mas também compreendem o valor da organização do código em estruturas modulares.

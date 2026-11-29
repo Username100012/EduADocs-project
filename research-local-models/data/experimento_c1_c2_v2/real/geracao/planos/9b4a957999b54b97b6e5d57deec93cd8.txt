@@ -1,0 +1,146 @@
+**Plano de Aula – Refatoração por Extração de Função em Código Python com Duplicação**
+
+**Nível de Ensino:** Graduação em Computação  
+**Tema da Aula:** Refatoração por extração de função em código Python com duplicação  
+**Duração:** 50 minutos  
+**Objetivo Geral:** Entender a importância da refatoração em código, especialmente a extração de funções para reduzir a duplicação, e aplicar essa técnica em um exemplo prático.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+- Olá, pessoal! Hoje vamos falar sobre **refatoração** em programação, um processo essencial para manter o código limpo, fácil de entender e manter.  
+- Vamos focar em uma técnica específica: **extração de função**.  
+- Quando temos código duplicado, isso pode dificultar a manutenção e aumentar a chance de erros.  
+- A refatoração ajuda a reorganizar o código, tornando-o mais claro e eficiente.  
+- Hoje, vamos praticar a extração de função em um código com duplicação, mantendo os resultados dos testes.
+
+---
+
+### **2. Exposição Dialogada (10 minutos)**
+
+**Professor:**  
+- Vamos analisar um exemplo de código com duplicação.  
+- Neste código, há duas partes que realizam a mesma tarefa, mas estão repetidas.  
+- A ideia é: **identificar o trecho de código repetido**, **criar uma função para esse trecho**, e **substituir as partes repetidas pela chamada da função**.  
+- O objetivo é manter os mesmos resultados após a refatoração.  
+- Vamos ver como isso funciona com um exemplo prático.
+
+**Dica:**  
+- A refatoração deve ser feita de forma a preservar a lógica e os resultados de testes existentes.  
+- A prática de extrair funções é uma parte fundamental da escrita de código limpo e manutável.
+
+---
+
+### **3. Demonstração com Código (10 minutos)**
+
+**Professor:**  
+- Vou apresentar um código em Python com duplicação.  
+- O código tem duas partes que calculam o mesmo valor, mas estão repetidas.  
+- Vamos analisar esse código e identificar qual parte pode ser extraída em uma função.  
+- Depois, vamos refatorar o código, criando uma função que substitui a parte repetida.  
+- Vamos verificar se os resultados permanecem os mesmos.
+
+**Código original com duplicação:**
+
+```python
+def calcular_area_retangulo_comprimento_altura(comprimento, altura):
+    return comprimento * altura
+
+def calcular_area_retangulo_largura_profundidade(largura, profundidade):
+    return largura * profundidade
+
+# Testes
+print(calcular_area_retangulo_comprimento_altura(5, 3))
+print(calcular_area_retangulo_largura_profundidade(5, 3))
+```
+
+**Professor:**  
+- Observem que as duas funções calculam a área de um retângulo, mas usam nomes diferentes para os parâmetros.  
+- O que podemos fazer?  
+- **Criar uma função única** que calcula a área de um retângulo, independentemente do nome dos parâmetros.  
+- Isso reduz a duplicação e torna o código mais claro.
+
+**Código refatorado:**
+
+```python
+def calcular_area_retangulo(a, b):
+    return a * b
+
+# Testes
+print(calcular_area_retangulo(5, 3))
+print(calcular_area_retangulo(5, 3))
+```
+
+**Professor:**  
+- Agora, as duas funções originais foram substituídas por uma única função.  
+- O resultado é o mesmo, mas o código é mais conciso e fácil de manter.
+
+---
+
+### **4. Atividade em Duplas (20 minutos)**
+
+**Professor:**  
+- Vamos dividir a sala em duplas.  
+- Cada dupla receberá um código com duplicação (em anexo).  
+- Vamos seguir os passos:  
+  1. Identificar o trecho de código duplicado.  
+  2. Criar uma função para esse trecho.  
+  3. Substituir as partes duplicadas pela chamada da função.  
+  4. Executar os testes fornecidos e verificar que os resultados permanecem os mesmos.  
+  5. Entregar o código antes e depois da refatoração.  
+  6. Explicar qual duplicação foi removida.
+
+**Distribuição de materiais:**  
+- Código com duplicação (exemplo A ou B)  
+- Testes de regressão  
+- Quadro para anotações
+
+**Observações do professor:**  
+- Durante a atividade, o professor estará circulando para orientar as duplas.  
+- O objetivo é que os alunos compreendam a importância da refatoração e a técnica de extração de função.
+
+---
+
+### **5. Conclusão e Avaliação (5 minutos)**
+
+**Professor:**  
+- Agora, vamos revisar os resultados.  
+- A refatoração é um passo fundamental para manter o código limpo, fácil de entender e manter.  
+- A extração de função ajuda a reduzir a duplicação e melhorar a legibilidade.  
+- Cada dupla entregará:  
+  - O código original  
+  - O código refatorado  
+  - A execução dos testes  
+  - Uma explicação do que foi refatorado
+
+**Avaliação:**  
+- O código antes e depois da refatoração  
+- Execução dos testes  
+- Explicação da duplicação removida  
+- Entrega e apresentação oral (opcional)
+
+---
+
+### **Materiais Necessários:**
+
+- Computador com Python 3  
+- Código com duplicação  
+- Testes de regressão  
+- Quadro branco  
+- Folhas de papel para anotações  
+- Caneta e lápis
+
+---
+
+**Referências:**
+
+- *Clean Code: A Handbook of Agile Software Craftsmanship* – Robert C. Martin  
+- *Refactoring: Improving the Design of Existing Code* – Martin Fowler  
+- Aula prática de refatoração em Python
+
+---
+
+**Nota Final:**  
+Esse plano de aula visa desenvolver habilidades práticas de refatoração, promovendo a compreensão do código e a manutenção de sistemas complexos. A prática em duplas favorece a colaboração e a aplicação direta das técnicas de programação.

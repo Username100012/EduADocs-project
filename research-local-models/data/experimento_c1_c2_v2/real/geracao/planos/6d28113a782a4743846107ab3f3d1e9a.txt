@@ -1,0 +1,44 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**
+
+**Objetivo:** Compreender a função GROUP BY e COUNT em SQL para agrupar registros e contar os elementos de cada grupo.
+
+**Duração:** 50 minutos
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabela de pedidos com dados de exemplo
+* Quadro
+
+**Exposição Dialogada (10 minutos)**
+
+1. Inicie apresentando a tabela de pedidos e explicando que o objetivo é agrupar os registros por cliente e contar os pedidos de cada grupo.
+2. Peça para um aluno escrever uma consulta que selecione apenas o identificador do cliente (ClienteID) e a quantidade de pedidos (COUNT) de cada grupo.
+3. Discuta a necessidade de usar a função GROUP BY para agrupar os registros e COUNT para contar os elementos de cada grupo.
+4. Responda dúvidas sobre a função GROUP BY e COUNT.
+
+**Resolução de Exercícios em Duplas (20 minutos)**
+
+1. Peça para os alunos trabalhar em duplas para criar uma consulta que agrupe os registros da tabela de pedidos pelo identificador do cliente (ClienteID) e conte os pedidos de cada grupo.
+2. Encoraje-os a usar a função GROUP BY e COUNT na consulta.
+3. Circule pelas duplas para ajudar e esclarecer dúvidas.
+
+**Atividade Prática (15 minutos)**
+
+1. Peça para cada dupla escrever a consulta SQL e executá-la no SQLite.
+2. Peça para cada dupla criar uma tabela de contagens por cliente, demonstrando como os registros formam cada grupo.
+
+**Avaliação (5 minutos)**
+
+1. Peça para os alunos entregar a consulta SQL e a tabela de contagens por cliente.
+2. Avalie a consulta SQL e a tabela de contagens por cliente, verificando se os registros foram agrupados corretamente e se a contagem foi feita corretamente.
+
+**Observações:**
+
+* Durante a exposição dialogada e a resolução de exercícios em duplas, circule pelas duplas para ajudar e esclarecer dúvidas.
+* Peça para os alunos apresentarem suas consultas SQL e tabelas de contagens por cliente para discutir e avaliar.
+
+**Bibliografia:**
+
+* SQLite: [Documentação Oficial](https://www.sqlite.org/docs.html)
+* SQL: [Tutorial de SQL](https://www.w3schools.com/sql/)

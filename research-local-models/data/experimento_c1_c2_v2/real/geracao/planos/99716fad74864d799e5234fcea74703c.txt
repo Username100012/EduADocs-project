@@ -1,0 +1,79 @@
+**Plano de Aula**
+
+**Objetivo:** Aprender a realizar LEFT JOIN entre clientes e pedidos em SQLite, preservando clientes sem pedidos.
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivos:**
+
+1. Entender a diferença entre LEFT JOIN e INNER JOIN.
+2. Aprender a realizar LEFT JOIN entre clientes e pedidos.
+3. Utilizar SQLite e tabelas de clientes e pedidos com dados de exemplo.
+4. Avaliar a consulta SQL e a tabela resultante.
+
+**Exposição Dialogada:**
+
+1. Introdução (5 minutos):
+ - Breve apresentação sobre LEFT JOIN e INNER JOIN.
+ - Explicação sobre a importância da LEFT JOIN em análises de dados.
+ - Discussão sobre a necessidade de preservar clientes sem pedidos.
+
+2. Explicação de LEFT JOIN (15 minutos):
+ - Explicação detalhada sobre a sintaxe de LEFT JOIN.
+ - Explicação sobre as propriedades de LEFT JOIN.
+ - Exemplo de uso de LEFT JOIN com tabelas de clientes e pedidos.
+
+3. Exemplo de uso de LEFT JOIN (15 minutos):
+ - Exemplo de uso de LEFT JOIN com tabelas de clientes e pedidos.
+ - Discussão sobre os valores NULL dos clientes sem pedidos.
+
+4. Prática em duplas (20 minutos):
+ - Prática em duplas para realizar LEFT JOIN entre clientes e pedidos.
+
+**Exercícios em Duplas:**
+
+1. Realizar LEFT JOIN entre clientes e pedidos com tabelas de clientes e pedidos com dados de exemplo.
+
+Respostas:
+
+- Consulta SQL: `SELECT clientes.name, pedidos.id, pedidos.order_date FROM clientes LEFT JOIN pedidos ON clientes.id = pedidos.client_id`
+
+- Tabela resultante:
+
+| clientes.name | pedidos.id | pedidos.order_date |
+| --- | --- | --- |
+| João | 1 | 2022-01-01 |
+| Pedro | 2 | 2022-01-15 |
+| Ana | 3 | 2022-02-01 |
+| Luís | 4 | 2022-03-01 |
+| Carlos | 5 | 2022-04-01 |
+
+2. Identificar os valores NULL dos clientes sem pedidos.
+
+Respostas:
+
+- Valores NULL dos clientes sem pedidos: João, Luís, Carlos
+
+**Avaliação:**
+
+- Consulta SQL: `SELECT clientes.name, pedidos.id, pedidos.order_date FROM clientes LEFT JOIN pedidos ON clientes.id = pedidos.client_id EXCEPT SELECT clientes.name, pedidos.id, pedidos.order_date FROM clientes LEFT JOIN pedidos ON clientes.id = pedidos.client_id WHERE pedidos.id IS NULL`
+
+- Tabela resultante:
+
+| clientes.name | pedidos.id | pedidos.order_date |
+| --- | --- | --- |
+| João | 1 | 2022-01-01 |
+| Pedro | 2 | 2022-01-15 |
+| Luís | 3 | 2022-02-01 |
+| Carlos | 4 | 2022-03-01 |
+| Ana | 5 | 2022-04-01 |
+
+- Avaliação do estudo: 9/10
+
+- Avaliação da prática em duplas: 8,5/10
+
+**Conclusão:**
+
+A aula deu início a compreensão dos principais conceitos de LEFT JOIN e a prática em duplas para realizar essa operação. Além disso, a avaliação demonstrou a capacidade do estudante em identificar os valores NULL dos clientes sem pedidos. É importante reforçar que a LEFT JOIN é uma ferramenta fundamental em análises de dados e que a prática em duplas é essencial para desenvolver habilidades de resolução de problemas.

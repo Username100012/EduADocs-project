@@ -1,0 +1,83 @@
+**Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+1. Entender a diferença entre duplicação e extração de função.
+2. Aprender a refatorar código Python com duplicação.
+3. Desenvolver habilidades de debugagem e testes.
+
+**Materiais Necessários:**
+
+- Computador com Python 3
+- Código com duplicação
+- Testes de regressão fornecidos
+- Quadro de avaliação
+
+**Aula 1: Introdução e Duplicação**
+
+1. Introdução (5 minutos):
+ - Explicar a importância da refatoração em código de alta qualidade.
+ - Falar sobre a duplicação e sua diferença em relação à extração de função.
+2. Exposição dialogada (15 minutos):
+ - Explicar como a duplicação ocorre em código Python.
+ - Mostrar um exemplo de duplicação em código Python.
+ - Discutir os efeitos da duplicação na funcionalidade do código.
+3. Exercício (10 minutos):
+ - Peça aos estudantes que removam uma duplicação em um trecho de código Python.
+
+**Aula 2: Extração de Função**
+
+1. Introdução (5 minutos):
+ - Explicar a importância da extração de função em código de alta qualidade.
+ - Falar sobre as vantagens da extração de função em relação à duplicação.
+2. Exposição dialogada (15 minutos):
+ - Explicar como a extração de função ocorre em código Python.
+ - Mostrar um exemplo de extração de função em código Python.
+ - Discutir as vantagens da extração de função em relação à duplicação.
+3. Exercício (10 minutos):
+ - Peça aos estudantes que extraem uma função de um trecho de código Python.
+
+**Aula 3: Refatoração por Extração de Função**
+
+1. Introdução (5 minutos):
+ - Explicar a importância da refatoração em código de alta qualidade.
+ - Falar sobre a duplicação e sua diferença em relação à extração de função.
+2. Exposição dialogada (15 minutos):
+ - Explicar como a refatoração por extração de função ocorre em código Python.
+ - Mostrar um exemplo de refatoração por extração de função em código Python.
+ - Discutir como a refatoração por extração de função pode melhorar a qualidade do código.
+3. Exercício (10 minutos):
+ - Peça aos estudantes que refatemum um código Python com duplicação e extração de função.
+
+**Aula 4: Testes de Regressão**
+
+1. Introdução (5 minutos):
+ - Explicar o objetivo dos testes de regressão fornecidos.
+ - Falar sobre a importância de testes de regressão em código de alta qualidade.
+2. Exposição dialogada (15 minutos):
+ - Explicar como os testes de regressão funcionam em código Python.
+ - Mostrar um exemplo de testes de regressão em código Python.
+ - Discutir como os testes de regressão podem ajudar a detectar duplicações e melhorar a qualidade do código.
+3. Exercício (10 minutos):
+ - Peça aos estudantes que testem os testes de regressão fornecidos em um código Python.
+
+**Aula 5: Finalização e Exemplo**
+
+1. Introdução (5 minutos):
+ - Explicar a importância da finalização do projeto de refatoração.
+ - Falar sobre a importância de apresentar o trabalho de refatoração.
+2. Exposição dialogada (15 minutos):
+ - Explicar como apresentar o trabalho de refatoração.
+ - Mostrar um exemplo de apresentação de trabalho de refatoração em código Python.
+ - Discutir como o trabalho de refatoração pode ser apresentado de forma eficaz.
+3. Exercício (10 minutos):
+ - Peça aos estudantes que apresentem o seu trabalho de refatoração.
+
+**Quadro de Avaliação:**
+
+1. Examen teórico (20 minutos):
+ - Peça aos estudantes que apresentem o código de refatoração e os resultados dos testes de regressão.
+2. Exame prático (10 minutos):
+ - Peça aos estudantes que apresentem o código de refatoração e os resultados dos testes de regressão, executando os testes de regressão fornecidos.

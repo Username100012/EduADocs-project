@@ -1,0 +1,110 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Especificação textual de casos de uso para reserva de salas  
+**Duração:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Objetivo:** O aluno deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para a indisponibilidade da sala.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+- Boas-vindas e apresentação do tema.
+- Explicar o objetivo da aula: ensinar os alunos a especificar casos de uso para um sistema de reserva de salas, com foco na modelagem textual.
+- Introduzir o conceito de **caso de uso** e sua importância no desenvolvimento de sistemas.
+- Apresentar os componentes de um caso de uso:
+  - **Ator**
+  - **Pre-condição**
+  - **Fluxo principal**
+  - **Fluxo alternativo**
+
+---
+
+### **2. Explicação do sistema de reserva de salas (10 minutos)**
+
+**Professor:**  
+- Descrever o sistema de reserva de salas:
+  - Funcionalidades: buscar salas disponíveis, selecionar uma sala, escolher data e horário, confirmar reserva.
+  - Usuários: alunos, professores, funcionários.
+- Apresentar o **modelo textual de caso de uso** como forma de documentar a interação entre ator e sistema.
+- Mostrar um exemplo de caso de uso em texto (exemplo: "Reservar sala").
+
+---
+
+### **3. Exemplo de modelo textual de caso de uso (10 minutos)**
+
+**Professor:**  
+- Mostrar um exemplo de modelo textual de caso de uso com os seguintes elementos:
+  - **Ator:** Aluno
+  - **Pre-condição:** O aluno está cadastrado no sistema e tem acesso a salas.
+  - **Fluxo principal:**
+    1. O aluno seleciona uma sala.
+    2. O sistema verifica se a sala está disponível.
+    3. O aluno escolhe a data e horário.
+    4. O sistema confirma a reserva.
+  - **Fluxo alternativo:**
+    1. Se a sala estiver indisponível, o sistema notifica o aluno e sugere outras opções.
+
+**Professor:**  
+- Explicar como o fluxo alternativo trata a situação de indisponibilidade da sala.
+
+---
+
+### **4. Atividade em duplas (20 minutos)**
+
+**Professor:**  
+- Distribuir folhas de papel e lápis para os alunos.
+- Instruir os alunos a desenvolver um caso de uso textual para **reservar uma sala**, com os seguintes elementos:
+  - Ator: Aluno
+  - Pre-condição
+  - Fluxo principal
+  - Fluxo alternativo para a indisponibilidade da sala
+
+**Professor:**  
+- Circula entre as duplas para orientar e ajudar em caso de dúvidas.
+- Incentiva os alunos a utilizarem o quadro para anotar os passos do fluxo principal e alternativo.
+
+---
+
+### **5. Apresentação e discussão (5 minutos)**
+
+**Professor:**  
+- Pequenos grupos apresentam seus casos de uso.
+- O professor avalia a estrutura do caso de uso, verificando:
+  - Presença de ator, pre-condição, fluxo principal e alternativo.
+  - Tratamento adequado da situação de indisponibilidade.
+
+**Professor:**  
+- Comentários gerais e feedback sobre os modelos apresentados.
+
+---
+
+### **6. Conclusão e encerramento (5 minutos)**
+
+**Professor:**  
+- Resumir os principais pontos da aula.
+- Destacar a importância de especificar casos de uso textualmente para garantir a compreensão do sistema.
+- Avisar sobre a entrega do trabalho para a próxima aula.
+- Agradecer e encerrar a aula.
+
+---
+
+### **Materiais necessários:**
+- Papel
+- Lápis
+- Quadro para anotações
+- Exemplo de modelo textual (como referência)
+- Relógio ou cronômetro para controlar o tempo
+
+---
+
+### **Avaliação:**
+- Entrega da especificação textual do caso de uso.
+- Demonstração (em duplas) de como o fluxo alternativo trata a situação de indisponibilidade da sala.
+
+---
+
+**Notas:**  
+- O professor deve garantir que os alunos compreendam a diferença entre fluxo principal e alternativo.
+- O foco principal é a modelagem textual e a aplicação do conceito de casos de uso.
+- A atividade em duplas promove a colaboração e o entendimento coletivo do conceito.

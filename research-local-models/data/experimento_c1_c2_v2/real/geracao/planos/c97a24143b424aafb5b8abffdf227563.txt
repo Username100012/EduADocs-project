@@ -1,0 +1,86 @@
+# Plano de Aula: Estruturas Condicionais em Python
+
+**Disciplina:** Programação I / Fundamentos de Algoritmos  
+**Curso:** Graduação em Computação  
+**Tópico:** Estruturas Condicionais (`if`, `elif`, `else`)  
+**Duração:** 50 minutos  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a lógica de fluxo condicional em programação.
+*   Implementar corretamente uma estrutura composta usando `if`, `elif` e `else`.
+*   Classificar um número inteiro (positivo, negativo ou zero) com base na entrada fornecida pelo usuário.
+
+### 2. Metodologia
+*   **Exposição Dialogada:** O professor apresenta o conceito, exemplos práticos e boas práticas de indentação.
+*   **Resolução de Exercícios:** Atividade prática em duplas utilizando laboratório de computadores.
+*   **Demonstração:** Apresentação dos resultados para validação da execução.
+
+### 3. Materiais Necessários
+*   Computadores com Python 3 instalado (ou ambiente Jupyter Notebook/GitHub Codespaces).
+*   Editor de código (VS Code, PyCharm ou similar).
+*   Enunciado do problema impresso ou projetado.
+*   Quadro branco e marcadores para anotações conceituais.
+
+### 4. Roteiro da Aula (Cronograma de 50 min)
+
+#### **Fase 1: Introdução e Conceitos (10 minutos)**
+*   **Contextualização (3 min):** Breve revisão sobre a necessidade de tomar decisões em algoritmos (fluxo de controle).
+*   **Teoria Dialogada (7 min):**
+    *   Explicação da sintaxe básica: `if`, `elif` (else if) e `else`.
+    *   Discussão sobre a importância da indentação em Python.
+    *   Lógica da avaliação sequencial: O que acontece se o primeiro `if` for verdadeiro? O que são "casos não cobertos"?
+    *   *Exemplo no quadro:* Escrever juntos um pseudocódigo para a classificação do número.
+
+#### **Fase 2: Prática em Duplas (30 minutos)**
+*   **Formação de Grupos:** Os alunos dividem-se em duplas. Uma pessoa digita, a outra revisa e comenta (rotação sugerida se o tempo permitir).
+*   **Atividade Principal:**
+    *   Os alunos devem criar um script que leia um número inteiro (`int(input(...))`).
+    *   Implementar a lógica:
+        *   Se `n > 0`: Imprimir "Positivo".
+        *   Se `n == 0` (usando `elif`): Imprimir "Zero".
+        *   Caso contrário (`else`, ou seja, `n < 0`): Imprimir "Negativo".
+    *   *Desafio Opcional:* Incluir comentários no código explicando cada bloco condicional.
+*   **Circulação do Professor:** Monitoramento das duplas para tirar dúvidas pontuais sobre sintaxe e lógica de erro (`else` vs `elif`).
+
+#### **Fase 3: Avaliação e Encerramento (10 minutos)**
+*   **Entrega e Demonstração:**
+    *   Cada dupla seleciona um representante (ou ambas) para projetar o terminal.
+    *   Execução obrigatória com três casos de teste:
+        1.  Um número positivo (ex: `5`).
+        2.  Zero (`0`).
+        3.  Um número negativo (ex: `-10`).
+*   **Feedback Rápido:** O professor valida a saída esperada e aponta erros comuns observados na turma (ex: esquecer vírgulas em algumas versões, lógica invertida no `elif`).
+*   **Conclusão:** Reforço da importância de testar múltiplos cenários (edge cases), como o zero.
+
+---
+
+### 5. Critérios de Avaliação
+Para considerar a atividade concluída com sucesso, o estudante deve:
+1.  Entregar o arquivo de código fonte (.py).
+2.  Demonstrar no quadro/projetor que o programa executa corretamente para:
+    *   Entrada > 0 → Saída: "Positivo"
+    *   Entrada = 0 → Saída: "Zero"
+    *   Entrada < 0 → Saída: "Negativo"
+
+---
+
+### 6. Exemplo de Código Esperado (Para referência do professor)
+
+```python
+# Solicita ao usuário que digite um número inteiro
+numero = int(input("Digite um número inteiro: "))
+
+# Estrutura condicional para classificação
+if numero > 0:
+    print(f"O número {numero} é positivo.")
+elif numero == 0:
+    print(f"O número {numero} é zero.")
+else:
+    print(f"O número {numero} é negativo.")
+```
+
+### 7. Considerações Finais
+Este plano foca na aplicação imediata da teoria, garantindo que o estudante saia da aula com código funcional e compreensão da lógica de decisão, essencial para tópicos futuros como loops e funções.

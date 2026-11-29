@@ -1,0 +1,124 @@
+# Plano de Aula: Funções em Python (Parâmetros e Retorno)
+
+**Disciplina:** Fundamentos de Programação / Introdução à Computação  
+**Público-alvo:** Estudantes de Graduação em Ciência da Computação  
+**Duração:** 50 minutos  
+**Tecnologias Utilizadas:** Computadores com Python 3, Editor de Código (IDE ou terminal), Quadro, Conjuntos de dados (notas fictícias).
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1.  Compreender a sintaxe básica de definição de funções (`def`), incluindo parâmetros e valores de retorno (`return`).
+2.  Diferenciar entre argumentos locais (parâmetros) e variáveis globais no contexto de uma função.
+3.  Implementar uma função que processe dados de entrada e retorne um resultado calculado.
+4.  Aplicar o conhecimento prático criando uma função de cálculo de média aritmética com três notas.
+
+## 2. Recursos Necessários
+*   Computadores equipados com Python 3 instalado (ou ambiente online como Jupyter/Google Colab).
+*   Editor de código ou terminal.
+*   Quadro branco/marcador para ilustração conceitual.
+*   Lista pré-definida de notas de exemplo projetada na tela do professor e no quadro.
+
+---
+
+## 3. Desenvolvimento da Aula (Cronograma)
+
+### Fase 1: Introdução Conceitual e Exposição Dialogada (15 minutos)
+
+**Atividade:** O professor inicia a aula escrevendo no quadro e interagindo com os alunos sobre o conceito de "caixa preta" em programação.
+
+1.  **Contextualização (5 min):**
+    *   O professor explica que, na graduação, não basta apenas escrever código que funciona; é preciso entender como organizar lógica reutilizável.
+    *   Pergunta ao grupo: *"Como evitamos repetir o mesmo cálculo de média para cada aluno se tivermos 100 alunos?"*
+    *   **Resposta esperada/discussão:** Criar uma função.
+
+2.  **Definição Técnica (5 min):**
+    *   O professor descreve a estrutura: `def nome_funcao(parametros):` e `return valor`.
+    *   **Analogia no quadro:** Explicar que os parâmetros são como "placeholders" ou espaços reservados na entrada de uma máquina, enquanto o `return` é o produto final saindo da máquina.
+    *   Destacar a importância do `return`: sem ele, Python retorna implicitamente `None`.
+
+3.  **Exemplo Interativo (5 min):**
+    *   O professor projeta um código simples no computador:
+      ```python
+      def saudacao(nome):
+          return f"Olá, {nome}!"
+      ```
+    *   Solicita a um aluno voluntário para prever o resultado de `saudacao("Ana")`.
+    *   Executa no terminal e confirma a previsão.
+
+### Fase 2: Demonstração Prática do Caso de Uso (10 minutos)
+
+**Atividade:** Apresentação do problema específico da aula.
+
+1.  **Apresentação do Problema:**
+    *   O professor projeta a situação: *"Precisamos calcular a média final de um aluno que fez três provas."*
+    *   No quadro, são escritas três notas fictícias: `N1 = 8.0`, `N2 = 7.5`, `N3 = 9.0`.
+    *   Pergunta dialogada: *"Qual a fórmula?"* -> `(N1 + N2 + N3) / 3`.
+
+2.  **Esboço da Solução:**
+    *   O professor desenha no quadro o esqueleto da função:
+      ```python
+      def calcular_media(nota1, nota2, nota3):
+          # O que faz aqui?
+          media = (nota1 + nota2 + nota3) / 3
+          return media
+      ```
+    *   Discute tipos de dados: Como Python é dinamicamente tipado, não precisamos declarar `float`, mas o conceito mental de que são números é crucial.
+
+### Fase 3: Resolução de Exercícios em Duplas (20 minutos)
+
+**Atividade:** Os alunos trabalham em pares para implementar a solução no computador.
+
+1.  **Instruções Distribuídas:**
+    *   Cada dupla deve abrir o editor de código.
+    *   **Tarefa 1:** Escrever a função `calcular_media(nota1, nota2, nota3)` que retorna a média aritmética.
+    *   **Tarefa 2:** Testar a função com três conjuntos de dados fornecidos pelo professor (projetados na tela):
+        *   *Caso A:* `[10.0, 10.0, 10.0]` (Espera-se retorno `10.0`)
+        *   *Caso B:* `[5.5, 6.0, 4.5]` (Espera-se retorno aproximado de `5.33`)
+        *   *Caso C:* `[8.2, 9.0, 7.1]` (Espera-se retorno calculado)
+    *   **Tarefa 3:** Manter o código limpo com comentários explicando o que cada linha faz.
+
+2.  **Monitoramento do Professor:**
+    *   Circula pela sala observando as duplas.
+    *   Intervém apenas para tirar dúvidas pontuais (ex: sintaxe de chamada de função, erro de indentação).
+    *   Incentiva a revisão do código da dupla antes de testar.
+
+### Fase 4: Encerramento e Avaliação (5 minutos)
+
+**Atividade:** Validação final rápida.
+
+1.  **Solicitação de Entrega Mental/Oral:**
+    *   O professor pede que duas duplas voluntárias mostrem a tela com o código da função `calcular_media`.
+    *   As duplas devem verbalizar:
+        1.  A assinatura da função (nome e parâmetros).
+        2.  A lógica interna (soma e divisão).
+        3.  O comando `return`.
+
+2.  **Demonstração de Chamadas:**
+    *   As duplas devem executar as três chamadas de teste no terminal e apresentar os valores retornados:
+        ```python
+        print(calcular_media(10, 10, 10)) # Saída esperada: 10.0
+        print(calcular_media(5.5, 6, 4.5)) # Saída esperada: 5.333...
+        print(calcular_media(8.2, 9, 7.1)) # Saída calculada
+        ```
+
+3.  **Feedback e Encerramento:**
+    *   O professor reforça a importância de nomear as variáveis de forma clara (ex: usar `nota1` em vez de `a`).
+    *   Distribui virtualmente (ou verbaliza) que o código finalizado serve como a "entrega" da aula para revisão posterior.
+    *   Agradecimento e preparação para a próxima aula (possivelmente sobre escopo de variáveis).
+
+---
+
+## 4. Critérios de Avaliação da Aula
+A avaliação ocorre no momento final e baseia-se em:
+*   **Correção Sintática:** A função deve rodar sem erros de `SyntaxError` ou `IndentationError`.
+*   **Lógica Correta:** O retorno deve ser matematicamente a média aritmética exata (considerando ponto flutuante).
+*   **Uso dos Retornos:** A demonstração deve incluir as três chamadas solicitadas com os respectivos argumentos e valores de saída impressos no terminal.
+*   **Colaboração:** Observação informal da interação entre os membros da dupla durante a resolução.
+
+---
+
+## 5. Dicas para o Professor (Gestão de Sala)
+*   **Tempo:** Se as duplas demorarem muito na sintaxe, forneça um esqueleto de código pronto no slide para focar na lógica e nas chamadas.
+*   **Erros Comuns:** Esteja preparado para corrigir erros frequentes como esquecer o `return`, esquecer os parênteses na chamada da função ou tentar imprimir dentro da definição sem executar a chamada.

@@ -1,0 +1,92 @@
+# Plano de Aula: Requisitos Funcionais e Não Funcionais em Engenharia de Software
+
+**Disciplina:** Engenharia de Requisitos / Introdução à Análise de Sistemas  
+**Público-alvo:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Tópico:** Requisitos Funcionais e Não Funcionais aplicados a um Sistema de Biblioteca  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Diferenciar conceitualmente requisitos funcionais (o que o sistema deve fazer) de requisitos não funcionais (qualidades do sistema).
+*   Identificar exemplos práticos desses requisitos em um domínio específico (biblioteca).
+*   Formular requisitos mensuráveis, evitando ambiguidades.
+
+## 2. Estrutura da Aula (50 minutos)
+
+### Fase 1: Exposição Dialogada (20 minutos)
+**Objetivo:** Introduzir os conceitos fundamentais e aplicar ao contexto do dia a dia.
+
+1.  **Aquecimento (3 min):**
+    *   O professor apresenta uma breve história de um sistema de biblioteca hipotético ("BiblioTech") no quadro: *"O BiblioTech permite que usuários consultem livros online, agendem empréstimos e recebam notificações quando um livro estiver disponível."*
+    *   Pergunta provocativa: "Se eu disser a uma equipe de desenvolvedores que o BiblioTech 'deve funcionar bem', isso é suficiente? Como medimos isso?"
+
+2.  **Conceituação Dialogada (10 min):**
+    *   **Requisito Funcional (RF):** Define a função do sistema.
+        *   *Exemplo:* "O sistema deve permitir que um usuário realice o empréstimo de até 3 livros."
+        *   *Discussão:* Por que isso é funcional? (Porque define uma operação específica). Qual a consequência se falhar? (Usuário não pode pegar mais de 3 livros).
+    *   **Requisito Não Funcional (RNF):** Define as características do sistema durante ou após o uso.
+        *   *Exemplo:* "O sistema deve responder a consultas de empréstimo em menos de 2 segundos."
+        *   *Discussão:* Por que isso é não funcional? (É uma qualidade/performance). Qual a consequência se falhar? (A experiência do usuário é ruins, o sistema parece lento/crashado).
+    *   **Diferenciação Chave:** Usar analogia da "caixa preta" ou de um carro: O RF é ter 4 rodas; o RNF é que as rodas funcionem bem em neve.
+
+3.  **Critérios Mensuráveis (5 min):**
+    *   Introdução à regra do **"S.M.A.R.T."** simplificada para requisitos: Deve ser Específico, Medível, Alcanceável, Relevante e Temporizado.
+    *   Destaque: Um requisito sem critério de verificação é um pedido, não um requisito engenharia.
+        *   *Ruim:* "O sistema deve ser rápido." (Ambíguo)
+        *   *Bom:* "O tempo de resposta para busca de livro não deve exceder 1,5 segundos em conexão padrão."
+
+### Fase 2: Resolução de Exercícios em Duplas (25 minutos)
+**Objetivo:** Aplicar o conhecimento através da prática guiada.
+
+1.  **Organização:** Os estudantes formam duplas. Cada dupla recebe uma cópia da **Tabela de Requisitos** e materiais de escrita (papel/lápis).
+2.  **Contexto Fixo:** O cenário é sempre um "Sistema de Gestão de Biblioteca Universitária".
+3.  **Desafio (15 min):**
+    *   As duplas devem redigir:
+        *   Dois Requisitos Funcionais (RF).
+        *   Dois Requisitos Não Funcionais (RNF).
+    *   Para cada um dos quatro requisitos, elas devem definir explicitamente o **Critério Verificável** (ex: número de usuários, tempo em ms, taxa de erro, etc.).
+4.  **Circulação e Monitoramento (10 min):**
+    *   O professor circula pela sala, atuando como tutor.
+    *   *Intervenção:* Se uma dupla escrever "O sistema deve ser seguro", o professor pergunta: "Como medimos a segurança? Qual é o critério verificável?" until they provide something measurable (e.g., "99.9% de integridade dos dados").
+    *   Se houver dificuldade em classificar, o professor faz perguntas direcionais: "Isso descreve uma ação do sistema ou uma característica de desempenho?".
+
+### Fase 3: Avaliação e Feedback (5 minutos)
+**Objetivo:** Verificar a compreensão imediata.
+
+1.  **Entrega Rápida:** As duplas entregam suas tabelas completas no quadro ou na mesa da frente.
+2.  **Compartilhamento Curto:** O professor lê um exemplo de cada tipo (RF e RNF) projetado na tela para que todos vejam o padrão correto.
+3.  **Critério de Avaliação:** A nota será baseada estritamente na presença dos quatro itens com classificação correta e critério mensurável definido.
+
+---
+
+## 3. Materiais Necessários
+*   Quadro branco e marcadores coloridos (para destacar diferenças entre RF e RNF).
+*   Projetor para mostrar o cenário do sistema de biblioteca.
+*   **Modelo de Tabela de Requisitos** (distribuído fisicamente):
+    *   Colunas: Descrição do Requisito | Classificação (F/NF) | Critério Verificável / Medida.
+*   Papel milimetrado ou folhas A4 para rascunho.
+*   Lápis de cor e borrachas.
+
+---
+
+## 4. Avaliação dos Estudantes
+**Formato:** Tabela preenchida em papel entregue no final da aula.
+
+**Instruções para o estudante:**
+> "Complete a tabela abaixo identificando dois Requisitos Funcionais e dois Requisitos Não Funcionais para o Sistema de Biblioteca descrito. Para cada requisito, você deve definir claramente como será medido se ele foi ou não atendido."
+
+**Exemplo esperado de resposta correta (para validação do professor):**
+
+| Descrição do Requisito | Classificação | Critério Verificável |
+| :--- | :---: | :--- |
+| O sistema deve permitir que um usuário empreste um livro para outro usuário. | **Funcional** | Sucesso na transação registrada no banco de dados com código de erro 0 ou taxa de sucesso > 95%. |
+| O sistema deve gerar uma lista de empréstimos vencidos até o final do mês. | **Funcional** | A lista é gerada automaticamente todos os dias às 14:00h sem intervenção manual. |
+| O tempo de resposta para busca de livros não deve exceder 2 segundos. | **Não Funcional** | Tempo de resposta (RT) médio < 2000ms sob carga normal. |
+| A taxa de indisponibilidade do sistema (downtime) não deve ultrapassar 4 horas por ano. | **Não Funcional** | Percentual de tempo de inatividade (Uptime) ≥ 99,8% ao longo de um ciclo de 12 meses. |
+
+**Critérios de Correção:**
+*   **Correto:** Estabelecem RF e RNF distintos, com descrição clara e critério numérico ou qualitativo mensurável.
+*   **Parcial:** Um dos requisitos não possui critério verificado ou a classificação está errada (ex: considerar "segurança" como funcional sem especificar tipo de segurança).
+*   **Incorreto:** Requisitos ambíguos ("o sistema deve ser rápido") ou falta da coluna de Classificação/Critério.

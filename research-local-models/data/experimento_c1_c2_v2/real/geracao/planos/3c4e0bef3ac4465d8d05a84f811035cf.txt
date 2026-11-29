@@ -1,0 +1,77 @@
+**Plano de Aula: Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+**Duración:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá implementar testes unitários que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto conforme seu contrato.
+
+**Metodologia:**
+
+1. Exposição Dialogada (10 minutos):
+ * Introdução aos testes unitários e sua importância em desenvolvimento de software.
+ * Explicação do conceito de contrato e como ele se relaciona com a função de cálculo de desconto.
+ * Exemplo de como um contrato pode ser usado para garantir a correção da função de cálculo de desconto.
+2. Resolução de Exercícios em Duplas (20 minutos):
+ * Divida os alunos em duplas e forneça-lhes um contrato de cálculo de desconto.
+ * Peça que elas implementem testes unitários utilizando o módulo unittest em Python.
+ * Forneça orientação sobre como utilizar o unittest e como escrever testes unitários eficazes.
+3. Discussão em Grupo (10 minutos):
+ * Peça que as duplas compartilhem seus testes unitários com o grupo e discuta os resultados.
+ * Faça perguntas para estimular a discussão, como:
+ + Quais são os casos regulares que vocês testaram?
+ + Como vocês garantiram que os testes unitários cobrem todos os casos possíveis?
+ + Quais são os erros comuns que vocês encontraram nos testes unitários?
+4. Avaliação (10 minutos):
+ * Peça que os alunos entreguem e executem os testes unitários explicando os valores esperados e os resultados obtidos em um caso regular e em um caso de fronteira.
+
+**Materiais:**
+
+* Computador com Python 3
+* Unittest
+* Contrato de cálculo de desconto
+* Quadro para anotações
+
+**Avaliação:**
+
+* Entrega e execução dos testes unitários
+* Explicação dos valores esperados e dos resultados obtidos em um caso regular e em um caso de fronteira
+* Qualidade e eficácia dos testes unitários
+
+**Contrato de Cálculo de Desconto:**
+
+* Defina os parâmetros de entrada da função de cálculo de desconto.
+* Defina os parâmetros de saída da função de cálculo de desconto.
+* Defina os casos regulares e valores de fronteira que devem ser testados.
+
+**Exemplo de Testes Unitários:**
+
+```python
+import unittest
+from desconto import calcular_desconto
+
+class TestCalcularDesconto(unittest.TestCase):
+
+    def test_desconto_regulao(self):
+        # Teste caso regular
+        valor = 100
+        percentual = 0.1
+        resultado Esperado = 10
+        resultadoAtual = calcular_desconto(valor, percentual)
+        self.assertEqual(resultadoEsperado, resultadoAtual)
+
+    def test_desconto_fronteira(self):
+        # Teste caso de fronteira
+        valor = 100
+        percentual = 0
+        resultadoEsperado = 0
+        resultadoAtual = calcular_desconto(valor, percentual)
+        self.assertEqual(resultadoEsperado, resultadoAtual)
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+Espero que isso ajude! Se tiver alguma dúvida, sinta-se à vontade para perguntar.

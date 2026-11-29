@@ -1,0 +1,73 @@
+# Plano de Aula: JOIN LEFT em Bancos de Dados Relacionais
+
+**Curso:** Graduação em Computação  
+**Tópico:** Consulta `LEFT JOIN` entre tabelas (Clientes e Pedidos)  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada + Resolução prática em duplas  
+**Ferramentas:** SQLite, Computadores, Quadro branco  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Explicar conceitualmente a diferença entre `INNER JOIN` e `LEFT JOIN`.
+*   Escrever uma consulta SQL utilizando `LEFT JOIN` para unir tabelas onde um lado seja completo (todos os registros do cliente), preservando clientes que não possuem pedidos.
+*   Interpretar corretamente o valor `NULL` nos resultados, identificando-o como indicador de ausência de registro correspondente na tabela secundária.
+
+## 2. Estrutura da Aula (50 min)
+
+### Fase 1: Introdução e Contextualização (10 min)
+*   **Abertura:** O professor apresenta o cenário do sistema de vendas (Tabela `clientes` e Tabela `pedidos`).
+*   **Problema:** "Como queremos listar todos os clientes, mas se um cliente nunca fez um pedido, ele não deve desaparecer da lista como acontece com o `INNER JOIN`?"
+*   **Diálogo Guiado:**
+    *   Pergunta ao aluno: *"O que acontece com a tabela de pedidos no `INNER JOIN` se houver clientes sem pedidos?"* (Resposta esperada: Eles são excluídos).
+    *   Proposta da solução: Apresentar o sintaxia básica do `LEFT JOIN`. Explicar que ele equivale a um `INNER JOIN` seguido de uma operação `UNION ALL` com os registros da tabela esquerda onde a coluna de junção é `NULL`.
+
+### Fase 2: Exposição Dialogada e Sintaxe (10 min)
+*   **Definição Técnica:** Explicar que o lado esquerdo do operador (`LEFT`) representa a tabela principal, mantendo todos seus registros. O lado direito pode ter registros correspondentes ou não.
+*   **Sintaxe Padrão:** Mostrar no quadro:
+    ```sql
+    SELECT * FROM clientes 
+    LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id;
+    ```
+*   **Análise de Campos:** Destacar que os campos da tabela `pedidos` estarão vazios (`NULL`) para clientes sem histórico, enquanto os campos de `clientes` serão preenchidos.
+*   **Importância dos NULLs:** Reforçar que no SQL, `NULL` não é igual a 0 ou um vazio; é uma ausência de valor definido. Isso é crucial para filtragens (ex: `WHERE cliente_id IS NULL`).
+
+### Fase 3: Prática em Duplas (20 min)
+*   **Preparação:** O professor projeta duas tabelas no computador da turma via SQLite:
+    *   `clientes` (id, nome, cidade)
+    *   `pedidos` (id, cliente_id, valor, data)
+    *   *Dados de exemplo:* Cliente 1 e 2 têm pedidos; Cliente 3 não tem.
+*   **Desafio:** Em duplas, os alunos devem:
+    1.  Criar as tabelas se ainda não existirem (para garantir o ambiente).
+    2.  Inserir os dados de exemplo.
+    3.  Escrever a consulta `SELECT` com `LEFT JOIN`.
+    4.  Executar e visualizar o resultado na tela.
+*   **Monitoramento:** O professor circula pela sala, verificando se os alunos estão aplicando corretamente a condição `ON` e interpretando os resultados `NULL`.
+
+### Fase 4: Análise de Resultados e Avaliação (8 min)
+*   **Verificação do Resultado:** As duplas projetam suas tabelas resultantes no quadro ou na tela principal.
+*   **Discussão Crítica:**
+    *   Identificar visualmente os clientes que não possuem pedidos (colunas da tabela `pedidos` mostrando `NULL`).
+    *   Confirmar se todos os clientes estão presentes, mesmo os sem pedidos.
+*   **Entrega Formal:** Cada dupla deve entregar fisicamente:
+    1.  O código SQL utilizado.
+    2.  A captura de tela ou desenho da tabela resultante, com destaque para a coluna `NULL` associada ao cliente sem pedido.
+
+### Fase 5: Encerramento (2 min)
+*   **Resumo Rápido:** Relembrar que o `LEFT JOIN` é vital para relatórios onde precisamos analisar todos os elementos de um conjunto principal, independentemente da existência de dados correlacionados.
+*   **Próxima Aula:** Introdução ao `RIGHT JOIN` e `FULL OUTER JOIN`.
+
+---
+
+## 3. Materiais Didáticos
+*   Computadores acessíveis com o banco de dados **SQLite** instalado ou via comando terminal.
+*   Arquivo SQL pré-configurado com tabelas vazias e scripts de inserção de dados de exemplo.
+*   Quadro branco para escrever a sintaxe e explicar visualmente os fluxos de dados.
+
+## 4. Critérios de Avaliação
+A avaliação será formativa, focada na aplicação prática:
+1.  **Corretude da Sintaxe:** O aluno utilizou `LEFT JOIN` e não `INNER JOIN`.
+2.  **Condição de Junção (ON):** A condição `ON clientes.id = pedidos.cliente_id` foi aplicada corretamente à direita do operador.
+3.  **Interpretação de Dados:** A tabela resultante contém todos os registros da tabela `clientes`, incluindo aqueles sem correspondência na tabela `pedidos`.
+4.  **Identificação de NULLs:** O aluno consegue apontar e explicar quais linhas contêm valores `NULL` nos campos da tabela `pedidos`, demonstrando compreensão sobre a preservação de registros do lado esquerdo.

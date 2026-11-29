@@ -1,0 +1,59 @@
+**Plano de Aula**
+
+**Objetivos:**
+
+- Entender a estrutura condicional if, elif e else em Python.
+- Implementar uma estrutura if, elif e else para classificar um número inteiro como positivo, negativo ou zero.
+- Desenvolver habilidades de programação em Python.
+- Aprender a trabalhar em equipe em duplas.
+
+**Duração da Aula:** 50 minutos.
+
+**Estruturação:**
+
+1. Introdução (2 minutos):
+ - Breve introdução ao tema de estruturas condicionais em Python.
+ - Explicação sobre a importância delas no desenvolvimento de software.
+ - Divulgação da duração da aula e do tempo disponível.
+
+2. Exposição Dialogada (15 minutos):
+ - Divulgação do problema: "Crie uma função que, com base na entrada de um número inteiro, exiba se ele for positivo, negativo ou zero."
+ - Análise de casos e discussão sobre o que está sendo solicitado.
+ - Explicação detalhada sobre a estrutura condicional if, elif e else.
+
+3. Exposição do Editor de Código (10 minutos):
+ - Explicação detalhada sobre os elementos do editor de código para Python.
+ - Exploração dos tipos de dados e operações com eles.
+ - Introdução a alguns conceitos básicos de programação, como variáveis e operadores.
+
+4. Implementação da Estrutura (20 minutos):
+ - Divulgação da estrutura a ser implementada.
+ - Desenvolvimento de um exemplo de código para demonstrar como trabalhar com estruturas condicionais.
+ - Discussão sobre as possíveis soluções e como as implementar.
+
+5. Exercícios em Duplas (15 minutos):
+ - Divulgação do exercício para que os alunos trabalhem em duplas.
+ - Após o exercício, os alunos apresentam suas soluções e discutem sobre como implementar as estruturas condicionais.
+
+6. Avaliação e Revisão (10 minutos):
+ - Avaliação do progresso dos alunos.
+ - Revisão de conceitos e prática dos alunos.
+ - Distribuição de materiais adicionais para ajudar na revisão.
+
+**Quadro:**
+
+| **Tarefa** | **Duração** | **Especificações** |
+| --- | --- | --- |
+| Introdução | 2 minutos | Breve introdução ao tema. |
+| Exposição Dialogada | 15 minutos | Divulgação do problema e análise de casos. |
+| Exposição do Editor de Código | 10 minutos | Explicação detalhada sobre o editor de código. |
+| Implementação da Estrutura | 20 minutos | Desenvolvimento de exemplo de código. |
+| Exercícios em Duplas | 15 minutos | Divulgação do exercício e apresentação das soluções. |
+| Avaliação e Revisão | 10 minutos | Avaliação do progresso e revisão de conceitos. |
+
+**Regras de Ação:**
+
+- A cada 10 minutos, o professor fará uma pergunta para garantir que os alunos entendam corretamente o conceito.
+- Durante a apresentação de soluções, os alunos devem explicar a diferença entre a estrutura condicional if, elif e else e como ela é usada em Python.
+- Durante as aulas de revisão, os alunos devem trabalhar em duplas e apresentar suas soluções com explicação.
+- Durante a avaliação, os alunos devem entregar o código implementado e demonstrar a execução com um número positivo, negativo e zero.

@@ -1,0 +1,92 @@
+**PLANO DE AULA**
+
+---
+
+### **Título da Aula:**  
+**Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+---
+
+### **Informações Básicas:**
+
+- **Disciplina:** Computação  
+- **Nível de Ensino:** Graduação  
+- **Duração:** 50 minutos  
+- **Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+- **Materiais:** Quadro, papel, lápis, modelo de tabela de requisitos  
+
+---
+
+### **Objetivo de Aprendizagem:**  
+Ao final da aula, o estudante deverá redigir e classificar **dois requisitos funcionais** e **dois requisitos não funcionais mensuráveis** para um sistema de biblioteca.
+
+---
+
+### **Conteúdo da Aula:**
+
+1. **Apresentação dos Requisitos Funcionais e Não Funcionais**  
+   - Definição de requisitos funcionais: condições que definem o que o sistema deve fazer (ex: "O sistema deve permitir o empréstimo de livros por até 30 dias").  
+   - Definição de requisitos não funcionais: condições que definem como o sistema deve funcionar (ex: "O sistema deve responder em no máximo 2 segundos para a busca de livros").  
+   - A importância da mensurabilidade dos requisitos (ex: "até 30 dias", "2 segundos").
+
+2. **Construção de um Sistema de Biblioteca**  
+   - O sistema deve permitir:  
+     - Cadastro de usuários, livros e empréstimos.  
+     - Busca por livros por autor, título, ISBN.  
+     - Empréstimo e devolução de livros.  
+   - A classe de biblioteca deve ter funcionalidades de controle de estoque e relatórios.
+
+3. **Modelo de Tabela de Requisitos**  
+   - A tabela será composta por colunas:  
+     - Nº do Requisito  
+     - Tipo (Funcional / Não Funcional)  
+     - Descrição  
+     - Mensurável (sim/não)  
+     - Critério verificável  
+     - Atendido? (para avaliação)
+
+---
+
+### **Atividades em Duplas (20 minutos):**
+
+- O estudante e seu colega deverão:  
+  1. Redigir **dois requisitos funcionais** e **dois requisitos não funcionais** para o sistema de biblioteca.  
+  2. Classificar cada requisito como funcional ou não funcional.  
+  3. Indicar se o requisito é mensurável e, se sim, o critério verificável que o sustenta.  
+  4. Preencher a tabela de requisitos com os dados acima.
+
+---
+
+### **Elaboração da Tabela (30 minutos):**
+
+- Cada dupla preenche uma tabela com as seguintes informações para cada requisito:
+
+| Nº | Tipo | Descrição | Mensurável | Critério Verificável | Atendido? |
+|----|------|----------|------------|------------------------|-----------|
+| 1  | Funcional | O sistema deve permitir o empréstimo de livros por até 30 dias. | Sim | O empréstimo não pode ultrapassar 30 dias. | Sim |
+| 2  | Não Funcional | O sistema deve responder em no máximo 2 segundos para a busca de livros. | Sim | A busca deve retornar resultados em 2 segundos ou menos. | Sim |
+
+> **Observação:** A avaliação será feita comparando os requisitos com o critério verificável e a coluna "Atendido?".
+
+---
+
+### **Encerramento da Aula (10 minutos):**
+
+- Revisão rápida da diferença entre requisitos funcionais e não funcionais.  
+- Destaque sobre a importância da mensurabilidade e do critério verificável.  
+- Encaminhamento para a próxima aula (ex: implementação ou análise de riscos).
+
+---
+
+### **Avaliação:**
+
+- A avaliação será baseada na entrega da tabela com:  
+  - Dois requisitos funcionais e dois não funcionais.  
+  - Classificação correta.  
+  - Mensurabilidade e critério verificável para cada requisito.  
+  - Preenchimento da tabela com dados coerentes.
+
+---
+
+**Conclusão:**  
+A aula visa desenvolver o pensamento crítico e a capacidade de articular requisitos claros e mensuráveis, fundamentais para o design de sistemas em computação.

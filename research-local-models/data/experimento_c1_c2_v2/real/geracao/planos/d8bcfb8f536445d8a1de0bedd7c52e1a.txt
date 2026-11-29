@@ -1,0 +1,28 @@
+**Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas**
+
+**Objetivo de Aprendizagem:**
+
+- Ao final da aula, o estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+
+**Duração:**
+
+- A duração da aula é de 50 minutos.
+
+**Metodologia:**
+
+1. **E exposição dialogada (15 minutos):**
+   - Inicie a aula com uma introdução sobre os casos de uso da reserva de salas, destacando a importância dessa tarefa em ambientes de trabalho e universitários.
+   - Utilize um modelo textual de caso de uso para apresentar os casos de uso, destacando a ator, pré-condição e fluxo principal para cada caso.
+
+2. **Resolução de Exercícios em Duplas (25 minutos):**
+   - Divida a aula em duplas, onde cada estudante participe de um caso de uso.
+   - Os estudantes devem trabalhar em duplas para especificar o caso de uso, ator, pré-condição e fluxo principal para a reserva de sala, considerando a tentativa de reserva de sala indisponível.
+   - Durante o trabalho, um professor ou outro colega pode intervir para ajudar a resolver problemas técnicos, a garantir a consistência na resposta e a facilitar a troca de ideias.
+
+3. **Desenvolvimento da Solutória (10 minutos):**
+   - Reúna as soltuções das duplas e apresente-as aos colegas.
+   - A partir da apresentação, o professor ou outro colega pode ajudar a identificar possíveis erros ou áreas de melhoria, focando em como melhorar a solução textual de cada caso de uso.
+
+4. **Avaliação:**
+   - Na última parte da aula, avalie a solução textual apresentada pelos estudantes. Para isso, pedirá que eles apresentem a especificação textual de cada caso de uso, especificando o ator, a pré-condição e o fluxo principal para a tentativa de reserva de sala indisponível.
+   - Além disso, pedirá que eles demonstrem como o fluxo alternativo trata uma tentativa de reserva de sala indisponível. Isso pode ser feito através de uma demonstração simples, como uma figura de fluxo ou um gráfico que ilustre como a tentativa de reserva de sala é modificada ao longo do fluxo.

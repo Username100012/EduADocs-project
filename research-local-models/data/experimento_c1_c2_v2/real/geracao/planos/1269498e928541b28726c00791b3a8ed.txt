@@ -1,0 +1,50 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+*   Entender a estrutura básica de funções em Python;
+*   Conhecer a sintaxe para passar parâmetros e retornar valores em funções;
+*   Implementar uma função que calcula a média aritmética de três notas.
+
+**Materiais:**
+
+*   Computador com Python 3 instalado;
+*   Editor de código (por exemplo, PyCharm, Visual Studio Code);
+*   Conjunto de notas de exemplo para testar a função.
+
+**Estrutura da Aula:**
+
+1.  **Introdução (5 minutos)**
+    *   Aula aberta com perguntas sobre funções em outras linguagens de programação.
+    *   Exposição sobre a importância das funções em programação.
+2.  **Estrutura Básica de Funções em Python (10 minutos)**
+    *   Explicação sobre a sintaxe básica das funções em Python (`def nome_da_funcao(parâmetros):`).
+    *   Discussão sobre a necessidade de parâmetros e retorno.
+3.  **Passando Parâmetros e Retornando Valores (15 minutos)**
+    *   Apresentação da sintaxe para passar parâmetros (`nome_da_funcao(par1, par2, ..., parN)`).
+    *   Explicação sobre a sintaxe para retornar valores (`return valor`).
+    *   Exemplos de uso em Python.
+4.  **Implementação da Função de Cálculo da Média Aritmética (10 minutos)**
+    *   Introdução ao conceito de média aritmética.
+    *   Desenvolvimento da função que recebe três notas como parâmetros e retorna a média aritmética.
+    *   Discussão sobre a importância da função e como ela pode ser utilizada em diferentes contextos.
+5.  **Resolução de Exercícios em Duplas (10 minutos)**
+    *   Distribuição de notas de exemplo para cada dupla.
+    *   Cada dupla desenvolve a função e calcula a média aritmética.
+6.  **Avaliação (10 minutos)**
+    *   Cada dupla entrega a função desenvolvida.
+    *   Demonstração da função funcionando com três chamadas e respectivos valores de retorno.
+
+**Avaliação:**
+
+*   O estudante deve entregar a função desenvolvida.
+*   A função deve ser demonstrada funcionando com três chamadas e respectivos valores de retorno.
+
+**Observações:**
+
+*   É importante lembrar que o objetivo desta aula é introduzir os conceitos básicos de funções em Python.
+*   A aula deve ser adaptada às necessidades e nível de entendimento dos estudantes.
+
+Agora é só desenvolver a aula! Boa sorte!

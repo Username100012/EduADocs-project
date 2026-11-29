@@ -1,0 +1,99 @@
+**PLANO DE AULA – GRADUAÇÃO EM COMPUTAÇÃO**  
+**Duração:** 50 minutos  
+**Tema:** Estruturas de Repetição em Python  
+**Nível:** Graduação  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:**  
+- Computador com Python 3 instalado  
+- Editor de código (ex: VS Code, IDLE, Notepad)  
+- Enunciado do problema impresso ou projetado  
+- Quadro branco ou projetor  
+
+---
+
+### **1. Introdução (10 minutos)**  
+**Objetivo:** Ativar conhecimentos prévios e apresentar o tema.  
+
+- Reunião inicial:  
+  - “O que vocês sabem de laços de repetição em programação?”  
+  - Discussão rápida com exemplos simples (ex: imprimir 1 a 5).  
+- Apresentação do tema:  
+  - Estruturas de repetição são fundamentais para automatizar tarefas repetitivas.  
+  - Foco da aula: o **laço for**, capaz de iterar sobre uma sequência de números.  
+  - Explicação breve do enunciado:  
+    > "Escreva um programa que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado pelo usuário."  
+
+---
+
+### **2. Exposição Guiada (15 minutos)**  
+**Objetivo:** Explicar teoricamente o funcionamento do laço for e o processo de rastreamento.  
+
+- Demonstração no quadro:  
+  - Exemplo: laço for para imprimir números de 1 a 5.  
+  - Explicação do fluxo:  
+    1. Python lê o limite informado.  
+    2. O laço começa em 1 e vai até o limite (inclusive).  
+    3. Na cada iteração, o valor é somado à variável acumuladora.  
+- Importância do **rastreamento de variáveis**:  
+  - Mostrar como a variável `soma` é atualizada em cada passo.  
+  - Exemplo de tabela de rastreamento (for limiar = 5):  
+
+| i | soma (antes) | soma (atual) |
+|---|---------------|---------------|
+| 1 | 0             | 0 + 1 = 1     |
+| 2 | 1             | 1 + 2 = 3     |
+| 3 | 3             | 3 + 3 = 6     |
+| 4 | 6             | 6 + 4 = 10    |
+| 5 | 10            | 10 + 5 = 15   |
+
+- Resposta final: a soma de 1 a 5 é 15.
+
+---
+
+### **3. Atividade em Duplas (20 minutos)**  
+**Objetivo:** Aplicar o conhecimento em pares.  
+
+- Dividir os alunos em duplas.  
+- Enunciado:  
+  > "Escreva um programa em Python que, usando um laço for, calcule a soma dos inteiros de 1 até um limite inteiro positivo informado pelo usuário.  
+  > Forneça o código e uma tabela de rastreamento da soma acumulada para o limite escolhido (ex: 5)."  
+
+- Tarefas nas duplas:  
+  1. Escolher um limite (1 a 5).  
+  2. Escrever o código no editor.  
+  3. Criar a tabela de rastreamento (como no exemplo).  
+  4. Testar o programa.  
+
+- Circulação pelo ambiente:  
+  - Professora e apoio circulam para ajudar.  
+  - Verificam se o código está correto e se a tabela está completa.  
+
+---
+
+### **4. Encerramento (5 minutos)**  
+**Objetivo:** Reforçar o aprendizado e consolidar o conteúdo.  
+
+- Reunião final:  
+  - “Como foi a experiência de criar o laço for?”  
+  - Perguntas frequentes:  
+    - O laço for pode usar variáveis?  
+    - Como o rastreamento ajuda na depuração?  
+- Dicas finais:  
+  - O laço for é uma das estruturas mais importantes para automatizar processos.  
+  - A prática em duplas favorece o aprendizado colaborativo.  
+
+---
+
+### **Avaliação**  
+- **Código entregue:** deve conter:  
+  - Laço for (for i in range(...))  
+  - Variável `soma` inicializada e atualizada.  
+  - Leitura do limite com `input()`.  
+- **Tabela de rastreamento:**  
+  - Preenchida corretamente para o limite escolhido (ex: 1 a 5).  
+  - Mostrar evolução da variável `soma` em cada passo.  
+
+---
+
+**Conclusão:**  
+A aula visa que o estudante, ao final, implemente com sucesso o laço for e entenda seu funcionamento e a importância do rastreamento de variáveis.

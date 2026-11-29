@@ -1,0 +1,44 @@
+**Plano de Aula: Testes Unitários em Python**
+
+**Duração:** 50 minutos
+
+**Objetivo de Aprendizagem:** Implementar testes unitários para uma função de cálculo de desconto em Python, verificando casos regulares e valores de fronteira conforme o contrato.
+
+**Materiais:**
+
+* Computador com Python 3 e unittest instalados
+* Função de cálculo de desconto com contrato
+* Quadro para anotações
+
+**Estrutura da Aula:**
+
+1. **Introdução (5 minutos)**
+	* Apresentação da importância dos testes unitários na programação
+	* Visão geral da função de cálculo de desconto e seu contrato
+2. **Exposição Dialogada (15 minutos)**
+	* Explicação dos conceitos básicos de testes unitários e da biblioteca unittest em Python
+	* Discussão sobre como identificar casos regulares e valores de fronteira para testes
+	* Exemplos de testes unitários em Python
+3. **Resolução de Exercícios (20 minutos)**
+	* Divisão dos alunos em duplas
+	* Distribuição de exercícios:
+		+ Implementar testes unitários para casos regulares
+		+ Implementar testes unitários para valores de fronteira
+	* O professor circula para orientar e esclarecer dúvidas
+4. **Avaliação (10 minutos)**
+	* Coleta dos exercícios resolvidos pelos alunos
+	* Análise dos resultados obtidos e explicação dos valores esperados em um caso regular e em um caso de fronteira
+
+**Avaliação:**
+
+* A entrega dos exercícios resolvidos pelos alunos será avaliada com base na capacidade de identificar e testar casos regulares e valores de fronteira conforme o contrato.
+* A explicação dos valores esperados e dos resultados obtidos em um caso regular e em um caso de fronteira será avaliada com base na clareza e precisão da explicação.
+
+**Considerações Finais:**
+
+* O professor deve garantir que os alunos entendam a importância dos testes unitários e como aplicá-los em uma função de cálculo de desconto.
+* Além disso, é fundamental que os alunos desenvolvam habilidades para identificar e testar casos regulares e valores de fronteira, conforme o contrato.
+
+**Ajustes:**
+
+* Se necessário, o professor pode ajustar a duração da aula ou a estrutura das atividades para atender às necessidades específicas do grupo de alunos.

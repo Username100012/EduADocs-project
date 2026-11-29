@@ -1,0 +1,107 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**
+
+**Disciplina:** Computação  
+**Carga horária:** 50 minutos  
+**Tema:** Uso do GROUP BY com COUNT em SQL  
+**Objetivo:** Ao final da aula, o aluno deverá escrever uma consulta SQL que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte os pedidos de cada grupo.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Introduzir o conceito de agrupamento em SQL e a função COUNT para contagem de registros.
+
+- **Definição de GROUP BY:** Permite agrupar registros de uma tabela com base em valores de uma ou mais colunas.
+- **Função COUNT:** Conta o número de registros em cada grupo.
+- **Exemplo prático:** Agrupar pedidos por cliente e contar quantos pedidos cada cliente fez.
+
+**Material necessário:**
+- Computador com SQLite
+- Tabela de pedidos (exemplo de dados)
+- Quadro para anotações
+- Folhas de atividade para os alunos
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Aula de exposição dialogada:**
+
+**Professor:**
+- "Vamos supor que temos uma tabela chamada 'pedidos'. Essa tabela tem as colunas: id_pedido, cliente_id, data_pedido, valor."
+- "Cada cliente pode ter vários pedidos. Queremos saber quantos pedidos cada cliente fez."
+- "Para isso, usamos a cláusula GROUP BY em conjunto com a função COUNT."
+
+**Exemplo de consulta:**
+
+```sql
+SELECT cliente_id, COUNT(*) AS quantidade_pedidos
+FROM pedidos
+GROUP BY cliente_id;
+```
+
+**Professor:**
+- "Aqui, estamos agrupando os registros pelo cliente_id e contando quantos registros existem em cada grupo."
+- "A função COUNT(*) conta todos os registros em cada grupo, independentemente da coluna."
+
+**Perguntas para os alunos:**
+- "O que aconteceria se usássemos COUNT(id_pedido) em vez de COUNT(*)?"
+- "Por que o GROUP BY é necessário nessa consulta?"
+
+---
+
+### **3. Demonstração com SQLite (10 minutos)**
+
+**Professor:**
+- Abre o SQLite Browser e cria a tabela de pedidos com dados de exemplo.
+- Insere alguns registros de exemplo:
+  - cliente_id: 1, id_pedido: 1, data_pedido: '2025-04-01', valor: 100
+  - cliente_id: 1, id_pedido: 2, data_pedido: '2025-04-02', valor: 150
+  - cliente_id: 2, id_pedido: 3, data_pedido: '2025-:
+- Executa a consulta e mostra a tabela de resultados no quadro.
+
+**Professor:**
+- "Veja como os registros são agrupados por cliente_id e a quantidade de pedidos por cliente."
+
+---
+
+### **4. Resolução de Exercícios em Duplas (20 minutos)**
+
+**Professor:**
+- Distribui uma folha com uma tabela de pedidos de exemplo (com 6 a 8 registros).
+- O aluno deve:
+  1. Escrever uma consulta SQL que agrupe os registros pelo cliente_id e conte os pedidos de cada cliente.
+  2. Exibir a tabela de resultados.
+  3. Explicar brevemente como a consulta funciona.
+- Os alunos trabalham em duplas, com orientação do professor.
+
+**Apoio do professor:**
+- Responde dúvidas.
+- Verifica se as consultas estão corretas.
+- Acompanha o progresso dos grupos.
+
+---
+
+### **5. Conclusão e Avaliação (5 minutos)**
+
+**Professor:**
+- "Agora, cada grupo deve entregar a consulta SQL e a tabela de contagens por cliente, demonstrando como os registros formam cada grupo."
+- "Avaliaremos com base na corretude da consulta e na explicação da formação dos grupos."
+
+**Avaliação:**
+- **Consulta SQL correta** (10 pontos)
+- **Tabela de contagens por cliente** (10 pontos)
+- **Explicação da formação dos grupos** (10 pontos)
+
+---
+
+### **6. Recomendações para a Próxima Aula**
+
+- Revisar a consulta com COUNT e GROUP BY em diferentes contextos (ex: agrupar por data, por status, etc.)
+- Introduzir a função SUM() e HAVING() como próximos temas
+- Trabalhar com exemplos reais de bases de dados
+
+---
+
+**Finalização:**  
+A aula termina com a entrega das tarefas dos alunos e com a explicação do conteúdo visto. O professor disponibiliza dúvidas adicionais para serem discutidas na próxima aula.

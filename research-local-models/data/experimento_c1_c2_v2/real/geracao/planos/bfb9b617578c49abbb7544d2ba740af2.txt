@@ -1,0 +1,63 @@
+**Plano de Aula: Estruturas de Repetição em Python**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+* Compreender o conceito de estruturas de repetição em Python;
+* Implementar um laço for para calcular a soma de inteiros de 1 até um limite inteiro positivo;
+* Desenvolver habilidades de resolução de problemas utilizando estruturas de repetição.
+
+**Materiais:**
+
+* Computador com Python 3 e editor de código;
+* Enunciado do problema;
+* Quadro para anotações.
+
+**Estrutura da Aula:**
+
+1. Introdução (5 minutos)
+2. Exposição Dialogada (15 minutos)
+3. Resolução de Exercícios em Duplas (20 minutos)
+4. Avaliação (10 minutos)
+
+**1. Introdução (5 minutos)**
+
+* Bem-vindo à aula sobre estruturas de repetição em Python!
+* Lembre-se de que as estruturas de repetição são fundamentais para realizar cálculos e processamentos em Python.
+
+**2. Exposição Dialogada (15 minutos)**
+
+* Comece apresentando o conceito de estruturas de repetição e seus tipos (laços for, while, etc.).
+* Mostre o exemplo de um laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo.
+```python
+limit = 5
+soma = 0
+for i in range(1, limit + 1):
+    soma += i
+print(soma)
+```
+* Faça perguntas ao público sobre como o laço for funciona e como pode ser modificado para calcular a soma até um limite diferente.
+
+**3. Resolução de Exercícios em Duplas (20 minutos)**
+
+* Distribua os exercícios para os alunos trabalharem em duplas.
+* Cada dupla receberá um editor de código e um computador com Python 3.
+* O enunciado do problema será apresentado no quadro:
+"Implemente um laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo. Entregue o código e uma tabela de rastreamento da soma acumulada para os limites 1 e 5."
+
+**Exercício:**
+
+* Implemente um laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo.
+* Entregue o código e uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+
+**4. Avaliação (10 minutos)**
+
+* Ao final da aula, peça que os alunos entreguem o código e a tabela de rastreamento da soma acumulada para os limites 1 e 5.
+* Verifique se o código foi implementado corretamente e se a tabela de rastreamento foi preenchida corretamente.
+
+**Observações:**
+
+* Certifique-se de que os alunos entendi o conceito de estruturas de repetição e como implementar um laço for.
+* Se necessário, forneça ajuda adicional para os alunos que precisam.
+* Lembre-se de avaliar a entrega dos alunos para verificar se alcançaram os objetivos da aula.

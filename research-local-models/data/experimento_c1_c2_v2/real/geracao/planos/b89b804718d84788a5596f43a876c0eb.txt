@@ -1,0 +1,78 @@
+## Plano de Aula: LEFT JOIN em SQL (Clientes e Pedidos)
+
+**Curso:** Graduação em Computação
+
+**Disciplina:** Banco de Dados / Sistemas de Banco de Dados (ou similar)
+
+**Tópico:** LEFT JOIN (Junção Esquerda)
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante deverá ser capaz de:
+
+* **Compreender** o conceito e a sintaxe do `LEFT JOIN` em SQL.
+* **Aplicar** a sintaxe correta do `LEFT JOIN` para combinar dados de duas tabelas (`Clientes` e `Pedidos`).
+* **Escrever** uma consulta SQL que liste *todos* os clientes, independentemente de terem ou não pedidos associados.
+* **Interpretar** os resultados da consulta, identificando corretamente os registros onde os pedidos estão ausentes (valores `NULL`).
+
+### 2. Conteúdo Programático
+
+1. Revisão rápida sobre `JOIN`s (INNER JOIN).
+2. Introdução ao conceito de `LEFT JOIN` (Junção Esquerda).
+3. Sintaxe formal do `LEFT JOIN`.
+4. Aplicação prática: Junção entre a tabela `Clientes` e a tabela `Pedidos`.
+5. Análise dos resultados e tratamento de valores `NULL`.
+
+### 3. Metodologia de Ensino
+
+A aula será estruturada em três fases principais: Exposição Dialogada, Demonstração Prática e Resolução de Exercícios em Duplas.
+
+**Fase 1: Exposição Dialogada (15 minutos)**
+
+* **Introdução (5 min):** Iniciar questionando os alunos sobre o que eles sabem sobre relacionamentos entre tabelas em um banco de dados (conceito de chave estrangeira).
+* **Contextualização (5 min):** Apresentar o cenário: Temos duas tabelas, `Clientes` e `Pedidos`. O objetivo é listar *todos* os clientes, mesmo aqueles que ainda não fizeram nenhum pedido.
+* **Conceito e Sintaxe (5 min):** Explicar detalhadamente o que é o `LEFT JOIN`. Utilizar analogias (ex: "Se você quer todos os alunos e seus respectivos trabalhos, mesmo que alguns alunos ainda não tenham trabalhos, você usa um LEFT JOIN"). Apresentar a sintaxe formal: `SELECT ... FROM Clientes LEFT JOIN Pedidos ON Clientes.ID = Pedidos.ClienteID;`
+
+**Fase 2: Demonstração Prática (15 minutos)**
+
+* **Setup do Ambiente (5 min):** O instrutor demonstra a criação das tabelas de exemplo (usando SQLite) e a inserção de dados de teste (incluindo clientes sem pedidos).
+* **Execução da Consulta (10 min):** O instrutor executa a consulta `LEFT JOIN` no computador, explicando passo a passo o que cada cláusula faz e como o resultado é gerado.
+
+**Fase 3: Resolução de Exercícios em Duplas (20 minutos)**
+
+* **Distribuição do Desafio (5 min):** Distribuir o cenário e os dados de exemplo (ou projetar no quadro) e solicitar que os alunos trabalhem em duplas.
+* **Execução (15 min):** As duplas devem escrever a consulta SQL solicitada. O instrutor circula pela sala, auxiliando na sintaxe e na lógica, focando em como identificar os `NULL`s.
+
+### 4. Materiais Necessários
+
+* **Hardware:** Computador com acesso ao SQLite (ou outro SGBD relacional).
+* **Software:** Cliente SQLite (ou ferramenta de IDE de banco de dados).
+* **Dados de Exemplo:** Script SQL pré-escrito para criar as tabelas `Clientes` e `Pedidos` com dados de teste (garantindo que haja pelo menos um cliente sem pedido).
+* **Quadro/Projetor:** Para anotações da sintaxe e demonstração visual.
+* **Material Impresso/Digital:** Folha de exercícios com o enunciado e o espaço para a resposta.
+
+### 5. Avaliação
+
+A avaliação será realizada de forma **formativa e somativa** durante a aula:
+
+1. **Entrega da Consulta SQL (Avaliação Prática):** Cada dupla deverá entregar a consulta SQL final que resolve o problema proposto.
+2. **Entrega da Tabela Resultante (Avaliação Conceitual):** A dupla deverá apresentar a saída (o resultado da consulta) e **identificar explicitamente** quais clientes apareceram com valores `NULL` nas colunas de pedidos, justificando por que esses registros foram incluídos pelo `LEFT JOIN`.
+
+**Critérios de Sucesso:** A consulta deve usar corretamente a sintaxe `LEFT JOIN` e o resultado deve listar todos os clientes, mostrando `NULL`s onde não há correspondência de pedido.
+
+---
+
+### Roteiro Detalhado (Tempo Estimado)
+
+| Tempo (Minutos) | Fase | Atividade | Foco Principal |
+| :---: | :--- | :--- | :--- |
+| 0 - 15 | Exposição Dialogada | Introdução, Conceito, Sintaxe Teórica. | Entender o *porquê* do LEFT JOIN. |
+| 15 - 30 | Demonstração Prática | Criação das tabelas, Inserção de dados, Execução da consulta pelo instrutor. | Entender o *como* a sintaxe funciona na prática. |
+| 30 - 45 | Resolução em Duplas | Distribuição do desafio. As duplas escrevem a consulta. | Aplicação da sintaxe e lógica. |
+| 45 - 50 | Discussão e Fechamento | Correção das dúvidas, revisão dos resultados esperados, feedback rápido. | Verificação do objetivo de aprendizagem. |

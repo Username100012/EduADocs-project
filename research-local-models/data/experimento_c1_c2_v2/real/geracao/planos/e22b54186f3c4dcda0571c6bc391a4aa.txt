@@ -1,0 +1,126 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Disciplina:** Informática / Banco de Dados  
+**Nível de Ensino:** Graduação em Computação  
+**Tema:** SELECT e WHERE em SQL  
+**Duração da Aula:** 50 minutos  
+**Professor:** [Nome do Professor]  
+**Data:** [Data da Aula]
+
+---
+
+### **I. Objetivos de Aprendizagem:**
+
+Ao final da aula, o estudante deverá:
+
+- Entender o uso das cláusulas `SELECT` e `WHERE` em SQL.
+- Escrever uma consulta que selecione registros com base em critérios específicos.
+- Identificar e explicar os registros que são excluídos por filtros em uma consulta SQL.
+
+---
+
+### **II. Materiais Necessários:**
+
+- Computador com SQLite (ou outra ferramenta de SQL como MySQL Workbench, pgAdmin, etc.)
+- Tabela de produtos com dados de exemplo (com colunas: `id`, `nome`, `preço`)
+- Quadro para anotações
+- Folhas de atividade (opcional)
+
+---
+
+### **III. Estrutura da Aula:**
+
+#### **1. Introdução (5 minutos)**
+
+- **Objetivo da aula:** Introduzir o conceito de consulta SQL com cláusulas `SELECT` e `WHERE`.
+- **Contextualização:** Explicar a importância de selecionar dados específicos de uma tabela com base em critérios.
+- **Revisão rápida:** Breve revisão de conceitos anteriores (como a estrutura básica de uma consulta SQL).
+- **Objetivo específico da aula:** Escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100.
+
+#### **2. Explicação Teórica (15 minutos)**
+
+- **Cláusula SELECT:** Permite a seleção de colunas específicas.
+- **Cláusula WHERE:** Filtra registros com base em condições.
+- **Exemplo de consulta:**  
+  ```sql
+  SELECT nome, preco
+  FROM produtos
+  WHERE preco > 100;
+  ```
+
+- **Explicação detalhada da consulta:**
+  - `SELECT nome, preco`: Escolhe as colunas `nome` e `preço`.
+  - `FROM produtos`: Indica a tabela a ser consultada.
+  - `WHERE preco > 100`: Filtra apenas os registros onde o preço é maior que 100.
+
+- **Explicação dos registros excluídos:**
+  - Quando o `WHERE` filtra, os registros que não atendem à condição são descartados.
+  - Exemplo: Se houver um produto com preço 80, ele não será incluído na consulta.
+
+- **Demonstração no SQLite:**
+  - O professor executa a consulta no SQLite com a tabela de produtos.
+  - Mostra a tabela resultante e os registros excluídos.
+
+#### **3. Resolução de Exercícios em Duplas (20 minutos)**
+
+- **Atividade 1:**  
+  - Os estudantes recebem uma tabela de produtos com dados de exemplo.
+  - Eles devem escrever uma consulta SQL que selecione o nome e o preço dos produtos com preço superior a 100.
+  - A consulta deve ser anotada no quadro ou em folhas de atividade.
+
+- **Atividade 2:**  
+  - Os estudantes devem explicar, de forma escrita, quais registros foram excluídos pelo filtro.
+  - Exemplo: “O produto ‘X’ com preço 80 foi excluído porque não atende à condição de ser maior que 100.”
+
+- **Apoio do professor:**  
+  - O professor circula entre as duplas para orientar e corrigir dúvidas.
+  - Responde perguntas sobre a sintaxe e o funcionamento do filtro.
+
+#### **4. Discussão e Avaliação (10 minutos)**
+
+- **Apresentação de respostas:**  
+  - Cada dupla apresenta sua consulta SQL e explica os registros excluídos.
+  - O professor avalia a corretude da consulta e a clareza da explicação.
+
+- **Avaliação:**  
+  - Os estudantes devem entregar:
+    - A consulta SQL escrita.
+    - A tabela resultante da consulta.
+    - Uma explicação escrita dos registros excluídos.
+
+- **Feedback:**  
+  - O professor fornece feedback sobre a qualidade da consulta e da explicação.
+
+---
+
+### **IV. Conclusão (5 minutos)**
+
+- **Resumo da aula:**  
+  - Revisar a importância do uso de `SELECT` e `WHERE` para filtrar dados.
+  - Destacar a importância de entender como os filtros funcionam.
+
+- **Perguntas para reflexão:**  
+  - Como você poderia modificar a consulta para incluir também os produtos com preço igual a 100?
+  - O que aconteceria se você remover o `WHERE` da consulta?
+
+- **Próxima aula:** Introdução a `ORDER BY` e `LIMIT` em SQL.
+
+---
+
+### **V. Referências:**
+
+- Livro: *SQL para Dummies* – por John W. Saville
+- Materiais do curso: Aulas anteriores sobre SQL
+- Software: SQLite, MySQL, PostgreSQL
+
+---
+
+**Notas Adicionais:**
+
+- O professor pode incluir uma tabela de produtos com dados fictícios para os estudantes usarem.
+- A atividade pode ser adaptada para incluir mais colunas ou condições.
+- A avaliação pode ser feita em papel ou digital, dependendo do ambiente da aula.
+
+--- 
+
+**Fim do Plano de Aula**

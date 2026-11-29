@@ -1,0 +1,49 @@
+**Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Sala**
+
+**Objetivo:**
+Ao final da aula, o estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.
+
+**Duración:** 50 minutos
+
+**Metodologia:**
+
+1. **Introdução** (5 minutos):
+ * Apresentação do sistema de reserva de salas.
+ * Explicação do conceito de caso de uso e sua importância na especificação de requisitos de software.
+ * Exemplo de caso de uso simples para reserva de sala.
+2. **Exposição Dialogada** (15 minutos):
+ * Discussão sobre os elementos de um caso de uso: ator, pré-condição, fluxo principal e fluxo alternativo.
+ * Exemplos de casos de uso reais para reserva de sala.
+ * Apresentação do modelo textual de caso de uso.
+3. **Exercício em Duplas** (20 minutos):
+ * Distribuição de papel e lápis para cada dupla.
+ * Cada dupla deverá criar um caso de uso para reserva de sala, seguindo a estrutura ator-pré-condição-fluxo principal-fluxo alternativo.
+ * Orientação: o professor estará disponível para ajudar, mas as duplas devem trabalhar em equipe e resolver os problemas entre si.
+4. **Resolução de Exercícios** (5 minutos):
+ * Cada dupla apresentará seu caso de uso criado.
+ * O professor avaliará o caso de uso e fornecerá feedback.
+5. **Avaliação** (5 minutos):
+ * Os estudantes devem entregar a especificação textual do seu caso de uso.
+ * Demonstrar como o fluxo alternativo trata uma tentativa de reserva de sala indisponível.
+
+**Materiais:**
+
+* Descrição de um sistema de reserva de salas
+* Modelo textual de caso de uso
+* Papel
+* Lápis
+* Quadro
+
+**Avaliação:**
+
+* A especificação textual do caso de uso (30 pontos)
+* Demonstração do fluxo alternativo para indisponibilidade da sala (20 pontos)
+* Clareza e organização do caso de uso (20 pontos)
+* Trabalho em equipe e resolução de problemas (30 pontos)
+
+**Regras de Aula:**
+
+* O professor estará disponível para ajudar durante a aula.
+* As duplas devem trabalhar em equipe e resolver os problemas entre si.
+* O tempo para cada dupla será de 30 minutos.
+* O professor terá 10 minutos para apresentar o caso de uso de cada dupla.

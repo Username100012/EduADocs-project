@@ -1,0 +1,134 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** *Especificação textual de casos de uso para reserva de salas*  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+**Avaliação:** Entrega de especificação textual e demonstração do fluxo alternativo  
+
+---
+
+### **1. Objetivos da Aula**
+
+Ao final da aula, o estudante deverá ser capaz de:  
+- Identificar e descrever um caso de uso para a reserva de salas.  
+- Escrever a especificação textual desse caso de uso, com ator, pré-condição, fluxo principal e fluxo alternativo (para indisponibilidade da sala).  
+- Trabalhar em duplas para resolver exercícios de especificação.  
+- Apresentar a especificação no quadro e entregar um documento escrito.
+
+---
+
+### **2. Materiais Necessários**
+
+- Papel e lápis  
+- Quadro  
+- Projetor (opcional)  
+- Desenhos simples da reserva de salas (pode ser um papel com "Sala", "Aluno", "Sistema")
+
+---
+
+### **3. Estrutura da Aula**
+
+#### **Tempo: 50 minutos**
+
+| Tempo | Atividade |
+|-------|---------|
+| 0–10 min | **Exposição dialogada** – Introdução ao tema |
+| 10–30 min | **Trabalho em duplas** – Resolução de exercícios |
+| 30–40 min | **Apresentação e correção** – Apresentação no quadro |
+| 40–50 min | **Encerramento e tarefa de entrega** |
+
+---
+
+### **4. Exposição Dialogada (0–10 min)**
+
+O professor conduz uma conversa com os alunos sobre o que é **reserva de sala** e como o sistema pode saber se uma sala está disponível.
+
+**Exemplo de diálogo:**
+
+- **Professor:** "O que vocês querem reservar?"  
+- **Aluno 1:** "Uma sala de aula."  
+- **Professor:** "E qual sistema você quer usar?"  
+- **Aluno 2:** "Um sistema de reserva de salas."  
+- **Professor:** "O sistema precisa saber se a sala está disponível. Como ele isso faria?"  
+- **Aluno 3:** "Ele verifica se outra pessoa já reservou."  
+- **Professor:** "Perfeito! Então, o sistema tem um **caso de uso**: 'Aluno reserva uma sala'."  
+- **Professor:** "E o que acontece se a sala já está reservada?"  
+- **Aluno 4:** "Então o sistema não permite a reserva. Ele deve dizer: 'Sala indisponível.'"  
+- **Professor:** "Isso é um **fluxo alternativo**!"
+
+---
+
+### **5. Atividade em Duplas (10–30 min)**
+
+Cada dupla recebe um **papel com a seguinte situação**:
+
+> Um aluno quer reservar uma sala para uma aula. O sistema tem uma lista de salas. Se a sala estiver livre, permite a reserva. Se já estiver ocupada, informa que a sala está indisponível e não reserva.
+
+**Tarefa:**  
+Desenvolver a **especificação textual** do caso de uso:
+
+- **Ator:** Aluno  
+- **Pré-condição:** Sala está disponível  
+- **Fluxo principal:** Reserva bem-sucedida  
+- **Fluxo alternativo:** Sala indisponível
+
+**Exemplo de especificação (para inspiração):**
+
+```
+CASO DE USO: Aluno Reserva Sala
+ATOR: Aluno
+PRÉ-CONDIÇÃO: Sala está disponível
+
+FLUXO PRINCIPAL
+1. Aluno solicita reserva de sala.
+2. Sistema verifica se a sala está disponível.
+3. Se sim, reserva a sala e confirma ao aluno.
+
+FLUXO ALTERNATIVO
+1. Sistema verifica se a sala está disponível.
+2. Se não estiver disponível, exibe mensagem: "Sala indisponível. Tente novamente."
+
+```
+
+As duplas entregam a especificação no papel.
+
+---
+
+### **6. Apresentação no Quadro (30–40 min)**
+
+Cada dupla apresenta sua especificação no quadro. O professor corrigido com base no conteúdo.
+
+**Critérios de correção:**
+
+- Ator e pré-condição corretos  
+- Fluxo principal e alternativo descritos  
+- Linguagem clara e técnica  
+- Coerência com o sistema de reserva de salas
+
+---
+
+### **7. Encerramento e Tarefa de Entrega (40–50 min)**
+
+- O professor resumo a aula:  
+  "Hoje aprendemos a escrever um **caso de uso** para reserva de sala. O fluxo alternativo trata a **indisponibilidade da sala**, como tentativa de reserva falha."  
+- Aula termina com orientação:  
+  "Para a próxima aula, entreguem a especificação textual no papel ou em documento digital."
+
+---
+
+### **8. Avaliação**
+
+- **Entrega da especificação textual** (com ator, pré-condição, fluxo principal e alternativo)  
+- **Demonstração do fluxo alternativo** (explicado no quadro ou na entrega)  
+- **Participação em duplas** e clareza da apresentação
+
+---
+
+### **9. Observações**
+
+- O professor deve garantir que todos entendam a diferença entre fluxo principal e alternativo.  
+- Pode ser útil usar o quadro para desenhar um esquema simples de fluxo alternativo.  
+- As duplas devem levar papel e lápis para escreverem.
+
+---
+
+✅ **Objetivo final:** O aluno deve ser capaz de especificar um caso de uso de forma textual, com os componentes essenciais, e demonstrar como o sistema reage à indisponibilidade da sala.

@@ -1,0 +1,141 @@
+# Plano de Aula: Refatoração por Extração de Função em Python
+
+**Disciplina:** Engenharia de Software / Qualidade de Código  
+**Público-alvo:** Graduação em Computação (Nível Intermediário)  
+**Duração Total:** 50 minutos  
+**Tópico:** Refatoração por Extração de Função (Focusing on Code Duplication)
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Identificar trechos de código duplicados em Python que violam o princípio DRY (*Don't Repeat Yourself*).
+*   Aplicar a técnica de **extração de função** para reutilizar esse código duplamente.
+*   Preservar a integridade funcional do sistema, garantindo que todos os testes de regressão passem após a refatoração.
+*   Documentar as mudanças (antes/depois) e explicar racionalmente a decisão de refatoração.
+
+## 2. Materiais Necessários
+*   Computadores com ambiente Python 3 instalado (ex: VS Code, PyCharm ou Jupyter).
+*   Código fonte base contendo duplicação intencional (fornecido pelo professor).
+*   Suite de testes de regressão (`test_suite.py`).
+*   Quadro branco/lousa digital para anotações conceituais.
+
+---
+
+## 3. Roteiro da Aula (Cronograma)
+
+### Parte 1: Introdução e Conceitos (10 minutos)
+**Metodologia:** Exposição Dialogada + Discussão Guiada
+
+1.  **Contextualização (3 min):**
+    *   O professor projeta um trecho de código Python onde a mesma lógica é repetida em duas funções diferentes (ex: cálculo de média e desvio padrão, ou validação de email).
+    *   Pergunta à turma: *"O que acontece se mudarmos uma regra de negócio aqui? Quantas vezes precisamos alterar o código?"*
+    *   Discorre brevemente sobre os riscos da duplicação: bug-prone, difícil manutenção, violação do princípio DRY.
+
+2.  **Apresentação da Técnica (4 min):**
+    *   Definição de **Extração de Função**: Isolar um bloco comum de código em uma nova função com nome semântico.
+    *   Regras de ouro: A nova função deve ter um único propósito claro e ser reutilizável.
+    *   Exemplo no quadro: Mostrar a transformação visual do código duplicado antes e depois da extração.
+
+3.  **Avaliação Prévia Rápida (3 min):**
+    *   Pergunta oral: *"Como sabemos se nossa refatoração foi bem-sucedida?"*
+    *   Resposta esperada: Os testes de regressão devem passar e o comportamento externo deve ser idêntico.
+
+### Parte 2: Mão na Massa - Exercício em Duplas (30 minutos)
+**Metodologia:** Resolução Prática Guiada
+
+1.  **Distribuição do Desafio (2 min):**
+    *   Os estudantes formam duplas e recebem o arquivo `codigo_original.py` e `testes.py` via terminal ou IDE.
+    *   Instrução: Não editar os arquivos de teste, apenas refatorar o código fonte.
+
+2.  **Fase de Identificação (5 min):**
+    *   As duplas devem ler o código e sublinhar (ou comentar) onde ocorre a duplicação.
+    *   Devem decidir qual bloco será extraído. O professor circula pela sala auxiliando em dúvidas sobre escopo e argumentos da nova função.
+
+3.  **Fase de Implementação (15 min):**
+    *   Criar a nova função (`def helper_function(...)`) no código.
+    *   Substituir os blocos duplicados pelas chamadas à nova função.
+    *   Definir o nome da função baseado no que ela faz (ex: `calcular_preco_final`, em vez de `_ajuda_`).
+
+4.  **Fase de Validação e Otimização (13 min):**
+    *   Executar os testes de regressão (`pytest` ou `python -m unittest`).
+    *   Se houver falha, depurar até que todos passem.
+    *   Caso os testes passem, limpar variáveis temporárias e garantir que a indentação esteja correta.
+
+### Parte 3: Encerramento e Entrega (10 minutos)
+**Metodologia:** Revisão Rápida + Avaliação Formativa
+
+1.  **Apresentação de Casos (5 min):**
+    *   Duas duplas voluntárias mostram no projetor seu código refatorado.
+    *   Explicam: Qual duplicação removeram? Como nomearam a nova função? Quais argumentos passaram para ela?
+
+2.  **Entrega da Tarefa de Sala (3 min):**
+    *   Cada dupla envia por e-mail ou repositório um arquivo único contendo:
+        *   `codigo_refatorado.py`
+        *   Um breve comentário no topo explicando o que mudou.
+    *   O professor confirma que os testes estão anexados para verificação automática.
+
+3.  **Conclusão (2 min):**
+    *   Resumo dos benefícios alcançados: Código mais curto, nomes mais expressivos, menor chance de erro ao alterar regras de negócio.
+
+---
+
+## 4. Exemplo Prático para a Aula (Para o Professor)
+
+*O professor deve preparar o seguinte cenário no computador:*
+
+**Código com Duplicação (`codigo_original.py`):**
+```python
+def calcular_desconto_usuario(usuario, produto):
+    if usuario.is_premium:
+        preco_final = produto.preco * 0.8
+    else:
+        preco_final = produto.preco
+    return preco_final
+
+def calcular_promocao_produto(produto, evento):
+    if evento == "BlackFriday":
+        preco_final = produto.preco * 0.5
+    elif evento == "Aniversario":
+        preco_final = produto.preco * 0.7
+    else:
+        preco_final = produto.preco
+    return preco_final
+
+# Problema: Lógica de cálculo de preço está duplicada ou lógica condicional separada que poderia ser unificada se houvesse mais regras.
+# Cenário melhor para a aula: Duplicação explícita.
+```
+
+*Correção do exemplo acima para um cenário de **duplicação clara** (ideal para a aula):*
+
+**Cenário Ideal:** Duas funções calculam o custo total de uma compra, mas repetem a lógica de aplicação de impostos.
+
+```python
+# Exemplo de Duplicação Realista
+def calcular_total_venda_a_vista(item):
+    subtotal = item.quantidade * item.preco
+    imposto = subtotal * 0.15 # ICMS fixo
+    total = subtotal + imposto
+    return total
+
+def calcular_total_credito(item, parcelas):
+    subtotal = item.quantidade * item.preco
+    imposto = subtotal * 0.15 # Mesma lógica duplicada acima
+    total_parcela = subtotal / parcelas + (imposto / parcelas) # Lógica complexa repetida
+    return total_parcela
+```
+
+*Objetivo do exercício:* Extrair a função `_aplicar_impostos(subtotal)` e refatorar as duas funções para usar essa nova lógica, garantindo que se mudar o valor do ICMS (ex: de 15% para 17%), só precise mudar em um lugar.
+
+---
+
+## 5. Critérios de Avaliação
+
+A avaliação será baseada na entrega e qualidade da execução dos exercícios:
+
+1.  **Correção Funcional (40%):** Todos os testes de regressão (`pytest`) devem passar sem modificações nos arquivos de teste.
+2.  **Qualidade da Refatoração (30%):**
+    *   A duplicação foi identificada corretamente?
+    *   O nome da nova função reflete claramente seu propósito?
+    *   O código resultante está mais legível e modular?
+3.  **Explicação (30%):** Capacidade de verbalizar quais linhas foram movidas, quais argumentos foram passados para a nova função e por que essa mudança reduz o risco de erro no futuro.

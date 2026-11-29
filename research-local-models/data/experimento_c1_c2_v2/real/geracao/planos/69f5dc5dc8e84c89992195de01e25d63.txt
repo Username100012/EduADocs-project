@@ -1,0 +1,106 @@
+# Plano de Aula: Introdução ao LEFT JOIN em SQL
+
+**Disciplina:** Banco de Dados / Programação (Graduação em Computação)
+**Tópico:** Operador `LEFT JOIN` – Relacionamento entre Entidades (Clientes e Pedidos)
+**Duração:** 50 minutos
+**Público-alvo:** Estudantes de graduação (Nível intermediário, que já conhece seleção simples e JOINs internos).
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a semântica do operador `LEFT JOIN` em comparação com outros tipos de JOIN.
+*   Identificar como lidar com dados ausentes (valores `NULL`) no resultado da consulta.
+*   Escrever uma consulta SQL correta que liste todos os clientes, incluindo aqueles que não realizaram nenhum pedido.
+*   Interpretar o resultado final, distinguindo visualmente quais linhas correspondem a clientes sem pedidos.
+
+## 2. Recursos Necessários
+*   Computador para cada dupla (ou estação centralizada).
+*   Ambiente de banco de dados instalado (Recomendado: **SQLite** via linha de comando ou interface gráfica como DB Browser for SQLite, DBeaver, ou Python com módulo `sqlite3`).
+*   Quadro branco/tabela e marcadores.
+*   Script de preparação do banco de dados (com tabelas `clientes` e `pedidos` pré-populadas com dados fictícios).
+
+---
+
+## 3. Cronograma da Aula (50 minutos)
+
+### Fase 1: Contextualização e Conceito Teórico (10 minutos)
+*   **Exposição Dialogada:**
+    *   Retomar o conceito de chaves primárias (`id_cliente`) e estrangeiras (`id_cliente` na tabela `pedidos`).
+    *   Revisão rápida: O que acontece se usarmos apenas um `JOIN INNER`? (Resposta: Perdem-se os clientes sem pedidos).
+    *   Introdução do `LEFT JOIN`: Explicar a lógica de "partir" a tabela da esquerda (`clientes`) e manter todas as suas linhas, preenchendo com `NULL` na direita se não houver correspondência.
+    *   **Analogia:** Comparar com uma lista de convidados (esquerda) e uma lista de presentes recebidos (direita). Se alguém não presenteou nada, o nome do convidado ainda aparece, mas a coluna de "presente" fica vazia (`NULL`).
+
+### Fase 2: Demonstração Prática no Quadro/Projetor (10 minutos)
+*   Carregar o script SQL de exemplo nas máquinas dos alunos ou projetar na tela.
+    *   *Tabela `clientes`*: id, nome, cidade.
+    *   *Tabela `pedidos`*: id_pedido, id_cliente, valor.
+*   Mostrar dados onde:
+    *   Cliente 1 e 2 têm pedidos.
+    *   Cliente 3 **não tem** nenhum registro na tabela `pedidos`.
+*   Escrever no quadro a sintaxe inicial errada (`WHERE`) e explicar por que ela falha para este caso, contrastando com a sintaxe correta do `LEFT JOIN`.
+*   Executar a consulta `SELECT c.*, p.* FROM clientes c LEFT JOIN pedidos p ON c.id = p.id_cliente;` e mostrar o resultado.
+*   Destacar no quadro as linhas onde `p.valor` (ou qualquer coluna da tabela direita) é `NULL`, indicando que aquele cliente não tem pedidos.
+
+### Fase 3: Trabalho em Duplas – Resolução de Exercícios (25 minutos)
+*   **Organização:** Os alunos formam duplas. Uma pessoa escreve no computador, a outra observa e propõe melhorias (rotatividade recomendada se houver tempo).
+*   **Atividade Prática:**
+    1.  Abrir o ambiente SQLite.
+    2.  Executar o script de criação de tabelas e inserção de dados fornecido pelo professor.
+    3.  **Desafio 1:** Escrever a consulta `LEFT JOIN` para listar todos os clientes com seus pedidos, ordenada por nome do cliente.
+    4.  **Desafio 2 (Análise):** Modificar a consulta para selecionar apenas as colunas necessárias (`nome_cliente`, `cidade`, `data_pedido`, `valor`).
+    5.  **Desafio 3 (Identificação):** Usar uma cláusula `WHERE` condicional ou inspeção visual no resultado para confirmar que as linhas com `NULL` na coluna de valor do pedido pertencem a clientes sem histórico de compras.
+*   O professor circula pela sala, tirando dúvidas específicas sobre sintaxe (`ON` vs `WHERE`) e lógica de relacionamentos.
+
+### Fase 4: Fechamento e Entrega (5 minutos)
+*   Pedir que as duplas enviem o arquivo com a consulta SQL para avaliação rápida (via código ou print na tela).
+*   **Critério de Avaliação:** A entrega deve conter o código da consulta e uma captura de tela ou cópia do resultado destacando as linhas com `NULL`.
+*   Feedback rápido: Corrigir erros comuns vistos na hora (ex: tentar usar `INNER JOIN` por esquecimento, ou esquecer a cláusula `ON`).
+
+---
+
+## 4. Material de Apoio para o Professor (Script SQLite Exemplo)
+
+Para facilitar a execução da aula, prepare um arquivo `.sql` com os seguintes comandos para carregar antes da atividade:
+
+```sql
+-- Criação das tabelas
+CREATE TABLE clientes (
+    id INTEGER PRIMARY KEY,
+    nome TEXT NOT NULL,
+    cidade TEXT
+);
+
+CREATE TABLE pedidos (
+    id_pedido INTEGER PRIMARY KEY,
+    id_cliente INTEGER,
+    valor REAL,
+    data_data TEXT,
+    FOREIGN KEY (id_cliente) REFERENCES clientes(id)
+);
+
+-- Inserção de Dados Exemplo
+-- Clientes com pedidos
+INSERT INTO clientes VALUES (1, 'Ana Silva', 'São Paulo');
+INSERT INTO clientes VALUES (2, 'Bruno Costa', 'Rio de Janeiro');
+
+-- Cliente sem pedido (Para testar o LEFT JOIN)
+INSERT INTO clientes VALUES (3, 'Carlos Oliveira', 'Belo Horizonte');
+INSERT INTO clientes VALUES (4, 'Daniela Souza', 'Curitiba');
+
+-- Pedidos (Nota: Não há pedido para o cliente 3 nem para o 4)
+INSERT INTO pedidos VALUES (101, 1, 150.50, '2023-01-10');
+INSERT INTO pedidos VALUES (102, 1, 89.00, '2023-02-15');
+INSERT INTO pedidos VALUES (103, 2, 200.00, '2023-03-20');
+
+-- Dica visual: Vamos marcar no SQL que o cliente sem pedido deve aparecer com NULL
+```
+
+## 5. Critérios de Avaliação da Entrega
+
+O estudante deve entregar um arquivo de texto ou imagem contendo:
+1.  **Código SQL:** A consulta completa usando `LEFT JOIN`.
+2.  **Resultado Tabela:** A saída executada no SQLite.
+3.  **Identificação Explícita:** Uma indicação (seta, box de cor ou comentário) apontando as linhas onde a coluna da tabela `pedidos` contém `NULL`, provando que o aluno consegue identificar quem são os clientes sem pedidos.
+
+**Nota sobre a avaliação:** A nota será atribuída não apenas pelo código funcionar, mas pela capacidade de interpretar corretamente os valores nulos gerados pela operação de JOIN.

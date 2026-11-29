@@ -1,0 +1,108 @@
+## Plano de Aula: Estruturas Condicionais em Python
+
+**Disciplina:** Fundamentos de Programação / Algoritmos
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Estruturas Condicionais em Python ($\text{if}$, $\text{elif}$, $\text{else}$)
+**Duração:** 50 minutos
+**Objetivo Geral da Aula:** Capacitar os estudantes a utilizar estruturas condicionais em Python para tomar decisões lógicas dentro de um programa.
+**Objetivo Específico (Ao final da aula):** O estudante deverá implementar uma estrutura $\text{if/elif/else}$ que classifique um número inteiro fornecido como positivo, negativo ou zero.
+
+---
+
+### 1. Recursos Necessários
+
+* **Hardware:** Computadores com acesso à internet e capacidade de execução de código.
+* **Software:** Python 3 instalado, Editor de código (ex: VS Code, PyCharm, Jupyter Notebook).
+* **Materiais:** Quadro branco/Projetor, Giz/Caneta, Enunciado do Problema (distribuído ou projetado).
+* **Organização:** Divisão dos alunos em duplas.
+
+### 2. Metodologia
+
+A aula será conduzida através de uma **Exposição Dialogada** inicial, seguida pela **Resolução Colaborativa de Exercícios em Duplas**.
+
+---
+
+### 3. Cronograma Detalhado (50 Minutos)
+
+| Tempo (Minutos) | Atividade | Metodologia | Detalhes e Foco Pedagógico |
+| :---: | :--- | :--- | :--- |
+| **0 - 5 min** | **Introdução e Revisão** | Exposição Dialogada | **Boas-vindas e Conexão:** Iniciar perguntando aos alunos onde a lógica de "tomada de decisão" aparece na vida real (ex: "Se chover, levo guarda-chuva"). Ligar isso à necessidade de controle de fluxo em programação. |
+| **5 - 15 min** | **Conceituação Teórica** | Exposição Dialogada | **O Conceito:** Apresentar o conceito de estruturas condicionais. Foco em operadores de comparação ($\text{==}$, $\text{>}$, $\text{<}$, $\text{>=}$, $\text{<=}$, $\text{!=}$) e o conceito de **Booleano** ($\text{True/False}$). Explicar a sintaxe básica do `if` em Python (indentação é crucial!). |
+| **15 - 25 min** | **Aprofundamento: $\text{elif}$ e $\text{else}$** | Exposição Dialogada | **Estrutura Completa:** Apresentar a necessidade do $\text{elif}$ (para múltiplas condições) e do $\text{else}$ (o "caso contrário"). Desenvolver exemplos simples no quadro: *Exemplo 1: Classificação de idade (Menor de 18, 18-60, Maior que 60).* |
+| **25 - 30 min** | **Exemplo Prático Guiado** | Demonstração em Sala | **Modelagem do Problema:** Apresentar o enunciado final (Classificar número como Positivo, Negativo ou Zero). O professor escreve o código passo a passo no quadro/projetor, explicando cada linha: `if numero > 0: ... elif numero < 0: ... else: ...`. |
+| **30 - 45 min** | **Prática em Duplas** | Resolução Colaborativa | **Aplicação:** Os alunos trabalham em duplas. Eles devem transcrever o código, testá-lo em seus ambientes e refinar a lógica. O professor circula pela sala, atuando como *facilitador*, intervindo apenas para desobstruir impasses conceituais ou de sintaxe. |
+| **45 - 50 min** | **Fechamento e Avaliação** | Síntese e Instrução | **Verificação:** Pedir que algumas duplas demonstrem rapidamente seus códigos. **Instrução de Entrega:** Explicar claramente que a avaliação será feita pela entrega do código funcional e pela demonstração de sua execução com um caso positivo, um negativo e o zero. |
+
+---
+
+### 4. Detalhamento do Conteúdo Teórico (Para o Professor)
+
+#### A. Operadores de Comparação (Revisão Rápida)
+* $\text{a == b}$ (Igual a)
+* $\text{a != b}$ (Diferente de)
+* $\text{a > b}$ (Maior que)
+* $\text{a < b}$ (Menor que)
+* $\text{a >= b}$ (Maior ou igual a)
+* $\text{a <= b}$ (Menor ou igual a)
+
+#### B. Estrutura Condicional em Python
+**1. `if` (Condição Única):**
+```python
+idade = 20
+if idade >= 18:
+    print("Maior de idade.")
+# O código continua aqui após o bloco if
+```
+
+**2. `if / else` (Duas Opções):**
+```python
+nota = 5
+if nota >= 7:
+    print("Aprovado")
+else:
+    print("Reprovado")
+```
+
+**3. `if / elif / else` (Múltiplas Opções - O Foco da Aula):**
+* $\text{elif}$ (abreviação de "else if") permite testar condições adicionais se a condição anterior for falsa.
+* A estrutura só executa o bloco de código cuja condição for verdadeira.
+
+```python
+# Estrutura chave para a aula
+numero = -5
+if numero > 0:
+    print("Positivo")
+elif numero < 0:  # Só é checado se numero não for > 0
+    print("Negativo")
+else:  # Só é executado se nenhuma das condições acima for verdadeira (ou seja, numero == 0)
+    print("Zero")
+```
+
+### 5. Enunciado do Problema (Para os Alunos)
+
+**Título:** Classificador Numérico
+
+**Problema:**
+Desenvolva um programa em Python que solicite ao usuário que digite um número inteiro. O programa deve, em seguida, utilizar uma estrutura condicional ($\text{if/elif/else}$) para classificar esse número e imprimir uma mensagem adequada:
+
+1. Se o número for **positivo** ($\text{> 0}$), imprima: "O número digitado é Positivo."
+2. Se o número for **negativo** ($\text{< 0}$), imprima: "O número digitado é Negativo."
+3. Se o número for **zero** ($\text{= 0}$), imprima: "O número digitado é Zero."
+
+**Requisitos de Entrega:**
+1. O código deve ser funcional e bem comentado.
+2. Você deve demonstrar a execução do código com os seguintes testes:
+    * Um número positivo (Ex: 15)
+    * Um número negativo (Ex: -8)
+    * O número zero (Ex: 0)
+
+---
+
+### 6. Avaliação
+
+A avaliação será formativa e somativa, baseada na entrega e demonstração:
+
+1. **Entrega do Código (Peso maior):** O código Python deve estar funcional, sem erros de sintaxe, implementando corretamente a lógica $\text{if/elif/else}$.
+2. **Demonstração (Peso igual):** O aluno (ou a dupla) deve executar o programa e mostrar claramente no ambiente de desenvolvimento que ele trata corretamente os três casos exigidos (positivo, negativo e zero).
+
+**Critérios de Sucesso:** Implementação correta da lógica de fluxo de controle.

@@ -1,0 +1,119 @@
+**Plano de Aula: Especificação Textual de Casos de Uso para Reserva de Salas**
+
+---
+
+### **Disciplina:** Engenharia de Software  
+**Turma:** Graduação em Computação  
+**Duração da Aula:** 50 minutos  
+**Objetivo da Aula:**  
+- Compreender a especificação textual de casos de uso para sistemas de reservas de salas.  
+- Aprender a estrutura de um caso de uso com ator, pré-condição, fluxo principal e fluxo alternativo.  
+- Aplicar o conhecimento em uma atividade prática em duplas.
+
+---
+
+### **1. Introdução (10 minutos)**
+
+**Professor:**  
+Boa tarde, turma! Hoje vamos abordar um tópico essencial da Engenharia de Software: a especificação textual de **casos de uso**. Especificamente, vamos focar no caso de uso de **reserva de sala**, que é comum em sistemas de gestão de espaços universitários, corporativos ou de eventos.
+
+**Pergunta para reflexão (dialogada):**  
+"Você já utilizou algum sistema de reserva de salas? Como ele funciona? Que problemas podem ocorrer ao tentar reservar uma sala que já está ocupada?"
+
+**Discussão:**  
+- Reservar uma sala é um comportamento comum.  
+- Problemas como indisponibilidade da sala ou conflitos de horários podem surgir.  
+- A especificação textual de casos de uso ajuda a modelar esses fluxos de maneira clara e objetiva.
+
+**Professor:**  
+Vamos aprender a estruturar um caso de uso completo, com os seguintes elementos:  
+- **Ator:** Quem está realizando a ação.  
+- **Pre-condição:** Condições que devem ser verdadeiras antes que o caso de uso inicie.  
+- **Fluxo principal:** A sequência de ações mais comum.  
+- **Fluxo alternativo:** Situações que podem ocorrer durante o fluxo principal, como a indisponibilidade da sala.
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Professor:**  
+Vamos definir o sistema de reserva de salas que será nosso foco. O sistema permite que usuários (como estudantes, professores ou funcionários) reserve uma sala em um horário específico. O sistema verifica a disponibilidade da sala e, se disponível, efetua a reserva. Caso a sala esteja ocupada, o sistema deve informar o usuário que a sala não está disponível.
+
+**Estrutura de um Caso de Uso:**
+
+1. **Ator:** Usuário  
+2. **Pre-condição:** O usuário está logado no sistema.  
+3. **Fluxo Principal:**  
+   - O usuário seleciona uma sala e um horário.  
+   - O sistema verifica a disponibilidade da sala.  
+   - Se disponível, o sistema efetua a reserva e informa ao usuário.  
+4. **Fluxo Alternativo (Indisponibilidade da Sala):**  
+   - Se a sala estiver ocupada, o sistema informa ao usuário que a sala não está disponível e sugere alternativas.
+
+**Professor:**  
+Vamos praticar essa estrutura agora.
+
+---
+
+### **3. Atividade Prática em Duplas (25 minutos)**
+
+**Professor:**  
+Agora, em duplas, vocês devem especificar um caso de uso textual para **reserva de sala**. Use o modelo descrito acima e inclua:  
+- **Ator:** Usuário  
+- **Pre-condição:** O usuário está logado no sistema.  
+- **Fluxo principal:** Reservar uma sala disponível.  
+- **Flux, alternativo:** Tentativa de reserva de uma sala indisponível.
+
+**Materiais:**  
+- Papel e lápis  
+- Quadro para discussão (se houver)
+
+**Instruções para as Duplas:**  
+1. Discutam entre si como o sistema deve funcionar.  
+2. Escrevam o caso de uso em português.  
+3. Após a escrita, uma das duplas será convidada a demonstrar como o fluxo alternativo trata a indisponibilidade da sala.
+
+---
+
+### **4. Apresentação e Avaliação (5 minutos)**
+
+**Professor:**  
+Agora, vamos escolher algumas duplas para apresentar seus casos de uso. Cada dupla deve:  
+- Entregar a especificação textual.  
+- Demonstrar como o fluxo alternativo trata a tentativa de reserva de uma sala indisponível.
+
+**Critérios de Avaliação:**  
+- Clareza na estrutura do caso de uso.  
+- Correção dos elementos: ator, pré-condição, fluxo principal e fluxo alternativo.  
+- Demonstração clara do tratamento do fluxo alternativo.  
+- Participação e colaboração em dupla.
+
+**Professor:**  
+Vamos concluir a aula com uma breve reflexão:  
+"Como vocês pensam que o caso de uso poderia ser melhorado? Existe alguma alternativa para tratar a indisponibilidade da sala de forma mais flexível?"
+
+---
+
+### **5. Encerramento (5 minutos)**
+
+**Professor:**  
+Parabéns, turma! Hoje aprendemos a especificar casos de uso com base em um sistema real. Isso é fundamental para a modelagem de sistemas e para garantir que as funcionalidades sejam bem compreendidas e implementadas. Lembrem-se: a clareza e a precisão são essenciais na Engenharia de Software.
+
+**Tarefa para a Próxima Aula:**  
+- Revisar o caso de uso desenvolvido e apresentar na próxima aula.  
+- Refletir sobre outros casos de uso possíveis no sistema de reservas.
+
+Até a próxima aula!
+
+--- 
+
+**Materiais Necessários:**  
+- Papel e lápis  
+- Quadro  
+- Apresentações em duplas (opcional)  
+- Exemplos de casos de uso para referência (se necessário)
+
+--- 
+
+**Observação:**  
+A atividade pode ser adaptada para incluir mais alunos, se houver mais duplas. A avaliação será feita com base na entrega e na apresentação do caso de uso.

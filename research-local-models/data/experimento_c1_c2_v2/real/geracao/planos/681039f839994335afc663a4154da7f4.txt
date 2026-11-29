@@ -1,0 +1,65 @@
+**Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+**Objetivo:**
+
+* Compreender os conceitos de requisitos funcionais e não funcionais de um sistema de biblioteca;
+* Identificar e classificar requisitos funcionais e não funcionais mensuráveis para um sistema de biblioteca;
+* Entender a importância de atender os requisitos não funcionais para garantir a qualidade do sistema.
+
+**Materiais:**
+
+* Tabela de requisitos de software
+* Papel, lápis e quadro para anotações
+
+**Duração:** 50 minutos
+
+**Avaliação:**
+
+* Uma tabela com os quatro requisitos, sua classificação e um critério verificável de atendimento para cada requisito.
+
+**Aula:**
+
+**Introdução (5 minutos)**
+
+* Apresente o tópico dos requisitos funcionais e não funcionais de um sistema de biblioteca.
+* Explique que os requisitos funcionais se referem às funcionalidades do sistema, enquanto os requisitos não funcionais se referem às características que afetam o desempenho ou a qualidade do sistema.
+
+**Exemplo de Sistema de Biblioteca (10 minutos)**
+
+* Descreva um sistema de biblioteca que permita aos usuários:
+ + Realizar uma busca por livros por título ou autor
+ + Solicitar e receber um livro emprestado
+ + Realizar uma reserva de livros
+* Faça uso do modelo de tabela de requisitos de software para identificar os requisitos funcionais e não funcionais do sistema.
+
+**Requisitos Funcionais (15 minutos)**
+
+* Identifique os requisitos funcionais do sistema de biblioteca:
+ + RFB1: O sistema deve permitir a busca por livros por título ou autor.
+ + RFB2: O sistema deve solicitar e receber um livro emprestado.
+ + RFB3: O sistema deve permitir a reserva de livros.
+* Exponha os requisitos funcionais e solicite ao grupo que os discuta e os classifique como "obrigatório" ou "opcional".
+
+**Requisitos Não Funcionais (10 minutos)**
+
+* Identifique os requisitos não funcionais do sistema de biblioteca:
+ + RNFB1: O sistema deve ser capaz de lidar com um mínimo de 1000 requisições por segundo.
+ + RNFB2: O sistema deve ter uma resposta de tempo de menos de 2 segundos.
+ + RNFB3: O sistema deve ser compatível com dispositivos móveis.
+* Exponha os requisitos não funcionais e solicite ao grupo que os discuta e os classifique como "obrigatório" ou "opcional".
+
+**Exercício em Duplas (10 minutos)**
+
+* Divida os alunos em duplas e forneça-lhes uma tabela de requisitos de software para um sistema de biblioteca.
+* Peça que elas identifiquem os requisitos funcionais e não funcionais do sistema e classifiquem-os como "obrigatório" ou "opcional".
+* Peça que elas apresentem seus requisitos e justifiquem suas escolhas.
+
+**Resumo e Conclusão (5 minutos)**
+
+* Resuma os requisitos funcionais e não funcionais do sistema de biblioteca.
+* Destaque a importância de atender os requisitos não funcionais para garantir a qualidade do sistema.
+* Peça que os alunos entendaam a importância de classificar os requisitos como "obrigatório" ou "opcional".
+
+**Entrega:**
+
+* Os alunos devem entregar uma tabela com os quatro requisitos, sua classificação e um critério verificável de atendimento para cada requisito.

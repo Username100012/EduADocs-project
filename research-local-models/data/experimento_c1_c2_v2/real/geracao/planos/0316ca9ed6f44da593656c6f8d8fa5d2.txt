@@ -1,0 +1,110 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** LEFT JOIN entre clientes e pedidos  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Metodologia:** Exposição dialogada + resolução de exercícios em duplas  
+**Materiais:** Computador com SQLite, tabelas de clientes e pedidos com dados de exemplo, quadro, folhas de atividade
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Introduzir o conceito de LEFT JOIN e sua aplicabilidade em consultas SQL.
+
+- **Perguntas de reflexão:**  
+  - O que é um LEFT JOIN?  
+  - Quando utilizamos LEFT JOIN em uma consulta?  
+  - Por que é importante manter os registros da tabela esquerda, mesmo que não haja correspondência na tabela direita?
+
+- **Explicação breve:**  
+  - LEFT JOIN retorna todas as linhas da tabela da esquerda, e as linhas correspondentes da tabela da direita, caso haja correspondência.  
+  - Caso não haja correspondência, os campos da tabela da direita serão preenchidos com NULL.  
+  - Este tipo de JOIN é útil para listar todos os clientes, incluindo aqueles que não possuem pedidos.
+
+---
+
+### **2. Exposição do Tema (10 minutos)**
+
+**Objetivo:** Explicar a estrutura da consulta LEFT JOIN com exemplos práticos.
+
+- **Exemplo de tabelas:**  
+  - **Tabela clientes** (id, nome, email)  
+  - **Tabela pedidos** (id, cliente_id, data, valor)
+
+- **Explicação da consulta:**  
+  ```sql
+  SELECT clientes.id, clientes.nome, pedidos.id AS pedido_id, pedidos.data
+  FROM clientes
+  LEFT JOIN pedidos ON clientes.id = pedidos.cliente_id;
+  ```
+
+- **Explicação do resultado:**  
+  - Todos os clientes são listados.  
+  - Para os clientes sem pedidos, os campos da tabela pedidos serão NULL.
+
+- **Destaque para os valores NULL:**  
+  - Mostrar como identificar os clientes sem pedidos nas colunas da tabela pedidos.
+
+---
+
+### **3. Exercício em Duplas (20 minutos)**
+
+**Objetivo:** Os alunos devem criar uma consulta SQL que liste todos os clientes e seus pedidos, mantendo os clientes sem pedidos.
+
+- **Instruções:**  
+  - A tabela clientes e pedidos estão prontas no SQLite.  
+  - Cada dupla deve escrever a consulta SQL.  
+  - Após a consulta, os alunos devem verificar os resultados na interface do SQLite.
+
+- **Acompanhamento:**  
+  - O professor circula entre as duplas para oferecer orientação.  
+  - Dá dicas caso os alunos tenham dificuldade com a estrutura da consulta.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Verificação das respostas e discussão sobre os resultados.
+
+- **Avaliação:**  
+  - Cada dupla apresenta sua consulta SQL.  
+  - O professor verifica se a consulta está correta.  
+  - Os alunos apresentam a tabela resultante, identificando os clientes com valores NULL.
+
+- **Perguntas de aprofundamento:**  
+  - Por que os clientes sem pedidos têm valores NULL nas colunas da tabela pedidos?  
+  - Como você saberia que um cliente não possui pedidos?  
+  - O que aconteceria se usássemos INNER JOIN em vez de LEFT JOIN?
+
+---
+
+### **5. Conclusão e Revisão (5 minutos)**
+
+**Objetivo:** Sintetizar o conteúdo e reforçar o aprendizado.
+
+- **Resumo:**  
+  - LEFT JOIN é útil para listar todos os registros de uma tabela, mesmo que não haja correspondência na outra.  
+  - Os registros da tabela da direita são preenchidos com NULL quando não houver correspondência.  
+  - A consulta deve ser escrita com cuidado para manter todos os clientes, incluindo os sem pedidos.
+
+- **Questões de revisão:**  
+  - O que é LEFT JOIN?  
+  - Por que os registros da tabela direita são preenchidos com NULL?  
+  - Qual a diferença entre LEFT JOIN e INNER JOIN?
+
+---
+
+### **6. Avaliação**
+
+- **Entrega:**  
+  - Cada aluno deve entregar a consulta SQL escrita e a tabela resultante, identificando os clientes com valores NULL.  
+- **Critérios:**  
+  - Correção da consulta SQL.  
+  - Identificação correta dos clientes sem pedidos (valores NULL).  
+  - Aprendizado e compreensão do conceito de LEFT JOIN.
+
+---
+
+**Notas Finais:**  
+- Este plano de aula pode ser adaptado para diferentes bancos de dados (MySQL, PostgreSQL, etc.), mas a estrutura e o conceito permanecem válidos.  
+- A utilização de exemplos reais e a prática em duplas ajudam a consolidar o conteúdo.

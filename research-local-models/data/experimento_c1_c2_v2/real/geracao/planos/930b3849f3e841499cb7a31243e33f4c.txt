@@ -1,0 +1,133 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+---
+
+**Tema:** Estruturas condicionais em Python  
+**Nível de ensino:** Graduação em Computação  
+**Duração da aula:** 50 minutos  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Computador com Python 3, editor de código (ex: Thonny, VS Code), enunciado do problema, quadro de whiteboard
+
+---
+
+### **Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá implementar uma estrutura `if/elif/else` que classifique um número inteiro como positivo, negativo ou zero.
+
+---
+
+## **Estrutura do Plano de Aula**
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Relembrar o conceito de tomada de decisão e apresentar as estruturas condicionais em Python.
+
+- **Perguntas de introdução:**
+  - O que é uma estrutura condicional?
+  - Qual a função de um `if` em Python?
+  - Como podemos usar `elif` e `else`?
+
+**Apoio visual:** Apresentar um esquema de fluxo de controle com `if`, `elif` e `else`.
+
+**Dica:** Explorar a importância de tomada de decisão em algoritmos.
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Conteúdo:**
+
+- Estrutura básica de `if/elif/else` em Python.
+- Sintaxe:
+  ```python
+  if condicao:
+      # bloco de código se a condição for verdadeira
+  elif outra_condicao:
+      # bloco de código se a condição for verdadeira
+  else:
+      # bloco de código se nenhuma das condições forem verdadeiras
+  ```
+
+- Exemplo simples:
+  ```python
+  numero = int(input("Digite um número: "))
+  if numero > 0:
+      print("Positivo")
+  elif numero < 0:
+      print("Negativo")
+  else:
+      print("Zero")
+  ```
+
+**Atividade:** Pedir que os alunos façam anotações sobre a estrutura, ressaltando a importância das condições.
+
+---
+
+### **3. Resolução de Exercícios em Duplas (25 minutos)**
+
+**Enunciado do Problema:**
+
+Implemente um programa que:
+
+- Peça ao usuário para digitar um número inteiro.
+- Classifique o número como positivo, negativo ou zero, utilizando estruturas condicionais.
+
+**Passos para a atividade:**
+
+1. Dividir a turma em duplas.
+2. Distribuir o enunciado e o código inicial.
+3. Orientar os alunos a escrever o código com base nas condições.
+4. Pedir que as duplas testem o código com valores positivos, negativos e zero.
+5. Incentivar a explicação do funcionamento do código.
+
+**Apoio visual:** Apresentar no quadro os passos da atividade e o código inicial.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Verificar o entendimento dos alunos e corrigir possíveis erros.
+
+- Cada dupla apresenta seu código.
+- Professor verifica a correção e ressalta pontos importantes.
+- Discutir possíveis erros comuns (ex: falta de conversão de entrada, erros de sintaxe).
+- Incentivar a reflexão sobre o funcionamento do código.
+
+---
+
+### **5. Conclusão e Avaliação (5 minutos)**
+
+**Objetivo:** Reforçar o conteúdo e definir a avaliação.
+
+- **Avaliação:**
+  - Os alunos deverão entregar o código escrito em duplas.
+  - A execução do código com três valores (positivo, negativo, zero) será demonstrada.
+  - O professor avaliará a correção do código e a compreensão do funcionamento.
+
+**Reflexão final:**
+- Como a estrutura condicional ajuda no controle de fluxo de um programa?
+- Qual a importância de testar diferentes casos?
+
+---
+
+## **Recursos Utilizados**
+
+- **Computadores com Python 3**
+- **Editor de código (Thonny, VS Code)**
+- **Quadro de whiteboard**
+- **Enunciado do problema**
+- **Exemplos de código**
+
+---
+
+## **Bibliografia (opcional)**
+
+- *Python Crash Course* – Eric Matthes
+- *Python para todos* – José Luís Maffia
+- *Introdução à Programação com Python* – Paulo S. L. Duarte
+
+---
+
+**Fim do plano de aula.**  
+**Professor(a):** [Nome]  
+**Data:** [Data]

@@ -1,0 +1,53 @@
+**Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+**Duradação:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+
+**Materiais:**
+
+* Descrição de um sistema de biblioteca
+* Modelo de tabela de requisitos
+* Papel
+* Lápis
+* Quadro
+
+**Metodologia:**
+
+1. **Introdução** (5 minutos):
+ * Apresente o tema da aula: requisitos funcionais e não funcionais de um sistema de biblioteca.
+ * Explique a importância dos requisitos na definição de um sistema.
+2. **Exposição Dialogada** (15 minutos):
+ * Apresente o modelo de tabela de requisitos e explique como ele é utilizado para registrar requisitos.
+ * Mostre exemplos de requisitos funcionais e não funcionais para um sistema de biblioteca.
+ * Discuta os aspectos importantes dos requisitos, como necessidade, aceitabilidade e atendimento.
+3. **Resolução de Exercícios em Duplas** (20 minutos):
+ * Divida os alunos em duplas e forneça uma descrição de um sistema de biblioteca.
+ * Peça que cada dupla identifique dois requisitos funcionais e dois requisitos não funcionais mensuráveis para o sistema.
+ * Acompanhe as duplas enquanto elas trabalham e ofereça orientação e feedback.
+4. **Resumo e Avaliação** (10 minutos):
+ * Peça que cada dupla apresente seus requisitos e classifique-os como funcionais ou não funcionais.
+ * Avalie os requisitos apresentados e ofereça feedback.
+ * Peça que os alunos redigam uma tabela com os quatro requisitos, sua classificação e um critério verificável de atendimento para cada requisito.
+
+**Tabela de Requisitos:**
+
+| Requisito | Classificação | Critério de Atendimento |
+| --- | --- | --- |
+| Requisito 1 | Funcional | O sistema permitirá que os usuários registrem livros? |
+| Requisito 2 | Não Funcional | O sistema será capaz de lidar com uma quantidade de registros de livros de até 10.000? |
+| Requisito 3 | Funcional | O sistema permitirá que os usuários procure livros por título? |
+| Requisito 4 | Não Funcional | O sistema será capaz de processar requisições em menos de 2 segundos? |
+
+**Avaliação:**
+
+* A tabela de requisitos apresentada pelos alunos será avaliada com base na sua classificação e no critério de atendimento.
+* A avaliação será feita em termos de qualidade e precisão dos requisitos apresentados.
+
+**Expectativas:**
+
+* Os alunos deverão identificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+* Os alunos deverão classificar os requisitos apresentados e justificar a classificação.
+* Os alunos deverão redigir uma tabela com os quatro requisitos, sua classificação e um critério verificável de atendimento para cada requisito.

@@ -1,0 +1,119 @@
+**Plano de Aula – Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+---
+
+**Disciplina:** Sistemas de Informação  
+**Carga horária:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Tema da aula:** Requisitos funcionais e não funcionais de um sistema de biblioteca  
+**Objetivo da aula:**  
+- Identificar e classificar requisitos funcionais e não funcionais de um sistema de biblioteca.  
+- Entender a importância de requisitos funcionais e não funcionais na definição de sistemas.  
+- Desenvolver habilidade de redigir e classificar requisitos para um sistema de biblioteca.
+
+---
+
+### **1. Introdução (10 minutos)**
+
+**Professor:**  
+- Apresenta o tema da aula: "Requisitos funcionais e não funcionais de um sistema de biblioteca".
+- Explica brevemente o que é um sistema de biblioteca: um sistema que permite a gestão de livros, utilizadores, empréstimos, etc.
+- Pergunta: "O que é um requisito?"  
+  - Resposta: "Um requisito é uma condição que o sistema deve satisfazer para funcionar corretamente."
+
+**Perguntas de reflexão (dialogadas):**
+- O que aconteceria se um sistema de biblioteca não tivesse um mecanismo de busca eficiente?
+- Como saber se o sistema é rápido o suficiente para os utilizadores?
+
+**Professor:**  
+- Introduz a diferença entre requisitos **funcionais** e **não funcionais**.
+  - **Funcionais:** O que o sistema deve fazer.  
+  - **Não funcionais:** Como o sistema deve funcionar (desempenho, segurança, usabilidade, etc.).
+
+---
+
+### **2. Descrição do Sistema de Biblioteca (10 minutos)**
+
+**Professor:**  
+- Descreve o sistema de biblioteca com base em alguns componentes:
+  - Cadastro de livros  
+  - Cadastro de utilizadores  
+  - Empréstimo e devolução de livros  
+  - Busca de livros  
+  - Histórico de empréstimos
+
+**Professor:**  
+- Mostra um **modelo de tabela de requisitos** no quadro:
+| Requisito | Tipo | Critério de Verificação |
+|-----------|------|--------------------------|
+| ...       | ...  | ...                      |
+
+**Professor:**  
+- Peça aos alunos que, em duplas, identifiquem dois requisitos funcionais e dois não funcionais, usando papel e lápis.
+
+---
+
+### **3. Resolução de Exercícios em Duplas (20 minutos)**
+
+**Professor:**  
+- Distribui o modelo da tabela de requisitos para as duplas.
+- Explica que cada dupla deve preencher a tabela com **dois requisitos funcionais** e **dois requisitos não funcionais**, com o **tipo** e o **critério de verificação**.
+
+**Professor:**  
+- Acompanha o trabalho das duplas, respondendo dúvidas e orientando.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Professor:**  
+- Peça que as duplas apresentem seus requisitos na frente da classe.
+- O professor e os alunos discutem os requisitos, verificando se:
+  - Os requisitos funcionais estão corretamente identificados.  
+  - Os requisitos não funcionais são mensuráveis e específicos.  
+  - O critério de verificação é claro e verificável.
+
+**Professor:**  
+- Comentários finais sobre a importância de definir requisitos claramente para a construção de sistemas.
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Professor:**  
+- Cada aluno recebe um modelo de tabela de requisitos para preencher.
+- Os alunos devem entregar a tabela com os **dois requisitos funcionais** e **dois requisitos não funcionais**, com classificação e critério verificável.
+
+**Professor:**  
+- Avalia a tabela com base na:
+  - Corretude dos requisitos.  
+  - Correto uso de classificação (funcional/não funcional).  
+  - Clareza do critério de verificação.
+
+---
+
+### **Material Utilizado:**
+
+- Quadro branco  
+- Papel e lápis  
+- Modelo de tabela de requisitos  
+- Descrição do sistema de biblioteca
+
+---
+
+### **Referências (opcional):**
+
+- **Boehm, B.** *Software Engineering: Theory and Practice*.  
+- **Sommerville, I.** *Software Engineering*.  
+- **Winston, J.** *Software Requirements: Specifications, Testing, and Analysis*.  
+
+---
+
+**Observações:**  
+- A aula é interativa, com atividades em duplas e apresentações.  
+- O objetivo é que os alunos compreendam a diferença entre requisitos funcionais e não funcionais e saibam aplicá-los em um contexto real.  
+- Os alunos devem entregar a tabela de requisitos para ser avaliada.
+
+--- 
+
+**Fim da aula.**

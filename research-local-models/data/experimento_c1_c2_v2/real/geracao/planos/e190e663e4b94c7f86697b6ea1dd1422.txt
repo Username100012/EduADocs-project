@@ -1,0 +1,102 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**
+
+**Nível de Ensino: Graduação em Computação**
+
+**Duração da Aula:** 50 minutos
+
+**Objetivos**
+
+- Entender a estrutura básica de funções com parâmetros e retorno em Python.
+- Implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+- Utilizar a exposição dialogada para explicar conceitos e resolver exercícios.
+- Utilizar a resolução de exercícios em duplas para aplicar o conhecimento aprendido.
+
+**Análise de Exemplo**
+
+Exemplo de função com parâmetros e retorno:
+
+```
+def calcular_media(notas):
+    # Verificar se as notas são números reais
+    if not all(isinstance(nota, (int, float)) for nota in notas):
+        raise ValueError("Notas não são números reais")
+
+    # Calcular a média
+    media = sum(notas) / len(notas)
+
+    return media
+```
+
+Exemplo de chamada à função e demonstração de valores:
+
+```
+notas = [80, 70, 90]
+media = calcular_media(notas)
+print(f"A média é: {media}")
+```
+
+**Plano de Ação**
+
+1. **Início da Aula (5 minutos)**
+
+    - Introdução: Explicar o contexto de funções com parâmetros e retorno em Python.
+    - Exemplo de função simples: `def soma(x, y): return x + y`
+    - Explicar o que faz com que a função seja executada.
+
+2. **Exposição Dialogada (15 minutos)**
+
+    - Explicar a estrutura básica de uma função em Python, incluindo:
+
+        - Parâmetros: `def soma(x, y):` recebem dois argumentos `x` e `y`
+        - Retorno: `return x + y` retorna a soma dos dois argumentos
+        - Passagem de valores: `soma(2, 3)` chama a função com argumentos `2` e `3`
+    - Exemplo de chamada à função:
+
+        ```
+        def soma(x, y):
+            return x + y
+        chamada = soma(2, 3)
+        print(chamada)
+        ```
+    - Explicar como a função se comporta quando o usuário muda a entrada de dados.
+
+3. **Ejercício de Exposição Dialogada (15 minutos)**
+
+    - Exibir um quadro com exemplos de funções com parâmetros e retorno.
+    - Inserir exemplos de funções simples e chamar a função em duplas.
+    - Perguntas ao estudo: qual é a função correta para calcular a soma de 5 números?
+
+4. **Exposição Dialogada e Resolução de Exercícios (15 minutos)**
+
+    - Explicar como resolver exercícios de funções com parâmetros e retorno.
+    - Exemplo de exercício: calcular a média de uma lista de notas.
+
+5. **Resolução de Exercícios em Duplas (15 minutos)**
+
+    - Aprender a chamar uma função em duplas.
+    - Exemplo de exercício: calcular a média de uma lista de notas com duplas de chamada.
+
+6. **Conclusão e Avaliação (10 minutos)**
+
+    - Conclusão: revisar o que foi aprendido.
+    - Avaliação: entregar a função implementada e demonstrar três chamadas com argumentos e valores de retorno.
+
+**Exemplo de Vídeo de Exposição Dialogada**
+
+```
+[Exposição Dialogada]
+- A função `soma(x, y)` recebe dois argumentos `x` e `y` e retorna a soma deles.
+- Para chamar a função, use `soma(2, 3)`.
+- A função calcular_media recebe três notas como parâmetros e retorna a média aritmética.
+- Para calcular a média, use a função `calcular_media(notas)`.
+- Exemplo de chamada à função `calcular_media` e demonstração de valores.
+```
+
+**Exemplo de Vídeo de Resolução de Exercícios**
+
+```
+[Resolução de Exercícios]
+- Para calcular a média de uma lista de notas, use a função `calcular_media(notas)`.
+- Para chamar a função em duplas, use `calcular_media([80, 70, 90])`.
+- Exemplo de exercício: calcular a média de uma lista de notas com duplas de chamada.
+```

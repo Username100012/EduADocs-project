@@ -1,0 +1,119 @@
+## Plano de Aula: Testes Unitários em Python para Funções de Cálculo de Desconto
+
+**Disciplina:** Estrutura de Dados / Programação Orientada a Objetos / Engenharia de Software (Ajustar conforme a disciplina real)
+**Público-Alvo:** Graduandos em Computação
+**Tópico:** Testes Unitários (Unit Testing) em Python
+**Duração:** 50 minutos
+**Recursos:** Computador com Python 3, ambiente de desenvolvimento (VS Code, PyCharm, etc.), `unittest` module, Quadro/Projetor.
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Geral:** Capacitar os alunos a escrever e executar testes unitários robustos para garantir a corretude funcional de um código Python.
+
+**Específicos (Ao final da aula, o estudante deverá ser capaz de):**
+1. Compreender o conceito e a importância dos testes unitários no desenvolvimento de software.
+2. Identificar casos de teste relevantes (casos regulares e casos de fronteira) para uma função específica.
+3. Implementar testes unitários utilizando o módulo `unittest` do Python para verificar o comportamento da função de cálculo de desconto.
+
+### 2. Conteúdo Programático
+
+1. Introdução ao Teste Unitário (Por que testar?).
+2. Revisão da Função de Cálculo de Desconto e seu Contrato.
+3. Estrutura básica do `unittest` em Python.
+4. Implementação de testes para casos de sucesso e cenários de borda.
+
+### 3. Metodologia de Ensino
+
+* **Exposição Dialogada (Teoria e Demonstração):** 20 minutos
+* **Resolução de Exercícios em Duplas (Prática Guiada):** 25 minutos
+* **Conclusão e Avaliação (Feedback):** 5 minutos
+
+---
+
+### 4. Plano Detalhado da Aula (Cronograma de 50 Minutos)
+
+| Tempo Estimado | Atividade | Metodologia | Detalhes da Interação |
+| :---: | :--- | :--- | :--- |
+| **0-5 min** | **Introdução e Quebra-Gelo** | Exposição Dialogada | Apresentar o problema: "Como garantimos que nosso código funciona corretamente sem depender de testes manuais repetitivos?" Definir o foco: Teste Unitário. |
+| **5-15 min** | **Conceituação e Contrato** | Exposição Dialogada (Quadro) | **Conceito:** O que é uma "unidade" de teste? Definição de *Assert* (afirmação). **Contrato:** Apresentar a função de cálculo de desconto (Exemplo: Se o valor for > R\$1000, desconto de 10%; se for entre R\$500 e R\$1000, desconto de 5%; caso contrário, 0%). **Importância dos Casos de Fronteira** (Ex: R\$500.00, R\$1000.00, R\$1000.01). |
+| **15-20 min** | **Demonstração Técnica (Mão na Massa)** | Exposição Dialogada (Computador) | Apresentar o esqueleto do `unittest`. Demonstrar como importar a função e como usar `self.assertEqual(resultado_esperado, resultado_obtido)`. Executar um teste simples. |
+| **20-45 min** | **Prática em Duplas: Implementação dos Testes** | Resolução de Exercícios em Duplas | Distribuir o código da função de desconto (sem testes). Os alunos trabalham em duplas, implementando testes para: **1. Caso Regular** (Ex: Valor de R\$1500, esperado 10% de desconto). **2. Caso de Fronteira** (Ex: Valor de R\$500.00 ou R\$1000.00, testando a transição de desconto). Circulação do professor para tirar dúvidas. |
+| **45-50 min** | **Conclusão e Avaliação** | Apresentação Rápida/Instrução | Solicitar que 1 ou 2 duplas demonstrem seus testes executados. **Definir a entrega:** O aluno deve submeter o arquivo de teste, juntamente com uma breve explicação (em texto ou oral) detalhando: *a) O valor esperado para o caso regular.* *b) O valor esperado para o caso de fronteira.* *c) O resultado real obtido.* |
+
+---
+
+### 5. Detalhamento dos Materiais e Pré-requisitos
+
+#### A. Função de Cálculo de Desconto (Exemplo de Contrato)
+
+O professor deve fornecer o seguinte código base (ou similar):
+
+```python
+def calcular_desconto(valor_total: float) -> float:
+    """
+    Calcula o valor do desconto aplicado a um total de compra.
+
+    Contrato:
+    - Valor < 500: Desconto 0%
+    - 500 <= Valor <= 1000: Desconto 5%
+    - Valor > 1000: Desconto 10%
+
+    Retorna o valor do desconto em Reais.
+    """
+    if valor_total >= 1000:
+        return valor_total * 0.10
+    elif valor_total >= 500:
+        return valor_total * 0.05
+    else:
+        return 0.0
+```
+
+#### B. Estrutura do Teste Unitário (Demonstração)
+
+O professor deve guiar a criação de um arquivo de teste (ex: `test_desconto.py`):
+
+```python
+import unittest
+# Importando a função que queremos testar
+from meu_modulo import calcular_desconto 
+
+class TestCalculoDesconto(unittest.TestCase):
+
+    def test_caso_regular_alto(self):
+        # Caso Regular: Valor > 1000 (Deverá ser 10%)
+        valor = 1500.00
+        desconto_esperado = 150.00 # 1500 * 0.10
+        self.assertEqual(calcular_desconto(valor), desconto_esperado)
+
+    def test_caso_fronteira_inferior(self):
+        # Caso de Fronteira: Valor exatamente 500 (Deverá ser 5%)
+        valor = 500.00
+        desconto_esperado = 25.00 # 500 * 0.05
+        self.assertEqual(calcular_desconto(valor), desconto_esperado)
+
+    def test_caso_fronteira_superior(self):
+        # Caso de Fronteira: Valor exatamente 1000 (Deverá ser 5%)
+        valor = 1000.00
+        desconto_esperado = 50.00 # 1000 * 0.05
+        self.assertEqual(calcular_desconto(valor), desconto_esperado)
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+### 6. Avaliação
+
+**Forma de Avaliação:** Entrega e Execução de Código + Relatório Breve.
+
+**Critérios de Sucesso:** O estudante deve apresentar um script de teste que execute com sucesso (todos os testes passam) e fornecer a documentação solicitada:
+
+1. **Código de Teste:** O arquivo `.py` contendo os testes unitários.
+2. **Explicação (Relatório):**
+    * **Caso Regular:** Qual valor foi testado e qual o valor esperado (justificando o cálculo).
+    * **Caso de Fronteira:** Qual valor de fronteira foi testado e qual o valor esperado (justificando a transição de regra).
+    * **Resultado Obtido:** Confirmar que o teste passou (`PASSED`).
+
+---
+*Nota ao Professor: O sucesso desta aula depende da clareza na distinção entre "Caso Regular" (o fluxo normal de negócios) e "Caso de Fronteira" (os limites definidos no contrato, como $X$, $X-1$ ou $X+1$). Utilize o quadro para desenhar os "limites" da função.*

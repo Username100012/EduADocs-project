@@ -1,0 +1,106 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** Requisitos funcionais e não funcionais de um sistema de biblioteca  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas.  
+**Materiais:** Descrição de um sistema de biblioteca, modelo de tabela de requisitos, papel, lápis e quadro.  
+**Avaliação:** Entrega de uma tabela com os quatro requisitos, sua classificação e um critério verificável de atendimento para cada requisito.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+- **Objetivo da aula:** Introduzir os conceitos de requisitos funcionais e não funcionais no contexto de sistemas de software.
+- **Contextualização:**  
+  - O sistema de biblioteca é um exemplo de sistema de informação que requer uma grande quantidade de requisitos para funcionar corretamente.
+  - Os requisitos podem ser classificados em dois tipos principais: funcionais e não funcionais.
+- **Pergunta inicial para estimular o pensamento:**  
+  *"Qual a diferença entre um requisito que diz o que o sistema deve fazer e um que diz como ele deve fazer?"*
+
+---
+
+### **2. Conteúdo Teórico (10 minutos)**
+
+#### **2.1 Requisitos Funcionais**
+- Definem o que o sistema deve fazer.
+- São específicos, mensuráveis e podem ser verificados.
+- Exemplos:  
+  - "O sistema deve permitir que os usuários busquem livros por título, autor ou assunto."  
+  - "O sistema deve permitir a devolução de livros com data de devolução prevista."
+
+#### **2.2 Requisitos Não Funcionais**
+- Definem como o sistema deve se comportar, não o que ele deve fazer.
+- São mais genéricos e podem ser mensuráveis ou não.
+- Exemplos:  
+  - "O sistema deve ter uma resposta de no máximo 2 segundos para buscas."  
+  - "O sistema deve ser compatível com navegadores modernos, como Chrome, Firefox e Edge."
+
+#### **2.3 Requisitos Mensuráveis**
+- São requisitos que podem ser verificados por meio de critérios objetivos.
+- Exemplo:  
+  - "O sistema deve suportar pelo menos 100 usuários simultâneos sem falhas."
+
+---
+
+### **3. Atividade Prática em Duplas (25 minutos)**
+
+#### **3.1 Distribuição de Materiais**
+- Cada dupla recebe uma descrição de um sistema de biblioteca (exemplo: sistema de empréstimo e devolução, gestão de livros, cadastro de usuários, etc.).
+- Cada dupla também recebe um modelo de tabela de requisitos.
+
+#### **3.2 Instruções para a Atividade**
+- Cada dupla deve identificar:
+  - **Dois requisitos funcionais:** O que o sistema deve fazer.
+  - **Dois requisitos não funcionais mensuráveis:** Como o sistema deve se comportar, com critérios verificáveis.
+- Cada requisito deve ser:
+  - Redigido em linguagem clara e objetiva.
+  - Classificado como funcional ou não funcional.
+  - Com um critério de verificação mensurável.
+
+#### **3.3 Supervisão e Acompanhamento**
+- O professor circula entre as duplas para orientar e esclarecer dúvidas.
+- Incentiva o diálogo entre os alunos e a troca de ideias.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+- Cada dupla apresenta os quatro requisitos identificados.
+- O professor e os colegas comentam sobre a clareza, a mensurabilidade e a classificação dos requisitos.
+- O professor ressalta pontos importantes:
+  - Requisitos funcionais devem ser específicos e mensuráveis.
+  - Requisitos não funcionais devem ter critérios objetivos para verificação.
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+- **Entrega da Tabela:** Cada aluno entrega uma tabela com os quatro requisitos, classificados e com critérios de verificação.
+- **Critérios de Avaliação:**
+  - **Clareza e precisão dos requisitos.**
+  - **Correção da classificação (funcional/não funcional).**
+  - **Mensurabilidade dos requisitos não funcionais.**
+  - **Critérios verificáveis.**
+
+---
+
+### **6. Encerramento (5 minutos)**
+
+- **Resumo da aula:** Reforçar a importância de identificar e classificar corretamente os requisitos em projetos de software.
+- **Pergunta reflexiva:**  
+  *"Por que é importante que os requisitos não funcionais sejam mensuráveis em um sistema de software?"*
+- **Aviso para a próxima aula:**  
+  *"Na próxima aula, vamos explorar o ciclo de vida de requisitos e como priorizar os requisitos em um sistema."*
+
+---
+
+### **7. Recursos Complementares (opcional)**
+
+- **Exemplos de requisitos para sistemas de biblioteca:**  
+  - Funcional: "O sistema deve permitir a visualização de informações sobre livros emprestados."
+  - Não funcional mensurável: "O sistema deve garantir que os usuários possam efetuar login em até 3 segundos."
+
+---
+
+**Observação:** A atividade pode ser adaptada para incluir ferramentas digitais, como planilhas online ou softwares de gestão de requisitos, conforme a disponibilidade de recursos tecnológicos.

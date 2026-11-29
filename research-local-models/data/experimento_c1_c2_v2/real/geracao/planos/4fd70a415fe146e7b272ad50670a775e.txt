@@ -1,0 +1,125 @@
+# Plano de Aula: Listas em Python (Nível Graduação)
+
+**Tópico:** Manipulação de Listas – Filtragem e Preservação de Ordem  
+**Público-alvo:** Alunos de Computação (Graduação)  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada seguida de resolução colaborativa em duplas.
+
+---
+
+## 1. Objetivos de Aprendizagem
+
+No final desta aula, o aluno será capaz de:
+*   Compreender a semântica e sintaxe básica das listas em Python (iteração e estruturas condicionais).
+*   Identificar padrões dentro de sequências numéricas para aplicar lógica de filtragem.
+*   Construir algoritmos que preservem a ordem original dos elementos ao extrair subconjuntos baseados em critérios específicos (números pares).
+*   Avaliar o comportamento de algoritmos com casos limites (lista vazia, sem correspondência, entradas repetidas).
+
+---
+
+## 2. Recursos Necessários
+
+*   Computadores individuais para cada dupla (com Python 3 instalado e ambiente de desenvolvimento, ex.: VS Code, PyCharm ou Jupyter).
+*   Quadro branco (ou quadro digital) com projetor.
+*   Lista de exemplos impressa ou projetada no quadro.
+*   Folha de exercícios estruturada para as duplas.
+
+---
+
+## 3. Roteiro da Aula (50 Minutos)
+
+### Fase 1: Exposição Dialogada e Conceitos Fundamentais (20 minutos)
+
+**Objetivo:** Introduzir o conceito de lista, iterar sobre ela e aplicar condicionais dentro de um loop para filtragem.
+
+**Atividade do Professor (Iniciação):**
+O professor escreve no quadro a lista `lista_exemplo = [1, 3, 5, 7, 9]` e pergunta: *"Como selecionamos apenas os números pares desta lista sem criar uma cópia manual?"*.
+
+**Diálogo Guiado:**
+1.  **Questão sobre Iteração:** O professor pede a um aluno que explique como acessar cada elemento sequencialmente. (Resposta esperada: `for x in lista:` ou `range(len(lista))`).
+2.  **Lógica de Decisão:** Discute-se a necessidade do operador módulo (`%`). Verifica-se conjuntamente o conceito de divisibilidade por 2. O professor escreve no quadro: `if numero % 2 == 0:`.
+3.  **Construção da Solução (Pseudo-código):** O professor desenha o fluxo no quadro:
+    *   Criar uma nova lista vazia (`resultados = []`).
+    *   Percorrer a lista original.
+    *   Se o elemento for par, adicioná-lo à lista de resultados.
+    *   Esclarecer que **não** devemos alterar a lista original durante a iteração para evitar erros de índice (comentário importante sobre estabilidade da ordem).
+
+**Exemplo Prático no Quadro:**
+O professor demonstra a sintaxe exata:
+```python
+lista_origem = [10, 23, 45, 68, 91]
+lista_pares = []
+
+for numero in lista_origem:
+    if numero % 2 == 0:
+        lista_pares.append(numero)
+
+print(lista_pares) # Saída esperada: [10, 68]
+```
+O professor enfatiza que a ordem `[10, 68]` mantém a sequência relativa de `10` aparecendo antes de `68` na original.
+
+### Fase 2: Resolução de Exercícios em Duplas (25 minutos)
+
+**Objetivo:** Aplicar o conhecimento adquirido e lidar com cenários complexos.
+
+**Organização:** Os alunos formam duplas. Cada dupla recebe uma tarefa específica baseada nos casos de teste definidos na avaliação final, mas resolvida como um exercício prático no editor de código.
+
+**Instruções para as Duplas:**
+1.  No ambiente de Python 3, criar uma função chamada `filtrar_pares`.
+2.  A função deve receber uma lista de inteiros e retornar uma nova lista contendo apenas os pares.
+3.  **Desafio da Dupla A:** Testar com listas normais e verificar se a ordem está preservada.
+4.  **Desafio da Dupla B (Casos Limite):** Criar testes mentais ou rápidos no código para simular:
+    *   Lista vazia (`[]`).
+    *   Lista sem números pares (`[1, 3, 5]`).
+    *   Lista com muitos valores repetidos (`[2, 4, 2, 6, 2]`).
+
+**Circulação e Monitoramento:**
+O professor circula pela sala, verificando:
+*   Se os alunos estão usando `append` corretamente.
+*   Se estão entendendo a importância de inicializar a lista de destino como vazia antes do loop.
+*   Auxílio pontual na sintaxe se houver bloqueios.
+
+### Fase 3: Avaliação e Encerramento (5 minutos)
+
+**Objetivo:** Validação formal dos resultados e feedback imediato.
+
+**Procedimento:**
+1.  **Entrega de Código:** Cada dupla projeta ou compartilha a tela com o código completo da função `filtrar_pares`.
+2.  **Execução dos Casos Específicos:** O professor solicita que as duplas rodem explicitamente os três cenários obrigatórios mencionados no plano:
+    *   `filtrar_pares([])` $\rightarrow$ Deveria retornar `[]`.
+    *   `filtrar_pares([1, 3, 5])` $\rightarrow$ Deveria retornar `[]`.
+    *   `filtrar_pares([2, 4, 2, 6, 2])` $\rightarrow$ Deveria retornar `[2, 4, 2, 6, 2]` (ordem preservada, repetidos mantidos).
+3.  **Demonstração:** Um aluno de cada dupla explica verbalmente o resultado esperado e por que o código produziu esse resultado. O professor corrige eventuais erros de sintaxe ou lógica em tempo real.
+
+---
+
+## 4. Critérios de Avaliação
+
+A avaliação será formativa e baseada na entrega do código funcional pelos alunos. Os critérios são:
+
+1.  **Corretude da Lógica (50%):** O código deve iterar corretamente sobre a entrada, verificar a condição de paridade (`%`) e adicionar apenas os elementos válidos.
+2.  **Preservação de Ordem (30%):** O resultado final deve manter exatamente a ordem em que os pares apareceram na lista original (ex: se `2` aparece antes de `6`, `2` deve vir antes de `6` no resultado).
+3.  **Manejo de Casos Limite (20%):** O código não pode causar erros (`Traceback`) ou retornar dados incorretos quando a entrada é vazia, contém apenas ímpares ou possui repetições.
+
+**Exemplo de Caso de Sucesso:**
+```python
+def filtrar_pares(lista):
+    novos = []
+    for x in lista:
+        if x % 2 == 0:
+            novos.append(x)
+    return novos
+
+# Testes solicitados na aula
+print(filtrar_pares([]))           # Esperado: []
+print(filtrar_pares([1, 3, 5]))   # Esperado: []
+print(filtrar_pares([2, 4, 2, 6])) # Esperado: [2, 4, 2, 6]
+```
+
+---
+
+## 5. Observações Pedagógicas
+
+*   **Contexto Profissional:** Ressalte-se durante a aula que, em desenvolvimento de software real, manipular listas (arrays) é uma das tarefas mais frequentes. A eficiência da operação `append` dentro de um loop é fundamental para aplicações com grandes volumes de dados.
+*   **Erros Comuns Antecipados:** Alertar os alunos sobre o erro comum de tentar fazer `lista.pop()` ou modificar a lista original enquanto se itera, o que pode causar pular elementos ou erros de índice desalinhado.
+*   **Flexibilidade:** Se as duplas tiverem dificuldade em implementar o loop tradicional (`for`), o professor pode sugerir brevemente como usar listas compreensivas (list comprehensions) como alternativa moderna, mas mantendo a lógica central da mesma forma.

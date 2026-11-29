@@ -1,0 +1,47 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá implementar uma estrutura if/elif/else que classifique um número inteiro como positivo, negativo ou zero.
+
+**Duração da Aula:** 50 minutos
+
+**Metodologia:**
+
+1. **Esposta Dialogada**: Explica os conceitos básicos de estruturas condicionais em Python, apresentando exemplos simples e as principais características da estrutura if/elif/else.
+2. **Exercícios em Duplas**: Participe de exercícios em duplas para praticar a implementação da estrutura if/elif/else com exemplos reais.
+3. **Execução e Avaliação**: Demonstra a execução do código com números positivos, negativos e zero.
+
+**Materiais Necessários:**
+
+* Computador com Python 3 instalado
+* Editor de código (como PyCharm ou Visual Studio Code)
+* Enunciado do problema e quadro de trabalho
+
+**Itens de Atividade:**
+
+### Exercício 1: Implementação da Estrutura if/elif/else
+
+1. Escreva uma função que aceite um número inteiro como entrada e return o tipo de número (positivo, negativo ou zero).
+2. Implemente a função usando if/elif/else.
+
+### Exercício 2: Implementação da Estrutura if/elif/else
+
+1. Escreva uma função que aceite um número inteiro como entrada e return um valor de ação baseado na condição da entrada (positivo, negativo ou zero).
+2. Implemente a função usando if/elif/else.
+
+### Exercício 3: Execução e Avaliação
+
+1. Participe de um exercício em duplas para implementar a estrutura if/elif/else com um número positivo, negativo e zero.
+2. Demonstre sua execução com um número positivo, negativo e zero.
+3. Receba feedback e orientação do professor.
+
+**Metodologia de Avaliação:**
+
+1. Entrega do código implementado na Exercício 1 e Exercício 2.
+2. Demonstra execução e apresentação do código na Exercício 3.
+3. Receba feedback e orientação do professor.
+
+**Conclusão:**
+
+Ao final da aula, o estudante deverá ter uma compreensão sólida dos conceitos básicos de estruturas condicionais em Python e poderá implementar uma estrutura if/elif/else que classifique um número inteiro como positivo, negativo ou zero.

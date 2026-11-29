@@ -1,0 +1,91 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+
+---
+
+### **Objetivo da Aula**  
+Ao final da aula, o estudante deverá:  
+1. Compreender a diferença entre requisitos funcionais e não funcionais.  
+2. Identificar e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.  
+3. Desenhar e preencher uma tabela com os requisitos, sua classificação e um critério verificável de atendimento.  
+
+---
+
+### **Material Necessário**  
+- Quadro branco  
+- Papel e lápis  
+- Modelo de tabela de requisitos (fornecido ou impresso)  
+
+---
+
+### **Estrutura da Aula**
+
+#### **1. Exposição (10 minutos)**  
+**Início (3 minutos):**  
+- Salve: “Hoje vamos falar sobre os requisitos de um sistema de biblioteca – quais são e quais servem para quê?”  
+- Mostre o quadro com a frase: *“Tudo que o sistema precisa fazer (requisitos funcionais) e como ele deve ser (requisitos não funcionais).”*  
+
+**Debate (7 minutos):**  
+- Pergunta 1: “Se um sistema de biblioteca precisa permitir que um aluno consulte livros, qual é esse requisito? Funcional ou não funcional?”  
+- Pergunta 2: “Se o sistema deve carregar rápido, qual requisito não funcional é esse?”  
+
+**Definições (3 minutos):**  
+- **Requisito funcional:** O que o sistema deve fazer.  
+- **Requisito não funcional:** Como o sistema deve fazer.  
+- Exemplo funcional: “O sistema deve permitir o busca por livros por título.”  
+- Exemplo não funcional: “O sistema deve responder em no máximo 2 segundos.”  
+
+**Modelo de Tabela (3 minutos):**  
+- Apresente uma tabela em quadro ou papel:  
+
+| ID | Requisito | Funcional/NF | Critério de Atendimento |  
+|----|-----------|----------------|--------------------------|  
+| 1  |             |                |                          |  
+
+---
+
+#### **2. Atividade em Duplas (20 minutos)**  
+- Distribua o papel e o lápis.  
+- Forme duplas e explique a tarefa:  
+  > “Cada dupla deve gerar **dois requisitos funcionais** e **dois requisitos não funcionais** para o sistema de biblioteca. Em seguida, preencha a tabela com os requisitos, sua classificação (funcional/NF) e um **critério verificável** de atendimento.”  
+
+**Desafio:**  
+- Requisito funcional: “O sistema permite que um aluno reserve um livro.”  
+- Requisito funcional: “O sistema gera um relatório semanal de empréstimos.”  
+- Requisito não funcional: “A busca por livros por título leva no máximo 2 segundos.”  
+- Requisito não funcional: “O sistema está disponível 24 horas por dia, 7 dias por semana.”  
+
+**Orientação:**  
+- Circule entre as mesas e verifique se os critérios de atendimento são **mensuráveis** (ex: “no máximo 2 segundos”, “7 dias por semana”).  
+
+---
+
+#### **3. Conclusão (8 minutos)**  
+- Peça que uma dupla apresente seus requisitos e a tabela completa.  
+- Destaque a importância dos **critérios verificáveis** na avaliação.  
+- Resuma:  
+  - Requisitos funcionais = o que o sistema **faz**.  
+  - Requisitos não funcionais = como o sistema **faz**.  
+  - Todos devem ter critérios mensuráveis para serem avaliados.  
+
+---
+
+### **Avaliação**  
+- **Tabela entregue:** 4 requisitos corretamente classificados (2 funcionais, 2 não funcionais) com critérios verificáveis.  
+- **Critério de sucesso:**  
+  - Tabela completa e preenchida.  
+  - Critérios mensuráveis e claros.  
+  - Classificação correta.  
+
+---
+
+### **Resumo da Tarefa para o Aluno**  
+> Ao final da aula, você deve entregar uma tabela com:  
+> 1. Dois requisitos funcionais (o que o sistema faz).  
+> 2. Dois requisitos não funcionais (como o sistema faz).  
+> 3. Para cada requisito, um critério verificável de atendimento (ex: “em até 2 segundos”, “24h/7d”).  
+
+---  
+**Fim da aula.**

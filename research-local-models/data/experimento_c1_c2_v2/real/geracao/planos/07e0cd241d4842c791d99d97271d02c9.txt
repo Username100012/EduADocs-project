@@ -1,0 +1,138 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** Funções com parâmetros e retorno em Python  
+**Nível de Ensino:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Computador com Python 3, editor de código, conjuntos de notas de exemplo, quadro  
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Relembrar o conceito de funções em Python e introduzir os conceitos de parâmetros e retorno.
+
+**Atividade:**
+- Iniciar com uma pergunta: *"O que é uma função em Python?"*
+- Recordar que uma função é um bloco de código reutilizável que executa uma tarefa específica.
+- Introduzir o conceito de **parâmetros** (dados que a função recebe) e **retorno** (valor que a função devolve após sua execução).
+
+**Exemplo simples:**
+```python
+def saudacao(nome):
+    print(f"Olá, {nome}!")
+saudacao("João")
+```
+
+---
+
+### **2. Aula Teórica (10 minutos)**
+
+**Tópico:** Funções com parâmetros e retorno
+
+**Conteúdo:**
+
+- **Parâmetros:** São valores que uma função recebe para serem processados. Eles são definidos na declaração da função.
+- **Retorno:** O resultado da execução da função, que pode ser retornado usando a palavra-chave `return`.
+
+**Exemplo:**
+```python
+def media_aritmetica(nota1, nota2, nota3):
+    return (nota1 + nota2 + nota3) / 3
+```
+
+**Explicação:**
+- A função `media_aritmetica` recebe três parâmetros: `nota1`, `nota2`, e `nota3`.
+- Calcula a média aritmética e retorna o resultado.
+
+**Pergunta para reflexão:**
+*"Por que é importante usar funções para cálculos repetitivos?"*
+
+---
+
+### **3. Resolução em Duplas (20 minutos)**
+
+**Objetivo:** Implementar a função `media_aritmetica` e testá-la com exemplos.
+
+**Atividade:**
+
+- Dividir a turma em duplas.
+- Cada dupla receberá um conjunto de exemplos de notas.
+- As duplas devem:
+  1. Implementar a função `media_aritmetica(nota1, nota2, nota3)`.
+  2. Testar a função com três conjuntos de notas.
+  3. Demonstrar três chamadas da função com seus argumentos e valores de retorno.
+
+**Exemplos sugeridos:**
+1. `media_aritmetica(7.5, 8.0, 9.0)` → retorno: 8.166666...
+2. `media_aritmetica(5.0, 6.0, 7.0)` → retorno: 6.0
+3. `media_aritmetica(4.5, 4.0, 5.0)` → retorno: 4.5
+
+**Acompanhamento do professor:**
+- Circular pela sala para ajudar as duplas.
+- Orientar sobre a sintaxe correta e o uso da função `print()` para exibição de resultados.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Compartilhar e discutir as soluções das duplas.
+
+**Atividade:**
+- Pedir que algumas duplas apresentem suas soluções.
+- Comparar as respostas e corrigir eventuais erros.
+- Destacar boas práticas, como:
+  - Uso de `return` para evitar impressões dentro da função.
+  - Organização do código.
+  - Comentários explicativos (opcional, mas recomendado).
+
+**Discussão:**
+- *"O que acontece se um dos parâmetros for uma string em vez de um número?"*
+- *"Como podemos generalizar essa função para aceitar mais notas?"*
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Objetivo:** Verificar se o estudante compreendeu o conteúdo e pode aplicá-lo.
+
+**Atividade:**
+- Cada estudante deve entregar:
+  - A implementação da função `media_aritmetica`.
+  - Três chamadas da função com seus argumentos e valores de retorno.
+
+**Exemplo de resposta esperada:**
+```python
+def media_aritmetica(nota1, nota2, nota3):
+    return (nota1 + nota2 + nota3) / 3
+
+print(media_aritmetica(7.5, 8.0, 9.0))  # Saída: 8.166666...
+print(media_aritmetica(5.0, 6.0, 7.0))  # Saída: 6.0
+print(media_aritmetica(4.5, 4.0, 5.0))  # Saída: 4.5
+```
+
+---
+
+### **6. Encerramento (5 minutos)**
+
+**Resumo:**
+- Funções permitem organizar e reutilizar código.
+- Parâmetros são dados de entrada para uma função.
+- O retorno é o resultado da execução da função.
+
+**Questão reflexiva:**
+*"Como você aplicaria a função `media_aritmetica` em um sistema de notas de uma disciplina?"*
+
+**Avaliação:**
+- A entrega da função e das chamadas será considerada na avaliação da aula.
+- A participação nas duplas e discussões será avaliada conforme o desempenho.
+
+---
+
+**Referências:**
+- Livro "Python Crash Course" – Eric Matthes
+- Documentação oficial do Python: https://docs.python.org/3/tutorial/index.html
+
+--- 
+
+Se desejar, posso adaptar este plano para aulas subsequentes ou integrar ações práticas como a criação de um programa completo que utilize essa função.

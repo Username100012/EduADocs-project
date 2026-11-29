@@ -1,0 +1,82 @@
+**Plano de Aula: Listas em Python**
+
+**Objetivo:** Ao final da aula, o estudante construirá uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+**Duração:** 50 minutos
+
+**Nível de Ensenho:** Graduação em Computação
+
+**Materiais:**
+
+* Computador com Python 3
+* Editor de código (por exemplo, PyCharm, VSCode)
+* Listas de exemplo
+* Quadro para anotações
+
+**Aula:**
+
+**Introdução (5 minutos)**
+
+* Apresente-se e explique o objetivo da aula.
+* Peça aos alunos se já conhecem listas em Python.
+* Faça uma breve revisão das listas e como elas são utilizadas em Python.
+
+**Exemplo de Lista em Python (5 minutos)**
+
+* Mostre um exemplo de lista em Python, por exemplo:
+```python
+meus_numeros = [1, 3, 5, 7, 9, 11, 13]
+```
+* Explique o que é uma lista e como ela é utilizada em Python.
+* Peça aos alunos para repetir a lista.
+
+**Filtrando Números Pares (15 minutos)**
+
+* Mostre a seguinte lista:
+```python
+meus_numeros_par = [2, 4, 6, 8, 10]
+```
+* Explique que podemos criar uma lista com apenas os números pares de uma lista original.
+* Mostre a seguinte linha de código:
+```python
+meus_numeros_par = [num for num in meus_numeros if num % 2 == 0]
+```
+* Explique o que é a sintaxe `for` e como ela é utilizada em Python.
+* Explique que o operador `%` é utilizado para obter o resto de uma divisão.
+* Explique que se o resto for igual a 0, então o número é par.
+
+**Exercícios em Duplas (20 minutos)**
+
+* Divida os alunos em duplas e forneça a seguinte tarefa:
+ + Crie uma lista com 5 números pares e 3 números impares.
+ + Mostre a lista original e a lista com apenas os números pares.
+ + Peça aos alunos para trabalhar em dupla para resolver o problema.
+ + Circule pelas duplas para ajudar e fornecer feedback.
+
+**Demonstração e Avaliação (10 minutos)**
+
+* Peça aos alunos que demonstrem os resultados para as seguintes listas:
+ + Lista vazia
+ + Lista sem números pares
+ + Lista com valores repetidos
+* Avalie a entrega de código e os resultados demonstrados.
+
+**Conclusão (5 minutos)**
+
+* Peça aos alunos para refletir sobre o que foi aprendido.
+* Explique que listas são uma ferramenta importante em programação e que são utilizadas em muitos casos.
+* Peça aos alunos para fazer uma pergunta ou comentário sobre a aula.
+
+**Quadro de Aula**
+
+* Quadro com as seguintes informações:
+ + Objetivo da aula: Construir uma lista com apenas os números pares de uma lista de inteiros.
+ + Duração da aula: 50 minutos.
+ + Materiais necessários: Computador com Python 3, editor de código, listas de exemplo, quadro.
+
+**Avaliação**
+
+* Entrega de código: 30 pontos
+* Demonstração de resultados: 20 pontos
+* Participação ativa durante a aula: 20 pontos
+* Qualidade da entrega de código e demonstração: 30 pontos

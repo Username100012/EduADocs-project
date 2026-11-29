@@ -1,0 +1,92 @@
+# Plano de Aula: Estruturas de Repetição em Python (Laço `for`)
+
+**Disciplina:** Introdução à Programação / Algoritmos I  
+**Nível:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Tema:** Implementação de laços `for` para soma acumulada.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a sintaxe e a lógica de funcionamento do comando `for` em Python.
+*   Identificar variáveis de controle, iteração e corpo do laço.
+*   Implementar um algoritmo que utilize um laço `for` para calcular a soma dos inteiros consecutivos de 1 até um limite $N$ fornecido pelo usuário.
+*   Realar o rastreamento (trace) da execução do programa em uma tabela, validando manualmente os resultados para limites específicos (1 e 5).
+
+## 2. Materiais Necessários
+*   Computadores com acesso à internet ou máquina virtual instalada com **Python 3**.
+*   Editor de código (ex: VS Code, Jupyter Notebook, Thonny ou IDLE).
+*   Projetor/Quadro branco para demonstração da sintaxe.
+*   Folha impressa ou digital com o enunciado do problema e modelo da tabela de rastreamento.
+
+---
+
+## 3. Desenvolvimento da Aula (Cronograma de 50 min)
+
+### Fase 1: Introdução e Teoria Dialogada (15 minutos)
+*   **Revisão Rápida (2 min):** O professor inicia perguntando aos alunos como seria calcular a soma $1 + 2 + \dots + N$ sem usar um laço de repetição (método iterativo manual). Isso serve para destacar a necessidade e eficiência dos *loops*.
+*   **Conceito do Laço `for` (5 min):**
+    *   Explicação da sintaxe: `for variavel in range(inicio, fim):`.
+    *   Diferença crucial entre Python 2 (`xrange`) e Python 3 (`range`).
+    *   Conceito de iteração: O que acontece no corpo do laço a cada passo.
+    *   **Exemplo visual no quadro:** Desenhar o fluxo lógico para uma soma simples (inicializar acumulador em 0, percorrer o intervalo).
+*   **Aplicação ao Problema (8 min):**
+    *   Apresentação do desafio: *"Calcule a soma de todos os inteiros de 1 até um número inteiro positivo $N$."*
+    *   O professor escreve no quadro a estrutura básica:
+        ```python
+        numero_limite = int(input("Informe o limite: "))
+        soma = 0
+        # Onde entra o laço?
+        for i in range(...):
+            soma += i
+        print(soma)
+        ```
+    *   **Dialogo Socrático:** O professor pergunta: *"Qual deve ser o argumento do `range` para que possamos somar exatamente até o limite informado?"* (Espera-se a resposta: `range(1, numero_limite + 1)`). Explica-se por que o `+1` é necessário (o `range` não inclui o último valor).
+
+### Fase 2: Prática em Duplas - Resolução de Exercícios (25 minutos)
+*   **Organização:** Os alunos são divididos em duplas e recebem seus computadores.
+*   **Atividade Principal:**
+    1.  Criar um script Python que solicite um número inteiro positivo ao usuário.
+    2.  Implementar o laço `for` correto para calcular a soma de 1 até esse número.
+    3.  Imprimir o resultado final.
+*   **Papel do Professor:** Circular pela sala, observando as duplas, corrigindo erros comuns (como esquecer o `+1` no range ou não inicializar a variável de soma) e orientando sem dar o código pronto.
+*   **Desafio Opcional (para grupos que terminarem rápido):** Modificar o código para ler o limite diretamente de uma lista pré-definida `[1, 5, 10]` e imprimir as somas correspondentes a cada um.
+
+### Fase 3: Avaliação e Rastreamento (8 minutos)
+*   **Instrução:** Antes de entregar o código final, os alunos devem preencher uma tabela de rastreamento (Trace Table) no papel ou no terminal para validar a lógica manualmente.
+*   **Requisitos da Tabela:**
+    *   Colunas: `Iteração (i)`, `Valor Atual de Soma`.
+    *   Linhas: Executar mentalmente o código para os limites de entrada **1** e **5**.
+    *   Verificar se o resultado manual bate com a lógica do laço.
+*   **Entrega:** As duplas submetem via repositório (Git) ou upload no sistema da disciplina:
+    1.  O arquivo `.py` com o código funcional.
+    2.  Uma imagem ou texto contendo a tabela de rastreamento preenchida corretamente para os casos teste solicitados.
+
+---
+
+## 4. Encerramento (2 minutos)
+*   Breve recapitulação dos pontos principais: importância do `range(1, n+1)` e inicialização da variável acumuladora.
+*   Anúncio da próxima aula (introdução ao laço `while` ou manipulação de listas).
+
+---
+
+## 5. Critérios de Avaliação
+A nota final desta atividade será composta por:
+1.  **Funcionalidade do Código (60%):** O programa roda corretamente, solicita o input e imprime a soma correta para números aleatórios.
+2.  **Rastreamento Lógico (40%):** A tabela preenchida deve demonstrar entendimento profundo de como o valor da variável `soma` muda a cada iteração, não apenas o resultado final. Erros na lógica do rastreamento indicam falta de compreensão conceitual, mesmo que o código funcione.
+
+---
+
+## Anexo: Modelo da Tabela de Rastreamento (Para distribuição aos alunos)
+
+| Limite Informado ($N$) | Iteração ($i$) | Valor Acumulado ($Soma$) | Observação |
+| :---: | :---: | :---: | :--- |
+| **1** | 0 (início) | 0 | |
+| | 1 | ? | |
+| **Resultado Final** | | ? | |
+| **5** | 0 (início) | 0 | |
+| | 1 | ? | |
+| | ... | ... | |
+| | 5 | ? | Última iteração |
+| **Resultado Final** | | ? | |

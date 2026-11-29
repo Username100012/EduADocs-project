@@ -1,0 +1,55 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+**Nível de Ensenho:** Graduação em Computação
+
+**Tópico:** Estruturas Condicionais em Python
+
+**Objetivo de Aprendizagem:** Implementar uma estrutura if/elif/else que classifique um número inteiro como positivo, negativo ou zero.
+
+**Duração da Aula:** 50 minutos
+
+**Metodologia:**
+
+1. **Introdução** (5 minutos):
+ * Apresentar a estrutura if/elif/else e suas aplicativos em programação.
+ * Discutir a importância das estruturas condicionais em programação.
+2. **Exposição Dialogada** (15 minutos):
+ * Explicar a sintaxe básica da estrutura if/elif/else.
+ * Utilizar exemplos simples para ilustrar a lógica por trás das estruturas.
+ * Discutir as vantagens e desvantagens de cada estrutura.
+3. **Resolução de Exercícios em Duplas** (20 minutos):
+ * Distribuir os alunos em duplas e fornecer o enunciado do problema.
+ * Pedir que as duplas implementem uma estrutura if/elif/else que classifique um número inteiro como positivo, negativo ou zero.
+ * Circular pela sala para ajudar e responder a dúvidas.
+4. **Demonstração e Avaliação** (10 minutos):
+ * Pedir que cada dupla demonstre sua solução com um número positivo, um negativo e zero.
+ * Avaliar o código e discutir os resultados.
+
+**Materiais:**
+
+* Computador com Python 3
+* Editor de código
+* Enunciado do problema
+* Quadro para anotações
+
+**Enunciado do Problema:**
+
+Implemente uma estrutura if/elif/else que classifique um número inteiro como positivo, negativo ou zero. O programa deve solicitar um número como entrada e retornar a classificação correspondente.
+
+**Quadro de Aula:**
+
+| Tempo | Atividade |
+| --- | --- |
+| 0-5 minutos | Introdução |
+| 5-15 minutos | Exposição Dialogada |
+| 15-20 minutos | Resolução de Exercícios em Duplas |
+| 20-25 minutos | Demonstração e Avaliação |
+| 25-50 minutos | Aula de discussão e aprofundamento |
+
+**Avaliação:**
+
+* Entrega do código
+* Demonstração de execução com um número positivo, negativo e zero.
+* Qualidade do código e precisão da classificação.
+
+Espero que este plano de aula ajude a criar um ambiente de aprendizado eficaz para seus alunos!

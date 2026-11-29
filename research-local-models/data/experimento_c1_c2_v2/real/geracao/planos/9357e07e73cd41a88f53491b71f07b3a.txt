@@ -1,0 +1,81 @@
+# Plano de Aula: Estruturas Condicionais em Python (Graduação)
+
+**Disciplina:** Programação I / Fundamentos da Computação  
+**Tópico:** Estruturas Condicionais (`if`, `elif`, `else`)  
+**Nível:** Graduação em Computação  
+**Duração Total:** 50 minutos  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Compreender a lógica por trás das estruturas condicionais em Python.
+*   Sintetizar um código funcional utilizando `if`, `elif` e `else`.
+*   Implementar um algoritmo que classifique um número inteiro (positivo, negativo ou zero) com base em entradas do usuário.
+
+### 2. Metodologia Didática
+A aula seguirá a abordagem **Exposição Dialogada** seguida de **Resolução Guiada em Duplas**. O instrutor não irá simplesmente mostrar o código pronto, mas sim orientar os alunos através da formulação de perguntas-chave para que eles deduzam a sintaxe e a lógica necessários.
+
+### 3. Materiais Necessários
+*   Computadores com acesso à internet.
+*   Ambiente de desenvolvimento configurado com **Python 3**.
+*   Editor de código (ex: VS Code, PyCharm, Thonny).
+*   Enunciado do problema impresso ou projetado.
+*   Quadro branco/lousa e marcadores.
+
+---
+
+### 4. Roteiro da Aula (50 minutos)
+
+#### Fase 1: Exposição Dialogada e Contextualização (10 min)
+*Objetivo: Ativar o pré-conhecimento e introduzir a necessidade da estrutura condicional.*
+
+1.  **Quebra-gelo:** O professor projeta no quadro três valores: `5`, `-3` e `0`. Pergunta aos alunos: *"Como saberíamos programaticamente qual categoria cada um pertence sem usar fórmulas matemáticas complexas?"*
+2.  **Dialogo sobre Lógica:** Discute-se o conceito de "tomada de decisão". Explica-se que, na computação, as decisões são baseadas em **verdadeiro** ou **falso**.
+3.  **Introdução aos Palavras-Chave:** O professor apresenta sintacticamente apenas os nomes das palavras-chave (`if`, `else`), sem mostrar o código completo ainda.
+    *   *"Qual palavra usamos para dizer 'se'?"* (Alunos: `if`)
+    *   *"E se a primeira condição falhar, qual palavra usamos para tentar outra?"* (Introdução conceitual de `elif` - *else if*).
+    *   *"E se nenhuma das anteriores for verdadeira?"* (Introdução conceitual de `else`).
+
+#### Fase 2: Resolução Guiada em Duplas (25 min)
+*Objetivo: Aplicar o conhecimento prático e corrigir erros comuns.*
+
+1.  **Formação de Duplas:** Os alunos dividem-se em pares para discutir a solução do problema proposto no enunciado.
+    *   *Problema:* Ler um número inteiro `n` e classificar como "Positivo", "Negativo" ou "Zero".
+2.  **Orientação do Professor (Circulação):** O professor circula pela sala, fazendo perguntas específicas para evitar que copiarem o código:
+    *   *"Como fazemos o programa ler um valor do teclado?"* (Discussão sobre `input()` e conversão para `int`).
+    *   *"Qual a sintaxe correta para começar o bloco de instrução após o `if`?"* (Orientação sobre indentação/spaces).
+    *   *"Como verificamos se o número é zero? Precisamos verificar isso antes ou depois do negativo?"* (Discussão sobre a ordem das condições).
+3.  **Codificação:** Os alunos escrevem o código no seu editor. O foco está na lógica de encadeamento (`elif`).
+
+#### Fase 3: Demonstração e Fechamento (15 min)
+*Objetivo: Validação do aprendizado e consolidação.*
+
+1.  **Teste em Tempo Real:** O professor escolhe duas duplas para projetar seus códigos no quadro ou projetor.
+    *   Os alunos devem executar o código manualmente digitando `5`, `-10` e `0`.
+2.  **Análise de Erros Comuns:** Se algum erro surgir (ex: `SyntaxError`,IndentationError, ou lógica invertida), a turma debate a causa raiz. O professor corrige apenas se houver dúvida geral da sala.
+3.  **Feedback Final:** O professor reforça os pontos críticos:
+    *   A importância do espaço/indentação no Python.
+    *   A diferença entre `elif` e múltiplos `if`.
+4.  **Tarefa de Avaliação Imediata:** Os alunos devem salvar seus códigos com o nome do arquivo `classificacao_num.py` e garantir que funcionem corretamente para os três casos-teste antes da próxima sessão.
+
+---
+
+### 5. Critérios de Avaliação
+A avaliação será formativa, baseada na entrega do código funcional e na demonstração oral.
+
+*   **Entrega do Código (40%):**
+    *   O código deve conter a leitura do input (`n = int(input(...))`).
+    *   Deve utilizar explicitamente `if`, `elif` e `else`.
+    *   Não pode haver erros de sintaxe ou indentation.
+*   **Demonstração Execução (60%):**
+    *   O estudante deve executar o próprio código.
+    *   **Caso Positivo:** Entrar com um número > 0 e confirmar a mensagem correta.
+    *   **Caso Negativo:** Entrar com um número < 0 e confirmar a mensagem correta.
+    *   **Caso Zero:** Entrar com `0` e confirmar a mensagem correta.
+
+**Rubrica de Observação:**
+| Critério | Excelente (5 pts) | Regular (3 pts) | Insuficiente (1 pt) |
+| :--- | :--- | :--- | :--- |
+| **Sintaxe e Lógica** | Código correto, usa `elif`, lógica perfeita. | Código funcional com pequenos ajustes ou uso excessivo de `if`. | Erros de sintaxe graves, lógica incorreta. |
+| **Execução** | Executa todos os 3 casos sem erros. | Executa 2 dos 3 casos corretamente. | Não executa ou executa apenas um caso. |

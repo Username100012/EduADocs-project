@@ -1,0 +1,107 @@
+## Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação
+
+**Disciplina:** Programação Orientada a Objetos / Engenharia de Software (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Refatoração por Extração de Função (Extract Method) em Código Python com Duplicação
+**Duração:** 50 minutos
+**Modalidade:** Exposição Dialogada seguida de Resolução de Exercícios em Duplas
+**Ferramentas Necessárias:** Computador com Python 3 instalado, Quadro Branco/Projetor, Código Python de exemplo com duplicação, Testes de Regressão.
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Geral:** Capacitar o aluno a identificar e aplicar técnicas de refatoração de código para melhorar a legibilidade, manutenibilidade e concisão do software.
+
+**Específico (Ao final da aula, o estudante deverá ser capaz de):**
+1. Identificar trechos de código repetidos (duplicação) em um programa Python.
+2. Extrair a lógica duplicada em uma função reutilizável.
+3. Garantir que a refatoração não altere o comportamento funcional do código original, validando-a com testes de regressão.
+
+---
+
+### 2. Estrutura da Aula (Cronograma de 50 Minutos)
+
+| Tempo (min) | Atividade | Metodologia | Foco |
+| :---: | :--- | :--- | :--- |
+| 0-10 | **Introdução e Conceituação** | Exposição Dialogada (Teoria) | Por que refatorar? O que é duplicação? O que é Extração de Função? |
+| 10-15 | **Demonstração Prática (Exemplo Guia)** | Exposição Dialogada + Demonstração no Quadro/IDE | Aplicando a técnica em um exemplo simples com duplicação. |
+| 15-18 | **Transição e Preparação** | Instruções | Apresentação do problema do exercício em duplas e distribuição dos materiais. |
+| 18-40 | **Resolução de Exercícios (Trabalho em Duplas)** | Prática Guiada/Independente | Aplicação da técnica no código fornecido, focando na preservação dos testes. |
+| 40-48 | **Discussão e Feedback** | Debate em Grupo (Compartilhamento) | Revisão das soluções, discussão sobre trade-offs e boas práticas. |
+| 48-50 | **Encerramento e Avaliação** | Síntese e Instruções Finais | Revisão dos requisitos de entrega. |
+
+---
+
+### 3. Detalhamento das Etapas
+
+#### A. Introdução e Conceituação (0-10 minutos) - Exposição Dialogada
+
+**Abertura (5 min):**
+* **Pergunta Geradora:** "O que fazemos quando um trecho de código se repete em vários lugares do nosso programa? Isso é bom ou ruim?" (Esperar respostas como "ruim", "complica", "difícil de mudar").
+* **Conceituação:** Apresentar o conceito de **Duplicação de Código (Code Duplication)** como um Anti-Padrão (Smell) grave em software.
+* **Refatoração:** Definir refatoração como o ato de melhorar a estrutura interna do código **sem alterar seu comportamento externo**.
+* **Foco da Aula:** Apresentar a **Extração de Função (Extract Method)** como a ferramenta primária para combater a duplicação.
+
+**Explicação da Técnica (5 min):**
+* **O Processo:** Mostrar o fluxo:
+    1. Identificar o bloco de código repetido.
+    2. Isolar este bloco em um novo método/função.
+    3. Identificar os dados de entrada necessários (argumentos) e os resultados de saída (retorno).
+    4. Substituir o bloco original pela chamada à nova função.
+* **Ênfase:** A função deve ser nomeada de forma que sua intenção seja clara (ex: `calcular_taxa_desconto`, em vez de `processar_dados`).
+
+#### B. Demonstração Prática (10-15 minutos) - Exposição Dialogada
+
+* **Demonstração:** Utilizar um exemplo muito simples no quadro/IDE (Ex: Calcular o preço final aplicando um imposto e um desconto, onde a lógica é repetida para diferentes produtos).
+* **Passo a Passo:** Mostrar a transformação do código "sujo" para o código "refatorado", explicando como os argumentos e retornos foram definidos.
+* **Conexão com Testes:** Enfatizar: "Nossa meta é que o código refatorado passe **exatamente** nos mesmos testes que o código original."
+
+#### C. Resolução de Exercícios em Duplas (18-40 minutos) - Prática Guiada
+
+**Distribuição de Materiais:**
+1. **Código Fonte (Duplicado):** Um trecho de código Python com uma lógica de processamento duplicada (Ex: processamento de dados de dois tipos diferentes, ou cálculo de duas métricas similares).
+2. **Testes de Regressão:** Um conjunto de testes (usando `assert` ou `unittest` simples) que valida o comportamento esperado do código original.
+
+**Execução:**
+* Os alunos trabalham em duplas no computador.
+* **Tarefa:** Refatorar o código fornecido, extraindo a lógica duplicada em uma função única, **mantendo a funcionalidade intacta**.
+* **Monitoramento:** O professor circula pela sala, auxiliando em dúvidas conceituais (ex: "Quais parâmetros sua função precisa?"), mas não fornecendo a solução pronta.
+
+#### D. Discussão e Feedback (40-48 minutos) - Debate em Grupo
+
+* **Compartilhamento:** Pedir a 2 ou 3 duplas para projetarem suas soluções (ou passarem o código).
+* **Análise Crítica:** Debater as escolhas feitas:
+    * O nome da função escolhida é claro?
+    * Os parâmetros definidos são os mínimos necessários?
+    * Os testes de regressão passaram? Se não passaram, onde foi o erro de refatoração?
+* **Síntese:** Reforçar o conceito de que refatoração é um processo iterativo de melhoria.
+
+#### E. Encerramento e Avaliação (48-50 minutos)
+
+**Revisão Rápida:**
+* Reforçar os benefícios: Menos código, mais fácil de testar, mais fácil de manter.
+
+**Instruções de Avaliação (Entrega):**
+* "Para a próxima aula/atividade, vocês deverão entregar um *commit* ou arquivo contendo três itens:"
+    1. **Código Original:** O trecho com a duplicação.
+    2. **Código Refatorado:** O código após a aplicação da extração de função.
+    3. **Relatório Breve:** Uma explicação concisa (em poucas frases) indicando **qual duplicação foi removida** e por que a nova função é mais clara.
+* **Verificação:** O professor deverá executar os testes de regressão no código refatorado para validar o sucesso da tarefa.
+
+---
+
+### 4. Avaliação
+
+A avaliação será **formativa** durante a aula e **somativa** na entrega pós-aula, baseada em:
+
+1. **Funcionalidade:** O código refatorado deve passar todos os testes de regressão fornecidos.
+2. **Conformidade:** O código deve ter removido a duplicação identificada.
+3. **Compreensão:** A explicação deve demonstrar a capacidade de articular o benefício da refatoração (i.e., identificar o que foi extraído).
+
+### Checklist do Professor (Antes da Aula)
+
+* [ ] Preparar um código Python com duplicação clara.
+* [ ] Criar um conjunto de testes de regressão robusto para o código original.
+* [ ] Ter um quadro ou IDE pronto para a demonstração.
+* [ ] Preparar o material de entrega para os alunos.

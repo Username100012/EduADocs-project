@@ -1,0 +1,113 @@
+## Plano de Aula: Listas em Python
+
+**Disciplina:** Estruturas de Dados / Programação Orientada a Objetos (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Listas em Python
+**Duração:** 50 minutos
+**Objetivo Geral da Aula:** Capacitar os alunos a manipular listas em Python, focando na criação de novas listas com base em filtros aplicados a listas existentes, preservando a ordem original dos elementos.
+
+---
+
+### 1. Objetivos de Aprendizagem Específicos (Ao final da aula, o estudante deverá ser capaz de):
+
+1. **Compreender** o conceito de `list` em Python e suas características (mutabilidade, heterogeneidade).
+2. **Implementar** um algoritmo em Python que itere sobre uma lista de inteiros.
+3. **Filtrar** elementos de uma lista original, selecionando apenas os números pares.
+4. **Preservar** a ordem de ocorrência dos elementos filtrados na nova lista.
+
+### 2. Recursos Necessários:
+
+* **Hardware:** Computadores com acesso à internet (preferencialmente).
+* **Software:** Python 3 instalado, Editor de código (VS Code, PyCharm, Jupyter Notebook, etc.).
+* **Materiais de Apresentação:** Quadro branco/projetor, canetas.
+* **Material de Apoio:** Listas de exemplo pré-definidas.
+
+### 3. Metodologia de Ensino:
+
+A aula será dividida em duas fases principais: **Exposição Dialogada** (Teoria e Demonstração) e **Resolução de Exercícios em Duplas** (Prática Guiada).
+
+---
+
+### 4. Cronograma Detalhado (50 Minutos)
+
+| Tempo (Min) | Atividade | Metodologia | Foco Principal |
+| :---: | :--- | :--- | :--- |
+| 0 - 5 | **Introdução e Revisão** | Exposição Dialogada (Pergunta-Resposta) | O que são estruturas de dados? Por que precisamos de listas? |
+| 5 - 15 | **Exposição Teórica: Listas em Python** | Exposição Dialogada + Demonstração no Quadro/Projetor | Sintaxe (`[]`), Mutabilidade, Iteração (`for`), Operadores de Módulo (`%`). |
+| 15 - 25 | **Demonstração do Problema Central** | Demonstração Guiada (Passo a Passo) | Construir a lista de pares mantendo a ordem. Introdução ao *List Comprehension* (Opcional, mas recomendado). |
+| 25 - 45 | **Prática em Duplas (Laboratório)** | Resolução Colaborativa | Aplicação do conceito em diferentes cenários (desafio). |
+| 45 - 50 | **Fechamento e Avaliação** | Discussão e Instruções Finais | Revisão dos conceitos e instruções para a entrega da avaliação. |
+
+---
+
+### 5. Detalhamento das Etapas
+
+#### Fase 1: Introdução e Revisão (0-5 min)
+
+* **Início:** Apresentar o tema: Listas em Python.
+* **Diálogo:** Perguntar aos alunos o que eles sabem sobre estruturas de dados. Por que uma lista é mais útil que uma variável simples?
+* **Conexão:** Explicar que listas são coleções ordenadas e mutáveis, essenciais para armazenar sequências de dados.
+
+#### Fase 2: Exposição Teórica: Listas em Python (5-15 min)
+
+* **Conceitos Chave:**
+    * **Criação:** `minha_lista = [1, 2, 3]`
+    * **Acesso:** Indexação (`minha_lista[0]`)
+    * **Iteração:** Usar `for item in minha_lista:`
+    * **Operador Módulo:** Revisitar `% 2 == 0` como a chave para identificar pares.
+* **Demonstração (Quadro/Projetor):** Mostrar exemplos simples de criação, acesso e iteração.
+
+#### Fase 3: Demonstração do Problema Central (15-25 min)
+
+**O Desafio:** Dada uma lista de inteiros, crie uma *nova* lista contendo apenas os números pares, mantendo a ordem original.
+
+1. **Abordagem Iterativa (Loop `for`):**
+    * Mostrar o código passo a passo:
+        ```python
+        lista_original = [1, 2, 5, 8, 3, 10]
+        pares = []  # Inicializa a lista de resultado
+        for numero in lista_original:
+            if numero % 2 == 0:
+                pares.append(numero)
+        # Resultado: [2, 8, 10]
+        ```
+2. **Abordagem Avançada (List Comprehension - Se o tempo permitir):**
+    * Apresentar a solução mais "Pythônica":
+        ```python
+        lista_original = [1, 2, 5, 8, 3, 10]
+        pares = [numero for numero in lista_original if numero % 2 == 0]
+        # Resultado: [2, 8, 10]
+        ```
+* **Ênfase:** Reforçar que o `append` ou a estrutura do *comprehension* garante a **preservação da ordem**.
+
+#### Fase 4: Prática em Duplas (25-45 min)
+
+* **Divisão:** Os alunos formam duplas.
+* **Execução:** As duplas devem abrir seus ambientes Python e resolver os exercícios propostos.
+* **Exemplos de Desafio (A serem distribuídos):**
+    1. **Lista Padrão:** `[1, 4, 7, 10, 11, 12]` $\rightarrow$ (Esperado: `[4, 10, 12]`)
+    2. **Lista Vazia (Teste de Robustez):** `[]` $\rightarrow$ (Esperado: `[]`)
+    3. **Sem Pares (Teste de Condição):** `[1, 3, 5, 7]` $\rightarrow$ (Esperado: `[]`)
+    4. **Com Repetição (Teste de Fidelidade à Ordem):** `[2, 1, 2, 4, 2]` $\rightarrow$ (Esperado: `[2, 2, 2, 4]`)
+
+* **Monitoramento:** O professor circula pela sala, auxiliando e corrigindo erros conceituais e de sintaxe.
+
+#### Fase 5: Fechamento e Avaliação (45-50 min)
+
+* **Discussão Rápida:** Pedir a algumas duplas que compartilhem suas soluções para os casos de teste.
+* **Revisão Final:** Reforçar a diferença entre a iteração (passar por todos) e a filtragem (selecionar com base em uma condição).
+* **Instruções de Avaliação:** Informar que a avaliação será feita na próxima aula/sessão. Os alunos deverão entregar:
+    1. O código Python completo que resolve o problema principal.
+    2. A saída (demonstração de `print()`) para os quatro casos de teste (Lista Padrão, Lista Vazia, Sem Pares, Com Repetição).
+
+---
+
+### Avaliação
+
+**Critérios de Avaliação (Entrega):**
+
+1. **Correção Lógica:** O código deve funcionar corretamente para todos os casos de teste.
+2. **Preservação da Ordem:** O resultado deve respeitar a ordem de aparição dos números pares na lista original.
+3. **Demonstração:** O código deve ser executado e os resultados para os quatro cenários especificados (Vazia, Sem Pares, Repetidos, Padrão) devem ser claramente exibidos.
+
+**Nota:** Este plano garante que, em 50 minutos, os alunos passem da teoria básica à implementação de um algoritmo funcional e robusto, atendendo ao objetivo específico de construir a lista de pares.

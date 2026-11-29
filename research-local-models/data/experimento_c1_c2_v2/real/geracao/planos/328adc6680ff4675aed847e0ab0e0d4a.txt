@@ -1,0 +1,131 @@
+**PLANO DE AULA**  
+**Disciplina:** Computação  
+**Turma:** Graduação em Computação  
+**Ano letivo:** 2025  
+**Duração:** 50 minutos  
+**Tema:** Listas em Python – Filtragem com List Comprehension  
+
+---
+
+### **Objetivos da Aula**
+
+1. Compreender como manipular listas em Python, especialmente por meio de filtragem condicional.  
+2. Aprender a criar uma nova lista contendo apenas os elementos que atendem a uma condição (números pares).  
+3. Preservar a ordem original dos elementos na lista resultante.  
+4. Utilizar a list comprehension como técnica eficiente e idiomática.  
+5. Aplicar o conceito em diferentes cenários: lista vazia, sem números pares e com valores repetidos.
+
+---
+
+### **Materiais Necessários**
+
+- Computador com Python 3 instalado  
+- Editor de código (ex: IDLE, VS Code, Jupyter Notebook)  
+- Quadro branco ou tela projetada  
+- Lista de exemplo: `[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 2, 4, 6]`  
+- Lista vazia: `[]`  
+- Lista sem números pares: `[1, 3, 5, 7, 9]`  
+- Lista com valores repetidos: `[2, 2, 4, 4, 2]`  
+
+---
+
+### **Estrutura da Aula (50 minutos)**
+
+#### **1. Exposição (10 minutos)**  
+*O professor explica de forma dialogada o conceito de listas e filtragem.*
+
+**Professor:**  
+"Olá, pessoal! Hoje vamos falar sobre listas em Python e como filtrar elementos com base em uma condição. Imagine que temos uma lista de números e queremos manter apenas os pares. Como fazer isso?  
+(Espera respostas)  
+Ótimo, então, como podemos fazer isso na prática? Podemos criar uma nova lista com apenas os pares... mas sem remover os ímpares da original. Isso é chamado de *filtragem*."
+
+**Professor (continuando):**  
+"Nós usamos uma *list comprehension*, que é uma forma elegante de criar listas a partir de uma condição. Por exemplo:  
+`novas_listas = [x for x in lista if x % 2 == 0]`  
+Isso gera uma lista com apenas os números pares, preservando a ordem original."
+
+---
+
+#### **2. Atividade em Duplas (20 minutos)**  
+*O professor distribui o código base e pede que a dupla complete a função `filtra_pares(lista)`.*
+
+**Instruções:**  
+"Vamos escrever uma função que recebe uma lista de inteiros e retorna apenas os números pares, na ordem original. Use list comprehension. Testaremos com diferentes listas."
+
+**Exemplo de código inicial:**
+
+```python
+def filtra_pares(lista):
+    # Sua implementação aqui
+    pass
+```
+
+**Dicas para a dupla:**  
+- Use `x for x in lista`  
+- Verifique `if x % 2 == 0`  
+- Retorne a nova lista
+
+---
+
+#### **3. Resolução e Discussão (15 minutos)**  
+*As duplas compartilham o código e explicam sua lógica.*
+
+**Professor (solicita respostas):**  
+- O que acontece se a lista for vazia?  
+- O que acontece se não houver números pares?  
+- O que acontece se houver valores repetidos?
+
+**Exemplos a serem testados:**
+
+```python
+# Lista vazia
+print(filtra_pares([]))  # []
+
+# Lista sem números pares
+print(filtra_pares([1, 3, 5, 7, 9]))  # []
+
+# Lista com valores repetidos
+print(filtra_pares([2, 2, 4, 4, 2]))  # [2, 2, 4, 4, 2]
+```
+
+**Professor (encerrando):**  
+"Ótimo! Assim, a list comprehension nos permite fazer isso de forma limpa e eficiente. E a ordem é preservada automaticamente."
+
+---
+
+### **Avaliação em Tempo Real e Entrega**
+
+- **Durante a aula:**  
+  - O professor observa o código em dupla (participação e compreensão).  
+  - A função deve retornar a lista correta em todos os casos.
+
+- **Entrega (para avaliação final):**  
+  Cada aluno deve entregar um arquivo com:  
+  - O código completo da função `filtra_pares()`  
+  - As três saídas demonstradas (comentadas no código)  
+  - Um breve comentário: "A list comprehension é eficaz porque..."  
+
+---
+
+### **Avaliação**
+
+| Critério | Pontuação |
+|--------|---------|
+| Código correto (filtra pares com ordem preservada) | 10 |
+| Lidar com lista vazia, sem pares e com repetições | 10 |
+| Comentários e justificativa no arquivo | 5 |
+| Participação em duplas e explicação da lógica | 5 |
+| **Total** | **30 pontos** |
+
+---
+
+### **Observações**
+
+- O professor pode adaptar a lista de exemplo conforme o nível da turma.  
+- É importante reforçar que a list comprehension é uma construção poderosa e legível.  
+- Pode-se sugerir a próxima aula: listas mutáveis e métodos de manipulação (ex: `append`, `remove`).
+
+---  
+**Aluno(a):** _________________________  
+**Data:** ___/___/2025  
+**Professor(a):** _______________________

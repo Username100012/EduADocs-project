@@ -1,0 +1,43 @@
+Aqui está um plano de aula em português para a graduação em Computação sobre a modelagem entidade-relacionamento de um sistema de empréstimos de biblioteca:
+
+**Plano de Aula**
+
+**Tópico:** O tópico da aula é modelagem entidade-relacionamento de um sistema de empréstimos de biblioteca.
+
+**Objetivo de Aprendizagem:**
+
+1. Construir um diagrama entidade-relacionamento que represente entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.
+2. Entender as regras e conceitos fundamentais de modelagem entidade-relacionamento.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. Exposição Dialogada (10 minutos):
+ - Introdução ao tópico e ao sistema de empréstimos de biblioteca.
+ - Descrição das entidades e atributos presentes no sistema.
+ - Exemplos de relacionamentos entre entidades.
+2. Exercícios em Duplas (20 minutos):
+ - Estude o sistema de empréstimos de biblioteca e construa um diagrama entidade-relacionamento que represente as entidades, atributos, relacionamentos e cardinalidades.
+ - Pratica a justificação de duas cardinalidades com base nas regras do sistema apresentado.
+3. Discussão e Refeição (10 minutos):
+ - Discuta as ideias e justificações apresentadas durante o exercício.
+ - Refeição e preparação para o próximo passo.
+
+**Materiais:**
+
+- Descrição de um sistema de empréstimos de biblioteca (papel, lápis, quadro)
+- Papel e lápis para desenhar o diagrama entidade-relacionamento
+- Um quadro para anotar e justificar as cardinalidades
+
+**Avaliação:**
+
+1. Entrega do Diagrama Entidade-Relacionamento (10 minutos):
+ - O estudante deverá entregar o diagrama construído durante a aula.
+2. Justificação de Cardinalidades (10 minutos):
+ - O estudante deverá justificar duas cardinalidades com base nas regras do sistema apresentado.
+
+**Recursos Adicionais:**
+
+- Ferramentas de gráficos e diagramação (e.g., Gráficos de Gantt, Diagramas de Clustering)
+- Imagens e vídeos relacionados ao sistema de empréstimos de biblioteca

@@ -1,0 +1,120 @@
+# Plano de Aula: Testes Unitários para Função de Cálculo de Desconto em Python
+
+**Disciplina:** Engenharia de Software / Qualidade de Código  
+**Público-alvo:** Estudantes de Graduação em Computação  
+**Duração:** 50 minutos  
+**Nível:** Intermediário (Foco em prática e conceitos de teste)
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a importância dos testes unitários no ciclo de vida do desenvolvimento de software.
+*   Identificar **casos regulares** (normal operation) e **valores de fronteira** (boundary values) com base em um contrato de função.
+*   Implementar uma suíte de testes usando o framework padrão `unittest` do Python para validar uma função de cálculo de desconto.
+*   Explicar a lógica por trás das assertions, correlacionando-as aos requisitos definidos no contrato da função.
+
+---
+
+### 2. Conteúdo Programático e Contrato da Função
+Para fins didáticos, a função a ser testada (`calcular_desconto`) segue este contrato (assumido como dado no quadro ou em código pré-carregado):
+
+*   **Entradas:** `valor_compra` (float/int), `codigo_promocao` (string).
+*   **Lógica Simplificada para o Exercício:**
+    *   Se `codigo_promocao` for `"VIP"`, aplica-se 20% de desconto.
+    *   Se `codigo_promocao` for `"ESTUDANTE"`, aplica-se 10% de desconto.
+    *   Se `codigo_promocao` for vazio ou qualquer outra string inválida, o desconto é 0%.
+    *   **Regra de Fronteira:** O sistema não aceita valores negativos para `valor_compra`. Se negativo, deve retornar erro ou valor 0 (definido no contrato da aula).
+*   **Saída:** `valor_final` (float).
+
+---
+
+### 3. Metodologia da Aula (Cronograma de 50 Minutos)
+
+#### Parte 1: Introdução e Exposição Dialogada (15 minutos)
+*   **Contextualização (5 min):**
+    *   O professor introduz o problema: "Como garantimos que a promoção 'VIP' funciona corretamente se alguém digitar 'vip' em minúsculo ou um valor negativo?"
+    *   Discussão rápida sobre o conceito de **Contrato da Função**: o que entra, o que sai e as condições sob as quais a função falha.
+*   **Conceitos Chave (5 min):**
+    *   Explicação de **Casos Regulares**: Ex: Compra normal com código válido.
+    *   Explicação de **Valores de Fronteira**: Ex: Limite mínimo de compra, valor zero, transição entre códigos válidos/inválidos, entrada negativa (caso de erro).
+    *   Breve revisão do framework `unittest` (classes `TestCase`, métodos `test_*`, assertivas).
+*   **Dinâmica Inicial (5 min):**
+    *   Pergunta ao grupo: "Se eu passar `-10.00` como valor da compra, o que esperamos que aconteça segundo nosso contrato?"
+    *   Registro das hipóteses no quadro para validação posterior.
+
+#### Parte 2: Resolução de Exercícios em Duplas (30 minutos)
+*   **Organização:** Os alunos se organizam em duplas (ou trabalham individualmente se houver muitas pessoas). Cada dupla recebe um computador com o ambiente Python instalado e a função `calcular_desconto` já importada.
+*   **Desafio Prático (25 min):**
+    *   As duplas devem criar uma classe de teste herdeira de `unittest.TestCase`.
+    *   **Tarefa 1 (Caso Regular):** Escrever um teste para uma compra de R$ 100,00 com código "VIP". Verificar se o desconto aplicado está correto (R$ 80,00).
+    *   **Tarefa 2 (Valor de Fronteira/Negativo):** Escrever um teste tentando inserir `-50.00` como valor da compra. O contrato exige que isso seja tratado como erro ou retorne 0. A dupla deve decidir qual comportamento testar baseado no contrato e implementar a assertiva correta.
+    *   **Tarefa 3 (Fronteira de Código):** Testar a transição entre códigos válidos para inválidos (ex: código "VIP" vs "vip" se o sistema for case-sensitive, ou um código aleatório).
+*   **Rodagem dos Testes:** As duplas executam `pytest` ou `unittest.main()` para garantir que os testes passam.
+
+#### Parte 3: Encerramento e Avaliação (5 minutos)
+*   **Seleção Rápida:** O professor pede a uma ou duas duplas voluntárias para projetar o terminal, executar um teste de fronteira falho propositalmente e explicar por que ele deveria falhar (ou como corrigi-lo).
+*   **Entrega Imediata:** As duplas enviam seu código de teste via chat da turma ou guardam no repositório local.
+*   **Conclusão:** Reafirmação de que testes unitários protegem o código contra regressões e garantem a aderência ao contrato.
+
+---
+
+### 4. Materiais Necessários
+*   Computadores com Python 3 instalado (pode ser Anaconda, Virtualenv ou padrão da instituição).
+*   Módulo `unittest` do Python disponível (padrão na instalação).
+*   Função fonte `calcular_desconto.py` disponibilizada no início da aula.
+*   Quadro branco/marcador para anotações conceituais.
+*   Projetor para mostrar exemplos de código e erros comuns.
+
+---
+
+### 5. Critérios de Avaliação
+A avaliação será formativa e prática, ocorrendo durante a atividade em sala:
+
+1.  **Implementação Correta:** O código entregue deve conter uma classe `TestCase` válida com métodos iniciados por `test_`.
+2.  **Cobertura de Casos:** O código deve incluir pelo menos:
+    *   Um caso regular (sucesso esperado).
+    *   Um caso de fronteira ou erro (ex: valor negativo, string vazia).
+3.  **Execução e Explicação:** Durante a rodada final, o estudante deve:
+    *   Executar o script dos testes.
+    *   Demonstrar que o teste de regular passou e o de fronteira/erro comportou-se conforme o contrato (falhando no código se a regra for "throw error" ou passando com valor ajustado se a regra for "retornar 0").
+    *   Verbalizar claramente: *"Esperava X porque o contrato diz Y, e o resultado Z confirma isso/falha assim"*.
+
+---
+
+### 6. Exemplo de Código Esperado (Para referência do professor)
+
+```python
+import unittest
+from calcular_desconto import calcular_desconto # Assumindo que a função está importável
+
+class TestCalculoDesconto(unittest.TestCase):
+    
+    def test_caso_regular_vip(self):
+        """Caso Regular: VIP com valor positivo"""
+        valor_compra = 100.0
+        codigo = "VIP"
+        # Espera-se 20% de desconto -> 80.0
+        resultado = calcular_desconto(valor_compra, codigo)
+        self.assertEqual(resultado, 80.0)
+
+    def test_fronteira_valor_negativo(self):
+        """Valor de Fronteira/Eerro: Valor negativo"""
+        valor_compra = -50.0
+        codigo = "ESTUDANTE"
+        # Contrato diz que valores negativos retornam erro ou 0 (ajuste conforme contrato real)
+        # Exemplo se o contrato manda retornar 0:
+        resultado = calcular_desconto(valor_compra, codigo) 
+        self.assertEqual(resultado, 0.0) # Ou verificar exceção se o contrato lançar Error
+
+    def test_fronteira_codigo_invalido(self):
+        """Fronteira de entrada inválida"""
+        valor_compra = 100.0
+        codigo = "DESCONHECIDO"
+        # Espera-se sem desconto (preço cheio)
+        resultado = calcular_desconto(valor_compra, codigo)
+        self.assertEqual(resultado, 100.0)
+
+if __name__ == '__main__':
+    unittest.main()
+```

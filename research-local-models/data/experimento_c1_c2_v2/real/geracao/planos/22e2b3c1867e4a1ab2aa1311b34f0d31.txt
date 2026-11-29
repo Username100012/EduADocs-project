@@ -1,0 +1,78 @@
+**Plano de Aula: LEFT JOIN entre Clientes e Pedidos**
+
+**Duração da Aula:** 50 minutos
+
+**Objetivo:**
+
+* Entender a estrutura e o funcionamento do LEFT JOIN;
+* Aplicar o LEFT JOIN para combinar tabelas de clientes e pedidos;
+* Identificar os valores NULL dos clientes sem pedidos.
+
+**Estrutura da Aula:**
+
+1. **Introdução ao LEFT JOIN** (5 minutos)
+ * Apresentar a estrutura e o funcionamento do LEFT JOIN;
+ * Exemplos de uso do LEFT JOIN.
+
+2. **Exemplo Prático** (15 minutos)
+ * Abrir a base de dados SQLite;
+ * Criar tabelas de clientes e pedidos com dados de exemplo;
+ * Executar uma consulta LEFT JOIN para combinar as tabelas;
+ * Exibir os resultados na tabela resultante;
+ * Identificar os valores NULL dos clientes sem pedidos.
+
+3. **Resolução de Exercícios** (20 minutos)
+ * Dividir os alunos em duplas;
+ * Distribuir um papel com uma consulta LEFT JOIN;
+ * Pedir que as duplas resolvam a consulta;
+ * Facilitar a discussão e a solução de problemas.
+
+4. **Avaliação** (10 minutos)
+ * Pedir que os alunos entreguem a consulta SQL e a tabela resultante;
+ * Avaliar a consulta e a tabela resultante;
+ * Identificar os valores NULL dos clientes sem pedidos.
+
+**Tabela de Exemplos:**
+
+**Clientes**
+
+| id | nome | idade |
+| --- | --- | --- |
+| 1  | João | 25  |
+| 2  | Maria | 30  |
+| 3  | Pedro | 20  |
+
+**Pedidos**
+
+| id | cliente_id | data |
+| --- | --- | --- |
+| 1  | 1         | 2022-01-01 |
+| 2  | 1         | 2022-01-15 |
+| 3  | 2         | 2022-02-01 |
+| 4  | 3         | 2022-03-01 |
+
+**Consulta LEFT JOIN:**
+
+```sql
+SELECT c.nome, p.data
+FROM clientes c
+LEFT JOIN pedidos p ON c.id = p.cliente_id;
+```
+
+**Tabela Resultante:**
+
+| nome | data        |
+| --- | ---        |
+| João | 2022-01-01 |
+| João | 2022-01-15 |
+| Maria | 2022-02-01 |
+| Pedro | 2022-03-01 |
+| NULL  | NULL        |
+
+**Observação:** Os clientes 2 e 3 não têm pedidos, portanto, os valores correspondentes são NULL.
+
+**Dicas e Conhecimentos Gerais:**
+
+* O LEFT JOIN combina as tabelas de clientes e pedidos, preservando os valores NULL dos clientes sem pedidos;
+* O resultado da consulta é uma tabela com as colunas da tabela de clientes e as colunas da tabela de pedidos;
+* A consulta SQL é executada em uma base de dados SQLite.

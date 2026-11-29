@@ -1,0 +1,60 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivos:**
+
+* Compreender a definição e uso de funções com parâmetros e retorno em Python
+* Implementar uma função que calcule a média aritmética de três notas
+
+**Materiais:**
+
+* Computador com Python 3
+* Editor de código (por exemplo, PyCharm, VS Code)
+* Conjunto de notas de exemplo (por exemplo, notas1.txt, notas2.txt, notas3.txt)
+* Quadro para anotações e resolução de exercícios
+
+**Aula:**
+
+**Parte 1: Introdução às Funções com Parâmetros e Retorno (10 minutos)**
+
+* Inicie a aula com uma introdução às funções em Python, destacando a importância do uso de funções para reutilizar código e melhorar a legibilidade dos programas.
+* Mostre exemplos de funções simples em Python e explique como elas funcionam.
+* Faça uma pausa para que os alunos possam responder a uma pergunta simples sobre funções, como "Qual é o objetivo de uma função em Python?".
+
+**Parte 2: Implementação de uma Função com Parâmetros e Retorno (15 minutos)**
+
+* Exponha a definição de uma função com parâmetros e retorno em Python, utilizando exemplos claros e simples.
+* Mostre como passar valores para uma função e como receber os valores de retorno.
+* Faça uma pausa para que os alunos possam trabalhar em pares para criar uma função que calcule a média aritmética de três notas.
+
+**Parte 3: Resolução de Exercícios em Duplas (20 minutos)**
+
+* Divida os alunos em duplas e forneça cada dupla com um conjunto de notas de exemplo (por exemplo, notas1.txt, notas2.txt, notas3.txt).
+* Instrua as duplas a implementar uma função que calcule a média aritmética das três notas e a demonstrar com três chamadas diferentes.
+* Circule pela sala para ajudar as duplas e responder a suas dúvidas.
+
+**Parte 4: Compartilhamento e Avaliação (5 minutos)**
+
+* Peça que cada dupla compartilhe sua função com a classe e explique como funcionam.
+* Avalie a função implementada pelas duplas e forneça feedback construtivo.
+* Aproximadamente 10 minutos antes do final da aula, peça que cada dupla demonstre três chamadas com seus argumentos e respectivos valores de retorno.
+
+**Conclusão:**
+
+* Conclua a aula destacando a importância das funções em Python e como elas podem melhorar a legibilidade e reutilizabilidade dos programas.
+* Peça que os alunos refletam sobre o que aprenderam durante a aula e como podem aplicar essas habilidades em seus projetos futuros.
+
+**Avaliação:**
+
+* Os alunos devem entregar a função implementada durante a aula, com demonstrações de três chamadas com seus argumentos e respectivos valores de retorno.
+* A função deve ser bem escrita, legível e funcionar corretamente.
+
+**Dicas para o Professor:**
+
+* Certifique-se de que os alunos tenham acesso a um computador com Python 3 e um editor de código.
+* Forneça exemplos claros e simples para ajudar os alunos a entender as conceitos.
+* Circule pela sala para ajudar as duplas e responder a suas dúvidas.
+* Peça que os alunos refletam sobre o que aprenderam durante a aula e como podem aplicar essas habilidades em seus projetos futuros.

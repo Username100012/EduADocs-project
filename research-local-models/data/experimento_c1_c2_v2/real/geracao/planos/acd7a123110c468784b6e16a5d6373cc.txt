@@ -1,0 +1,67 @@
+**Plano de Aula: LEFT JOIN entre Clientes e Pedidos**
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração da Aula:** 50 minutos
+
+**Objetivo:**
+
+* Entender o conceito de LEFT JOIN;
+* Desenvolver habilidades em SQL para executar LEFT JOIN;
+* Avaliar a capacidade do estudante em criar consultas SQL e identificar valores NULL em resultados.
+
+**Estrutura da Aula:**
+
+**Parte 1: Introdução e Conceito de LEFT JOIN (5 minutos)**
+
+* Introdução ao conceito de LEFT JOIN.
+* Explicação dos termos LEFT, RIGHT e FULL JOIN;
+* Exemplo de uso de LEFT JOIN em uma tabela de clientes e pedidos.
+
+**Parte 2: Exemplo de Uso de LEFT JOIN (15 minutos)**
+
+* Exemplo de uso de LEFT JOIN com tabelas de clientes e pedidos.
+* Explicação de como o LEFT JOIN funciona;
+* Exemplo de uso de LEFT JOIN com consultas SQL.
+
+**Parte 3: Desenvolvimento de Exercícios em Duplas (20 minutos)**
+
+* Desenvolvimento de exercícios em duplas para prática de LEFT JOIN;
+* Exercícios que envolvem tabelas de clientes e pedidos.
+
+**Parte 4: Avaliação e Finalização (10 minutos)**
+
+* Avaliação da capacidade do estudante em criar consultas SQL e identificar valores NULL em resultados;
+* Avaliação da capacidade do estudante em desenhar um exemplo de uso de LEFT JOIN em uma tabela de clientes e pedidos.
+
+**Exemplo de Exercícios em Duplas:**
+
+* Exercício 1: Executar LEFT JOIN entre clientes e pedidos e exibir os resultados;
+* Exercício 2: Desenvolver uma consulta SQL para identificar os clientes sem pedidos;
+* Exercício 3: Desenvolver uma consulta SQL para exibir os pedidos sem clientes.
+
+**Tabela de Exemplo:**
+
+| Código de Cliente | Nome | Data de Livradação | Data de Retenção |
+| --- | --- | --- | --- |
+| 1 | João | 01/03/2023 | 15/03/2023 |
+| 2 | Maria | 02/03/2023 | 20/03/2023 |
+| 3 | Pedro | 03/03/2023 | 25/03/2023 |
+| 4 | Ana | 01/03/2023 | 20/03/2023 |
+| 5 | Luana | 02/03/2023 | 26/03/2023 |
+
+**Resolução de Exercícios em Duplas:**
+
+1. Leia o exemplo de clientes e pedidos com dados de exemplo e crie uma consulta SQL para identificar os clientes sem pedidos.
+2. Leia o exemplo de clientes e pedidos com dados de exemplo e crie uma consulta SQL para exibir os pedidos sem clientes.
+3. Use o exemplo de clientes e pedidos com dados de exemplo e crie uma consulta SQL para executar LEFT JOIN entre clientes e pedidos e exibir os resultados.
+
+**Tabela de Resultado:**
+
+| Código de Cliente | Nome | Data de Livradação | Data de Retenção | Código de Pedido | Valor do Pedido |
+| --- | --- | --- | --- | --- | --- |
+| 1 | João | 01/03/2023 | 15/03/2023 | 101 | 100,00 |
+| 2 | Maria | 02/03/2023 | 20/03/2023 | 102 | 120,00 |
+| 3 | Pedro | 03/03/2023 | 25/03/2023 | 103 | 150,00 |
+| 4 | Ana | 01/03/2023 | 20/03/2023 | 104 | 180,00 |
+| 5 | Luana | 02/03/2023 | 26/03/2023 | 105 | 200,00 |

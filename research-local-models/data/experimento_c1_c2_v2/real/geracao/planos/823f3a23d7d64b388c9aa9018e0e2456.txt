@@ -1,0 +1,79 @@
+**Plano de Aula: Requisitos Functionais e Não Funcionais de um Sistema de Biblioteca**
+
+**Objetivo de Aprendizagem:**
+
+- Ao final da aula, o estudante deverá redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+
+**Duração:**
+
+- A duração da aula é de 50 minutos.
+
+**Metodologia:**
+
+- Utilize exposição dialogada seguida de resolução de exercícios em duplas.
+
+**Materiais:**
+
+- Descrição de um sistema de biblioteca.
+- Modelo de tabela de requisitos.
+- Papel, lápis e quadro.
+
+**Especificações da Aula:**
+
+1.  **Exposição Dialogada:**
+    *   O professor apresenta as definições de requisitos funcionais e não funcionais de um sistema de biblioteca.
+    *   Discute como esses requisitos são relevantes para a implementação de um sistema de biblioteca.
+    *   Explica como esses requisitos podem ser classificados e avaliados.
+    *   Discute a importância dos requisitos funcionais e não funcionais na implementação de um sistema de biblioteca.
+2.  **Resolução de Exercícios em Duplas:**
+    *   Os alunos se dividem em duplas.
+    *   Cada dupla recebe um requisito funcionais e não funcionais de um sistema de biblioteca.
+    *   Eles devem classificar o requisito funcionais e não funcionais e apresentar suas justificativas.
+    *   O professor os avalia em relação ao critério verificável de atendimento para cada requisito.
+
+**Exercícios:**
+
+- **Requisito Funcional:** 
+
+    *   Requisito: O sistema de biblioteca deve permitir a busca de livros por autor.
+    *   Justificativa: Este requisito é essencial para garantir que os usuários possam encontrar livros com base na autoria.
+    *   Classificação: Este requisito é de tipo requisito funcionais.
+    *   Avaliação: O requisito é funcionais porque ele é necessário para o funcionamento do sistema.
+
+- **Requisito Não Funcional:**
+
+    *   Requisito: O sistema de biblioteca deve ter uma interface de usuário intuitiva.
+    *   Justificativa: Este requisito é essencial para garantir que os usuários possam usar o sistema com facilidade e eficácia.
+    *   Classificação: Este requisito é de tipo requisito não funcionais.
+    *   Avaliação: O requisito é não funcionais porque ele é necessário para garantir a utilização adequada do sistema.
+
+- **Requisito Funcional:**
+
+    *   Requisito: O sistema de biblioteca deve ter um sistema de autenticação.
+    *   Justificativa: Este requisito é essencial para garantir que os usuários possam acessar os livros com base na autoria.
+    *   Classificação: Este requisito é de tipo requisito funcionais.
+    *   Avaliação: O requisito é funcionais porque ele é necessário para o funcionamento do sistema.
+
+- **Requisito Não Funcional:**
+
+    *   Requisito: O sistema de biblioteca deve ter um sistema de busca de livros por título.
+    *   Justificativa: Este requisito é essencial para garantir que os usuários possam encontrar livros com base no título.
+    *   Classificação: Este requisito é de tipo requisito não funcionais.
+    *   Avaliação: O requisito é não funcionais porque ele é necessário para garantir a utilização adequada do sistema.
+
+**Avaliação:**
+
+- **Redação:**
+
+    *   Os alunos escreverem uma redação sobre cada requisito, explicando como eles se aplicam ao sistema de biblioteca e apresentando suas justificativas.
+    *   O professor avalia a redação em relação ao critério verificável de atendimento para cada requisito.
+
+- **Classificação e Avaliação:**
+
+    *   Os alunos recebem uma classificação para cada requisito, em relação ao critério verificável de atendimento.
+    *   O professor avalia a classificação e a justificativa dos alunos em relação ao requisito funcionais e não funcionais.
+
+**Conclusão:**
+
+- O objetivo principal da aula é que os alunos entendam os requisitos funcionais e não funcionais de um sistema de biblioteca e possam classificar e avaliar esses requisitos de forma adequada.
+- O objetivo também é que os alunos possam desenvolver habilidades em resolução de problemas e classificação de requisitos.

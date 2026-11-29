@@ -1,0 +1,112 @@
+**Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+**Disciplina:** Sistemas de Informação  
+**Carga horária:** 50 minutos  
+**Nível de ensino:** Graduação em Computação  
+**Tema da aula:** Requisitos funcionais e não funcionais de um sistema de biblioteca  
+**Objetivos de aprendizagem:**
+
+1. Identificar os tipos de requisitos funcionais e não funcionais em sistemas de informação.
+2. Classificar e descrever dois requisitos funcionais e dois não funcionais mensuráveis para um sistema de biblioteca.
+3. Entender a importância de requisitos não funcionais na qualidade e eficiência de um sistema.
+
+---
+
+### **Estrutura da Aula (50 minutos)**
+
+#### **1. Introdução (10 minutos)**
+
+**Objetivo:** Contextualizar o conceito de requisitos e sua importância em sistemas de informação.
+
+- **Aula introdutória (dialogada):**
+  - O professor apresenta o conceito de **requisitos** como elementos que definem o que um sistema deve fazer (funcionais) e como ele deve funcionar (não funcionais).
+  - Exemplo: Um sistema de biblioteca precisa permitir busca por livros (funcional), mas também deve ser rápido e seguro (não funcional).
+  - O professor descreve um **modelo de sistema de biblioteca** simples, com funções como: cadastro de livros, busca por títulos, empréstimo, devolução, gerenciamento de usuários, etc.
+  - Introdução ao modelo de **tabela de requisitos** (com colunas: Requisito, Tipo, Descrição, Critério de verificação).
+
+- **Papel e lápis:** Os alunos anotam os principais conceitos e exemplos.
+
+---
+
+#### **2. Explicação dos tipos de requisitos (15 minutos)**
+
+**Objetivo:** Distinguir requisitos funcionais e não funcionais.
+
+- **Explicação (dialogada):**
+  - **Requisitos funcionais:** O que o sistema deve fazer.
+    - Exemplos: Busca por livros, cadastro de usuários, empréstimo de livros.
+  - **Requisitos não funcionais:** Como o sistema deve funcionar.
+    - Exemplos: Velocidade de resposta, segurança, disponibilidade, compatibilidade, usabilidade.
+  - O professor apresenta um **quadro** com exemplos de ambos os tipos, destacando a diferença entre os dois.
+
+- **Papel e lápis:** Os alunos anotam as definições e exemplos.
+
+---
+
+#### **3. Atividade em duplas: Redigir e classificar requisitos (15 minutos)**
+
+**Objetivo:** Os alunos identificam dois requisitos funcionais e dois não funcionais mensuráveis para um sistema de biblioteca.
+
+- **Instruções:**
+  - Cada dupla deve criar uma **tabela** com as seguintes colunas:
+    - **Requisito**
+    - **Tipo (funcional/não funcional)**
+    - **Descrição**
+    - **Critério de verificação (mensurável)**
+
+  - Exemplo de requisito funcional: "O sistema deve permitir a busca por livros por título, autor ou categoria."
+  - Exemplo de requisito não funcional: "O sistema deve responder a uma consulta em menos de 2 segundos."
+
+- **Papel e lápis:** Os alunos trabalham em duplas, preenchendo a tabela.
+
+---
+
+#### **4. Apresentação e correção (10 minutos)**
+
+**Objetivo:** Revisar os requisitos apresentados e validar a classificação.
+
+- **Apresentação:**
+  - Cada dupla apresenta seus requisitos, explicando o tipo, a descrição e o critério de verificação.
+  - O professor corrigi e complementa, caso necessário.
+
+- **Quadro:** O professor escreve os requisitos em um quadro, destacando os melhores exemplos.
+
+- **Papel e lápis:** Os alunos revisam seus trabalhos e corrigem eventuais erros.
+
+---
+
+### **Avaliação**
+
+- **Entrega:** Os alunos devem entregar uma **tabela com os quatro requisitos**, classificados como funcionais ou não funcionais, com descrição e critério de verificação.
+- **Critério de avaliação:** 
+  - Correção do tipo de requisito (funcional/não funcional).
+  - Clareza da descrição do requisito.
+  - Menção a um critério verificável e mensurável.
+
+---
+
+### **Recursos utilizados:**
+
+- **Quadro de mural**
+- **Papel e lápis**
+- **Modelo de tabela de requisitos (exemplo)**
+- **Descrição de um sistema de biblioteca (exemplo)**
+- **Papel para anotações**
+
+---
+
+### **Conclusão da Aula**
+
+- O professor conclui ressaltando a importância de identificar e classificar requisitos de forma clara, tanto funcionais quanto não funcionais, para que o sistema atenda às necessidades do usuário e atenda aos critérios de qualidade.
+- Recomenda que os alunos revisem seus requisitos e, se necessário, ajustem os critérios de verificação.
+
+---
+
+**Duração total da aula:** 50 minutos  
+**Carga horária recomendada para a atividade em duplas:** 15 minutos  
+**Carga horária para a apresentação e correção:** 10 minutos  
+**Carga horária para a introdução e explicação:** 25 minutos  
+
+--- 
+
+**Nota:** A atividade pode ser adaptada conforme a necessidade da turma, incluindo exemplos mais complexos ou com base em um projeto de sistema de biblioteca real.

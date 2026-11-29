@@ -1,0 +1,134 @@
+# Plano de Aula: Testes Unitários para Função de Cálculo de Desconto em Python
+
+**Disciplina:** Fundamentos de Programação / Engenharia de Software  
+**Público-alvo:** Graduação em Computação  
+**Tópico:** Implementação e execução de testes unitários (Python `unittest`)  
+**Duração:** 50 minutos  
+**Recursos necessários:** Computadores com Python 3 instalado, quadro branco ou lousada digital, projetor.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Compreender a importância dos testes unitários na validação do contrato de uma função.
+*   Identificar casos de teste regulares e valores de fronteira (boundary values).
+*   Utilizar o framework `unittest` do Python para escrever e executar testes automatizados.
+*   Interpretar resultados de execução de testes (sucesso/fracasso) e analisar a relação entre entrada, saída e contrato esperado.
+
+## 2. Estrutura da Aula
+
+### Fase 1: Exposição Dialogada (15 minutos)
+**Tema:** O Contrato e a Validação Lógica
+
+*   **Contextualização (5 min):**
+    *   O professor inicia abordando um cenário comum no desenvolvimento de software financeiro: o cálculo de juros ou descontos.
+    *   Apresentação do conceito de **Contrato de Software**: Definição clara de entradas válidas, saída esperada e condições de erro.
+    *   Discussão sobre a diferença entre "fazer funcionar" (testes manuais) e "garantir que funciona" (automação com testes unitários).
+
+*   **Conceituação dos Tipos de Teste (10 min):**
+    *   **Casos Regulares:** Situações típicas onde os dados estão dentro do intervalo esperado e o comportamento é previsível.
+        *   *Exemplo:* Desconto aplicado a um valor positivo padrão.
+    *   **Valores de Fronteira (Boundary Values):** Pontos críticos onde pequenas alterações na entrada podem causar falhas ou mudanças no comportamento.
+        *   *Exemplo:* O menor valor possível, o maior valor permitido, e os valores imediatamente adjacentes à fronteira.
+    *   **Interação Dialogada:** O professor apresenta cenários no quadro e solicita aos alunos que identifiquem quais seriam os valores de fronteira para um salário mínimo ou um limite máximo de desconto.
+
+### Fase 2: Resolução de Exercícios em Duplas (30 minutos)
+**Tema:** Implementação Prática com `unittest`
+
+*   **Distribuição das Tarefas (5 min):**
+    *   Os alunos recebem uma folha de exercícios dividida em dois grupos: "Grupo A" e "Grupo B".
+    *   Instrução: Formar duplas. Cada dupla deve criar um script Python separado para resolver o grupo correspondente.
+
+*   **Desenvolvimento dos Testes (20 min):**
+    *   **Passo 1 - Definição do Modelo:** Criar uma função `calcular_desconto(valor, taxa)` no arquivo de teste.
+        *   *Restrição:* A taxa deve estar entre 0% e 50%. O valor não pode ser negativo.
+    *   **Passo 2 - Escrita dos Testes (Sintaxe `unittest`):**
+        *   Importar o módulo: `import unittest`.
+        *   Criar a classe de teste: `class TestCalculadora(unittest.TestCase)`.
+        *   Implementar métodos `test_caixa_regular` e `test_fronteira`.
+    *   **Passo 3 - Execução:** Rodar os testes usando o comando `python script.py` ou via linha de comando.
+
+*   **Discussão de Erros (5 min):**
+    *   Caso algum teste falhe, as duplas devem analisar a mensagem de erro e corrigir a lógica da função ou a condição do teste antes de prosseguir.
+
+### Fase 3: Avaliação Formativa e Encerramento (5 minutos)
+**Entrega e Explicação Oral:**
+
+*   **Instrução Final:** Cada dupla deve acessar o computador, garantir que os testes estejam rodando com sucesso (`OK`) e se preparar para uma breve apresentação oral (2 minutos por dupla).
+*   **Critérios de Avaliação:**
+    1.  **Correção do Código:** A função `calcular_desconto` está implementada corretamente? Os casos de teste cobrem o contrato?
+    2.  **Identificação de Casos:** O aluno identificou pelo menos um caso regular e um valor de fronteira?
+    3.  **Capacidade Explicativa:**
+        *   O aluno consegue explicar qual é o **valor esperado** (output) para o caso regular?
+        *   O aluno consegue explicar por que aquele valor específico foi escolhido como **fronteira** (ex: "Se a taxa for -1, deve gerar erro porque o contrato proíbe taxas negativas")?
+    4.  **Resultados Obtidos:** O aluno relata se o teste passou ou falhou e qual foi a causa, baseada na execução do código.
+
+---
+
+## Apêndice: Materiais de Apoio para os Alunos
+
+### Grupo A (Exemplo Baseado em Salário)
+*   **Função Solicitada:** `calcular_desconto(salario, taxa)`
+*   **Contrato:** Retorna o valor final após aplicar a taxa.
+    *   Entrada: `salario` (float > 0), `taxa` (int entre 1 e 50).
+    *   Saída: `float`.
+*   **Exercícios:**
+    1.  **Caso Regular:** Calcule o desconto para um salário de R$ 2.500,00 com taxa de 10%. Qual é o valor esperado?
+    2.  **Valores de Fronteira:**
+        *   Qual a fronteira superior da taxa (máxima permitida)? O que acontece se tentarmos aplicar 51%?
+        *   Qual a fronteira inferior do salário? O que acontece se tentarmos um salário negativo?
+
+### Grupo B (Exemplo Baseado em Preço de Produto)
+*   **Função Solicitada:** `calcular_desconto(valor_compra, taxa_promocao)`
+*   **Contrato:** Retorna o preço final.
+    *   Entrada: `valor_compra` (float > 0), `taxa_promocao` (decimal entre 0 e 1).
+    *   Saída: `float`.
+*   **Exercícios:**
+    1.  **Caso Regular:** Calcule o desconto para uma compra de R$ 150,00 com taxa de 0,20 (20%). Qual é o valor esperado?
+    2.  **Valores de Fronteira:**
+        *   Qual a fronteira máxima da taxa? O que acontece se tentarmos 1,01?
+        *   Qual a fronteira mínima do valor de compra? O que acontece se tentarmos zero ou negativo?
+
+---
+
+## Exemplo Esperado de Código (Referencial para os Alunos)
+
+```python
+# arquivo: test_calculo_desconto.py
+import unittest
+
+def calcular_desconto(valor, taxa):
+    """
+    Calcula o valor final aplicando uma taxa de desconto.
+    Contrato: valor deve ser > 0 e taxa deve estar entre 0 e 1.
+    Retorno: valor_final (float)
+    """
+    return valor * (1 - taxa)
+
+class TestCalculadora(unittest.TestCase):
+    
+    # Caso Regular
+    def test_caso_regular(self):
+        # Entrada típica dentro dos limites
+        resultado = calcular_desconto(100.0, 0.10)
+        # Esperado: 90.0
+        self.assertEqual(resultado, 90.0)
+
+    # Valores de Fronteira (Teste de Limite Superior da Taxa)
+    def test_fronteira_taxa_superior(self):
+        # Tentar um valor ligeiramente acima do limite permitido (1.0)
+        resultado = calcular_desconto(100.0, 1.01)
+        # Esperado: Erro (ValueError ou TypeError dependendo da implementação rigorosa)
+        # Se a função não validar entrada estritamente, pode retornar valor negativo (-1.0)
+        # Aqui testamos se o sistema detecta a violação do contrato
+        self.fail("A taxa 1.01 deve gerar erro conforme o contrato")
+
+    # Valores de Fronteira (Teste de Limite Inferior do Valor)
+    def test_fronteira_valor_inferior(self):
+        # Tentar valor zero ou negativo
+        resultado = calcular_desconto(-50.0, 0.10)
+        self.fail("O valor -50.0 deve gerar erro conforme o contrato")
+
+if __name__ == '__main__':
+    unittest.main()
+```

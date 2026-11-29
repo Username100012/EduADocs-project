@@ -1,0 +1,59 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**
+
+**Nível de Ensino:** Graduação em Computação
+
+**Tópico:** Funções com Parâmetros e Retorno em Python
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. Exposição Dialogada (15 minutos):
+ * Introduzir o conceito de funções com parâmetros e retorno em Python.
+ * Discutir a importância das funções em programação.
+ * Exibir um exemplo de função simples em Python.
+2. Exercícios em Duplas (20 minutos):
+ * Distribuir os alunos em duplas e fornecer os seguintes desafios:
+ + Implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+ + Utilizar a função para calcular a média de um conjunto de notas.
+ * Circular pela sala para ajudar os alunos com suas dúvidas.
+3. Resolução de Exercícios (10 minutos):
+ * Peçer que os alunos compartilhem suas soluções para os desafios.
+ * Discutir as soluções apresentadas e fornecer feedback.
+
+**Materiais:**
+
+* Computador com Python 3
+* Editor de código (por exemplo, PyCharm, VSCode)
+* Conjuntos de notas de exemplo
+* Quadro para anotações
+
+**Avaliação:**
+
+* Entrega da função implementada (20 pontos)
+* Demonstração de três chamadas com os argumentos e respectivos valores de retorno (30 pontos)
+* Qualidade da solução e habilidade em resolver os desafios (50 pontos)
+
+**Estrutura da Aula:**
+
+1. Introdução (5 minutos)
+ * Apresentar o tópico e discutir a importância das funções em programação.
+2. Exposição Dialogada (15 minutos)
+ * Exibir um exemplo de função simples em Python.
+ * Discutir o conceito de funções com parâmetros e retorno.
+3. Exercícios em Duplas (20 minutos)
+ * Distribuir os alunos em duplas e fornecer os desafios.
+ * Circular pela sala para ajudar os alunos com suas dúvidas.
+4. Resolução de Exercícios (10 minutos)
+ * Peçer que os alunos compartilhem suas soluções para os desafios.
+ * Discutir as soluções apresentadas e fornecer feedback.
+5. Avaliação (5 minutos)
+ * Peçer que os alunos apresentem sua função implementada e demonstrem suas chamadas.
+
+**Conclusão:**
+
+Ao final da aula, os alunos deverão ter uma boa compreensão de como criar funções com parâmetros e retorno em Python. Eles também deverão ter habilidade em resolver desafios relacionados a essa tópica.

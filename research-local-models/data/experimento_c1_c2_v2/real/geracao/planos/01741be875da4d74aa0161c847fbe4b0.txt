@@ -1,0 +1,61 @@
+**Plano de Aula: Construir Listas Contendo Números Pares**
+
+**Durada:** 50 minutos
+
+**Objetivos:**
+
+* Conhecer a sintaxe básica de Python e criar listas em Python.
+* Entender como trabalhar com listas em Python.
+* Criar uma lista que contenha apenas os números pares de uma lista de inteiros.
+* Utilizar a função `sort()` para preservar a ordem original da lista.
+
+**Material:**
+
+* Computador com Python 3, editor de código e lista de exemplo.
+* Quadro para visualizar o resultado.
+
+**Trabalho Duplo:**
+
+1. **Preparação (5 minutos)**
+ * O professor introduz os alunos e explica o objetivo do trabalho.
+ * Os alunos são distribuídos em duplas.
+2. **Exposição Dialogada (15 minutos)**
+ * O professor explica a sintaxe básica de Python e como criar listas em Python.
+ * Utiliza exemplos e exemplos práticos para ilustrar a ideia.
+3. **Exercício 1 - Construir a lista (15 minutos)**
+ * Os alunos trabalham em duplas, criando uma lista de inteiros com valores aleatórios.
+ * O professor assiste e fornece feedback.
+ * Os alunos devem discutir como trabalhar com listas em Python.
+4. **Exercício 2 - Construir a lista com números pares (15 minutos)**
+ * Os alunos trabalham em duplas, criando uma lista de inteiros com valores pares.
+ * O professor assiste e fornece feedback.
+ * Os alunos devem discutir como trabalhar com listas em Python para preservar a ordem original.
+5. **Exercício 3 - Visualizar o resultado (10 minutos)**
+ * Os alunos trabalham em duplas, criando uma lista de inteiros com valores pares e visualizando a lista.
+ * O professor assiste e fornece feedback.
+ * Os alunos devem discutir como utilizar a função `sort()` para preservar a ordem original da lista.
+6. **Avaliação (10 minutos)**
+ * Os alunos entram em grupo de 2 e apresentam o seu trabalho.
+ * O professor avalia o trabalho, considerando o código, a explicação e o trabalho de colaboração.
+
+**Exemplos de Código:**
+
+```python
+# Exemplo 1: Criar uma lista de inteiros com valores aleatórios
+list_int = [1, 3, 5, 7, 9]
+print(list_int)
+
+# Exemplo 2: Criar uma lista de inteiros com valores pares
+list_pares = [2, 4, 6, 8, 10]
+print(list_pares)
+
+# Exemplo 3: Criar uma lista de inteiros com valores pares e visualizar o resultado
+list_pares = [2, 4, 6, 8, 10]
+print(list_pares)
+```
+
+**Resolução de Exercícios:**
+
+1. Os alunos devem criar uma lista de inteiros com valores pares e visualizar o resultado.
+2. O professor assiste e fornece feedback.
+3. Os alunos devem discutir como utilizar a função `sort()` para preservar a ordem original da lista.

@@ -1,0 +1,105 @@
+## Plano de Aula: Testes Unitários de Função de Cálculo de Desconto em Python
+
+**Curso:** Graduação em Computação
+**Disciplina:** (Sugestão: Programação Orientada a Testes, Engenharia de Software, ou similar)
+**Tópico:** Testes Unitários de uma Função de Cálculo de Desconto em Python
+**Duração:** 50 minutos
+
+---
+
+### 1. Informações Gerais
+
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá implementar testes unitários que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto conforme seu contrato.
+
+**Pré-requisitos:** Conhecimento básico de Python (estruturas de dados, funções, lógica de programação).
+
+**Materiais Necessários:**
+* Computador com Python 3 instalado.
+* Ambiente de desenvolvimento configurado (IDE ou editor de texto).
+* Biblioteca `unittest` (nativa do Python).
+* Código da função de cálculo de desconto (fornecido abaixo).
+* Quadro ou projetor para exposição dialogada.
+
+**Metodologia:** Exposição Dialogada seguida de Resolução de Exercícios em Duplas.
+
+**Avaliação:** Entrega e execução dos testes, com a explicação dos valores esperados e dos resultados obtidos em um caso regular e um caso de fronteira.
+
+---
+
+### 2. Estrutura da Aula (50 Minutos)
+
+| Tempo (Minutos) | Etapa | Atividades do Professor | Atividades dos Alunos | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-10 min** | **Introdução e Contextualização (Exposição Dialogada)** | Apresentar o conceito de Testes Unitários (o que são, por que são importantes – cobertura, manutenção de código). Introduzir o conceito de "Contrato" da função de desconto. Apresentar a função de exemplo. | Participação na discussão, perguntas sobre a importância dos testes no desenvolvimento. | Quadro, Slides. |
+| **10-20 min** | **Fundamentos do `unittest` (Exposição Dialogada)** | Apresentar a estrutura básica do `unittest`: classes de teste, métodos `test_*`, `self.assertEqual()`. Demonstrar a criação da primeira classe de teste. | Anotações, observação do código de exemplo. | Código de exemplo no quadro/projetor. |
+| **20-35 min** | **Implementação Guiada (Resolução em Duplas)** | Propor cenários de teste (casos regulares e casos de fronteira). Orientar os alunos a escreverem os métodos de teste para a função de desconto. Circular pela sala para auxiliar na depuração. | Trabalho em duplas para escrever os testes unitários da função. Discussão sobre como definir os *inputs* esperados. | Computadores, Código da função. |
+| **35-45 min** | **Discussão e Revisão (Feedback)** | Solicitar que duplas apresentem os testes criados. Focar na análise: "Por que este valor é esperado?" e "O que aconteceria se o valor fosse diferente?". Reforçar a diferença entre caso regular e fronteira. | Apresentação dos códigos de teste. Debate sobre as diferenças entre os casos testados. | Quadro (para registrar os bons exemplos). |
+| **45-50 min** | **Avaliação e Encerramento** | Solicitar a entrega final (ou execução no ambiente) dos testes, conforme a avaliação. Esclarecer dúvidas finais e resumir os pontos chave aprendidos. | Preparação para a avaliação. Dúvidas finais. | Instruções da avaliação. |
+
+---
+
+### 3. Conteúdo Detalhado
+
+#### A. Função de Exemplo (Para ser apresentada)
+
+**Função:** `calcular_desconto(valor, taxa)`
+*Calcula o valor final após a aplicação de um desconto.*
+
+**Contrato Esperado:**
+1. **Caso Regular:** Se o valor for R\$ 100,00 e a taxa for 10% (0.10), o resultado deve ser R\$ 90,00.
+2. **Caso de Fronteira (Taxa Zero):** Se a taxa for 0%, o valor final deve ser igual ao valor original.
+3. **Caso de Fronteira (Valor Zero):** Se o valor for R\$ 0,00, o resultado deve ser R\$ 0,00.
+
+#### B. Estrutura do Código de Teste (Exemplo a ser guiado)
+
+O professor deve demonstrar como estruturar o código usando `unittest`.
+
+```python
+import unittest
+# Importar a função que será testada
+# from modulo_descontos import calcular_desconto 
+
+class TestDesconto(unittest.TestCase):
+    
+    def test_caso_regular(self):
+        """Testa um cenário de desconto padrão."""
+        valor = 100.00
+        taxa = 0.10
+        resultado_esperado = 90.00
+        resultado_obtido = calcular_desconto(valor, taxa)
+        self.assertEqual(resultado_obtido, resultado_esperado, "O cálculo do desconto regular falhou.")
+
+    def test_fronteira_taxa_zero(self):
+        """Testa o caso limite onde a taxa de desconto é zero."""
+        valor = 500.00
+        taxa = 0.0
+        resultado_esperado = 500.00
+        resultado_obtido = calcular_desconto(valor, taxa)
+        self.assertEqual(resultado_obtido, resultado_esperado, "O desconto com taxa zero falhou.")
+
+    def test_fronteira_valor_zero(self):
+        """Testa o caso limite onde o valor inicial é zero."""
+        valor = 0.00
+        taxa = 0.20
+        resultado_esperado = 0.00
+        resultado_obtido = calcular_desconto(valor, taxa)
+        self.assertEqual(resultado_obtido, resultado_esperado, "O desconto com valor zero falhou.")
+
+# Se o script for executado diretamente
+if __name__ == '__main__':
+    unittest.main()
+```
+
+---
+
+### 4. Avaliação (Critérios de Sucesso)
+
+O estudante será avaliado com base na entrega de um script de testes que cumpra os seguintes requisitos:
+
+1. **Implementação Correta:** Criação de pelo menos um teste para um **caso regular** e um teste para um **caso de fronteira**.
+2. **Execução:** Capacidade de executar o script de testes (usando `python -m unittest` ou similar) e verificar se todos os testes passaram.
+3. **Documentação (Explicação):** Apresentação de uma breve explicação (escrita ou verbal) detalhando:
+    * O cenário testado (Ex: Caso Regular: Valor 100, Taxa 10%).
+    * O **Valor Esperado** para aquele cenário.
+    * O **Resultado Obtido** pelo código.
+    * Confirmação de que o resultado obtido corresponde ao esperado.

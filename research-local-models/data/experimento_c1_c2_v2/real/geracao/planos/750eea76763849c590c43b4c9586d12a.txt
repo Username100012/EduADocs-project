@@ -1,0 +1,76 @@
+# Plano de Aula: Requisitos de Software em Sistemas de Biblioteca
+
+**Disciplina:** Engenharia de Software / Desenvolvimento de Sistemas  
+**Público-alvo:** Graduação em Computação (Semestres finais)  
+**Tempo Total:** 50 minutos  
+**Objetivo da Aula:** Compreender a diferença entre requisitos funcionais e não funcionais, aplicando conceitos de mensurabilidade ao contexto de um sistema de gestão bibliotecária.
+
+---
+
+### 1. Preparação do Ambiente
+*   **Recursos Necessários:** Quadro branco, marcadores de várias cores, papel para exercícios (fornecido a cada estudante ou grupo), lápis/canetas.
+*   **Material Didático:** Descrição simplificada de um sistema de biblioteca (projetada no quadro antes da aula começar).
+
+---
+
+### 2. Roteiro da Aula (Cronograma)
+
+#### **Minuto 0-10: Introdução e Contextualização (Exposição Dialogada)**
+*   **Ação:** O professor descreve uma cena no quadro: *"O Sistema BiblioGest"*.
+    *   *Descrição:* Um sistema onde usuários podem pesquisar livros, reservar títulos, realizar empréstimos e devoluções. A biblioteca tem um limite físico de 500 volumes disponíveis para empréstimo simultâneo. O sistema deve gerar relatórios diários para o bibliotecário-chefe.
+*   **Discussão Guiada:**
+    *   Pergunte à turma: *"O que este sistema precisa CONSER (fazer)?"* vs. *"Como ele precisa SER/SE COMPORTAR?"*.
+    *   Peça 2 ou 3 respostas rápidas para identificar ações do usuário (Funcional) versus restrições de desempenho/ssegurança (Não Funcional).
+    *   **Conceito Chave:** Defina formalmente:
+        *   **Requisito Funcional (RF):** "O que o sistema deve fazer". Relacionado à lógica de negócio e funcionalidades específicas.
+        *   **Requisito Não Funcional (RNF):** "Como o sistema deve funcionar". Relacionado a atributos de qualidade (desempenho, segurança, usabilidade, confiabilidade).
+
+#### **Minuto 10-25: O Modelo de Tabela e Critérios de Mensurabilidade**
+*   **Ação:** Apresente no quadro um modelo simples de tabela que será preenchido pelos alunos.
+    *   *Colunas:* ID | Tipo (RF/RNF) | Descrição do Requisito | Critério Verificável/Mensurável.
+*   **Exemplos Interativos no Quadro:**
+    1.  Escreva um RF ruim: *"O sistema deve permitir empréstimo."* -> Peça para corrigir.
+        *   *Correção:* "O sistema deve permitir que um usuário autorizado realize o empréstimo de um livro se ele não estiver bloqueado e tiver prazo vigente." (Mais específico).
+    2.  Escreva um RNF ruim: *"O sistema deve ser rápido."* -> Peça para corrigir.
+        *   *Correção:* "O tempo de resposta para a busca de livros na página inicial não pode exceder 200ms em 95% das requisições." (Mensurável).
+*   **Dica Prática:** Enfatize que RNFs precisam de métricas numéricas ou lógicas binárias claras, enquanto RFs descrevem fluxos de ação.
+
+#### **Minuto 25-40: Atividade em Duplas (Resolução de Exercícios)**
+*   **Organização:** Divida a turma em duplas. Entregue um papel e lápis para cada dupla.
+*   **Tarefa:** Com base na descrição do "Sistema BiblioGest" feita no início, as duplas devem redigir:
+    1.  Dois (2) Requisitos Funcionais mensuráveis.
+    2.  Dois (2) Requisitos Não Funcionais mensuráveis.
+*   **Formato da Entrega:** Devem preencher uma tabela simples no papel com as colunas definidas anteriormente: *Descrição* e *Critério Verificável*.
+*   **Rolê de Ideias:** Circule pela sala, observando os grupos. Intervenha apenas se houver dúvidas conceituais graves. Incentive que eles usem números (tempo, porcentagem, tamanho de arquivo) para os RNFs e condições lógicas (se/então) para os RFs.
+
+#### **Minuto 40-50: Fechamento e Avaliação**
+*   **Reunião das Duplas:** Os grupos devem organizar sua tabela no papel e prepará-la para entrega.
+*   **Avaliação Formal:** O professor anuncia que a atividade será considerada a "avaliação da aula".
+    *   Cada dupla deve entregar o papel com a tabela contendo os 4 requisitos (2 RFs + 2 RNFs).
+    *   A nota será baseada na clareza da descrição e, crucialmente, na existência de um **critério verificável/mensurável** para cada item.
+*   **Conclusão:** O professor faz um breve resumo final reforçando que requisitos ambíguos geram retrabalho no desenvolvimento e manutenção do sistema.
+
+---
+
+### 3. Material de Apoio para o Professor (Sugestão de Respostas Esperadas)
+
+Para auxiliar na correção, sugira aos alunos estes tipos de respostas:
+
+**Exemplos de Requisitos Funcionais (RF):**
+1.  *RF:* O sistema deve permitir a busca de livros por título ou autor.
+    *   *Critério:* A interface deve exibir uma lista de resultados contendo pelo menos 50 itens quando houver mais de 50 coincidências na base de dados em tempo real (<1s).
+2.  *RF:* O sistema deve bloquear um usuário caso ele realize mais de 3 empréstimos simultâneos.
+    *   *Critério:* Ao tentar o 4º empréstimo, o sistema deve exibir a mensagem "Limite de empréstimo atingido" e impedir a confirmação da operação imediatamente.
+
+**Exemplos de Requisitos Não Funcionais (RNF):**
+1.  *RNF - Desempenho:* A busca de livros deve retornar os resultados em menos de 300 milissegundos para 90% das consultas realizadas durante o horário de pico (8h às 18h).
+2.  *RNF - Segurança:* As senhas dos usuários devem ser armazenadas no banco de dados apenas em formato hash (ex: bcrypt) com fator de custo mínimo de 10, e não podem ser recuperadas via SQL Injection.
+
+---
+
+### 4. Critérios de Avaliação da Entrega
+Ao receber os papéis das duplas, verifique:
+*   [ ] Há exatamente 4 itens na tabela?
+*   [ ] Os 2 RFs descrevem ações específicas do sistema?
+*   [ ] Os 2 RNFs possuem métricas (números, tempos, percentuais) ou restrições técnicas claras?
+*   [ ] O critério de verificação é objetivo (pode ser testado automaticamente ou observacionalmente)?

@@ -1,0 +1,58 @@
+**Plano de Aula: Testes Unitários de Função de Cálculo de Desconto em Python**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+- Implementar testes unitários para verificar a correção de uma função de cálculo de desconto em Python.
+- Utilizar o Python 3, unittest, função de cálculo de desconto com contrato e quadro.
+- Aprender a verificar casos regulares e valores de fronteira de uma função de cálculo de desconto.
+- Utilizar a exposição dialogada para explicar a funcionalidade da função e a implementação dos testes unitários.
+- Realizar testes unitários em duplas para avaliar a implementação dos testes.
+
+**Estrutura da Aula:**
+
+**Parte 1: Introdução e Exposição Dialogada (15 minutos)**
+
+- Introdução à função de cálculo de desconto e ao contrato do estudante.
+- Exposição dialogada sobre a função de cálculo de desconto e como ela é implementada no Python.
+- Exploração de casos regulares e valores de fronteira.
+- Discussão sobre a importância de testes unitários em software.
+
+**Parte 2: Implementação dos Testes Unitários (20 minutos)**
+
+- Introdução ao uso do Python 3, unittest e a função de cálculo de desconto implementada.
+- Exposição dialogada sobre como implementar testes unitários para verificar a correção da função.
+- Explicação detalhada dos passos para implementar testes unitários em duplas.
+- Exemplos de como gerar testes unitários utilizando a biblioteca unittest.
+
+**Parte 3: Testes Unitários (20 minutos)**
+
+- Implementação dos testes unitários em duplas, utilizando a função de cálculo de desconto implementada.
+- Exposição dialogada sobre como verificar os resultados dos testes unitários.
+- Discussão sobre como usar o debugger para identificar erros nos testes unitários.
+
+**Parte 4: Avaliação e Discussão (10 minutos)**
+
+- Avaliação dos testes unitários implementados.
+- Discussão sobre os valores esperados e os resultados obtidos nos testes unitários.
+- Discutir sobre as implicações da implementação dos testes unitários e como eles podem ser utilizados para melhorar a qualidade do software.
+
+**Exercícios em Duplas:**
+
+- Testes unitários para verificar a correção da função de cálculo de desconto.
+- Implementação de testes unitários para verificar os casos regulares e valores de fronteira.
+- Discussão sobre como identificar erros nos testes unitários e como melhorar a implementação dos testes unitários.
+
+**Recursos:**
+
+- Documentação oficial do Python 3 e unittest.
+- Biblioteca unittest.
+- Quadro de trabalho de implementação dos testes unitários.
+- Exemplos de código de implementação dos testes unitários.
+
+**Conclusão:**
+
+- Resumo dos objetivos da aula.
+- Discussão sobre a importância da implementação de testes unitários em software.
+- Encorajamento ao estudo e ao desenvolvimento de testes unitários para melhorar a qualidade do software.

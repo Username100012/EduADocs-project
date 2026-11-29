@@ -1,0 +1,50 @@
+**Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+**Duração:** 50 minutos
+
+**Objetivo de Aprendizagem:** Ao final da aula, os estudantes deverão redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+
+**Materiais:**
+
+- Descrição de um sistema de biblioteca
+- Modelo de tabela de requisitos
+- Papel
+- Lápis
+- Quadro
+
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas.
+
+**Desenvolvimento da Aula:**
+
+1. **Introdução (5 minutos)**
+
+   - Apresente o tópico da aula, destacando a importância dos requisitos funcionais e não funcionais na elaboração de sistemas de software, especialmente em sistemas de biblioteca.
+   - Inicie com uma breve discussão sobre a importância da modelagem de requisitos no desenvolvimento de software.
+
+2. **Requisitos Funcionais (15 minutos)**
+
+   - Explique o conceito de requisitos funcionais, definindo-os como as características que um sistema deve ter para realizar as operações necessárias.
+   - Utilize exemplos práticos de requisitos funcionais em um sistema de biblioteca, como a capacidade de cadastro de livros, busca por títulos e autores, empréstimo e devolução de livros.
+   - Faça perguntas para estimular a discussão e garantir que os estudantes estejam entendendo a diferença entre requisitos funcionais e não funcionais.
+
+3. **Requisitos Não Funcionais (15 minutos)**
+
+   - Descreva os requisitos não funcionais, destacando-os como as características que afetam a qualidade do sistema, mas não são diretamente relacionadas às operações que ele realiza.
+   - Forneça exemplos de requisitos não funcionais em um sistema de biblioteca, como a segurança de dados, a escalabilidade do sistema para lidar com um grande número de usuários, a usabilidade da interface de usuário.
+   - Certifique-se de que os estudantes entendam como esses requisitos são críticos para a aceitação e sucesso do sistema.
+
+4. **Exercícios em Duplas (10 minutos)**
+
+   - Distribua a descrição de um sistema de biblioteca e o modelo de tabela de requisitos.
+   - Peça que os estudantes trabalhem em duplas para redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para o sistema de biblioteca.
+   - Encoraje a discussão entre os parceiros para garantir que os requisitos sejam claros e mensuráveis.
+
+5. **Avaliação (5 minutos)**
+
+   - Peça que os estudantes entreguem uma tabela com os quatro requisitos, sua classificação e um critério verificável de atendimento para cada requisito.
+   - Avalie a compreensão dos conceitos e a habilidade dos estudantes em aplicá-los à situação do sistema de biblioteca.
+
+**Conclusão:**
+
+- Em resumo, este plano de aula visa fornecer aos estudantes da graduação em Computação uma compreensão profunda dos requisitos funcionais e não funcionais em sistemas de software, com foco em um sistema de biblioteca.
+- Ao final da aula, os estudantes deverão ter habilidades para identificar e classificar requisitos em um sistema de biblioteca, contribuindo significativamente para a elaboração de sistemas de software eficazes.

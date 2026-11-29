@@ -1,0 +1,63 @@
+**Plano de Aula: LEFT JOIN entre Clientes e Pedidos**
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+* Compreender a sintaxe e o significado do LEFT JOIN em SQL.
+* Aprender a utilizar o LEFT JOIN para consultar dados de duas tabelas relacionadas.
+* Desenvolver habilidade em escrever consultas SQL para listar dados de clientes e pedidos, preservando clientes sem pedidos.
+
+**Material:**
+
+* Computador com SQLite instalado
+* Tabelas de clientes e pedidos com dados de exemplo
+* Quadro para anotações
+
+**Aula:**
+
+**Tempo 1-5 minutos: Introdução e Objetivos**
+
+* Apresente o tópico da aula e os objetivos.
+* Peça para os alunos compartilharem experiências prévias com LEFT JOIN.
+
+**Tempo 5-15 minutos: Exposição Dialogada**
+
+* Explique o que é LEFT JOIN e como funciona:
+  * "O LEFT JOIN é uma operação de junção que retorna todos os registros da tabela esquerda (clientes), junto com os registros correspondentes da tabela direita (pedidos) que atendem a certas condições."
+  * "Se há registros na tabela direita que não correspondem a nenhum registro na tabela esquerda, esses registros também são incluídos na tabela de resultado."
+* Use exemplos simples para ilustrar a diferença entre LEFT JOIN e INNER JOIN.
+
+**Tempo 15-30 minutos: Resolução de Exercícios em Duplas**
+
+* Distribua os alunos em pares e forneça o seguinte exercício:
+  * Escreva uma consulta SQL que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.
+  * Utilize as tabelas de clientes e pedidos com dados de exemplo.
+* Circule pelos pares para ajudar e esclarecer dúvidas.
+
+**Tempo 30-45 minutos: Exercícios Continuados e Avaliação**
+
+* Peça para os alunos continuarem os exercícios até concluir a consulta.
+* A medida que os alunos concluem, peça para eles compartilharem suas consultas e tabelas resultantes com o grupo.
+* Avalie as consultas e tabelas resultantes e identifique os valores NULL dos clientes sem pedidos.
+
+**Tempo 45-50 minutos: Conclusão e Feedback**
+
+* Resuma os principais pontos do LEFT JOIN e sua aplicação prática.
+* Peça feedback dos alunos sobre a aula e as dificuldades encontradas.
+
+**Avaliação:**
+
+* Peça para os alunos entregar a consulta SQL escrita durante a aula e a tabela resultante.
+* Avalie a consulta e a tabela para garantir que atendam aos objetivos da aula.
+* Identifique os valores NULL dos clientes sem pedidos na tabela resultante.
+
+**Observações:**
+
+* Certifique-se de que os alunos tenham acesso às tabelas de clientes e pedidos com dados de exemplo.
+* Se necessário, ajuste o tempo de aula para atender às necessidades dos alunos.
+* Considere utilizar uma ferramenta de banco de dados diferente, como MySQL ou PostgreSQL, se necessário.
+
+Agradecemos por ter utilizado nosso plano de aula! Esperamos que os alunos tenham uma compreensão mais profunda do LEFT JOIN e sua aplicação em consultas SQL.

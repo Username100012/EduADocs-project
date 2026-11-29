@@ -1,0 +1,63 @@
+**Plano de Aula: Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo de Aprendizagem:**
+
+* Implementar testes unitários que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto.
+* Entender a importância dos testes unitários em desenvolvimento de software.
+
+**Metodologia:**
+
+* Exposição Dialogada: Introdução ao conceito de testes unitários e sua importância em desenvolvimento de software.
+* Resolução de Exercícios em Duplas: Estudantes trabalharão em duplas para implementar testes unitários para a função de cálculo de desconto.
+
+**Materiais:**
+
+* Computador com Python 3
+* Unittest
+* Função de cálculo de desconto com contrato
+* Quadro de notas
+
+**Aula:**
+
+**Parte 1: Introdução (5 minutos)**
+
+* Apresentação do conceito de testes unitários e sua importância em desenvolvimento de software.
+* Exemplo de como testes unitários ajudam a garantir a qualidade do código.
+
+**Parte 2: Implementação de Testes Unitários (20 minutos)**
+
+* Estudantes trabalharão em duplas para implementar testes unitários para a função de cálculo de desconto.
+* Guia para implementação:
+ 1. Importar a biblioteca unittest.
+ 2. Criar uma classe TestesDesconto que herda de unittest.TestCase.
+ 3. Definir métodos de teste para verificar os casos regulares e valores de fronteira da função de cálculo de desconto.
+ 4. Utilizar o método assertEqual para verificar se o resultado da função de cálculo de desconto é igual ao esperado.
+
+**Parte 3: Resolução de Exercícios (15 minutos)**
+
+* Estudantes trabalharão em duplas para resolver os exercícios de testes unitários.
+* Guia para resolução dos exercícios:
+ 1. Implementar os testes unitários para a função de cálculo de desconto.
+ 2. Executar os testes unitários e verificar se os resultados são corretos.
+ 3. Explicar os valores esperados e os resultados obtidos em um caso regular e em um caso de fronteira.
+
+**Parte 4: Avaliação (10 minutos)**
+
+* Estudantes apresentarão os seus resultados e explicarão os valores esperados e os resultados obtidos em um caso regular e em um caso de fronteira.
+* Avaliação dos testes unitários para garantir que sejam corretos e funcionem como esperado.
+
+**Quadro de Notas:**
+
+* Estudantes devem entregar e executar os testes unitários.
+* Estudantes devem explicar os valores esperados e os resultados obtidos em um caso regular e em um caso de fronteira.
+
+**Referências:**
+
+* Unittest: uma biblioteca Python para testes unitários.
+* Função de cálculo de desconto com contrato: um exemplo de função de cálculo de desconto que necessita de testes unitários para garantir sua qualidade.
+
+**Nota:** A aula será alocada para a implementação de testes unitários e a resolução de exercícios. A avaliação dos testes unitários e a explicação dos resultados serão feitas durante a aula.

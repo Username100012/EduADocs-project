@@ -1,0 +1,44 @@
+**Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação**
+
+**Objetivo de Aprendizagem:**
+
+* Ao final da aula, o estudante será capaz de extrair uma função de um trecho de código duplicado, preservando os resultados observados nos testes fornecidos.
+
+**Duração:** 50 minutos
+
+**Materiais:**
+
+* Computador com Python 3 instalado
+* Código com duplicação
+* Testes de regressão fornecidos
+* Quadro para anotações
+
+**Metodologia:**
+
+1. **Introdução (5 minutos)**
+	* Apresentar o objetivo da aula e o conceito de refatoração por extração de função.
+	* Explicar que a refatoração é um processo de melhoria do código sem alterar seu comportamento.
+2. **Análise do Código (10 minutos)**
+	* Exibir o código com duplicação e explicar qual a duplicação é.
+	* Discutir como a duplicação afeta a manutenibilidade e a escalabilidade do código.
+3. **Extração de Função (15 minutos)**
+	* Demonstrar como extrair uma função do trecho de código duplicado.
+	* Explicar a importância de dar um nome significativo à função e a importância de testar a função isoladamente.
+4. **Resolução de Exercícios em Duplas (10 minutos)**
+	* Distribuir os exercícios para os estudantes trabalhar em duplas.
+	* Exibir um exemplo de código com duplicação e pedir que os estudantes extraiam uma função do trecho de código duplicado.
+5. **Avaliação (10 minutos)**
+	* Pedir que os estudantes entreguem o código antes e depois da refatoração.
+	* Executar os testes fornecidos e verificar se o código continua a funcionar corretamente.
+
+**Avaliação:**
+
+* O estudante deverá entregar o código antes e depois da refatoração.
+* Executar os testes fornecidos e verificar se o código continua a funcionar corretamente.
+* Pedir que o estudante explique qual duplicação foi removida e como a refatoração melhorou o código.
+
+**Observações:**
+
+* Durante a aula, é importante que os estudantes trabalhem em duplas para que possam compartilhar suas ideias e aprender uns com os outros.
+* É fundamental que os estudantes testem a função isoladamente após a extração para garantir que ela funcione corretamente.
+* É importante que os estudantes expliquem qual duplicação foi removida e como a refatoração melhorou o código para que possam entender melhor o processo de refatoração.

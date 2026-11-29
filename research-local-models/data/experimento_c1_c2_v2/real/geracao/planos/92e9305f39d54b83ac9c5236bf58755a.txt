@@ -1,0 +1,78 @@
+## Plano de Aula: SELECT e WHERE em SQL
+
+**Curso:** Graduação em Computação
+
+**Disciplina:** Banco de Dados / Sistemas de Banco de Dados (ou similar)
+
+**Tópico:** `SELECT` e `WHERE` em SQL
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral:**
+Capacitar o estudante a utilizar as cláusulas `SELECT` e `WHERE` em SQL para recuperar dados específicos de um banco de dados de forma eficiente.
+
+**Objetivo de Aprendizagem Específico (Ao final da aula, o estudante deverá ser capaz de):**
+Escrever uma consulta SQL que selecione o nome e o preço dos produtos que possuem um preço superior a 100.
+
+### 2. Conteúdo Programático
+
+1. **Introdução ao SQL:** Breve revisão sobre o papel do SQL (Structured Query Language) em sistemas de gerenciamento de banco de dados relacionais.
+2. **A Cláusula `SELECT`:** Sintaxe básica para especificar quais colunas devem ser retornadas.
+3. **A Cláusula `FROM`:** Especificação da tabela de onde os dados serão extraídos.
+4. **A Cláusula `WHERE`:** Introdução ao conceito de filtragem de dados (condições booleanas).
+5. **Operadores de Comparação:** Uso de operadores como `>`, `<`, `=`, `>=`, `<=`, `<>` (ou `!=`) na cláusula `WHERE`.
+
+### 3. Metodologia
+
+A aula será estruturada em três fases principais: Exposição Dialogada, Demonstração Prática e Resolução de Exercícios em Duplas.
+
+**Fases:**
+
+1. **Exposição Dialogada (15 minutos):**
+    * **Introdução (5 min):** Apresentação do conceito de banco de dados e a necessidade de consultas.
+    * **Explicação Teórica (10 min):** Apresentação das sintaxes de `SELECT`, `FROM` e `WHERE`. Utilização do quadro para escrever exemplos de código SQL e explicar a lógica por trás dos operadores de comparação.
+
+2. **Demonstração Prática (15 minutos):**
+    * **Configuração:** O professor demonstra o ambiente (SQLite) e a estrutura da tabela de exemplo (`produtos`).
+    * **Execução do Objetivo de Aprendizagem:** O professor constrói passo a passo a consulta SQL necessária para selecionar o nome e o preço dos produtos com preço superior a 100.
+    * **Discussão:** Análise da consulta gerada, explicando linha por linha o que cada parte faz.
+
+3. **Resolução de Exercícios em Duplas (15 minutos):**
+    * Os estudantes, em duplas, receberão um conjunto de cenários práticos (diferentes do objetivo principal) para aplicar o conhecimento adquirido.
+    * **Exercício Proposto:** "Escreva uma consulta SQL que retorne o nome e o preço de todos os produtos com preço menor ou igual a 50."
+    * O professor circula pela sala, auxiliando na sintaxe e na lógica de filtragem.
+
+### 4. Materiais Necessários
+
+* **Computador:** Equipado com um ambiente de banco de dados (preferencialmente SQLite configurado).
+* **Banco de Dados:** Um arquivo de banco de dados pré-configurado contendo uma tabela chamada `produtos` com colunas como `nome` (TEXT) e `preco` (REAL/NUMERIC).
+* **Quadro/Projetor:** Para a exposição teórica e escrita de sintaxe.
+* **Material Impresso (Opcional):** Folhas com os cenários dos exercícios.
+
+### 5. Avaliação
+
+A avaliação será **formativa e somativa**, focada na capacidade do estudante de aplicar o conhecimento.
+
+**Critérios de Avaliação:**
+
+1. **Entrega da Consulta SQL (Peso 50%):** O estudante deverá entregar a consulta SQL que atende ao objetivo de aprendizagem proposto (selecionar nome e preço de produtos com preço > 100).
+2. **Tabela Resultante (Peso 30%):** Apresentação do resultado da consulta executada no sistema.
+3. **Justificativa da Exclusão (Peso 20%):** O estudante deverá escrever uma breve explicação (em texto) indicando quais registros foram excluídos pelo filtro (`WHERE preço > 100`) e por que eles não apareceram no resultado.
+
+---
+
+### Roteiro Detalhado (Cronograma Sugerido)
+
+| Tempo (Minutos) | Atividade | Metodologia | Foco Principal |
+| :---: | :--- | :--- | :--- |
+| 0 - 5 | Introdução e Revisão | Exposição Dialogada | O que é SQL? Necessidade de filtragem. |
+| 5 - 20 | Explicação Teórica | Exposição Dialogada (Quadro) | Sintaxe: `SELECT`, `FROM`, `WHERE`, Operadores. |
+| 20 - 35 | Demonstração Prática | Demonstração | Construção da consulta alvo (Preço > 100). Análise da sintaxe. |
+| 35 - 45 | Resolução de Exercícios | Resolução em Duplas | Aplicação do conhecimento em um novo cenário. Monitoramento. |
+| 45 - 50 | Conclusão e Feedback | Discussão | Revisão dos conceitos chave. Esclarecimento de dúvidas finais. |

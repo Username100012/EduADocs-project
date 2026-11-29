@@ -1,0 +1,36 @@
+**Plano de Aula:**
+
+### Tópico: O Tópico da Aula é Testes Unitários de uma Função de Cálculo de Desconto em Python
+
+**Objetivo de Aprendizagem:**
+
+- Implementar testes unitários para testar a funcionalidade de uma função de cálculo de desconto em Python.
+- Verificar casos regulares e valores de fronteira de uma função de cálculo de desconto conforme o contrato.
+
+**Duração:** 50 minutos
+
+### Metodologia:
+
+1. **Exposição Dialogada:** Apresentação sobre a função de cálculo de desconto e os testes unitários necessários para testá-la.
+2. **Resolução de Exercícios em Duplas:** Os alunos trabalharão em duplas para implementar os testes unitários e testar a função de cálculo de desconto.
+3. **Execução e Análise:** Os alunos executar os testes e analisar os resultados. Elas devem explicar os valores esperados e os resultados obtidos em um caso regular e em um caso de fronteira.
+
+### Materiais:
+
+- Computador com Python 3 e unittest.
+- Função de cálculo de desconto com contrato.
+- Quadro.
+
+**Cronograma:**
+
+- **Minuto 1:** Apresentação e introdução (5 minutos)
+- **Minuto 5:** Explicação sobre a função de cálculo de desconto e os testes unitários necessários (15 minutos)
+- **Minuto 20:** Implementação dos testes unitários em duplas (30 minutos)
+- **Minuto 45:** Execução e análise dos testes (20 minutos)
+- **Minuto 55:** Avaliação e discussão dos resultados (5 minutos)
+
+### Avaliação:
+
+- **Exercícios:** O professor avaliará a implementação dos testes unitários, verificando se os casos regulares e os valores de fronteira foram testados corretamente.
+- **Exemplos de Valores Esperados:** O professor pode fornecer exemplos de valores esperados para os casos regulares e fronteira.
+- **Comentários de Excelência:** O professor pode fornecer comentários sobre o código, explicando quaisquer passos adicionais que seriam necessários para alcançar o código de qualidade.

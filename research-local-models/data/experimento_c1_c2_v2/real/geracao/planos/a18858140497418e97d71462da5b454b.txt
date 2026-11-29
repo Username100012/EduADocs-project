@@ -1,0 +1,103 @@
+**Plano de Aula: Listas em Python – Filtrando Números Pares**
+
+---
+
+**Tema:** Listas em Python  
+**Nível de Ensino:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada + resolução de exercícios em duplas  
+**Materiais:** Computador com Python 3, editor de código, listas de exemplo, quadro
+
+---
+
+### **Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+---
+
+## **Estrutura da Aula**
+
+### **1. Introdução (5 minutos)**
+
+- **Objetivo da aula:** Introduzir o conceito de listas em Python e mostrar como filtrar elementos com base em critérios específicos.
+- **Relembrar:** Noções básicas de listas em Python (criação, acesso, modificação).
+- **Contextualização:** Listas são estruturas de dados essenciais para armazenar coleções de elementos. Nesta aula, iremos trabalhar com listas para filtrar apenas os números pares, mantendo a ordem original.
+
+---
+
+### **2. Explicação teórica (10 minutos)**
+
+- **Conceito de listas em Python:**
+  - Criar listas: `lista = [1, 2, . . . ]`
+  - Acesso a elementos: `lista[0]`, `lista[1]`, etc.
+  - Iteração: `for elemento in lista: ...`
+
+- **Filtragem de elementos:**
+  - Utilizar list comprehensions para criar uma nova lista com apenas os elementos que atendem a uma condição.
+  - Exemplo: `[x for x in lista if x % 2 == 0]`
+
+- **Preservação da ordem:**
+  - A filtragem com list comprehensions mantém a ordem dos elementos da lista original.
+
+- **Exemplo:**
+  - Lista original: `[1, 2, 3, 4, 5, 6]`
+  - Lista de pares: `[2, 4, 6]`
+
+---
+
+### **3. Exercício em duplas (20 minutos)**
+
+**Instrução:**  
+Cada dupla deve escrever um programa em Python que:
+
+- Receba uma lista de inteiros (pode ser definida diretamente no código ou lida do teclado).
+- Crie uma nova lista com apenas os números pares da lista original.
+- Imprima a lista original e a lista de pares.
+
+**Casos de teste que devem ser considerados:**
+
+1. **Lista vazia:** `[]` → lista de pares: `[]`
+2. **Lista sem pares:** `[1, 3, 5, 7]` → lista de pares: `[]`
+3. **Lista com valores repetidos:** `[2, 4, 2, 6, 4]` → lista de pares: `[2, 4, 2, 6, 4]`
+
+**Dica:** Utilizar list comprehensions para filtrar os pares.
+
+---
+
+### **4. Apresentação de resultados (10 minutos)**
+
+- Cada dupla apresenta o código escrito e os resultados obtidos para os três casos de teste.
+- O professor verifica se as listas foram criadas corretamente, mantendo a ordem original.
+- Discussão sobre possíveis erros: uso de `==` vs `is`, comparação de números pares, etc.
+
+---
+
+### **5. Conclusão e revisão (5 minutos)**
+
+- **Resumo da aula:**
+  - Listas são estruturas de dados importantes.
+  - List comprehensions são úteis para filtrar elementos com base em condições.
+  - O uso de `x % 2 == 0` verifica se um número é par.
+
+- **Perguntas de revisão:**
+  - Como você faria para obter apenas os números ímpares?
+  - Qual a diferença entre `x % 2 == 0` e `x % 2 != 0`?
+  - Como manter a ordem dos elementos ao filtrar uma lista?
+
+- **Tarefa para casa:** Implementar o código para a aula, com comentários explicativos.
+
+---
+
+### **Avaliação:**
+
+- **Entrega do código:** O estudante deverá entregar o código escrito em dupla, com os três casos de teste implementados.
+- **Demonstração:** O estudante deverá demonstrar os resultados para as listas vazia, sem pares e com valores repetidos.
+
+---
+
+**Notas para o professor:**
+
+- Garanta que os alunos entendam a importância de manter a ordem original ao filtrar.
+- Incentive a criação de comentários no código para explicar cada parte.
+- Este plano de aula pode ser adaptado com base no nível de conhecimento dos alunos.

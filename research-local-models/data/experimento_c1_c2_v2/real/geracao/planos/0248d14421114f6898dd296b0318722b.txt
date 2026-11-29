@@ -1,0 +1,96 @@
+# Plano de Aula: Fundamentos de Consultas em Banco de Dados Relacionais
+
+**Disciplina:** Introdução aos Bancos de Dados (ou similar)  
+**Nível:** Graduação em Computação  
+**Tópico:** Cláusulas `SELECT` e `WHERE` no SQL  
+**Duração:** 50 minutos  
+**Recursos:** Computadores com SQLite instalado, Quadro Branco, Tabela de Produto Exemplo  
+
+---
+
+### **Objetivos de Aprendizagem**
+Ao final desta aula, o estudante será capaz de:
+1. Compreender a sintaxe básica da instrução `SELECT` para especificar colunas.
+2. Entender o papel da cláusula `WHERE` em aplicar condições de filtro.
+3. Escrever uma consulta SQL funcional que retorne dados baseados em critérios específicos.
+4. Interpretar os resultados retornados por uma consulta filtrada.
+
+---
+
+### **Desenvolvimento da Aula**
+
+#### **1. Introdução e Contextualização (5 min)**
+*   **Apresentação do Quadro:** O professor desenha um quadro esquemático simulando uma tabela de banco de dados chamada `produtos`.
+    *   *Colunas:* `id` (Inteiro), `nome` (Texto), `preco` (Decimal).
+    *   *Linhas de Exemplo:*
+        1. Laptop Pro, R$ 4500,00
+        2. Mouse Gamer, R$ 89,90
+        3. Teclado Mecânico, R$ 150,00
+        4. Monitor 24", R$ 600,00
+        5. Cabo USB-C, R$ 25,50
+*   **Diálogo Inicial:** O professor pergunta: *"Como diríamos ao computador que queremos apenas as linhas onde o preço é maior que 100 reais?"*. Os alunos respondem com termos como "filtrar", "buscar" ou "excluir os baratos".
+
+#### **2. Exposição Dialogada e Conceituação (15 min)**
+*   **O Comando `SELECT`:**
+    *   O professor explica que o SQL é uma linguagem declarativa; nós não dizemos *como* fazer, apenas *o que* queremos.
+    *   Explica-se a sintaxe básica: `SELECT coluna_1, coluna_2 FROM tabela;`.
+    *   **Pergunta aos alunos:** *"Se eu quiser ver o nome e o preço de todos os produtos, qual seria a linha de comando?"* (Espera-se resposta: `SELECT nome, preco FROM produtos;`).
+*   **A Cláusula `WHERE`:**
+    *   O professor introduz o problema: "Mas se eu quiser só os itens caros?"
+    *   Apresenta-se a cláusula `WHERE` como um filtro lógico aplicado após a seleção.
+    *   Explica-se a sintaxe associativa: `SELECT ... FROM ... WHERE condição;`.
+    *   **Análise de Exemplo:** O professor escreve no quadro: `SELECT nome, preco FROM produtos WHERE preco > 100;`.
+    *   **Discussão:** Pergunta-se sobre operadores de comparação (`>`, `<`, `=`, `>=`) e a importância da precisão nos dados (ex: usar ponto para decimais).
+
+#### **3. Atividade Prática em Duplas (20 min)**
+*   **Configuração do Ambiente:** Os alunos abrem o SQLite Command Line Interface ou uma ferramenta gráfica (como DB Browser for SQLite) em seus computadores.
+*   **Criação da Tabela e Inserção de Dados:**
+    *   Cada dupla recebe um script inicial para criar a tabela e inserir dados fictícios variados (incluindo preços acima e abaixo de 100).
+    *   *Instrução:* Criar tabela `produtos` com colunas `id`, `nome`, `preco`. Insuir pelo menos 5 registros.
+*   **Desafio do Exercício:**
+    *   As duplas devem escrever manualmente a consulta SQL para selecionar o `nome` e o `preco` apenas dos produtos com preço superior a 100.
+    *   O professor circula pela sala (monitoramento), oferecendo suporte quando necessário, mas não resolvendo os erros pelos alunos.
+*   **Execução:** As duplas executam suas consultas na tela do computador.
+
+#### **4. Análise de Resultados e Fechamento (10 min)**
+*   **Apresentação Coletiva:** O professor pede que duas duplas mostrem seus resultados no quadro ou projetados na tela.
+*   **Comparações:**
+    *   Compara-se a lista completa vs. a lista filtrada.
+    *   Identifica-se visualmente quais registros foram excluídos (aqueles com preço $\le$ 100).
+*   **Explicação dos Excluídos:**
+    *   O professor destaca: *"Observe que o 'Mouse Gamer' e o 'Cabo USB-C' desapareceram da lista. Por quê?"*
+    *   Os alunos devem responder: *"Porque seus preços são menores ou iguais a 100"*.
+*   **Resumo Final:** Reafirma-se que `SELECT` define a estrutura dos dados, `FROM` indica a origem, e `WHERE` aplica a lógica de exclusão.
+
+---
+
+### **Avaliação**
+
+#### **Critérios de Avaliação**
+O estudante será avaliado com base na entrega final contendo três elementos:
+1.  **Corretude da Consulta SQL:** A sintaxe deve estar correta e retornar apenas os registros desejados.
+2.  **Tabela Resultante:** O aluno deve apresentar a lista de linhas retornadas (output).
+3.  **Análise do Filtro:** Um breve texto explicando quais registros foram excluídos e por que eles atenderam à condição de negação implícita pelo filtro `WHERE`.
+
+#### **Exemplo Esperado de Entrega**
+> *Consulta:*
+> ```sql
+> SELECT nome, preco FROM produtos WHERE preco > 100;
+> ```
+>
+> *Resultado Retornado:*
+> | nome          | preco    |
+> |---------------|----------|
+> | Laptop Pro   | 4500,00 |
+> | Teclado Mecânico | 150,00 |
+> | Monitor 24"  | 600,00 |
+>
+> *Explicação:*
+> Os registros excluídos foram "Mouse Gamer", "Cabo USB-C". Isso ocorreu porque o preço do Mouse Gamer foi de R$ 89,90 e o do Cabo USB-C foi de R$ 25,50; ambos são menores ou iguais ao valor limite estipulado na cláusula `WHERE preco > 100`.
+
+---
+
+### **Material de Apoio Sugerido**
+*   Script SQL inicial para criação da tabela.
+*   Documentação oficial do SQLite sobre sintaxe básica.
+*   Link para ferramenta gratuita "DB Browser for SQLite".

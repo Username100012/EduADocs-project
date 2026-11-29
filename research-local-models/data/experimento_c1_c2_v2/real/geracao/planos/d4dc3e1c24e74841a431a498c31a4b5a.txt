@@ -1,0 +1,65 @@
+## Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+
+**Curso:** Graduação em Ciência da Computação
+**Disciplina:** Engenharia de Software / Análise de Sistemas
+**Tópico:** Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+**Duração:** 50 minutos
+**Público-Alvo:** Estudantes de Graduação em Computação
+**Objetivo Geral:** Capacitar os alunos a identificar, diferenciar e formalizar requisitos funcionais e não funcionais para um sistema de software específico (Sistema de Biblioteca).
+
+---
+
+### 1. Objetivos de Aprendizagem (Ao final da aula, o estudante deverá ser capaz de):
+
+1. **Diferenciar** claramente entre requisitos funcionais (o que o sistema *faz*) e requisitos não funcionais (como o sistema *funciona*).
+2. **Redigir** pelo menos dois requisitos funcionais claros e testáveis para um sistema de biblioteca.
+3. **Redigir** pelo menos dois requisitos não funcionais mensuráveis para o mesmo sistema.
+4. **Estruturar** os requisitos em um formato padronizado, incluindo critérios de verificação.
+
+### 2. Recursos Necessários:
+
+* Quadro branco ou projetor.
+* Pincel/Caneta para quadro.
+* Cópias de material de apoio (se necessário).
+* Papel e lápis para os alunos.
+
+### 3. Metodologia de Ensino:
+
+* **Exposição Dialogada (Teoria):** Apresentação conceitual do tema, com constante interação com os alunos.
+* **Resolução de Exercícios em Duplas (Prática):** Aplicação imediata do conhecimento adquirido em um cenário real (Sistema de Biblioteca).
+
+---
+
+### 4. Cronograma Detalhado (50 Minutos)
+
+| Tempo (Min.) | Etapa da Aula | Atividade do Professor | Atividade do Aluno | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| **0 - 5 min** | **Introdução e Aquecimento** | Apresentação do tema, objetivos e contextualização: "O que é um sistema de biblioteca? Quais tarefas ele deve realizar?" | Participação breve na discussão, ativando o conhecimento prévio. | Quadro |
+| **5 - 15 min** | **Exposição Teórica: Requisitos** | Definição formal de Requisitos. Explanação detalhada: **Requisitos Funcionais (RF)** (Ex: Cadastrar Livro, Emprestar Livro) vs. **Requisitos Não Funcionais (RNF)** (Ex: Desempenho, Segurança, Usabilidade). Exemplos claros. | Anotações, esclarecimento de dúvidas conceituais. | Quadro |
+| **15 - 20 min** | **Aprofundamento: Mensurabilidade** | Ênfase na importância da **Mensurabilidade** (Critérios de Aceitação). Demonstração de como transformar um requisito vago ("O sistema deve ser rápido") em um mensurável ("O sistema deve processar empréstimos em menos de 2 segundos, 95% das vezes"). | Observação atenta e registro da diferença entre qualitativo e quantitativo. | Quadro |
+| **20 - 25 min** | **Modelagem do Cenário** | Apresentação do cenário: **"Sistema de Biblioteca Digital"**. Desenho rápido de um modelo de tabela de requisitos no quadro. | Observação do modelo de estrutura de requisitos. | Quadro, Papel |
+| **25 - 45 min** | **Atividade Prática em Duplas (Mão na Massa)** | Distribuição da tarefa: "Cada dupla deve definir 2 RF e 2 RNF para o Sistema de Biblioteca, garantindo que os RNF sejam mensuráveis, e montar a tabela de requisitos." O professor circula pela sala, orientando e corrigindo conceitos. | Trabalho colaborativo em duplas. Elaboração dos requisitos e preenchimento da tabela. | Papel, Lápis |
+| **45 - 50 min** | **Fechamento e Entrega** | Breve coleta de 1 ou 2 exemplos de duplas (se o tempo permitir) ou instrução clara sobre a entrega. Síntese final: Requisitos são o contrato entre cliente e desenvolvedor. | Organização do material e compreensão da tarefa final de avaliação. | N/A |
+
+---
+
+### 5. Estrutura da Avaliação (Entrega Final)
+
+**Formato:** Tabela (Entregue ao professor no final da aula ou em um momento subsequente).
+**Conteúdo Obrigatório:** Quatro requisitos distintos (2 RF e 2 RNF).
+
+| ID | Requisito | Classificação (RF/RNF) | Descrição Detalhada | Critério Verificável de Atendimento (Como medir?) |
+| :---: | :--- | :---: | :--- | :--- |
+| R1 | Exemplo: O sistema deve permitir a busca de livros por título e autor. | RF | ... | ... |
+| R2 | Exemplo: O tempo de resposta da busca não deve exceder 3 segundos. | RNF | ... | ... |
+| R3 | ... | ... | ... | ... |
+| R4 | ... | ... | ... | ... |
+
+### 6. Orientações Pedagógicas e Reflexões para o Professor
+
+1. **Diálogo Constante:** Durante a exposição, evite apenas "falar". Pare a cada 5 minutos e pergunte: "Dê um exemplo de algo que o sistema *deve fazer* (RF) versus algo sobre *como ele deve ser* (RNF) em um aplicativo de delivery."
+2. **Foco na Mensurabilidade:** Reforce que um requisito não mensurável é um requisito falho. Se não pudermos testar, não podemos garantir que ele foi atendido.
+3. **Gestão do Tempo:** O tempo de 20 minutos para a prática é apertado. O professor deve ser um *facilitador* mais do que um *instrutor* durante esta fase, garantindo que as duplas saibam o que é esperado.
+
+---
+**Conclusão Esperada:** Ao final dos 50 minutos, os alunos não apenas saberão a diferença conceitual, mas terão praticado a transformação de necessidades de negócio (Biblioteca) em especificações técnicas acionáveis (Tabela de Requisitos).

@@ -1,0 +1,81 @@
+**Plano de Aula**
+
+**Objetivos:**
+
+- Entender a estrutura de repetição em Python.
+- Implementar um laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo informado.
+- Aprender a utilizar o editor de código para desenvolver o programa.
+- Aprender a trabalhar em equipe em uma atividade de desenvolvimento de software.
+- Utilizar um ambiente de avaliação para trabalhar na implementação de um programa.
+
+**Estrutura do Plano de Aula:**
+
+**I. Introdução (5 minutos)**
+
+- Apresentar a estrutura de repetição em Python.
+- Explicar a importância da estrutura de repetição em Python.
+- Divulgar o objetivo da aula: implementar um laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo informado.
+
+**II. Explicação de Estrutura de Repetição (10 minutos)**
+
+- Explicar a estrutura de repetição em Python (para e while, for, while).
+- Exibir exemplos de uso de estrutura de repetição em Python.
+- Discutir a importância da estrutura de repetição em Python.
+
+**III. Implementação do Lácer For (30 minutos)**
+
+- Abrir o editor de código.
+- Exibir o problema no quadro.
+- Discutir as opções de implementação do lácer for: while, for, while for.
+- Implementar o lácer for para calcular a soma dos inteiros de 1 até um limite inteiro positivo informado.
+- Exibir o código implementado no quadro.
+
+**IV. Prova de Implementação (15 minutos)**
+
+- Distribuir o quadro.
+- Encerrar a aula.
+
+**V. Avaliação (10 minutos)**
+
+- Avaliar a implementação do lácer for.
+- Verificar a tabela de rastreamento da soma acumulada para os limites 1 e 5.
+- Discutir as opções de validação e correção.
+- Distribuir a tabela de rastreamento para os alunos.
+
+**Exemplos de Código Implementado**
+
+- Código implementado no quadro:
+```python
+n = 1
+soma = 0
+
+while n <= 5:
+    soma += n
+    n += 1
+
+print("Soma acumulada:", soma)
+```
+
+- Código implementado no quadro (para e while):
+```python
+n = 1
+soma = 0
+
+while n <= 5:
+    soma = n + soma
+    n += 1
+
+print("Soma acumulada:", soma)
+```
+
+- Código implementado no quadro (for):
+```python
+n = 1
+soma = 0
+
+for i in range(1, 6):
+    soma += n
+    n += 1
+
+print("Soma acumulada:", soma)
+```

@@ -1,0 +1,82 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** GROUP BY com COUNT em SQL  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Materiais:** Computador com SQLite, tabela de pedidos com dados de exemplo, quadro branco  
+
+---
+
+### **I. Introdução (5 minutos)**  
+**Objetivo:** Contextualizar o conceito de agrupamento e contagem em SQL.  
+**Atividade:**  
+- O professor apresenta brevemente o conceito de *agrupamento* em consultas SQL.  
+- Explica que o `GROUP BY` organiza os dados em grupos (por exemplo, por cliente), e o `COUNT` conta quantos registros estão em cada grupo.  
+- Mostra no quadro um exemplo simples:  
+  > *Tabela: pedidos*  
+  > | id | cliente_id | produto |  
+  > |----|------------|---------|  
+  > | 1  | 101        | Laptop  |  
+  > | 2  | 101        | Mouse   |  
+  > | 3  | 102        | Mouse   |  
+  > O professor pergunta: *"Quantos pedidos tem cada cliente?"*  
+
+---
+
+### **II. Exposição Dialogada (10 minutos)**  
+**Objetivo:** Explicar a sintaxe do `GROUP BY` e `COUNT` com exemplos interativos.  
+**Atividade:**  
+- O professor apresenta a estrutura da consulta:  
+  ```sql
+  SELECT cliente_id, COUNT(*) 
+  FROM pedidos 
+  GROUP BY cliente_id;
+  ```  
+- Usa o quadro para mostrar a saída esperada com os dados de exemplo.  
+- Pergunta ao público:  
+  > *"Por que usamos `GROUP BY cliente_id` e não `produto`?"*  
+  > *"O que o `COUNT(*)` faz?"*  
+
+**Respostas esperadas:**  
+- `GROUP BY` divide os dados por cada cliente.  
+- `COUNT(*)` conta todos os registros em cada grupo.  
+
+---
+
+### **III. Resolução em Duplas (20 minutos)**  
+**Objetivo:** Aplicar o conceito em uma atividade prática.  
+**Atividade:**  
+- Divide os alunos em duplas.  
+- Fornece um arquivo SQLite com a tabela `pedidos` (dados de exemplo).  
+- Explica a tarefa:  
+  > *"Escreva uma consulta que agrupe os pedidos por cliente e conte quantos pedidos cada cliente tem."*  
+- As duplas usam o computador para executar a consulta no SQLite.  
+- O professor circula para ajudar, respondendo perguntas.  
+
+**Exemplo de consulta correta:**  
+```sql
+SELECT cliente_id, COUNT(*) AS quantidade_de_pedidos
+FROM pedidos
+GROUP BY cliente_id;
+```  
+
+**Outras consultas para comparar:**  
+- `SELECT cliente_id, COUNT(produto) FROM pedidos GROUP BY cliente_id;`  
+- `SELECT cliente_id FROM pedidos GROUP BY cliente_id;` (sem `COUNT`)  
+
+---
+
+### **IV. Encerramento (5 minutos)**  
+**Objetivo:** Consolidar o aprendizado e avaliar a compreensão.  
+**Atividade:**  
+- O professor revisa as respostas das duplas no quadro.  
+- Pergunta: *"Qual é a diferença entre `COUNT(*)` e `COUNT(produto)`?"*  
+- Resposta: `COUNT(*)` conta todos os registros, enquanto `COUNT(produto)` conta apenas os registros com produto não nulo.  
+
+**Avaliação:**  
+- Cada aluno entrega a consulta SQL e a tabela de contagens por cliente.  
+- A correção é feita no final da aula, com feedback individual.  
+
+---
+
+**Resumo do Plano:**  
+A aula combina teoria, prática e colaboração. Os alunos entendem o conceito de `GROUP BY` e `COUNT`, aplicam a consulta em duplas e entregam o resultado esperado. A avaliação é formativa, focada na correção da consulta e na tabela de contagens.

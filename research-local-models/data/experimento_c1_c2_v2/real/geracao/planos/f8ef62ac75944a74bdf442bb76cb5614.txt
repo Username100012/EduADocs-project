@@ -1,0 +1,88 @@
+# Plano de Aula: Funções com Parâmetros e Retorno em Python
+
+**Disciplina:** Programação I / Introdução à Computação  
+**Público-alvo:** Graduação em Computação  
+**Tópico:** Estrutura de funções (parâmetros e retorno)  
+**Duração total:** 50 minutos  
+
+---
+
+### 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+*   Compreender a sintaxe básica de definição de função em Python (`def`).
+*   Identificar e utilizar parâmetros (argumentos) na assinatura de uma função.
+*   Utilizar o comando `return` para enviar um valor calculado para o contexto externo.
+*   Implementar uma função específica que calcule a média aritmética de três notas.
+
+### 2. Metodologia Pedagógica
+A aula será estruturada no modelo **Exposição Dialogada** seguida por **Resolução Guiada em Duplas**.
+*   *Fase Inicial (15 min):* O professor expõe o conceito, dialogando com a turma sobre como reutilizar código e evitar duplicação de lógica.
+*   *Fase Ativa (25 min):* A turma divide-se em duplas para resolver um exercício prático, com circulo de observação do professor entre os grupos.
+*   *Fase Conclusiva (10 min):* Apresentação rápida dos resultados e resolução de dúvidas pontuais.
+
+### 3. Recursos Necessários
+*   Computadores pessoais com ambiente Python 3 configurado.
+*   Editor de código integrado (ex: VS Code, PyCharm) ou terminal do bash/notebook.
+*   Quadro branco para esquematização da lógica.
+*   Material impresso ou projetor com conjuntos de dados de exemplo (notas).
+
+---
+
+### 4. Roteiro Detalhado da Aula
+
+#### **Fase 1: Exposição Dialogada (15 minutos)**
+
+**Introdução Conceitual:**
+O professor inicia perguntando a turma sobre o que acontece quando escrevemos código repetitivo, como um cálculo de média feito manualmente em vários pontos do programa.
+*   *Dialogo:* "Se calcularmos a média da prova de Lógica e a média da Algoritmos hoje, teremos duas linhas idênticas de código. Como evitamos isso em outras linguagens?" (Resposta esperada: Funções/Procedimentos).
+
+**Explicação Técnica:**
+O professor apresenta no quadro e no terminal o conceito central:
+1.  **Definição:** `def nome_funcao(parâmetro):`
+    *   Explica que os parâmetros são variáveis locais que recebem valores temporários.
+2.  **Lógica:** O corpo da função executa as operações.
+3.  **Retorno:** `return valor`
+    *   Explica que, diferente de funções em linguagens imperativas puras (como C/C++), o Python precisa do `return` para enviar o resultado ao chamado original. Sem ele, a função retorna `None`.
+
+**Exemplo Simplificado no Quadro:**
+```python
+def calcular_media(a, b):
+    return (a + b) / 2
+```
+O professor destaca visualmente a diferença entre `input()` (entrada do usuário) e os parâmetros da função (dados passados pelo chamador).
+
+#### **Fase 2: Resolução de Exercícios em Duplas (25 minutos)**
+
+**Contextualização da Tarefa:**
+As duplas recebem o seguinte desafio escrito no quadro ou projetado:
+> "Crie uma função chamada `media_trimestre` que receba três notas como parâmetros e retorne a média aritmética. O programa principal deve chamar esta função três vezes com dados diferentes, imprimindo o resultado de cada chamada."
+
+**Procedimento das Duplas:**
+1.  **Planejamento (3 min):** As duplas discutem no quadro mental quais são os parâmetros (`n1`, `n2`, `n3`) e a fórmula da média.
+2.  **Codificação (15 min):**
+    *   Um aluno codifica a função; o outro verifica se a sintaxe está correta e define os testes (chamadas da função).
+    *   O professor circula pela sala, fazendo perguntas diagnósticas: *"Qual linha você usou para devolver o resultado?"*, *"O que acontece se eu não colocar o 'return'?"*.
+3.  **Validação Rápida (7 min):** As duplas verificam seus códigos em um terminal local antes de apresentar ao professor.
+
+**Exemplo Esperado de Código das Duplas:**
+```python
+def media_trimestre(n1, n2, n3):
+    return (n1 + n2 + n3) / 3
+
+# Chamadas da função
+print(media_trimestre(10, 9, 8))      # Deve retornar 9.0
+print(media_trimestre(7, 6, 5))       # Deve retornar 6.0
+print(media_trimestre(100, 200, 300)) # Deve retornar 200.0
+```
+
+#### **Fase 3: Avaliação e Encerramento (10 minutos)**
+
+**Avaliação Prática:**
+O professor solicita que as duplas apresentem seus códigos no projetor ou leiam-os oralmente.
+*   **Critério de Aprovação:** O código deve conter a função definida corretamente e três chamadas distintas com argumentos claros e os valores de retorno impressos corretamente.
+
+**Feedback e Correção:**
+O professor projeta um exemplo comum de erro (ex: esquecer o `return` ou somar errado) e faz uma breve correção em tempo real no terminal para demonstração de todos.
+
+**Fecheamento:**
+O professor reforça que dominar funções com retorno é fundamental para a construção de programas grandes, onde módulos independentes se comunicam através da passagem de dados e retorno de valores. A próxima aula abordará parâmetros opcionais e argumentos por posição vs. nome.

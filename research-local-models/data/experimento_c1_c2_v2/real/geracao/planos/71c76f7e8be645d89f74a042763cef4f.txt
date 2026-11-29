@@ -1,0 +1,84 @@
+# Plano de Aula: Especificação Textual de Casos de Uso (Reserva de Salas)
+
+**Disciplina:** Engenharia de Software / Modelagem de Sistemas  
+**Público-alvo:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Tópico:** Especificação textual de casos de uso para o domínio de reserva de salas.  
+**Metodologia:** Exposição dialogada e resolução prática em duplas.
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o aluno será capaz de:
+*   Identificar atores relevantes em um cenário de negócios (usuário vs. sistema).
+*   Estruturar um caso de uso textual utilizando os elementos obrigatórios: Título, Descrição, Pré-condição, Fluxo Principal e Fluxo Alternativo.
+*   Diferenciar o sucesso da operação do manejo de exceções (caso específico de indisponibilidade).
+
+---
+
+## 2. Preparação dos Materiais
+*   **Quadro:** Limpo para rascunho inicial.
+*   **Folhas A4 ou Papel:** Para cada dupla de alunos.
+*   **Canetas/Lápis:** Coloridos se possível (para diferenciar atores e fluxos).
+*   **Material de Apoio (Professor):** Projetor com o modelo textual padrão do caso de uso e um exemplo fictício de sistema de reserva.
+
+---
+
+## 3. Roteiro da Aula (50 minutos)
+
+### Etapa 1: Contextualização e Exposição Dialogada (15 min)
+**Objetivo:** Introduzir o conceito de Caso de Uso e apresentar a estrutura textual padrão, dialogando sobre a importância da clareza na especificação.
+
+1.  **Abertura (2 min):** O professor inicia perguntando: *"Como garantir que um sistema de reserva de salas funcione exatamente como esperado sem depender apenas de diagramas?"*
+    *   *Resposta esperada:* Diagramas são bons, mas o texto é a documentação vivencial e executável.
+2.  **Definição Conceitual (3 min):** O professor define que um Caso de Uso descreve uma funcionalidade do sistema observável através da interação com um Ator.
+3.  **Estrutura do Modelo Textual (10 min):** O professor exibe no quadro o modelo textual padrão e pede para os alunos completarem mentalmente ou anotarem rapidamente, explicando cada parte:
+    *   **Título:** Nome descritivo (ex: "Reservar Sala").
+    *   **Descrição:** Resumo da funcionalidade.
+    *   **Pré-condição:** Estado necessário do sistema/ator antes de começar.
+    *   **Fluxo Principal (Happy Path):** O que acontece quando tudo vai bem (passo a passo).
+    *   **Fluxo Alternativo:** O que acontece quando ocorre uma exceção (foco: indisponibilidade da sala).
+    *   *Dica do professor:* Destacar que o fluxo alternativo não deve repetir o título, mas sim descrever o "O que acontece se...".
+
+### Etapa 2: Dinâmica em Duplas e Resolução de Exercícios (25 min)
+**Objetivo:** Aplicar o conhecimento teórico na prática, especificando um caso de uso real.
+
+1.  **Formação de Grupos (1 min):** Os alunos formam duplas.
+2.  **Análise do Cenário (3 min):** O professor projeta ou lê brevemente o cenário: *"Uma universidade possui um sistema onde professores e alunos podem reservar salas para palestras. As salas ficam ocupadas por outras reservas até a hora marcada."*
+3.  **Desenvolvimento da Especificação (20 min):**
+    *   Os alunos recebem papel e lápis.
+    *   Eles devem escrever o caso de uso focado em: **"Reservar uma sala para um evento futuro"**.
+    *   **Requisito Obrigatório:** O fluxo principal deve mostrar o sucesso da reserva. O fluxo alternativo deve descrever a falha quando a sala já está ocupada naquele horário.
+    *   *Sugestão de estrutura para os alunos:*
+        1.  Título: Reservar Sala.
+        2.  Descrição: Permite ao usuário garantir uma sala para um evento programado.
+        3.  Pré-condição: O usuário tem conta ativa e o horário do evento é válido (não no passado).
+        4.  Fluxo Principal: Usuário seleciona sala/hora -> Sistema verifica disponibilidade -> Sistema reserva -> Confirmação enviada ao usuário.
+        5.  Fluxo Alternativo (Indisponibilidade): Usuário seleciona sala/hora -> Sistema verifica disponibilidade -> **Sala já reservada** -> Sistema notifica erro de conflito e sugere outro horário/sala.
+
+4.  **Circulação e Orientação:** O professor circula entre as duplas, fazendo perguntas socráticas para validar o raciocínio (ex: *"E se o usuário tentar reservar um evento do dia anterior?"* ou *"Como o sistema sabe que a sala está ocupada?"*).
+
+### Etapa 3: Avaliação e Fechamento (10 min)
+**Objetivo:** Verificar a competência de entrega e reforçar os pontos-chave.
+
+1.  **Socialização Rápida (5 min):** Duas ou três duplas leem suas especificações para a turma, focando especialmente na descrição do fluxo alternativo de indisponibilidade.
+    *   O professor corrige erros comuns (ex: fluxo principal muito longo, pré-condição ausente).
+2.  **Entrega Formal e Feedback (5 min):**
+    *   Os alunos devem entregar suas especificações impressas (ou digitalizadas se o ambiente permitir) como prova de aprendizado.
+    *   O professor fornece feedback imediato sobre a clareza da descrição do fluxo alternativo, que é o ponto central da avaliação.
+    *   **Critério de Avaliação:** O estudante recebe nota completa se demonstrar explicitamente no texto que o sistema rejeita a requisição e notifica o usuário caso a sala esteja indisponível.
+
+---
+
+## 4. Critérios de Avaliação (Para o Professor)
+
+Ao revisar as entregas, o professor verificará:
+*   [ ] Presença do Título claro e descritivo.
+*   [ ] Existência de uma Pré-condição lógica.
+*   [ ] Fluxo Principal descreve a transição bem-sucedida (Reserva confirmada).
+*   [ ] **Fluxo Alternativo** presente e específico para o caso de **"Indisponibilidade da sala"**.
+*   [ ] O fluxo alternativo descreve a reação do sistema (rejeitar requisição) e a notificação ao usuário.
+
+## 5. Recursos Adicionais Sugeridos (Para próxima aula)
+*   Exemplo de caso de uso em formato UML para comparação visual.
+*   Discussão sobre como transformar essa especificação textual em pseudocódigo ou lógica de banco de dados (locks).

@@ -1,0 +1,83 @@
+## Plano de Aula: Listas em Python
+
+**Curso:** Graduação em Computação
+**Disciplina:** Programação Orientada a Objetos / Estruturas de Dados (ou similar)
+**Tópico:** Listas em Python
+**Duração:** 50 minutos
+**Nível:** Graduação
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar o aluno a compreender, manipular e utilizar listas em Python para realizar operações básicas e filtragem de dados.
+
+**Objetivos Específicos:**
+1. Compreender a estrutura, as operações básicas (acesso, inserção, remoção, iteração) e as características das listas em Python.
+2. Entender o conceito de *list comprehension* (ou métodos de filtragem) para construir novas listas a partir de listas existentes.
+3. Desenvolver a habilidade de escrever código Python funcional para resolver problemas de manipulação de dados.
+
+### 2. Conteúdo Programático
+
+* **Introdução às Listas:** Definição, sintaxe e tipos de dados que podem conter.
+* **Operações Fundamentais:** Indexação (positiva e negativa), *slicing*, métodos comuns (`append`, `insert`, `pop`, `remove`).
+* **Iteração:** Uso de *loops* (`for`) para percorrer listas.
+* **Filtragem de Dados:** Técnicas para selecionar subconjuntos de elementos (foco na construção de novas listas).
+
+### 3. Recursos Necessários
+
+* **Hardware:** Computadores com acesso à internet.
+* **Software:** Python 3 instalado.
+* **Ferramentas:** Editor de código (VS Code, PyCharm, ou IDLE), Quadro/Projetor para exposição.
+* **Material de Apoio:** Listas de exemplo pré-escritas, exemplos de código no quadro.
+
+### 4. Metodologia (Duração: 50 minutos)
+
+| Tempo (min) | Etapa | Atividade do Professor | Atividade do Aluno | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| 0-10 | **Introdução e Exposição Dialogada** | Apresentar o que são listas (estrutura dinâmica, ordem, mutabilidade). Mostrar exemplos práticos no quadro (criação, acesso por índice, iteração). | Observar, fazer perguntas sobre a sintaxe e as diferenças entre listas e outras estruturas (ex: tuplas). | Quadro, Projetor |
+| 10-20 | **Exploração de Métodos** | Demonstrar métodos úteis (ex: `len()`, `append()`, `sort()`). Focar na iteração como ferramenta de manipulação. | Anotar os conceitos principais. Tentar replicar os exemplos simples no próprio ambiente. | Computador, Editor de Código |
+| 20-35 | **Desafio Central (Construção)** | Apresentar o desafio principal: "Construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original." Guia a turma na formulação da lógica (uso de *loops* e condicionais `if`). | Pensar na lógica. Começar a esboçar o pseudocódigo ou o primeiro rascunho do código. | Quadro, Computador |
+| 35-45 | **Resolução em Duplas** | Organizar os alunos em duplas. Circular pela sala, auxiliando na depuração (debugging) e na otimização do código. | Trabalhar em duplas para codificar a solução do desafio. Discutir abordagens diferentes. | Computador, Código |
+| 45-50 | **Fechamento e Avaliação** | Solicitar que as duplas preparem a demonstração dos casos de teste (lista vazia, sem pares, com repetições). Orientar a entrega final. Revisão rápida dos pontos-chave. | Apresentar o código final e demonstrar os resultados solicitados. Dúvidas finais. | Computador |
+
+### 5. Desenvolvimento do Desafio Central (Foco da Aula)
+
+**Problema:** Dada uma lista de inteiros, crie uma nova lista contendo apenas os números pares, mantendo a ordem em que apareceram na lista original.
+
+**Exemplo no Quadro:**
+Se $L = [1, 2, 3, 4, 5, 6]$, o resultado deve ser $[2, 4, 6]$.
+
+**Lógica esperada (Sugestão):**
+1. Inicializar uma lista vazia (lista\_pares).
+2. Para cada número ($x$) na lista original ($L$):
+    a. Se $x \pmod 2 == 0$ (se for par), adicione $x$ à lista\_pares.
+3. Retornar lista\_pares.
+
+### 6. Avaliação
+
+A avaliação será **prática e baseada na entrega de código e demonstração**.
+
+**Entrega Solicitada:** Os estudantes deverão submeter um arquivo contendo o código Python que resolve o desafio central e a demonstração dos seguintes cenários:
+
+1. **Caso 1: Lista Vazia**
+    * **Entrada:** `[]`
+    * **Resultado Esperado:** `[]`
+
+2. **Caso 2: Lista sem Números Pares**
+    * **Entrada:** `[1, 3, 5, 7]`
+    * **Resultado Esperado:** `[]`
+
+3. **Caso 3: Lista com Valores Repetidos e Pares/Ímpares**
+    * **Entrada:** `[2, 1, 4, 3, 2, 5]`
+    * **Resultado Esperado:** `[2, 4, 2]` (A ordem deve ser preservada)
+
+---
+
+### 7. Reflexão Pós-Aula (Para o Professor)
+
+* A duração de 50 minutos foi suficiente para a exposição e a resolução prática?
+* Os alunos demonstraram dificuldade na conversão do pensamento para a sintaxe do *loop* e da condição?
+* O desafio central foi bem compreendido? Quais foram as abordagens mais comuns?
+* Quais conceitos precisam ser reforçados na próxima aula (ex: *list comprehension* para otimização)?

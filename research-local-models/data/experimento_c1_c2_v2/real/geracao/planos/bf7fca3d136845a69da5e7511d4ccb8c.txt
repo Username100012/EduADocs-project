@@ -1,0 +1,43 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**
+
+**Objetivo:** Entender e aplicar a cláusula GROUP BY com COUNT em SQL para agrupar registros de uma tabela de pedidos pelo identificador do cliente e contar os pedidos de cada grupo.
+
+**Durante a Aula:**
+
+1. **Introdução** (5 minutos)
+ * Apresentar a cláusula GROUP BY e explicar seu propósito.
+ * Discutir a importância da cláusula em grupos de dados.
+2. **Exemplo de Tabela de Pedidos** (10 minutos)
+ * Criar uma tabela de pedidos com dados de exemplo no SQLite.
+ * Mostrar a tabela de pedidos e explicar seus campos.
+ * Discutir como a cláusula GROUP BY pode ser usada para agrupar os registros da tabela.
+3. **Aplicação da Cláusula GROUP BY** (15 minutos)
+ * Demonstrar como aplicar a cláusula GROUP BY com COUNT para agrupar os registros da tabela de pedidos pelo identificador do cliente.
+ * Mostrar como a cláusula pode ser usada para contar os pedidos de cada grupo.
+4. **Exercícios em Duplas** (10 minutos)
+ * Distribuir os alunos em duplas e fornecer cada dupla com uma tabela de pedidos com dados de exemplo.
+ * Peça que as duplas escrevam uma consulta SQL utilizando a cláusula GROUP BY com COUNT para agrupar os registros da tabela de pedidos pelo identificador do cliente e contar os pedidos de cada grupo.
+5. **Discussão e Resolução** (10 minutos)
+ * Peça que as duplas compartilhem suas consultas SQL e demonstrem como os registros formam cada grupo.
+ * Discutir os resultados e como eles se relacionam com a cláusula GROUP BY.
+
+**Materiais Necessários:**
+
+* Computador com SQLite
+* Tabela de pedidos com dados de exemplo
+* Quadro para anotações
+* Papel e caneta para cada aluno
+
+**Avaliação:**
+
+* Os alunos devem entregar a consulta SQL e a tabela de contagens por cliente.
+* A tabela de contagens por cliente deve demonstrar como os registros formam cada grupo.
+* A avaliação será feita com base na correta aplicação da cláusula GROUP BY com COUNT e na clareza da consulta SQL.
+
+**Duração da Aula:** 50 minutos
+
+**Objetivos Aprendidos:**
+
+* Entender a cláusula GROUP BY e seu propósito.
+* Aplicar a cláusula GROUP BY com COUNT para agrupar registros de uma tabela de pedidos pelo identificador do cliente e contar os pedidos de cada grupo.
+* Escrever uma consulta SQL correta e clara.

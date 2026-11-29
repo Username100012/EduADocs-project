@@ -1,0 +1,50 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+* Compreender a estrutura básica de uma função em Python.
+* Desenvolver habilidades para criar funções com parâmetros e retornos.
+* Implementar uma função que calcula a média aritmética de três notas.
+
+**Material:**
+
+* Computadores com Python 3 e editor de código.
+* Conjunto de notas de exemplo.
+* Quadro para anotações.
+
+**Exposição Dialogada (20 minutos)**
+
+1. Introdução às funções em Python: Descreva o conceito de funções e sua importância em programação.
+2. Estrutura básica de uma função: Mostre o formato de uma função em Python, incluindo parâmetros e retorno.
+3. Parâmetros e tipos de dados: Explicite como as funções podem receber parâmetros e como esses parâmetros podem ser do tipo inteiro, string, float, etc.
+4. Retorno de valor: Explique como as funções podem retornar valores e como esses valores podem ser utilizados na execução do programa.
+
+**Resolução de Exercícios em Duplas (20 minutos)**
+
+1. Distribua as seguintes tarefas em duplas:
+	* Criar uma função que receba dois parâmetros (inteiro e string) e retorne a string concatenada com o número.
+	* Criar uma função que receba um parâmetro (inteiro) e retorne o quadrado do número.
+2. Acompanhe as duplas durante a resolução dos exercícios e ofereça orientação e feedback conforme necessário.
+
+**Implementação da Função para Cálculo da Média Aritmética (10 minutos)**
+
+1. Peça às duplas que implementem uma função que receba três parâmetros (notas) e retorne a média aritmética das notas.
+2. Exija que as duplas demonstrem três chamadas à função, cada uma com seus argumentos e respectivos valores de retorno.
+
+**Avaliação:**
+
+* As duplas devem entregar a função implementada.
+* Cada dupla deve demonstrar as três chamadas à função e exibir seus argumentos e respectivos valores de retorno.
+
+**Notação:**
+
+* A implementação da função para cálculo da média aritmética (10 pontos).
+* A demonstração das chamadas à função e exibição dos argumentos e valores de retorno (10 pontos).
+
+**Observações:**
+
+* Durante a exposição dialogada, é fundamental manter um ritmo lento e permitir que os estudantes façam perguntas.
+* Durante a resolução de exercícios, é importante circuir as duplas e oferecer orientação e feedback precisos.
+* Na avaliação, é fundamental verificar a implementação da função e as chamadas à função para garantir que os estudantes compreenderam o conceito de funções com parâmetros e retorno em Python.

@@ -1,0 +1,126 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Listas em Python  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Introduzir o conceito de listas em Python, destacando suas características e o uso de listas para processamento de dados.
+
+**Conteúdo:**
+
+- Definição de lista em Python.
+- Características de listas: ordenadas, mutáveis, indexadas.
+- Exemplo de criação de listas: `lista = [1, 2, ところで3, 4]`
+- Breve revisão sobre operações básicas com listas: `append()`, `remove()`, `index()`, `len()`, etc.
+- Introduzir o objetivo da aula: criar uma lista com apenas os números pares de uma lista de inteiros, mantendo a ordem original.
+
+**Materiais:**  
+- Quadro para anotações  
+- Computador com Python 3  
+- Editor de código (ex: VS Code, PyCharm)  
+- Exemplos de listas para ilustração
+
+---
+
+### **2. Explicação e Demonstrações (15 minutos)**
+
+**Objetivo:** Explicar como filtrar uma lista para obter apenas os números pares, mantendo a ordem original.
+
+**Conteúdo:**
+
+- Revisão sobre operações lógicas: `if num % 2 == 0`
+- Explicação do uso de list comprehensions para filtragem:
+  ```python
+  pares = [num for num in lista if num % 2 == 0]
+  ```
+- Demonstrar o exemplo com uma lista de números inteiros.
+- Apresentar uma lista vazia, uma lista sem pares e uma lista com valores repetidos como casos de teste.
+
+**Exemplo:**
+- Lista: `[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]`  
+  Resultado esperado: `[2, 4, 6, 8, 10]`
+
+- Lista: `[]`  
+  Resultado esperado: `[]`
+
+- Lista: `[2, 4, 2, 6, 4]`  
+  Resultado esperado: `[2, 4, 2, 6, 4]`
+
+**Perguntas para estimular a reflexão:**
+- O que acontece se a lista estiver vazia?
+- Como garantir que a ordem seja preservada?
+- O que acontece se houver números repetidos?
+
+---
+
+### **3. Resolução de Exercícios em Duplas (20 minutos)**
+
+**Objetivo:** Os alunos trabalham em duplas para resolver um exercício prático, aplicando o que foi aprendido.
+
+**Atividade:**
+
+- Cada dupla recebe uma lista de inteiros aleatória (ou fornecida pelo professor).
+- O objetivo é criar uma nova lista com apenas os números pares, mantendo a ordem original.
+- O aluno deve:
+  1. Criar a lista original.
+  2. Criar uma nova lista com os pares.
+  3. Imprimir a nova lista.
+
+**Exemplo de código a ser implementado:**
+```python
+def pares_de_lista(lista):
+    return [num for num in lista if num % 2 == 0]
+
+# Exemplo de uso
+lista = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+print(pares_de_lista(lista))  # Saída: [2, 4, 6, 8, 10]
+```
+
+**Avaliação em tempo real:**
+- O professor verifica as resoluções das duplas.
+- Os alunos devem demonstrar o código e o resultado para as três listas mencionadas no objetivo.
+
+---
+
+### **4. Conclusão e Avaliação (10 minutos)**
+
+**Objetivo:** Resumir o conteúdo da aula e avaliar o desempenho dos alunos.
+
+**Conteúdo:**
+
+- Revisão dos conceitos principais da aula.
+- Discussão sobre os casos de teste.
+- Reforço do uso de list comprehensions para filtragem.
+- Dúvidas e esclarecimentos sobre o código.
+
+**Avaliação:**
+- Os alunos devem entregar o código e demonstrar os resultados para as seguintes listas:
+  1. Lista vazia: `[]` → resultado: `[]`
+  2. Lista sem pares: `[1, 3, 5, 7, 9]` → resultado: `[]`
+  3. Lista com valores repetidos: `[2, 4, 2, 6, 4]` → resultado: `[2, 4, 2, 6, 4]`
+
+---
+
+### **Recursos Utilizados:**
+
+- Computador com Python 3
+- Editor de código (ex: VS Code)
+- Listas de exemplo
+- Quadro para anotações
+- Pósteres com exemplos de código
+
+---
+
+### **Avaliação Formativa:**
+
+- Desempenho nos exercícios em duplas
+- Entrega do código e demonstração dos resultados
+- Participação ativa nas atividades
+
+---
+
+**Nota:** Este plano de aula pode ser adaptado com base no nível de conhecimento dos alunos, incluindo explicação mais detalhada sobre list comprehensions ou introdução a funções.

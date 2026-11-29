@@ -1,0 +1,94 @@
+# Plano de Aula: Estruturas Condicionais em Python (Nível Graduação)
+
+**Disciplina:** Programação I / Fundamentos de Algoritmos  
+**Público-alvo:** Estudantes do curso de Computação (Nível Graduação)  
+**Duração:** 50 minutos  
+**Tema:** Estruturas Condicionais (`if`, `elif`, `else`)  
+**Objetivo de Aprendizagem:** O estudante será capaz de implementar uma estrutura condicional composta para classificar um número inteiro como positivo, negativo ou zero.
+
+---
+
+## 1. Objetivos da Aula
+*   **Conceitual:** Compreender a lógica de tomada de decisão em programação e o fluxo de execução das instruções condicionais.
+*   **Prático:** Sintetizar corretamente a sintaxe do Python para `if`, `elif` e `else`.
+*   **Aplicativo:** Implementar, testar e explicar um código que resolve um problema específico (classificação numérica).
+
+## 2. Recursos Necessários
+*   Computadores com acesso à internet ou ambiente pré-instalado com Python 3.
+*   Editor de código (IDE ou VS Code).
+*   Projetor/Smartboard para exibição do enunciado e exemplos.
+*   Quadro branco e marcadores para anotações lógicas.
+
+---
+
+## 3. Cronograma Detalhado (50 min)
+
+### Momento 1: Introdução e Contextualização (10 minutos)
+*   **Atividade:** Exposição Dialogada.
+*   **Ação do Professor:**
+    *   Apresentar o problema no quadro ou projetor: *"Como podemos fazer o computador decidir qual mensagem imprimir dependendo do valor de uma variável?"*
+    *   Discutir brevemente a lógica matemática por trás da classificação (n > 0, n < 0, n == 0).
+    *   Revisar rapidamente a sintaxe básica: `if`, `elif`, `else` e a indentação no Python.
+*   **Interação:** Perguntar aos alunos se eles imaginam situações do mundo real que requerem essa lógica (ex: sistema de login, controle de temperatura, jogos).
+
+### Momento 2: Demonstração Guiada e Sintaxe (10 minutos)
+*   **Atividade:** Exposição Dialogada com código ao vivo.
+*   **Ação do Professor:**
+    *   Abrir o editor de código no computador.
+    *   Escrever a estrutura básica junto com os alunos, pedindo que eles completem a sintaxe (ex: "Como terminamos um bloco `if` em Python?").
+    *   Escrever o esqueleto do código para o problema proposto:
+        ```python
+        numero = int(input("Digite um número inteiro: "))
+
+        if numero > 0:
+            print("O número é positivo.")
+        elif numero < 0: # Perguntar: "E se for menor que zero?"
+            print("O número é negativo.")
+        else:             # Perguntar: "E sobra o que? Zero."
+            print("O número é zero.")
+        ```
+    *   Explicar por que usamos `elif` e não mais `if`s simples (evitar duplicidade de execução).
+
+### Momento 3: Resolução em Duplas (25 minutos)
+*   **Atividade:** Prática Supervisionada.
+*   **Organização:** Os alunos formam duplas. Um escreve/codifica enquanto o outro testa/comenta, alternando papéis.
+*   **Enunciado do Problema (distribuído via print ou tela):**
+    > "Crie um programa em Python que leia um número inteiro digitado pelo usuário. Utilize a estrutura `if/elif/else` para classificar este número. O programa deve exibir na tela: 'Positivo', 'Negativo' ou 'Zero'. Certifique-se de tratar corretamente o caso do zero."
+*   **Papel do Professor:** Circulando pela sala, observando as duplas, corrigindo erros de sintaxe (principalmente indentação) e desafiando os alunos com casos extremos mentalmente.
+
+### Momento 4: Avaliação e Encerramento (5 minutos)
+*   **Atividade:** Verificação Oral e Entrega Rápida.
+*   **Procedimento:**
+    *   Pedir a duas ou três duplas voluntárias para projetarem seu código na tela.
+    *   Eles devem rodar o script três vezes: um número positivo, um negativo e zero.
+    *   O professor verifica se a saída está correta e se o fluxo lógico (execução de apenas um bloco) foi respeitado.
+*   **Feedback Final:** Resumir os pontos chave da aula e entregar o código finalizado como modelo de referência para revisão em casa.
+
+---
+
+## 4. Critérios de Avaliação
+A avaliação será realizada durante o momento final da aula e baseada nos seguintes critérios:
+1.  **Correção do Código:** O código deve executar sem erros de sintaxe (`SyntaxError`) ou lógica (`IndentationError`).
+2.  **Lógica Condicional:** O programa deve classificar corretamente números positivos, negativos e zero.
+3.  **Demonstração Prática:** O estudante (ou a dupla) deve demonstrar oralmente o funcionamento do código com os três casos de teste solicitados (positivo, negativo, zero).
+
+## 5. Material de Apoio para o Professor
+*   **Código Modelo (Para caso haja dificuldade extrema nas duplas):**
+    ```python
+    def classificar_numero():
+        try:
+            numero = int(input("Digite um número inteiro: "))
+            
+            if numero > 0:
+                print(f"O número {numero} é positivo.")
+            elif numero < 0:
+                print(f"O número {numero} é negativo.")
+            else:
+                print(f"O número {numero} é zero.")
+        except ValueError:
+            print("Erro: Por favor, digite apenas números inteiros.")
+
+    if __name__ == "__main__":
+        classificar_numero()
+    ```
+*   **Dica Pedagógica:** Se um aluno usar múltiplos `if` em vez de `elif`, explique que o Python executará todos os blocos verdadeiros. No caso de classificação exclusiva, isso resultaria em saídas incorretas para números negativos se a ordem dos checks não fosse perfeita (embora logicamente `if > 0`, `if < 0`, `else` funcione, usar `elif` é uma boa prática para eficiência).

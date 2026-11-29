@@ -1,0 +1,53 @@
+**Plano de Aula: SELECT e WHERE em SQL**
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração:** 50 minutos
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá escrever uma consulta que selecione o nome e o preço dos produtos com preço superior a 100.
+
+**Materiais:**
+
+- Computador com SQLite
+- Tabela de produtos com dados de exemplo
+- Quadro
+
+**Metodologia:**
+
+1. **Apresentação e Discussão (5 minutos)**
+   - Introdução ao comando SELECT e WHERE em SQL.
+   - Explicação sobre a necessidade de utilizar WHERE em conjunto com SELECT para filtrar dados.
+
+2. **Exposição Dialogada (15 minutos)**
+   - Utilizar o SQLite para criar uma tabela de produtos com vários registros.
+   - Exemplo da tabela antes do uso do WHERE:
+     ```
+     | Nome | Preço |
+     |------|-------|
+     | X    | 90    |
+     | Y    | 150   |
+     | Z    | 50    |
+     ```
+   - Demonstrar como utilizar o comando SELECT para selecionar todos os campos de uma tabela.
+   - Explicar o uso do WHERE para filtrar os dados, exemplo: selecionar apenas os produtos com preço superior a 100.
+
+3. **Resolução de Exercícios (15 minutos)**
+   - Distribuir os estudantes em duplas e fornecer um exercício com uma tabela de produtos com dados de exemplo.
+   - Requerer que os estudantes escrevam uma consulta SQL para selecionar o nome e o preço dos produtos com preço superior a 100.
+   - Oferecer suporte e orientação durante o exercício.
+
+4. **Avaliação (10 minutos)**
+   - Solicitar que os estudantes entreguem a consulta SQL escrita e a tabela resultante.
+   - Requerer que os estudantes expliquem quais registros foram excluídos pelo filtro.
+
+5. **Conclusão (5 minutos)**
+   - Resumo do conteúdo abordado na aula.
+   - Discussão sobre a importância do uso do WHERE em conjunto com SELECT para filtrar dados.
+
+**Considerações:**
+
+- A duração das partes pode ser ajustada de acordo com a necessidade e o ritmo da turma.
+- Fornecer feedback construtivo durante a resolução dos exercícios.
+- Utilizar exemplos práticos e ilustrativos para facilitar a compreensão dos conceitos.

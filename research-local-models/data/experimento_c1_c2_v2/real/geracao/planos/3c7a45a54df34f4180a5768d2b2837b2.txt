@@ -1,0 +1,93 @@
+**Plano de Aula: Estruturas Condicionais em Python**
+
+**Nível de Ensino:** Graduação em Computação
+
+**Tópico:** Estruturas Condicionais em Python
+
+**Duração da Aula:** 50 minutos
+
+**Objetivos do Estudante:**
+
+* Compreender a importância das estruturas condicionais em Python
+* Aplicar estruturas condicionais para classificar números em positivos, negativos ou zero
+* Implementar uma estrutura if/elif/else em Python
+
+**Quadro:**
+
+| Tempo | Conteúdo | Exercícios |
+| --- | --- | --- |
+| 5 minutos | Introdução às estruturas condicionais | - |
+| 10 minutos | Exemplos de uso de if/elif/else | - |
+| 15 minutos | Implementação de uma estrutura if/elif/else | Exercício 1: Classificar números |
+| 10 minutos | Resolução de Exercício 1 | - |
+| 5 minutos | Resumo e revisão | - |
+| 5 minutos | Avaliação | - |
+
+**Exposição Dialogada:**
+
+1. **Introdução às estruturas condicionais**
+
+Olá, estudantes! Hoje vamos falar sobre as estruturas condicionais em Python. Você já viu como podemos usar if, elif e else para tomar decisões no seu código?
+
+Aqui está um exemplo simples:
+
+```python
+x = 5
+if x > 10:
+    print("x é maior que 10")
+```
+
+Como podemos criar estruturas condicionais mais complexas?
+
+2. **Exemplos de uso de if/elif/else**
+
+Aqui estão alguns exemplos de uso de if/elif/else:
+
+```python
+x = 5
+if x > 10:
+    print("x é maior que 10")
+elif x == 5:
+    print("x é igual a 5")
+else:
+    print("x é menor que 5")
+```
+
+E como podemos usar elif para lidar com mais de um caso?
+
+3. **Implementação de uma estrutura if/elif/else**
+
+Agora é sua vez! Vamos implementar uma estrutura if/elif/else para classificar números em positivos, negativos ou zero.
+
+**Exercício 1: Classificar números**
+
+Implemente a seguinte estrutura if/elif/else em Python:
+
+```python
+n = int(input("Digite um número: "))
+if n > 0:
+    print("O número é positivo")
+elif n < 0:
+    print("O número é negativo")
+else:
+    print("O número é zero")
+```
+
+**Resolução de Exercício 1:**
+
+Vamos trabalhar em duplas para resolver este exercício.
+
+*   Faça uma cópia do código do exercício na sua pasta de projetos.
+*   Altere o nome do número na linha 2 para que seja uma variável (por exemplo, `número`).
+*   Substitua o valor do número com `0` para que possamos testar o programa.
+*   Execute o programa e verifique se o resultado é correto.
+*   Altere o valor do número para `5` e execute novamente.
+*   Altere o valor do número para `-3` e execute novamente.
+
+**Resumo e Revisão:**
+
+Agora que vocês trabalharam em duplas, vamos revisar os exercícios. Quais problemas vocês encontraram? Como vocês os resolveram?
+
+**Avaliação:**
+
+Entregue o seu código e demonstre sua execução com um número positivo, um negativo e zero.

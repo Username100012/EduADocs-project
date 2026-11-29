@@ -1,0 +1,86 @@
+## Plano de Aula: Funções com Parâmetros e Retorno em Python
+
+**Curso:** Graduação em Computação
+
+**Disciplina:** Programação Orientada a Objetos / Estruturas de Dados (ou similar)
+
+**Tópico:** Funções com Parâmetros e Retorno em Python
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Objetivos
+
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá ser capaz de implementar uma função em Python que receba três notas como parâmetros e retorne a média aritmética dessas notas.
+
+**Habilidades a serem desenvolvidas:**
+
+* Compreender o conceito de funções como blocos de código reutilizáveis.
+* Entender como definir funções em Python (sintaxe, `def`).
+* Dominar o uso de parâmetros de função (entrada de dados).
+* Entender o conceito de retorno de valores (`return`).
+* Aplicar a lógica de cálculo (média aritmética) dentro de uma função.
+
+---
+
+### 2. Conteúdo Programático
+
+1. **Introdução a Funções:** O que são e por que usá-las (reutilização, modularidade).
+2. **Definição de Funções em Python:** Sintaxe (`def`), nomeação, e o bloco de código.
+3. **Parâmetros de Função:** Como passar dados para a função (argumentos).
+4. **Retorno de Valores:** O uso da palavra-chave `return` para devolver um resultado da função.
+5. **Aplicação Prática:** Implementação da função de cálculo de média.
+
+---
+
+### 3. Metodologia (Passo a Passo)
+
+| Tempo Estimado | Etapa | Atividade do Professor | Atividade do Aluno | Recursos/Materiais |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-10 min** | **Introdução e Exposição Dialogada** | Apresentar o conceito de função (analogia com uma "máquina" ou "receita"). Explicar a sintaxe básica (`def nome_funcao(param1, param2):`). Focar na diferença entre receber dados (parâmetros) e dar um resultado (retorno). | Observação atenta, perguntas sobre a necessidade de funções no código. | Quadro/Projetor, Slides de introdução. |
+| **10-25 min** | **Demonstração e Codificação Guiada** | Implementar passo a passo a função de média. Exemplo: Definir a função, criar um teste simples para ver o retorno. Focar em como chamar a função e capturar o valor retornado. | Acompanhar o código sendo digitado no computador. Tentar replicar a estrutura da função. | Computador com Python 3, Editor de Código (VS Code, PyCharm, etc.). |
+| **25-40 min** | **Resolução de Exercícios em Duplas** | Propor exercícios práticos. **Exercício Principal:** Implementar a função que recebe três notas e retorna a média. Incentivar a discussão sobre diferentes formas de chamar a função. Circular pela sala para auxiliar na depuração. | Trabalhar em duplas. Escrever o código da função e testar com diferentes conjuntos de notas. Discutir a lógica de cálculo. | Conjuntos de notas de exemplo (impressos ou no slide). |
+| **40-50 min** | **Socialização e Avaliação** | Solicitar a duas duplas que apresentem suas soluções (ou que mostrem a solução no computador). Definir o formato da avaliação final. Revisão rápida dos conceitos-chave (`def`, `return`). | Apresentar a função implementada. Preparar a demonstração dos três casos de teste exigidos pela avaliação. | Quadro (para anotações finais). |
+
+---
+
+### 4. Materiais Necessários
+
+* **Hardware:** Computador com acesso ao Python 3.
+* **Software:** Editor de código Python (IDE).
+* **Material Didático:**
+    * Slides (para a exposição teórica).
+    * Conjuntos de notas de exemplo (ex: [7.0, 8.5, 6.0]).
+    * Quadro branco ou flip chart para anotações e exemplos visuais.
+
+---
+
+### 5. Avaliação
+
+A avaliação será realizada de forma **prática e baseada na entrega de código**, cobrindo os seguintes pontos:
+
+**Entrega Solicitada:** O estudante deverá entregar o código Python contendo a função solicitada.
+
+**Critérios de Avaliação:**
+
+1. **Implementação Correta da Função:** A função deve aceitar exatamente três argumentos (notas) e realizar o cálculo da média aritmética corretamente.
+2. **Uso do `return`:** O valor retornado deve ser a média calculada.
+3. **Demonstração de Testes:** O estudante deve demonstrar (ou incluir no código/documentação) **três chamadas distintas** da função, cada uma com seus respectivos argumentos de entrada e o valor de retorno esperado.
+
+**Exemplo de Chamadas Esperadas:**
+
+* **Chamada 1:** `media1 = minha_funcao(10, 10, 10)` (Esperado: 10.0)
+* **Chamada 2:** `media2 = minha_funcao(5.0, 7.5, 9.0)` (Esperado: 7.166...)
+* **Chamada 3:** `media3 = minha_funcao(1, 2, 3)` (Esperado: 2.0)
+
+---
+
+### 6. Reflexões Pós-Aula (Para o Professor)
+
+* Os alunos tiveram dificuldade em diferenciar o papel de um parâmetro e um valor de retorno?
+* A transição da teoria para a prática (codificação) foi fluida?
+* O tempo dedicado à resolução de exercícios foi suficiente para garantir que todos implementassem a lógica corretamente?
+* Quais conceitos precisam ser reforçados na próxima aula (ex: tratamento de erros em funções)?

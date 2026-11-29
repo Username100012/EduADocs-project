@@ -1,0 +1,76 @@
+## Plano de Aula: Seleção e Filtragem de Dados em SQL (SELECT e WHERE)
+
+**Disciplina:** Banco de Dados / Sistemas de Informação (ou similar)
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Comandos `SELECT` e `WHERE` em SQL
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral:** Capacitar os estudantes a realizar consultas básicas de recuperação de dados em bancos de dados relacionais utilizando a linguagem SQL.
+
+**Objetivo Específico (Aprendizagem):** Ao final da aula, o estudante deverá ser capaz de escrever uma consulta SQL que selecione o nome e o preço dos produtos cujo preço é estritamente superior a 100.
+
+### 2. Materiais Necessários
+
+* **Tecnologia:** Computadores com software SQLite instalado e configurado.
+* **Dados:** Um arquivo de banco de dados SQLite pré-populado com uma tabela de exemplo chamada `Produtos`.
+* **Apresentação:** Quadro branco ou projetor para demonstrações.
+* **Documentação:** Slides ou material de apoio com a sintaxe básica.
+
+### 3. Estrutura da Aula (Cronograma Detalhado)
+
+| Tempo (min) | Atividade | Metodologia | Descrição/Foco |
+| :---: | :--- | :--- | :--- |
+| 0 - 5 | **Introdução e Revisão (Warm-up)** | Exposição Dialogada | Revisão rápida: O que é um Banco de Dados Relacional? Qual a função do SQL? Introduzir o conceito de "Consulta". |
+| 5 - 15 | **Exposição Teórica: `SELECT`** | Exposição Dialogada | Apresentação do comando `SELECT`. Sintaxe básica (`SELECT coluna1, coluna2 FROM tabela;`). Demonstração prática no SQLite (selecionar todas as colunas e apenas colunas específicas). |
+| 15 - 25 | **Exposição Teórica: `WHERE`** | Exposição Dialogada | Apresentação do comando `WHERE`. Foco na filtragem de dados. Demonstração de operadores de comparação ($\text{=, >, <, \ge, \le, <>}$). |
+| 25 - 35 | **Aplicação Guiada (Objetivo da Aula)** | Exposição Dialogada/Prática | Demonstração passo a passo da consulta alvo: `SELECT Nome, Preco FROM Produtos WHERE Preco > 100;`. Discussão sobre o resultado esperado. |
+| 35 - 50 | **Resolução de Exercícios em Duplas** | Prática Colaborativa | Distribuição de um conjunto de 2 ou 3 exercícios. Os estudantes trabalham em duplas para resolver, simulando a entrega da avaliação. |
+
+---
+
+### 4. Detalhamento das Fases
+
+#### A. Fase de Exposição Dialogada (0-35 minutos)
+
+**Conteúdo Principal:** Sintaxe e Propósito de `SELECT` e `WHERE`.
+
+1. **Introdução (5 min):** Iniciar perguntando aos alunos: "Se eu tenho um catálogo de produtos em um sistema, como eu peço ao sistema apenas os itens caros?". Conectar a necessidade de filtragem à linguagem SQL.
+2. **Foco em `SELECT` (10 min):** Explicar que `SELECT` define **o que** queremos ver. Usar o quadro para mostrar a sintaxe e executar um `SELECT * FROM Produtos;` no SQLite.
+3. **Foco em `WHERE` (10 min):** Explicar que `WHERE` define **quais** linhas queremos ver. Apresentar a tabela de exemplo (com preços variados) e demonstrar como o `WHERE` restringe os resultados.
+4. **Síntese e Objetivo (10 min):** Juntar os dois conceitos. Apresentar o objetivo da aula: Selecionar Nome e Preço, mas *somente* se o Preço for maior que 100. Executar a consulta final no projetor, explicando cada parte:
+    * `SELECT Nome, Preco` $\rightarrow$ O que mostrar.
+    * `FROM Produtos` $\rightarrow$ De onde buscar.
+    * `WHERE Preco > 100` $\rightarrow$ A condição de filtro.
+
+#### B. Fase de Resolução de Exercícios em Duplas (35-50 minutos)
+
+**Instrução:** Os alunos devem se organizar em duplas. O professor deve distribuir um pequeno conjunto de exercícios.
+
+**Exercícios Sugeridos (para a dupla resolver):**
+
+1. **Exercício Básico (Reforço):** Escreva a consulta para listar todos os produtos cujo nome contenha a letra 'A'. (Introduzindo `LIKE`, se houver tempo, ou apenas reforçando o conceito de string).
+2. **Exercício Alvo (Avaliação):** Reescreva a consulta que seleciona o nome e o preço dos produtos com preço superior a 100.
+3. **Exercício Desafio (Conexão):** Se houvesse uma coluna `Categoria`, escreva a consulta para listar todos os produtos da categoria 'Eletrônicos' e que custam mais de 50.
+
+**Papel do Professor:** Circular pela sala, monitorando o uso correto do SQLite e auxiliando as duplas com dúvidas conceituais ou sintáticas.
+
+---
+
+### 5. Avaliação (Entrega Final)
+
+A avaliação não será feita em tempo real durante a aula, mas sim como uma entrega pós-aula ou ao final do tempo de exercícios.
+
+**Critérios de Entrega (Por Dupla):**
+
+1. **Consulta SQL:** A sintaxe SQL correta para o exercício alvo (e, opcionalmente, os demais exercícios).
+2. **Tabela Resultante:** O *output* esperado no SQLite após a execução da consulta.
+3. **Justificativa:** Uma breve explicação (em texto) detalhando *quais* registros foram excluídos pelo filtro `WHERE Preco > 100` e por quê (ex: "Os produtos X e Y foram excluídos porque seus preços eram 99.99 e 50.00, respectivamente.").
+
+### 6. Reflexão e Conexão com Computação (Para o Professor)
+
+* **Ponte Teórica:** Reforçar que o SQL é uma linguagem de domínio específico (DSL) e que a capacidade de escrever consultas eficientes impacta diretamente a performance de qualquer aplicação que consuma dados (backend de um site, por exemplo).
+* **Próxima Aula:** A introdução de operadores lógicos (`AND`, `OR`) e a cláusula `ORDER BY` para ordenação.

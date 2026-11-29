@@ -1,0 +1,60 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**
+
+**Título:** Agrupamento de Pedidos por Cliente com GROUP BY e COUNT
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo de Aprendizagem:**
+
+* Entender a sintaxe e o uso do GROUP BY e COUNT em SQL para agrupar registros por um campo específico.
+* Aplicar a combinação de GROUP BY e COUNT para resolver problemas de agrupamento de dados.
+* Escrever uma consulta SQL eficiente para agrupar registros de uma tabela de pedidos pelo identificador do cliente e contar os pedidos de cada grupo.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Introdução** (5 minutos):
+ * Apresentar o tópico do dia: GROUP BY com COUNT em SQL.
+ * Discutir a importância do GROUP BY e COUNT na análise de dados.
+2. **Exposição Dialogada** (15 minutos):
+ * Explorar a sintaxe e o uso do GROUP BY e COUNT em SQL.
+ * Discutir exemplos práticos de agrupamento de dados, como contar os pedidos por cliente.
+ * Utilizar exemplos de consultas SQL para ilustrar o conceito.
+3. **Resolução de Exercícios em Duplas** (20 minutos):
+ * Distribuir os alunos em duplas e fornecer um problema de agrupamento de dados.
+ * Pedir que as duplas escrevam uma consulta SQL para resolver o problema.
+ * Circular pelo quarto para ajudar e fornecer orientação.
+4. **Avaliação** (10 minutos):
+ * Recolher as consultas SQL escritas pelas duplas.
+ * Avaliar as consultas e fornecer feedback.
+ * Fornecer a tabela de contagens por cliente e demonstrar como os registros formam cada grupo.
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabela de pedidos com dados de exemplo
+* Quadro
+
+**Tabela de Contagens por Cliente:**
+
+| Cliente | Contagem |
+| --- | --- |
+| 1 | 3 |
+| 2 | 2 |
+| 3 | 1 |
+| 4 | 4 |
+
+**Etapas da Aula:**
+
+1. Introdução (5 minutos)
+2. Exposição Dialogada (15 minutos)
+3. Resolução de Exercícios em Duplas (20 minutos)
+4. Avaliação (10 minutos)
+
+**Dicas para a Aula:**
+
+* Utilize exemplos práticos e atraentes para ilustrar o conceito.
+* Circule pelo quarto para ajudar e fornecer orientação.
+* Fornecer feedback construtivo e elogios aos alunos que escreveram consultas eficientes.
+* Utilize a tabela de contagens por cliente para demonstrar como os registros formam cada grupo.

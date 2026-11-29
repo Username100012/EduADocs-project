@@ -1,0 +1,89 @@
+**PLANO DE AULA – GRADUAÇÃO EM COMPUTAÇÃO**  
+**Tema:** Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas  
+**Nível:** Gradação em Computação  
+**Objetivo de aprendizagem:** Ao final da aula, o estudante deverá construir um diagrama entidade-relacionamento que represente entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.  
+
+---
+
+### **1. Introdução (5 minutos)**  
+- **Boas-vindas:** “Hoje vamos trabalhar sobre como modelar um sistema de empréstimos de biblioteca usando um diagrama entidade-relacionamento. Esse modelo vai nos ajudar a organizar as informações do sistema de forma clara e eficiente.”  
+- **Objetivo:** Confirmar o objetivo da aula e conectar com a realidade do sistema.  
+- **Atividade inicial:** Perguntar: *“Você já imaginou como seria um sistema de empréstimos? Como seria representar o tempo de empréstimo, devolução e biblioteca?”* (Fora do tempo, mas prepara o pensamento).
+
+---
+
+### **2. Exposição dialogada (15 minutos)**  
+- **Definição rápida:**  
+  - Entidade: um objeto com atributos (ex: Livro, Aluno, Empréstimo).  
+  - Atributos: características de uma entidade (ex: ISBN, nome, data do empréstimo).  
+  - Relacionamento: conexão entre entidades (ex: um aluno empresta um livro).  
+  - Cardinalidade: número de ocorrências (ex: 1 em 1, 1 em muitos).  
+- **Exposição no quadro:**  
+  - Apresentar o sistema: “Um aluno pode emprestar um livro. O livro tem um ISBN. O empréstimo tem uma data de vencimento.”  
+  - Apresentar um esqueleto do diagrama:  
+    - Entidades: **Aluno**, **Livro**, **Empréstimo**.  
+    - Relacionamento: **Aluno** ➔ **Empréstimo** ➔ **Livro**.  
+- **Perguntas ao grupo:**  
+  - “Quantos livros um aluno pode emprestar ao mesmo tempo?”  
+  - “Um livro pode ser emprestado por quantos alunos?”  
+  - “O que acontece se o aluno devolve o livro antes do prazo?”  
+
+---
+
+### **3. Resolução de exercícios em duplas (20 minutos)**  
+- **Dividir a turma em duplas.**  
+- **Distribuir folhas com o sistema de empréstimos:**  
+  > *O sistema de empréstimos da biblioteca tem as seguintes informações:*  
+  > - **Aluno:** nome, aluno_id, data_nascimento.  
+  > - **Livro:** ISBN, título, autor, ano_publicacao.  
+  > - **Empréstimo:** data_emprestimo, data_devolucao, data_ultima_atualizacao.  
+  >  
+  > *Regra 1: Um aluno pode emprestar até 3 livros ao mesmo tempo.  
+  > Regra 2: Um livro pode ser emprestado por um único aluno por vez.  
+  > Regra 3: O empréstimo só pode ser feito se o livro estiver disponível.*  
+- **Atividade:**  
+  - Cada dupla deve:  
+    1. Identificar as entidades e seus atributos.  
+    2. Definir os relacionamentos entre elas.  
+    3. Escolher cardinalidades com base nas regras do sistema.  
+  - **Exemplo de respostas esperadas:**  
+    - *Aluno* ➔ *Empréstimo* (1 em muitos) → por causa da Regra 1 (um aluno pode ter vários empréstimos).  
+    - *Livro* ➔ *Empréstimo* (1 em 1) → por causa da Regra 2 (um livro só pode ter um empréstimo ativo).  
+
+---
+
+### **4. Apresentação e Justificação (5 minutos)**  
+- **Reunião rápida:**  
+  - Cada dupla apresenta seu diagrama no quadro (sem escrever, apenas explicar).  
+  - **Exemplo:** “Nós colocamos Aluno e Livro conectados por Empréstimo. O Aluno pode ter 3 empréstimos (1 em muitos), e o Livro só pode ter 1 empréstimo (1 em 1).”  
+- **Justificação das cardinalidades:**  
+  - “A cardinalidade Aluno→Empréstimo é 1 em muitos porque um aluno pode emprestar várias vezes, conforme a Regra 1.”  
+  - “A cardinalidade Livro→Empréstimo é 1 em 1 porque um livro só pode ser emprestado por um aluno por vez (Regra 2).”  
+
+---
+
+### **5. Encerramento (5 minutos)**  
+- **Resumo:**  
+  - “Hoje, você aprendeu a modelar o sistema de empréstimos com entidades, atributos, relacionamentos e cardinalidades.”  
+  - “O diagrama que você construiu reflete as regras do sistema.”  
+- **Tarefa final:**  
+  - “Entregue hoje seu diagrama e a justificação das cardinalidades. Use papel e lápis.”  
+- **Fechar:** “Na próxima aula, vamos transformar esse modelo em um banco de dados relacional.”
+
+---
+
+**Materiais utilizados:**  
+- Papel e lápis (para o diagrama e justificação).  
+- Quadro e giz branco.  
+- Descrição do sistema (impressa ou projetada).  
+
+**Avaliação:**  
+- **Diagrama entidade-relacionamento correto.**  
+- **Justificação clara e correta das duas cardinalidades** com base nas regras do sistema.  
+
+---  
+**Observações para o professor:**  
+- O tempo é ajustado: 5 min de introdução, 15 de explicação, 20 de exercícios, 5 de apresentação, 5 de encerramento.  
+- O professor deve monitorar a duplas para garantir que entendam as regras.

@@ -1,0 +1,117 @@
+**PLANO DE AULA EM PORTUGUÊS – GRADUAÇÃO EM COMPUTAÇÃO**  
+**Tema:** GROUP BY com COUNT em SQL  
+**Duração:** 50 minutos  
+**Nível:** Graduação em Computação  
+**Metodologia:** Exposição dialogada + Resolução de exercícios em duplas  
+**Ferramenta:** SQLite, tabela de pedidos com dados de exemplo  
+
+---
+
+### **1. OBJETIVOS DA AULA**  
+Ao final da aula, o estudante deverá:  
+- Explicar o uso do `GROUP BY` em SQL.  
+- Utilizar o `COUNT` para contar registros em cada grupo.  
+- Escrever uma consulta que agrupe pedidos por cliente e conte o número de pedidos por cliente.  
+- Gerar uma tabela com os contagens por cliente, demonstrando como os registros formam cada grupo.  
+
+---
+
+### **2. MATERIAL E AULA**  
+**Tempo:** 50 minutos  
+**Tópicos:**  
+- O que é `GROUP BY`?  
+- O que é `COUNT()`?  
+- Como usar `GROUP BY` com `COUNT` em SQL.  
+- Exemplo prático com SQLite e tabela de pedidos.  
+
+**Recursos:**  
+- Projetor ou tela com a aula.  
+- Computador com SQLite instalado.  
+- Tabela de pedidos com dados de exemplo (4 registros).  
+- Quadro branco ou quadro digital.  
+
+**Tabela de exemplo (pedidos):**  
+| id | cliente | valor | data       |  
+|----|---------|-------|------------|  
+| 1  | 101     | 20    | 2023-04-01 |  
+| 2  | 102     | 15    | 2023-04-02 |  
+| 3  | 101     | 30    | 2023-04-03 |  
+| 4  | 102     | 25    | 2023-04-04 |  
+
+---
+
+### **3. ETAPAS DA AULA**  
+
+#### **1. Exposição dialogada (15 minutos)**  
+- **Início (2 min):**  
+  "Hoje vamos falar sobre `GROUP BY` e `COUNT` em SQL. Já sabem que SQL é uma linguagem para gerenciar bancos de dados? Agora, vamos ver como agrupar dados e contar quantos registros há em cada grupo."  
+
+- **Exposição (10 min):**  
+  - Mostre a tabela de pedidos (no computador).  
+  - Explicar: "Se queremos saber quantos pedidos cada cliente fez, precisamos agrupar por `cliente`."  
+  - Mostrar a consulta:  
+    ```sql  
+    SELECT cliente, COUNT(*) FROM pedidos GROUP BY cliente;  
+    ```  
+  - Explicar:  
+    - `SELECT cliente, COUNT(*)`: seleciona o cliente e conta quantos registros (pedidos) há por cliente.  
+    - `FROM pedidos`: da tabela de pedidos.  
+    - `GROUP BY cliente`: agrupa os dados por cliente.  
+
+- **Diálogo com o aluno:**  
+  "Se um cliente fez 2 pedidos, a consulta conta 2. Se fez 1, conta 1. Isso é `COUNT(*)`."  
+
+#### **2. Resolução de exercícios em duplas (25 minutos)**  
+- **Atividade:**  
+  "Agora, em duplas, criem uma consulta que agrupe os pedidos por cliente e conta os pedidos. Use a tabela de pedidos que vimos. O objetivo é gerar a tabela de contagens."  
+
+- **Passos para o aluno:**  
+  1. Abra o SQLite no computador.  
+  2. Crie a tabela (se ainda não existir):  
+     ```sql  
+     CREATE TABLE pedidos (id INTEGER, cliente INTEGER, valor INTEGER, data TEXT);  
+     ```  
+  3. Insira os dados de exemplo.  
+  4. Execute a consulta:  
+     ```sql  
+     SELECT cliente, COUNT(*) FROM pedidos GROUP BY cliente;  
+     ```  
+  5. Mostre o resultado:  
+     | cliente | COUNT(*) |  
+     |---------|----------|  
+     | 101     | 2        |  
+     | 102     | 2        |  
+
+- **Diálogo com o professor:**  
+  "Se a consulta retornar 2 para o cliente 101 e 2 para o cliente 102, isso significa que cada um fez 2 pedidos. Isso é o que o `COUNT(*)` faz."  
+
+#### **3. Conclusão (10 minutos)**  
+- **Resumo:**  
+  "Hoje aprendemos que `GROUP BY` agrupa dados por coluna (cliente), e `COUNT(*)` conta quantos registros há em cada grupo. A consulta `SELECT cliente, COUNT(*) FROM pedidos GROUP BY cliente;` gera uma tabela com os pedidos por cliente."  
+
+- **Dica para o aluno:**  
+  "Se quiser ver quantos pedidos por valor, use `COUNT(valor)`. Mas no nosso caso, queremos contar pedidos, então `COUNT(*)` é o ideal."  
+
+---
+
+### **4. EVALUACAO**  
+- **Tarefa:**  
+  - Entregar a consulta SQL:  
+    ```sql  
+    SELECT cliente, COUNT(*) FROM pedidos GROUP BY cliente;  
+    ```  
+  - Mostrar a tabela de contagens por cliente (como no exemplo acima).  
+
+- **Critérios de avaliação:**  
+  - A consulta está correta e usa `GROUP BY` e `COUNT(*)`.  
+  - A tabela de contagens está correta (2 pedidos por cliente 101 e 102).  
+  - O aluno explica como os registros formam cada grupo (ex: "Cliente 101 tem 2 pedidos").  
+
+---
+
+### **5. REFORÇO**  
+"SQL é uma linguagem poderosa para organizar dados. `GROUP BY` e `COUNT` são fundamentais para analisar quantidades por grupo. Pratique com SQLite para dominar!"  
+
+--- 
+
+**FIM**

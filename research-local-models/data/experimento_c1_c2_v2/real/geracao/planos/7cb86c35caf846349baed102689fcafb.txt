@@ -1,0 +1,94 @@
+## Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação
+
+**Disciplina:** Programação Orientada a Objetos / Engenharia de Software (ou similar)
+**Público-Alvo:** Graduandos em Computação
+**Tópico:** Refatoração por Extração de Função (Extract Method) em Código Python com Duplicação
+**Duração:** 50 minutos
+**Ferramentas Necessárias:** Computador com Python 3 instalado, Projetor/Quadro, Código de exemplo duplicado, Testes de regressão (função de teste).
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Objetivo Geral:** Capacitar o aluno a identificar e aplicar a técnica de refatoração "Extração de Função" para eliminar duplicação de código em programas Python, mantendo a funcionalidade original.
+
+**Objetivo Específico (Meta da Aula):** Ao final desta aula, o estudante deverá ser capaz de receber um trecho de código Python com duplicação, extrair a lógica repetida em uma função reutilizável e garantir que o código refatorado passe em todos os testes de regressão fornecidos.
+
+### 2. Estrutura da Aula (50 Minutos)
+
+| Tempo Estimado | Atividade | Metodologia | Recursos |
+| :---: | :--- | :--- | :--- |
+| 0 - 5 min | **Introdução e Contextualização** | Exposição Dialogada | Quadro, Projetor |
+| 5 - 15 min | **Teoria: O Problema da Duplicação e a Solução** | Exposição Dialogada e Discussão | Projetor (slides/código) |
+| 15 - 25 min | **Demonstração Prática (Live Coding)** | Exposição Dialogada e Demonstração | Computador, Python 3 |
+| 25 - 45 min | **Atividade Prática em Duplas** | Resolução de Exercícios em Duplas | Computador, Código Duplicado, Testes |
+| 45 - 50 min | **Conclusão, Feedback e Avaliação** | Discussão Guiada | Quadro |
+
+---
+
+### 3. Detalhamento das Atividades
+
+#### ⏱️ Fase 1: Introdução e Contextualização (5 minutos)
+
+**Ação do Professor:**
+1. **Boas-vindas e Conexão:** Iniciar perguntando aos alunos: "O que acontece quando escrevemos a mesma lógica de cálculo ou processamento em dois lugares diferentes do nosso código? O que é mais arriscado nesse cenário?" (Esperar respostas como: "erro em um, mas não no outro", "difícil de manter").
+2. **Definição do Problema:** Apresentar o conceito de **Duplicação de Código (Code Duplication)** como um *smell* (cheiro de código) que viola o Princípio DRY (*Don't Repeat Yourself*).
+3. **Apresentação do Tópico:** Introduzir a **Refatoração por Extração de Função (Extract Method)** como a ferramenta para combater esse *smell*.
+
+#### ⏱️ Fase 2: Teoria: O Problema da Duplicação e a Solução (10 minutos)
+
+**Ação do Professor:**
+1. **Exposição Dialogada:** Explicar formalmente o que é refatoração (melhorar a estrutura sem mudar o comportamento externo).
+2. **Conceito de Extração de Função:** Mostrar que a extração consiste em identificar um bloco de código repetido, isolá-lo, encapsulá-lo em uma função nomeada, e substituir o bloco repetido pela chamada a essa nova função.
+3. **Importância dos Testes de Regressão:** Enfatizar que a refatoração *nunca* deve ser feita sem testes. Os testes de regressão garantem que, apesar das mudanças estruturais, o comportamento funcional permanece idêntico ao original.
+
+#### ⏱️ Fase 3: Demonstração Prática (Live Coding) (10 minutos)
+
+**Ação do Professor:**
+1. **Preparação:** Exibir no projetor o código inicial (o código duplicado) e os testes de regressão associados.
+2. **Execução do Código Original:** Rodar os testes no código original para provar que ele passa (Estabelecer a Linha de Base).
+3. **Processo de Refatoração (Passo a Passo):**
+    * **Identificação:** Apontar o trecho exato de código que está repetido.
+    * **Extração:** Mostrar como copiar o trecho, colá-lo em uma nova função (ex: `processar_dados_base()`), e garantir que os parâmetros de entrada e saída estejam corretos.
+    * **Substituição:** Mostrar como substituir as ocorrências antigas pela chamada à nova função.
+4. **Verificação:** Rodar os testes novamente. Mostrar que o código refatorado passa, e que a manutenção futura será mais simples.
+
+#### ⏱️ Fase 4: Atividade Prática em Duplas (20 minutos)
+
+**Ação do Professor:**
+1. **Distribuição:** Dividir a turma em duplas. Entregar a cada dupla o ambiente de desenvolvimento (ou pedir que acessem o repositório/link).
+2. **Entrega do Material:** Fornecer o *Código Duplicado de Desafio* e os *Testes de Regressão*.
+3. **Instruções:**
+    * **Fase 1 (Análise):** Identificar a duplicação.
+    * **Fase 2 (Refatoração):** Extrair a função, garantindo que os parâmetros e retornos sejam corretos.
+    * **Fase 3 (Validação):** Executar os testes de regressão no código refatorado.
+4. **Monitoramento:** Circular pela sala, oferecendo auxílio pontual, mas incentivando que os alunos cheguem à solução por conta própria.
+
+#### ⏱️ Fase 5: Conclusão, Feedback e Avaliação (5 minutos)
+
+**Ação do Professor:**
+1. **Compartilhamento Rápido:** Pedir a 1 ou 2 duplas que apresentem brevemente sua solução (o código antes e depois).
+2. **Discussão Final:** Reforçar os ganhos: legibilidade, manutenibilidade e redução de pontos de falha.
+3. **Avaliação Formal:** Esclarecer o critério de avaliação (ver abaixo).
+
+---
+
+### 4. Avaliação da Aprendizagem (Entrega Pós-Aula)
+
+A avaliação será formativa e contínua, baseada na entrega dos alunos após a atividade em dupla.
+
+**O aluno deverá submeter um relatório simples contendo:**
+
+1. **Código Original:** O trecho de código fornecido no início da atividade.
+2. **Código Refatorado:** O trecho de código após a aplicação da extração de função.
+3. **Evidência de Teste:** A saída (log) que comprova que o código refatorado passou em todos os testes de regressão.
+4. **Justificativa:** Uma breve explicação (2-3 frases) detalhando **qual duplicação foi removida** e **qual foi o nome dado à nova função**.
+
+### 5. Notas Pedagógicas e Adaptações
+
+* **Dificuldade:** O ponto mais comum de falha é a gestão de *side effects* (efeitos colaterais) e a correta passagem de argumentos (se a lógica duplicada dependia de variáveis globais ou de estado do objeto, isso deve ser mapeado para os parâmetros da nova função).
+* **Ritmo:** Como o tempo é apertado (50 minutos), a demonstração ao vivo deve ser extremamente concisa. O foco principal deve ser a prática em dupla.
+* **Diferenciação:** Para alunos mais avançados, pode-se introduzir o conceito de "extração de método em classes" se o código inicial for orientado a objetos.
+
+---
+*Este plano garante que os estudantes não apenas saibam "como" extrair a função, mas também "por que" isso é importante (manutenibilidade) e "como provar" que fizeram certo (testes de regressão).*

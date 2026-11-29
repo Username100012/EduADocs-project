@@ -1,0 +1,36 @@
+**Plano de Aula: Estruturas de Repetição em Python**
+
+**Objetivo de Aprendizagem:**
+
+- Ao final da aula, o estudante deverá implementar um laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1. **Exposição Dialogada:**
+   - Introdução: Apresente o tópico da estruturas de repetição em Python e destacar a importância dessas estruturas no desenvolvimento de programas de computação.
+   - Explicação: Explique o conceito de estruturas de repetição, como for, while, for em loop, etc.
+   - Exemplo prático: Forneça um exemplo simples de como implementar uma estrutura de repetição em Python para calcular a soma de inteiros.
+
+2. **Resolução de Exercícios em Duplas:**
+   - Estabeleça um grupo de quatro alunos e distribua um problema de estruturas de repetição em Python.
+   - Peça que os alunos trabalhem em duplas para resolver o problema.
+   - Exemplo de problema:
+     - For: Calcule a soma dos primeiros 5 inteiros naturais.
+     - Exemplo de código:
+     ```python
+     soma = 0
+     for i in range(1, 6):
+         soma += i
+     print(soma)
+     ```
+
+3. **Avaliação:**
+   - Após os exercícios, peça aos alunos que entreguem o código implementado e uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+   - Avalie a implementação do código, considerando aspectos como legibilidade, eficiência e possíveis erros.
+
+**Conclusão:**
+
+- Após a aula, discuta os desafios enfrentados pelos alunos em resolver o problema e como podem melhorar suas habilidades com estruturas de repetição em Python.
+- Forneça feedback e orientação para que os alunos possam continuar aprimorando suas habilidades no desenvolvimento de programas de computação.

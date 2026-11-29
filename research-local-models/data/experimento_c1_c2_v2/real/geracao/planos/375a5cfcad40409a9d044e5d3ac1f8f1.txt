@@ -1,0 +1,84 @@
+## Plano de Aula: Estruturas Condicionais em Python
+
+**Disciplina:** Introdução à Programação / Algoritmos
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Estruturas Condicionais em Python (`if`, `elif`, `else`)
+**Duração:** 50 minutos
+**Objetivo Geral:** Capacitar os alunos a utilizar estruturas de controle de fluxo (condicionais) em Python para tomar decisões lógicas no código.
+**Objetivo Específico (Ao final da aula):** O estudante deverá implementar uma estrutura `if/elif/else` que classifique um número inteiro fornecido pelo usuário como positivo, negativo ou zero.
+
+---
+
+### Recursos Necessários:
+
+1. **Tecnológicos:** Computadores com Python 3 instalado, Editor de Código (VS Code, PyCharm, ou ambiente online como Google Colab).
+2. **Didáticos:** Quadro branco/Projetor, Marcadores/Canetas, Cópias impressas (ou exibição digital) do enunciado do problema.
+3. **Organização:** Estrutura de trabalho em duplas.
+
+---
+
+### Cronograma Detalhado (50 Minutos)
+
+| Tempo (Min.) | Fase da Aula | Atividade do Professor | Atividade do Aluno | Metodologia | Recursos |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **0-5** (5 min) | **Introdução e Revisão** | Apresenta o tema (Tomada de Decisão em Código). Retoma brevemente o conceito de variáveis e I/O (Input/Output). Pergunta: "Como um programa pode decidir o que fazer com base em um valor?" | Respondem às perguntas, ativam conhecimentos prévios. | Exposição Dialogada | Quadro |
+| **5-15** (10 min) | **Exposição Teórica (Conceitos)** | Explica a lógica booleana (True/False). Apresenta a sintaxe `if`, `elif` (else if) e `else`. Demonstra exemplos simples no quadro (e no projetor) usando operadores de comparação (`==`, `>`, `<`, etc.). **Foco na indentação!** | Anotam a sintaxe, acompanham os exemplos no quadro, fazem perguntas conceituais. | Exposição Dialogada (Demonstração) | Quadro, Computador |
+| **15-20** (5 min) | **Exemplo Guiado** | Apresenta um exemplo completo de classificação (ex: se o número for maior que 10, imprimir "Grande"; caso contrário, imprimir "Pequeno"). Executa o código em tempo real, explicando linha por linha. | Observam a execução, tentam prever o resultado de diferentes entradas. | Demonstração Prática | Computador |
+| **20-25** (5 min) | **Definição do Desafio** | Apresenta o enunciado do problema: **Classificar um número inteiro como Positivo, Negativo ou Zero.** Define os requisitos da avaliação. Distribui o enunciado. | Leem atentamente o enunciado, compreendem o objetivo final da atividade. | Apresentação de Problema | Enunciado |
+| **25-45** (20 min) | **Resolução em Duplas (Prática)** | Circula pela sala, monitorando o progresso das duplas. Orienta, mas não resolve. Ajuda a desobstruir erros conceituais ou de sintaxe (debug assistido). | Trabalham em duplas para desenvolver o código, testando lógicas e corrigindo erros. | Resolução de Exercícios em Duplas | Computador, Enunciado |
+| **45-50** (5 min) | **Conclusão e Avaliação** | Recolhe os códigos (ou pede para submeterem em plataforma). Explica a avaliação: **Entrega do código + Demonstração da execução (Positivo, Negativo, Zero).** Responde dúvidas finais. | Organiza o código final, prepara-se para a demonstração prática (se for imediata) ou confirma o prazo de entrega. | Síntese e Feedback | N/A |
+
+---
+
+### Detalhamento dos Conteúdos
+
+#### 1. Conceitos Chave (Teoria)
+
+* **Estruturas de Controle de Fluxo:** A necessidade de o programa "tomar decisões".
+* **Operadores de Comparação:** Revisão rápida de `==`, `!=`, `>`, `<`, `>=`, `<=`.
+* **Sintaxe Python:**
+    * **`if`**: A condição inicial. Se for Verdadeiro, o bloco executa.
+    * **`elif`**: Condição alternativa (abreviação de *else if*). Só é checada se os `if`s anteriores falharam.
+    * **`else`**: O bloco padrão, executado se **todas** as condições anteriores falharem.
+* **Indentação:** Ênfase crucial em Python – a indentação define o bloco de código.
+
+#### 2. Enunciado do Problema (Para os Alunos)
+
+**Título:** Classificador de Números
+**Descrição:** Você deve escrever um programa em Python que solicite ao usuário um número inteiro. O programa deverá, então, verificar e imprimir uma mensagem clara indicando se o número fornecido é:
+1. **Positivo** (maior que zero)
+2. **Negativo** (menor que zero)
+3. **Zero**
+
+**Exemplo de Entrada/Saída:**
+* *Entrada:* `15` $\rightarrow$ *Saída:* "O número 15 é Positivo."
+* *Entrada:* `-7` $\rightarrow$ *Saída:* "O número -7 é Negativo."
+* *Entrada:* `0` $\rightarrow$ *Saída:* "O número 0 é Zero."
+
+#### 3. Estrutura Lógica Esperada (Guia para o Professor)
+
+A lógica correta deve ser implementada assim:
+
+```python
+numero = int(input("Digite um número inteiro: "))
+
+if numero > 0:
+    print("O número {} é Positivo.".format(numero))
+elif numero < 0:
+    print("O número {} é Negativo.".format(numero))
+else: # Se não é > 0 e não é < 0, obrigatoriamente é 0
+    print("O número 0 é Zero.")
+```
+
+---
+
+### Avaliação
+
+**Forma de Avaliação:** Entrega do código fonte (arquivo `.py`) e Demonstração.
+
+**Critérios de Sucesso:**
+1. **Funcionalidade:** O código deve rodar sem erros de sintaxe.
+2. **Lógica Correta:** O código deve classificar corretamente um número **Positivo**, um número **Negativo** e o número **Zero**.
+3. **Estrutura:** Deve utilizar corretamente a estrutura `if/elif/else`.
+
+**Demonstração:** O aluno (ou a dupla) deve executar o código em tempo real no computador, fornecendo os três casos de teste exigidos.

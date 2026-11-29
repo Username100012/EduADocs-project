@@ -1,0 +1,151 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Funções com Parâmetros e Retorno em Python  
+**Duração:** 50 minutos  
+**Objetivo Geral:** Entender e aplicar funções com parâmetros e retorno em Python, com foco em cálculos de média aritmética.  
+**Objetivos Específicos:**  
+- Identificar a estrutura de uma função com parâmetros e retorno.  
+- Implementar uma função que calcule a média aritmética de três notas.  
+- Demonstrar a utilização da função com diferentes conjuntos de dados.  
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+Boa tarde, pessoal! Hoje vamos falar sobre **funções com parâmetros e retorno** em Python. Vamos entender como criar funções que recebem valores de entrada (parâmetros) e devolvem resultados (retorno).  
+
+**Pergunta para reflexão (dialogada):**  
+- Vocês já ouviram falar em função em programação?  
+- Qual é o propósito de uma função?  
+- Quando usamos parâmetros em uma função?  
+
+**Resposta esperada:**  
+- Funções são blocos de código reutilizáveis que realizam tarefas específicas.  
+- Parâmetros são valores que uma função recebe para realizar uma operação.  
+- O retorno é o resultado da operação que a função realiza.  
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Professor:**  
+Vamos analisar a estrutura de uma função com parâmetros e retorno em Python.
+
+**Sintaxe de uma função:**
+```python
+def nome_da_funcao(param1, param2, ...):
+    # corpo da função
+    return valor
+```
+
+**Exemplo:**
+```python
+def soma(a, b):
+    return a + b
+```
+
+**Explicação:**
+- `def` define uma função.
+- `nome_da_funcao` é o nome da função.
+- `param1, param2, ...` são os parâmetros que a função recebe.
+- `return valor` é o valor retornado pela função.
+
+**Pergunta para a turma:**  
+- Qual seria o resultado da chamada `soma(5, 3)`?  
+- Por que é importante usar o `return`?  
+
+**Resposta esperada:**  
+- Resultado: 8.  
+- O `return` permite que a função devolva um valor para ser usado em outras partes do código.
+
+---
+
+### **3. Exemplo Prático – Função de Média Aritmética (10 minutos)**
+
+**Professor:**  
+Agora, vamos criar uma função que calcule a média aritmética de três notas. A função deverá:
+
+- Receber três parâmetros: `nota1`, `nota2`, `nota3`.
+- Calcular a média aritmética: `(nota1 + nota2 + nota3) / 3`.
+- Retornar o valor da média.
+
+**Exemplo de código:**
+```python
+def media_notas(nota1, nota2, nota3):
+    return (nota1 + nota2 + nota3) / 3
+```
+
+**Explicação:**
+- A função `media_notas` recebe as três notas como parâmetros.
+- A soma é feita e dividida por 3.
+- O valor da média é retornado.
+
+**Pergunta para a turma:**  
+- Se as notas forem 7.0, 8.0 e 9.0, qual será o resultado da função?  
+- O que acontece se uma das notas for um valor não numérico?
+
+**Resposta esperada:**  
+- Resultado: 8.0.  
+- O programa gerará um erro (TypeError) se uma das notas não for um número.
+
+---
+
+### **4. Atividade em Duplas (15 minutos)**
+
+**Professor:**  
+Agora, vamos trabalhar em duplas. Cada dupla receberá um conjunto de notas de exemplo e deverá:
+
+1. Criar a função `media_notas(nota1, nota2, nota3)` com retorno.
+2. Demonstrar **três chamadas diferentes** da função com valores de entrada e mostrar os resultados.
+3. Entregar a função e as chamadas com os resultados.
+
+**Exemplos de conjuntos de notas (distribuídos):**
+
+- Grupo 1: (6.0, 7.0, 8.0)
+- Grupo 2: (5.5, 7.5, 8.5)
+- Grupo 3: (9.0, 9.0, 9.0)
+- Grupo 4: (3.0, 4.0, 5.0)
+- Grupo 5: (10.0, 9.0, 8.0)
+
+**Instruções:**
+- Use o Python 3 e um editor de código (como VS Code ou PyCharm).
+- Colabore com o colega para testar e verificar os resultados.
+- Não esqueçam de comentar o código para facilitar a leitura.
+
+---
+
+### **5. Apresentação e Avaliação (10 minutos)**
+
+**Professor:**  
+Agora, cada dupla apresentará sua função e os três exemplos de chamadas com os resultados.
+
+**Critérios de avaliação:**
+- A função foi implementada corretamente com parâmetros e retorno.  
+- As três chamadas foram realizadas com valores de entrada e resultados corretos.  
+- A entrega do código e a apresentação oral foram feitas com clareza e organização.  
+
+**Exemplo de apresentação:**
+- Função: `media_notas(6.0, 7.0, 8.0)` → Resultado: 7.0  
+- Função: `media_notas(5.5, 7.5, 8.5)` → Resultado: 7.166...  
+- Função: `media_notas(9.0, 9.0, 9.0)` → Resultado: 9.0
+
+---
+
+### **6. Encerramento (5 minutos)**
+
+**Professor:**  
+Parabéns, pessoal! Hoje aprendemos sobre funções com parâmetros e retorno em Python, e aplicamos esse conhecimento para calcular médias. Lembrem-se: funções são ferramentas poderosas para reutilizar código e tornar seus programas mais organizados e legíveis.  
+
+**Avaliação Final:**  
+- Entrega da função `media_notas` com comentários.
+- Demonstrações das três chamadas com valores de entrada e resultados.
+
+**Até a próxima aula!**
+
+--- 
+
+**Material de Apoio:**  
+- Quadro branco para exemplificar o código.  
+- Computadores com Python 3 instalado.  
+- Editor de código (VS Code, PyCharm, ou outro).  
+- Conjuntos de notas de exemplo.

@@ -1,0 +1,90 @@
+**Plano de Aula: Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+**Duración:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivos:**
+
+* Entender a importância dos testes unitários em Python
+* Implementar testes unitários para uma função de cálculo de desconto
+* Compreender como os testes unitários podem ajudar a garantir a qualidade do código
+
+**Materiais:**
+
+* Computador com Python 3 e unittest
+* Quadro de abertura para apresentar o contrato de desconto
+* Quadro de abertura para apresentar os valores de fronteira
+
+**Exposição Dialogada (15 minutos)**
+
+1. **Introdução** (2 minutos)
+ * Apresente-se e explique o objetivo da aula: implementar testes unitários para uma função de cálculo de desconto.
+2. **Importância dos Testes Unitários** (4 minutos)
+ * Explique o que são testes unitários e sua importância em garantir a qualidade do código.
+ * Mostre exemplos de testes unitários em Python.
+3. **Função de Cálculo de Desconto** (4 minutos)
+ * Apresente o contrato de desconto e os valores de fronteira.
+ * Explique como a função de cálculo de desconto irá trabalhar.
+4. **Testes Unitários** (5 minutos)
+ * Explique os conceitos de "dado de entrada", "resultado esperado" e "exceção".
+ * Mostre como os testes unitários podem ser implementados usando a biblioteca unittest.
+
+**Resolução de Exercícios em Duplas (20 minutos)**
+
+1. **Implementação de Testes Unitários** (10 minutos)
+ * Divida os alunos em duplas e forneça um contrato de desconto e uma função de cálculo de desconto.
+ * Peça que as duplas implementem testes unitários para a função de cálculo de desconto.
+2. **Execução e Análise** (5 minutos)
+ * Peça que as duplas execute os testes unitários e analisem os resultados.
+ * Discuta os resultados e explique como os testes unitários podem ser melhorados.
+
+**Avaliação**
+
+* Os alunos deverão entregar e executar os testes unitários.
+* Os alunos deverão explicar os valores esperados e os resultados obtidos em um caso regular e em um caso de fronteira.
+* A avaliação será baseada na qualidade e eficácia dos testes unitários.
+
+**Quadro de Abertura para Testes Unitários**
+
+* Contrato de desconto:
+ + Desconto de 10% para compras acima de R$ 500,00
+ + Desconto de 20% para compras acima de R$ 1000,00
+* Valores de fronteira:
+ + R$ 500,00
+ + R$ 1000,00
+ + R$ 5000,00
+
+**Exemplo de Teste Unitário**
+
+```python
+import unittest
+from desconto import desconto
+
+class TestDesconto(unittest.TestCase):
+
+    def test_desconto_acima_de_500(self):
+        resultado = desconto(500, 10)
+        self.assertEqual(resultado, 50)
+
+    def test_desconto_acima_de_1000(self):
+        resultado = desconto(1000, 20)
+        self.assertEqual(resultado, 200)
+
+    def test_desconto_acima_de_5000(self):
+        resultado = desconto(5000, 10)
+        self.assertEqual(resultado, 500)
+
+    def test_desconto_abaixo_de_500(self):
+        resultado = desconto(400, 10)
+        self.assertEqual(resultado, 40)
+
+    def test_desconto_abaixo_de_1000(self):
+        resultado = desconto(800, 20)
+        self.assertEqual(resultado, 160)
+
+if __name__ == '__main__':
+    unittest.main()
+```
+
+Espero que este plano de aula ajude você a implementar testes unitários para uma função de cálculo de desconto em Python!

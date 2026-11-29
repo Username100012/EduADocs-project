@@ -1,0 +1,79 @@
+# Plano de Aula: Modelagem Entidade-Relacionamento (ER) para Sistemas de Empréstimos
+
+**Disciplina:** Engenharia de Software / Bases de Dados  
+**Público-alvo:** Estudantes de Graduação em Computação  
+**Duração:** 50 minutos  
+**Recursos Necessários:** Quadro branco, marcadores/pincéis coloridos (ou giz de cores), papel e lápis para cada estudante.  
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o aluno será capaz de:
+*   Identificar as principais entidades, atributos e relacionamentos de um sistema específico (biblioteca).
+*   Determinar as cardinalidades (1:N, M:N, 1:1) baseando-se nas regras de negócio do domínio.
+*   Esboçar um Diagrama Entidade-Relacionamento (DER) legível à mão livre.
+*   Justificar as escolhas de modelagem feitas no diagrama.
+
+---
+
+## 2. Cronograma Detalhado (50 Minutos)
+
+### A. Introdução e Contextualização (10 minutos)
+*   **Exposição Dialogada (Início):** O professor apresenta o cenário: "Vamos projetar a base de dados para a 'TechLib', uma biblioteca universitária moderna."
+*   **Perguntas Disparadoras:**
+    *   "Quem participa deste sistema?" (Membros da comunidade).
+    *   "O que temos disponível?" (Livros, filmes, etc.).
+    *   "Que ações ocorrem?" (Empréstimos, devoluções, multas).
+*   **Regras de Negócio Simplificadas:** O professor lista no quadro as regras fundamentais:
+    1.  Um sócio pode ter vários empréstimos, mas um empréstimo pertence a um único sócio.
+    2.  Um livro pode ser emprestado para várias pessoas ao longo do tempo, mas em um momento específico está com uma única pessoa (ou nenhum).
+    3.  O sistema deve registrar o título, autor e ISBN de cada livro.
+    4.  O sistema deve saber quem é sócio, seu email e data de cadastro.
+
+### B. Construção Guiada do Modelo (20 minutos)
+*   **Atividade em Duplas:** Os estudantes dividem-se em pares. Cada par recebe um folhear A3 ou uma folha grande de papel e lápis.
+*   **Fase 1: Identificação das Entidades (5 min):**
+    *   O professor pede que as duplas identifiquem os "atores" principais no quadro central da sala e eles transcrevem para o papel.
+    *   *Espera-se:* SOCIOS, LIVROS, EMPRÉSTIMOS.
+*   **Fase 2: Atributos e Tipos de Dados (5 min):**
+    *   As duplas listam atributos para cada entidade (ex: Sócio -> Nome, CPF, Email; Livro -> ISBN, Título, Autor).
+    *   O professor circula entre as mesas orientando sobre chaves primárias (ex: usar `ISBN` ou `ID_Socio`).
+*   **Fase 3: Relacionamentos e Cardinalidades (10 min):**
+    *   **Desafio Principal:** Determinar a cardinalidade entre `SOCIO` e `EMPRÉSTIMO`.
+        *   *Pergunta:* Um sócio pode ter quantos empréstimos? (Muitos). Um empréstimo tem quantos sócios? (Um). Resultado: 1:N.
+    *   **Desafio Secundário:** Relacionar `LIVRO` e `EMPRÉSTIMO`.
+        *   *Discussão:* Um livro é emprestado várias vezes na vida dele, mas um empréstimo específico refere-se a apenas um livro físico no momento. Resultado: 1:N (do Livro para o Empréstimo).
+    *   As duplas desenham os elipses, retângulos e as linhas de conexão com as cardinalidades indicadas no papel.
+
+### C. Resolução de Exercícios e Troca de Saberes (15 minutos)
+*   **Análise das Produções:** O professor projeta ou mostra exemplos de DERs mal feitos (comum em sala de aula: esquecer o atributo do relacionamento, cardinalidade invertida).
+*   **Debate Dirigido:**
+    *   "Por que a cardinalidade entre Sócio e Empréstimo é 1:N e não N:M?" (Explicação sobre dependência funcional).
+    *   "Onde ficariam os atributos específicos do empréstimo, como 'data_devolucao'?" (Discussão: geralmente no relacionamento ou em uma entidade transitória de Empréstimo).
+*   **Correção Rápida:** O professor solicita que duas duplas diferentes venham ao quadro e expliquam a lógica das suas conexões mais complexas enquanto o resto da turma valida.
+
+### D. Encerramento e Avaliação (5 minutos)
+*   **Recuperação da Produção:** As duplas recolhem seus papéis com os esboços finais.
+*   **Instruções para Entrega:**
+    1.  Entregar o desenho do DER no próximo período ou na prateleira designada.
+    2.  No verso, responder à pergunta: *"Escolha duas cardinalidades desenhadas e justifique-as usando as regras de negócio da TechLib."*
+*   **Conclusão:** O professor reforça que um bom modelo ER é a base para qualquer sistema robusto e evita redundância de dados.
+
+---
+
+## 3. Critérios de Avaliação
+A avaliação será baseada na entrega do material produzido em sala:
+1.  **Completude:** Presença das entidades principais (`SOCIO`, `LIVRO`, `EMPRÉSTIMO`) e seus atributos essenciais.
+2.  **Precisão da Modelagem:** Correta aplicação das cardinalidades (ex: não transformar o relacionamento Sócio-Empréstimo em N:M sem necessidade).
+3.  **Justificativa Escrita:** Capacidade do aluno de articular textualmente a razão lógica por trás das escolhas de cardinalidade feitas no diagrama, demonstrando compreensão da regra de negócio.
+
+## 4. Sugestão de Material para o Quadro (Exemplo Visual)
+
+Para facilitar a explicação inicial, o professor deve ter pré-preparado no quadro ou projetar um resumo:
+
+> **Regra de Negócio:** Um Sócio pode ter vários Empréstimos.
+> **Tradução Técnica:** 1 Sócio ---- N Empréstimos.
+>
+> **Regra de Negócio:** Um Livro (físico) pertence a uma coleção, mas pode participar de múltiplos registros de empréstimo históricos. No modelo conceitual padrão, tratamos o Livro como entidade 1 e o Empréstimo como N, ou criamos uma entidade intermédia se houver necessidade de rastrear estado atual vs histórico. *Para esta aula simplificada, focaremos na relação direta.*
+
+> **Nota ao Professor:** Lembre-se de enfatizar que em DBMS reais (como SQL), a cardinalidade M:N geralmente é resolvida criando uma tabela associativa (`EMPRÉSTIMOS`), enquanto 1:N pode ser feita via chave estrangeira direta.

@@ -1,0 +1,116 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Modelagem Entidade-Relacionamento (MER) de um Sistema de Empréstimos de Biblioteca  
+**Duração:** 50 minutos  
+**Objetivo Geral:** Construir um diagrama entidade-relacionamento que represente um sistema de empréstimos de biblioteca.  
+**Objetivos Específicos:**  
+- Compreender os conceitos de entidades, atributos, relacionamentos e cardinalidades.  
+- Aplicar a modelagem MER em um sistema real.  
+- Justificar a cardinalidade de duas relações com base nas regras do sistema.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**
+Boa tarde, turma! Hoje vamos explorar um tema fundamental da modelagem de dados: a **Modelagem Entidade-Relacionamento (MER)**. Vamos aplicar esse conceito em um sistema de empréstimos de biblioteca.
+
+**Pergunta para a turma:**
+*Que elementos vocês associam a um sistema de empr. de biblioteca?*
+
+**Respostas possíveis:**
+- Livros, usuários, empréstimos, devoluções, etc.
+
+**Professor:**
+Vamos então criar um diagrama MER para esse sistema. Antes de construir, é importante entender os conceitos básicos do MER.
+
+---
+
+### **2. Exposição Dialogada (10 minutos)**
+
+**Professor:**
+Vamos definir o que é um **diagrama entidade-relacionamento**.
+
+**Definição:**
+É um modelo gráfico que representa as **entidades** (objetos do mundo real), os **atributos** (características das entidades) e os **relacionamentos** (como as entidades se conectam).
+
+**Entidades:**
+São objetos ou conceitos que possuem identidade própria. Exemplo: Livro, Usuário, Empréstimo.
+
+**Atributos:**
+São características das entidades. Exemplo: ID do Livro, Nome do Usuário, Data do Empréstimo.
+
+**Relacionamentos:**
+São ligações entre entidades. Exemplo: Um Usuário pode emprestar um Livro.
+
+**Cardinalidades:**
+Indicam a quantidade de relacionamentos entre entidades. Podem ser 1:1, 1:N ou N:M.
+
+**Professor:**
+Agora, vamos pensar juntos: que entidades, atributos e relacionamentos existem no sistema de empréstimos de biblioteca?
+
+**Turma:**
+- **Entidades:** Livro, Usuário, Empréstimo, Livro emprestado.  
+- **Atributos:** ID do Livro, Título, Autor, ID do Usuário, Nome, CPF, Data do Empréstimo, Data da Devolução, etc.  
+- **Relacionamentos:** Usuário empresta Livro, Usuário devolve Livro, Livro pode estar emprestado por um Usuário.
+
+**Professor:**
+Muito bem! Vamos agora organizar essas informações em um diagrama.
+
+---
+
+### **3. Resolução de Exercícios em Duplas (25 minutos)**
+
+**Professor:**
+Agora, vamos dividir a turma em **duplas**. Cada dupla receberá um **papel**, um **lápis** e um **quadro** para desenhar o diagrama.
+
+**Instruções:**
+- Cada dupla deve construir um diagrama MER com as **entidades, atributos, relacionamentos e cardinalidades** do sistema de empréstimos de biblioteca.
+- **Atenção:** É importante definir **duas cardinalidades** com base nas regras do sistema.
+- Exemplo de regra: Um usuário pode ter **múltiplos empréstimos**, mas um empréstimo é feito por **um único usuário**.
+
+**Professor:**
+Vamos revisar algumas regras do sistema:
+- Um usuário pode emprestar **vários livros**, mas cada livro pode estar emprestado por **um único usuário** (relação 1:N).
+- Um livro pode estar emprestado por **um ou nenhum usuário** (relação 1:N ou 1:0).
+- Um empréstimo é feito por **um único usuário** e envolve **um único livro** (relação 1:1).
+
+**Professor:**
+Vamos dar início à resolução. Acompanhe as duplas e ofereça suporte quando necessário.
+
+---
+
+### **4. Apresentação e Avaliação (10 minutos)**
+
+**Professor:**
+Agora, as duplas vão apresentar seus diagramas e justificar **duas cardinalidades** com base nas regras do sistema.
+
+**Exemplo de apresentação:**
+- **Relação entre Usuário e Empréstimo:** 1:N (um usuário pode ter vários empréstimos).
+- **Relação entre Empréstimo e Livro:** 1:1 (um empréstimo envolve um único livro).
+
+**Professor:**
+Agora, vamos revisar e corrigir os diagramas. Cada estudante deverá **entregar o diagrama** e **justificar duas cardinalidades** com base nas regras do sistema.
+
+---
+
+### **5. Encerramento (5 minutos)**
+
+**Professor:**
+Hoje aprendemos a aplicar a modelagem entidade-relacionamento em um sistema real. Aprendemos a identificar entidades, atributos, relacionamentos e cardinalidades. Isso é fundamental para a modelagem de sistemas de informação.
+
+**Reforçando:**
+- O MER é uma ferramenta essencial para a Engenharia de Software.
+- A prática em duplas foi importante para desenvolver a capacidade de colaboração e comunicação.
+
+**Avaliação:**
+- **Entrega:** Diagrama entidade-relacionamento.
+- **Justificativa:** Duas cardinalidades com base nas regras do sistema.
+
+**Professor:**
+Parabéns, turma! Até a próxima aula!
+
+--- 
+
+**Materiais Necessários:**
+- Papel, lápis, borracha, quadro branco ou quadro de giz.
+- Exemplos de diagramas MER para referência (opcional).

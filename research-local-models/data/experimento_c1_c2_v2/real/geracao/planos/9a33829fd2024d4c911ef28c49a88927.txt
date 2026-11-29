@@ -1,0 +1,125 @@
+**Plano de Aula: Modelagem Entidade-Relacionamento – Sistema de Empréstimo de Biblioteca**
+
+**Disciplina:** Computação  
+**Nível:** Graduação  
+**Tema:** Modelagem Entidade-Relacionamento – Sistema de Empréstimo de Biblioteca  
+**Duração:** 50 minutos  
+**Modalidade:** Exposição dialogada + resolução de exercícios em duplas  
+**Materiais:** Papel, lápis, quadro, projetor (opcional), folha de atividade
+
+---
+
+### **Objetivos de Aprendizagem:**
+
+1. Identificar e definir entidades, atributos, relacionamentos e cardinalidades em um sistema de empréstimo de biblioteca.
+2. Construir um diagrama entidade-relacionamento (ERD) que represente o sistema de empréstimo de biblioteca.
+3. Justificar duas cardinalidades com base nas regras do sistema apresentado.
+4. Desenvolver habilidades de modelagem de sistemas utilizando conceitos de banco de dados.
+
+---
+
+### **Conteúdo da Aula:**
+
+#### **1. Introdução (5 minutos)**
+
+- **Contextualização:**  
+  Introduzir o tema da aula com um exemplo prático de um sistema de empréstimo de biblioteca.  
+  Perguntar aos alunos:  
+  - "Você já usou um sistema de empréstimo de livros em uma biblioteca? Como ele funciona?"  
+  - "Como os alunos, livros, bibliotecários e empréstimos se relacionam?"
+
+- **Objetivos da aula:**  
+  Apresentar os objetivos da aula e explicar o que será cobrado no final da aula: diagrama ERD e justificativa de cardinalidades.
+
+---
+
+#### **2. Explicação Teórica (15 minutos)**
+
+- **Conceitos básicos de modelagem ER:**
+  - **Entidades:** Entidades são objetos ou conceitos que possuem identidade e características.
+  - **Atributos:** Características ou propriedades das entidades.
+  - **Relacionamentos:** Conexões entre entidades.
+  - **Cardinalidades:** Número de vezes que uma entidade pode estar relacionada a outra.
+
+- **Apresentação do sistema de empréstimo de biblioteca:**
+  - **Entidades:**  
+    - Aluno  
+    - Livro  
+    - Empréstimo  
+    - Bibliotecário  
+  - **Atributos:**  
+    - Aluno: código, nome, CPF, data de nascimento, curso  
+    - Livro: código, título, autor, ano, categoria  
+    - Empréstimo: código, data de empréstimo, data de devolução, status  
+    - Bibliotecário: código, nome, CPF, cargo, senha
+
+- **Relacionamentos:**  
+  - Aluno pode emprestar vários livros.  
+  - Um livro pode ser emprestado por um aluno.  
+  - Um bibliotecário pode gerenciar vários empréstimos.  
+  - Um empréstimo está associado a um aluno e a um livro.
+
+- **Cardinalidades (exemplo):**  
+  - Um aluno pode emprestar vários livros (muitos para um).  
+  - Um livro pode ser emprestado por um aluno (um para um).
+
+---
+
+#### **3. Atividade em Duplas (20 minutos)**
+
+- **Distribuição de folha de atividade:**  
+  Os alunos recebem uma folha com as entidades, atributos e relacionamentos do sistema de empréstimo de biblioteca.
+
+- **Tarefa:**  
+  Os alunos devem:
+  1. Identificar as entidades, atributos, relacionamentos e cardinalidades do sistema.
+  2. Desenhar um diagrama entidade-relacionamento (ERD) com as entidades, atributos, relacionamentos e cardinalidades.
+  3. Justificar duas cardinalidades com base nas regras do sistema.
+
+- **Apoio do professor:**  
+  O professor circula entre as duplas, responde dúvidas, ajuda na modelagem e oferece orientações.
+
+---
+
+#### **4. Apresentação e Discussão (10 minutos)**
+
+- **Apresentação dos diagramas:**  
+  Os alunos apresentam seus diagramas de ERD em duplas, explicando as entidades, atributos, relacionamentos e cardinalidades.
+
+- **Discussão:**  
+  - Professor e alunos discutem as justificativas das cardinalidades fornecidas pelos estudantes.
+  - Perguntas de avaliação:  
+    - "Por que a cardinalidade entre aluno e livro é 1:N?"  
+    - "Como a cardinalidade entre bibliotecário e empréstimo é definida?"
+
+- **Resumo da aula:**  
+  O professor recapitula os conceitos principais, destaca os pontos mais importantes e motiva os alunos para a próxima aula.
+
+---
+
+### **Avaliação:**
+
+- **Entrega do diagrama entidade-relacionamento:**  
+  Os alunos deverão entregar um diagrama (papel) com as entidades, atributos, relacionamentos e cardinalidades do sistema.
+
+- **Justificação de duas cardinalidades:**  
+  Cada aluno deverá justificar duas cardinalidades com base nas regras do sistema apresentado.
+
+---
+
+### **Recursos Utilizados:**
+
+- **Papel, lápis, quadro** – para desenho e escrita.
+- **Folha de atividade** – com questões e orientações.
+- **Projetor (opcional)** – para mostrar exemplos de diagramas de ERD.
+
+---
+
+### **Próxima Aula (sugestão):**
+
+- Aprofundamento no uso de ferramentas de modelagem (como ER/Studio, MySQL Workbench, ou Draw.io).
+- Introdução a notação UML para diagramas de banco de dados.
+
+---
+
+**Fim da aula.**

@@ -1,0 +1,89 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** `SELECT e WHERE em SQL`  
+**Duração:** 50 minutos  
+**Nível:** Graduação – Computação  
+**Objetivo:**  
+Ao final da aula, o estudante será capaz de escrever uma consulta SQL utilizando `SELECT` e `WHERE` para filtrar registros com base em uma condição (preço > 100), selecionando apenas o nome e o preço dos produtos.  
+
+---
+
+### **1. Apresentação (10 min)**  
+**Objetivo da exposição:**  
+- Revisar brevemente os conceitos básicos de `SELECT` e `WHERE` em SQL.  
+- Explicar a importância do uso de filtros (`WHERE`) para obter dados específicos.  
+
+**Atividades:**  
+- O professor apresentará, em modo dialogado, os principais elementos da sentença SQL:  
+  - `SELECT`: para escolher as colunas a serem exibidas.  
+  - `FROM`: para indicar a tabela fonte.  
+  - `WHERE`: para filtrar linhas com base em condições.  
+
+**Exemplo:**  
+> “Vamos pensar: como podemos obter apenas os produtos mais caros da loja?”  
+> “Então usamos: SELECT nome, preco FROM produtos WHERE preco > 100.”  
+
+**Material:** Quadro branco.  
+
+---
+
+### **2. Atividade em Duplas (25 min)**  
+**Objetivo:** Aplicar o conceito em uma situação prática usando SQLite.  
+
+**Passos:**  
+1. O professor compartilha a tabela `produtos` com os dados de exemplo (distribuídos no quadro ou em cartão).  
+2. As duplas recebem um computador e acesso a um ambiente SQLite (ex: DB Browser for SQLite ou console).  
+3. Elas devem:  
+   - Criar a tabela `produtos` (se necessário) com os dados fornecidos.  
+   - Escrever e executar a consulta:  
+     ```sql  
+     SELECT nome, preco FROM produtos WHERE preco > 100;  
+     ```  
+   - Exibir os resultados no console.  
+
+**Dados de exemplo (distribuídos):**  
+| id  | nome       | preco  | categoria |  
+|-----|------------|--------|-----------|  
+| 1   | Caneta     | 20.00  | Estação   |  
+| 2   | Macacão    | 85.00  | Roupas    |  
+| 3   | Impressora | 150.00 | Eletrônicos |  
+| 4   | Laptop     | 1200.00| Computador |  
+| 5   | Fone       | 40.00  | Estação   |  
+
+**Critérios de correção:**  
+- Consulta escrita corretamente.  
+- Resultado exibido com os produtos acima de R$ 100 (Macacão excluído, pois 85 < 100).  
+
+---
+
+### **3. Revisão e Reflexão (10 min)**  
+**Atividades:**  
+- O professor revisa as consultas na tela, destacando:  
+  - Que o filtro `WHERE preco > 100` exclui o Macacão (R$ 85).  
+  - A consulta devolve apenas os produtos com preço > 100.  
+- Pergunta à turma: “Por que o Macacão não apareceu?”  
+
+**Material:** Quadro.  
+
+---
+
+### **4. Avaliação (5 min)**  
+**Entrega:**  
+- Conjunto de dados: tabela `produtos` com os registros acima.  
+- Consulta SQL: `SELECT nome, preco FROM produtos WHERE preco > 100;`  
+- Resultado da consulta (exibido no console).  
+- Explicação escrita (em texto):  
+  - “Os registros excluídos pelo filtro são os produtos com preço inferior ou igual a 100. Nesse caso, o Macacão (R$ 85) foi excluído.”  
+
+**Critérios de avaliação:**  
+- Correção sintática e lógica da consulta.  
+- Apresentação clara do resultado.  
+- Explicação correta do que foi excluído.  
+
+---
+
+**Observações:**  
+- A atividade em duplas promove trabalho colaborativo e aplicação prática.  
+- A explicação final reforça o entendimento da condição `WHERE`.  
+
+**Conclusão:**  
+A aula conclui com a prática do uso de `SELECT` e `WHERE` em SQL, preparando os alunos para consultas mais complexas e para o uso de bancos de dados em projetos futuros.

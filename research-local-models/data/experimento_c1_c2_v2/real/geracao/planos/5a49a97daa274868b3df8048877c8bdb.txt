@@ -1,0 +1,131 @@
+**Plano de Aula – Funções com Parâmetros e Retorno em Python**
+
+**Nível de Ensino:** Graduação em Computação  
+**Tema da Aula:** Funções com parâmetros e retorno em Python  
+**Duração da Aula:** 50 minutos  
+**Objetivo da Aula:**  
+Ao final da aula, o aluno deverá implementar uma função que receba três notas como parâmetros e retorne sua média aritmética. Além disso, ele deverá demonstrar três chamadas com seus argumentos e respectivos valores de retorno.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Professor:**  
+"Boa tarde, colegas! Hoje vamos falar sobre funções em Python, especificamente funções que recebem parâmetros e retornam valores. Vamos lembrar: uma função é um bloco de código que executa uma tarefa específica e pode receber dados de entrada (parâmetros) e retornar resultados (return)."
+
+**Aula Expositiva:**  
+- Definição de função em Python  
+- Sintaxe básica: `def nome_funcao(parâmetros):`  
+- Parâmetros: valores que a função recebe para executar a tarefa  
+- Retorno: `return` – usado para enviar o resultado da função  
+- Exemplo simples:  
+  ```python
+  def soma(a, b):
+      return a + b
+  ```
+
+**Quadro:**  
+- Desenhar uma função com parâmetros e retorno  
+- Exibir o exemplo acima no quadro
+
+---
+
+### **2. Exemplo Prático com a Turma (10 minutos)**
+
+**Professor:**  
+"Vamos analisar um exemplo prático. Suponha que eu tenha uma função que calcula a média de três notas. Como faríamos isso?"
+
+**Discussão em Grupo:**  
+- O que é média aritmética?  
+- Como calcular a média de três números?  
+- Quais são os parâmetros que a função precisa?  
+
+**Professor:**  
+"Então, a função vai receber três notas como parâmetros, somar as três e dividir pelo número de notas (3). Vamos escrever isso em código."
+
+**Exemplo no Quadro:**
+```python
+def media_notas(n1, n2, n3):
+    return (n1 + n2 + n3) / 3
+```
+
+**Professor:**  
+"Vamos testar essa função com alguns valores. Por exemplo: 7, 8, 9. Qual seria a média?"
+
+**Turma:**  
+"7 + 8 + 9 = 24 → 24 / 3 = 8."
+
+**Professor:**  
+"Correto! Então, a função está funcionando."
+
+---
+
+### **3. Trabalho em Duplas (20 minutos)**
+
+**Professor:**  
+"Agora, cada dupla vai implementar a função `media_notas(n1, n2, n3)` e realizar três chamadas com valores de exemplo."
+
+**Instruções para as Duplas:**
+
+- Crie uma função chamada `media_notas` que recebe três parâmetros (n1, n2, n3).  
+- A função deve calcular a média aritmética das três notas.  
+- Faça três chamadas à função com diferentes valores de notas.  
+- Imprima os resultados das chamadas.  
+- Entregue a função e as chamadas ao professor.
+
+**Exemplos de Notas:**  
+- (7, 8, 9) → média = 8  
+- (6, 6, 6) → média = 6  
+- (10, 9, 8) → média = 9
+
+**Professor:**  
+"Use o editor de código (como VS Code, Thonny ou PyCharm) e execute o código. Depois, compartilhem os resultados com o professor."
+
+---
+
+### **4. Apresentação e Avaliação (10 minutos)**
+
+**Professor:**  
+"Vamos verificar os trabalhos das duplas. Cada dupla deve apresentar:"
+
+1. A função `media_notas`  
+2. Três chamadas à função com seus argumentos  
+3. Os valores de retorno de cada chamada  
+
+**Professor:**  
+"Quem concluir o trabalho com sucesso, receberá um ponto adicional no caderno. Quem tiver dúvidas, posso ajudar no quadro ou com os alunos."
+
+**Avaliação:**  
+- Entrega da função correta  
+- Demonstrações de três chamadas com argumentos e resultados  
+- Código funcionando e sem erros
+
+---
+
+### **5. Encerramento (5 minutos)**
+
+**Professor:**  
+"Resumindo, hoje aprendemos a criar funções que recebem parâmetros e retornam valores. A função `media_notas` é um exemplo prático de como usar esses conceitos. A próxima aula vamos falar sobre funções com parâmetros posicionais e nomeados, e como passar valores padrão. Até a próxima!"
+
+**Quadro:**  
+- Exibir o código da função `media_notas`  
+- Exibir os exemplos de chamada
+
+---
+
+**Materiais Necessários:**
+
+- Computador com Python 3 instalado  
+- Editor de código (VS Code, Thonny, etc.)  
+- Quadro branco ou papel quadriculado  
+- Notas de exemplo para as duplas  
+- Fichas de avaliação para as duplas
+
+--- 
+
+**Notas Finais:**
+
+- O professor deve observar as duplas e ajudar quem estiver com dúvidas.  
+- O foco está em compreender a estrutura de uma função com parâmetros e retorno.  
+- A função deve ser correta e funcional.  
+- A avaliação é feita com base na entrega da função e na demonstração.

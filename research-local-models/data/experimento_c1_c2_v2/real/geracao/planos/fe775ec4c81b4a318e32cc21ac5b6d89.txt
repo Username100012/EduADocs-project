@@ -1,0 +1,114 @@
+## Plano de Aula: `GROUP BY` com `COUNT` em SQL
+
+**Disciplina:** Banco de Dados / SQL Avançado
+**Público-Alvo:** Graduação em Computação
+**Tópico:** Agrupamento de Dados com `GROUP BY` e Contagem com `COUNT()`
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+**Geral:** Capacitar o estudante a utilizar as cláusulas `GROUP BY` e funções de agregação (`COUNT`) em SQL para resumir e analisar dados em grandes conjuntos de registros.
+
+**Específico (Resultado de Aprendizagem):** Ao final da aula, o estudante deverá ser capaz de escrever uma consulta SQL que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte o número total de pedidos realizados por cada cliente.
+
+### 2. Recursos e Materiais
+
+* **Hardware:** Computadores com acesso a ambiente de desenvolvimento (IDE/Terminal).
+* **Software:** SQLite (ou outro SGBD compatível).
+* **Dados de Exemplo:** Tabela `pedidos` pré-carregada com dados simulados.
+* **Didático:** Quadro branco ou projetor.
+
+### 3. Estrutura da Aula (Cronograma Detalhado)
+
+| Tempo (Min) | Atividade | Metodologia | Detalhes |
+| :---: | :--- | :--- | :--- |
+| 0-5 | **Introdução e Revisão** | Exposição Dialogada | Breve revisão de `SELECT`, `FROM`, e a necessidade de sumarização de dados. |
+| 5-15 | **Teoria: `GROUP BY` e `COUNT()`** | Exposição Dialogada (Conceitual) | Explicação detalhada do funcionamento de `GROUP BY` e como ele interage com funções agregadas (ex: `COUNT()`, `SUM()`, `AVG()`). Demonstração no quadro. |
+| 15-25 | **Demonstração Prática Guiada** | Demonstração (Hands-on) | Aplicação do conceito na tabela de exemplo (`pedidos`) no SQLite. Execução da consulta pedida (Agrupar por cliente e contar). |
+| 25-45 | **Resolução de Exercícios em Duplas** | Trabalho Colaborativo | Os alunos trabalham em duplas para resolver um exercício análogo ou uma variação do problema proposto. O instrutor circula auxiliando. |
+| 45-50 | **Conclusão e Avaliação** | Feedback e Entrega | Coleta das respostas e breve fechamento, reforçando o conceito chave. |
+
+---
+
+### 4. Desenvolvimento das Atividades
+
+#### 📝 **Fase 1: Introdução e Revisão (5 minutos)**
+
+* **Início:** "Pessoal, em cursos de computação, raramente analisamos tabelas com apenas 10 linhas. Normalmente lidamos com milhões de registros. Como podemos transformar milhões de linhas em um resumo conciso?"
+* **Revisão Rápida:** Lembramos brevemente sobre consultas simples (`SELECT * FROM pedidos;`) e a limitação de obter apenas os dados brutos.
+
+#### 🧠 **Fase 2: Teoria: `GROUP BY` e `COUNT()` (10 minutos)**
+
+* **Exposição Dialogada:**
+    * **Conceito de Agregação:** Apresentar funções como `COUNT()`, `SUM()`, `AVG()` como ferramentas de sumarização.
+    * **O Problema:** "Se eu usar `SELECT COUNT(*) FROM pedidos;`, eu conto *todos* os pedidos. Mas se eu quiser saber quantos pedidos *cada* cliente fez, o SQL não sabe como agrupar isso por padrão."
+    * **A Solução: `GROUP BY`:** Explicar que `GROUP BY` diz ao banco de dados: "Pare de ver todos os registros individualmente; junte-os em 'grupos' com base no valor da coluna X."
+    * **Regra de Ouro:** Reforçar que **qualquer coluna selecionada que não seja uma função de agregação DEVE estar na cláusula `GROUP BY`**.
+* **Exemplo Conceitual (Quadro):**
+    * Mostrar uma pequena tabela de pedidos (Cliente A, Cliente A, Cliente B, Cliente B, Cliente B).
+    * Mostrar como o `GROUP BY Cliente` transforma isso em dois grupos: {A, A} e {B, B, B}.
+    * Aplicar o `COUNT()` sobre esses grupos: Grupo A $\rightarrow$ 2 pedidos; Grupo B $\rightarrow$ 3 pedidos.
+
+#### 💻 **Fase 3: Demonstração Prática Guiada (10 minutos)**
+
+* **Setup (Pré-requisito):** Garantir que todos tenham o SQLite e a tabela `pedidos` carregada.
+
+    **Tabela de Exemplo (`pedidos`):**
+
+    | id_pedido | id_cliente | valor | data |
+    | :---: | :---: | :---: | :---: |
+    | 101 | C001 | 50.00 | 2023-10-01 |
+    | 102 | C002 | 120.50 | 2023-10-01 |
+    | 103 | C001 | 25.00 | 2023-10-02 |
+    | 104 | C003 | 300.00 | 2023-10-03 |
+    | 105 | C002 | 45.00 | 2023-10-03 |
+    | 106 | C001 | 10.00 | 2023-10-04 |
+
+* **Execução:** O instrutor executa e explica cada parte do comando no quadro/projetor:
+
+    ```sql
+    SELECT 
+        id_cliente, 
+        COUNT(id_pedido) AS total_pedidos -- Nomeando a coluna contada
+    FROM 
+        pedidos
+    GROUP BY 
+        id_cliente; -- O agrupamento é feito aqui
+    ```
+* **Resultado Esperado:** Mostrar a saída no console do SQLite:
+
+    | id_cliente | total_pedidos |
+    | :---: | :---: |
+    | C001 | 3 |
+    | C002 | 2 |
+    | C003 | 1 |
+
+#### 🤝 **Fase 4: Resolução de Exercícios em Duplas (20 minutos)**
+
+* **Instrução:** Dividir a turma em duplas. Propor um desafio ligeiramente mais complexo (ou um novo cenário, mantendo a mesma estrutura).
+* **Desafio Proposto:** "Usando a tabela `pedidos`, escrevam uma consulta que mostre o `id_cliente` e a **média** dos valores dos pedidos (`AVG(valor)`) para cada cliente. O agrupamento ainda deve ser pelo `id_cliente`." (Isso força a aplicação do conceito em outra função de agregação).
+* **Monitoramento:** O instrutor circula, verificando a sintaxe, corrigindo erros conceituais (ex: esquecer o `GROUP BY`) e reforçando a lógica de agrupamento.
+
+#### ✅ **Fase 5: Conclusão e Avaliação (5 minutos)**
+
+* **Discussão Rápida:** Pedir a 1 ou 2 duplas para apresentarem brevemente sua consulta e explicar *por que* o `GROUP BY` é necessário naquele ponto.
+* **Entrega da Avaliação (Para casa ou como ticket de saída):**
+    1. **Consulta SQL:** A consulta correta que agrupa os pedidos por cliente e conta-os.
+    2. **Tabela de Saída Esperada:** Uma tabela simulando o resultado que a consulta geraria, demonstrando visualmente como os registros se agruparam (ex: listar C001, e abaixo dele, os IDs 101, 103, 106, e ao lado, o total 3).
+
+---
+
+### 5. Avaliação
+
+**Critério de Sucesso:** O estudante deve entregar:
+
+1. **Código SQL:** Uma consulta perfeitamente sintática que utiliza `GROUP BY id_cliente` e `COUNT(id_pedido)` (ou similar).
+2. **Demonstração Conceitual:** Uma representação clara (em formato de tabela ou descrição) que mapeia como os registros originais foram agrupados para obter a contagem final, provando que entendeu a lógica de agregação.
+
+### 6. Reflexão do Professor (Autoavaliação Pós-Aula)
+
+* O tempo foi bem distribuído? A teoria foi muito densa ou o exercício prático foi muito rápido?
+* Os alunos conseguiram diferenciar o uso de `GROUP BY` de um `WHERE`?
+* Qual foi o maior ponto de confusão (sintaxe vs. conceito)?

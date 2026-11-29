@@ -1,0 +1,69 @@
+**Plano de Aula**
+
+**Objetivos:**
+
+- O estudante deverá entender os conceitos de requisitos funcionais e não funcionais de um sistema de biblioteca.
+- O estudante deverá ser capaz de identificar e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+
+**Duração:** 50 minutos
+
+**Itens da Aula:**
+
+I. Introdução e Explicação (5 minutos)
+
+- Exposição dialogada sobre os conceitos de requisitos funcionais e não funcionais de um sistema de biblioteca.
+- Presentação de um sistema de biblioteca simples (modelo de tabela de requisitos).
+
+II. Exposição Dialogada (10 minutos)
+
+- Explicação detalhada dos requisitos funcionais e não funcionais de um sistema de biblioteca.
+- Exemplos de requisitos funcionais e não funcionais em um sistema de biblioteca.
+
+III. Resolução de Exercícios (15 minutos)
+
+- Aulas dialogadas com os alunos para que eles possam resolver exercícios de classificação de requisitos.
+- Aulas dialogadas com os alunos para que eles possam resolver exercícios de resolução de requisitos funcionais e não funcionais.
+
+IV. Avaliação e Revisão (5 minutos)
+
+- Avaliação dos requisitos funcionais e não funcionais.
+- Revisão dos requisitos e classificação.
+
+V. Avaliação do Plano de Aula (5 minutos)
+
+- Avaliação do tempo de duração do aula.
+- Avaliação do conhecimento e compreensão da alunos.
+
+**Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca:**
+
+**Requisitos Funcionais:**
+
+1. O sistema de biblioteca deve permitir que os usuários acessem livros, pesquisem por nomes de livros e fornecer recomendações de livros.
+
+2. O sistema de biblioteca deve permitir que os usuários criem contas e cadastros.
+
+3. O sistema de biblioteca deve permitir que os usuários atualizem as informações das contas e cadastros.
+
+**Requisitos Não Funcionais:**
+
+1. O sistema de biblioteca deve ser responsável e confiável.
+
+2. O sistema de biblioteca deve ser seguro e proteger a informação dos usuários.
+
+3. O sistema de biblioteca deve ser escalável e suportar um grande volume de usuários.
+
+**Papel, Lápis e Quadro:**
+
+- Papel para anotar e registrar os requisitos.
+- Lápis para anotar e registrar os requisitos.
+- Quadro para visualizar os requisitos.
+
+**Classificação e Critério de Atendimento:**
+
+- Para os requisitos funcionais:
+ - Classificação: R1 = Funcional, R2 = Não Funcional, R3 = Ambas.
+ - Critério de atendimento: A solução deve atender aos requisitos funcionais em todos os momentos do sistema.
+
+- Para os requisitos não funcionais:
+ - Classificação: R1 = Não Funcional, R2 = Funcional, R3 = Ambas.
+ - Critério de atendimento: A solução deve atender aos requisitos não funcionais em todos os momentos do sistema, inclusive caso haja problemas de escalabilidade ou segurança.

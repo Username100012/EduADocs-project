@@ -10,3 +10,9 @@ analysis/.pydeps/
 # Saídas de teste e de execução da análise
 analysis/saidas/
 integrity/relatorios/
+
+# Histórico completo de tentativas de julgamento: > 100 MB (limite do GitHub).
+# Versiona-se a cópia comprimida por julgadora (julgamentos/<J>/tentativas.jsonl.gz);
+# os .jsonl são reexportados do SQLite a cada comando e o arquivo combinado é a união de J1 e J2.
+data/**/julgamentos/tentativas.jsonl
+data/**/julgamentos/*/tentativas.jsonl

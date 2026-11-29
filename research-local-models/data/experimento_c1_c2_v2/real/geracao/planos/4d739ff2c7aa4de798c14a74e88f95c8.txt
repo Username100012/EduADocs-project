@@ -1,0 +1,140 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** Listas em Python  
+**Nível de Ensino:** Graduação em Computação  
+**Duração:** 50 minutos  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá construir uma lista contendo apenas os números pares de uma lista de inteiros, preservando a ordem original.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas.  
+**Materiais:** Computador com Python 3, editor de código, listas de exemplo e quadro.  
+**Avaliação:** Entrega de código e demonstração de resultados para listas vazia, sem números pares e com valores repetidos.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Contextualizar o conteúdo e motivar os estudantes.
+
+- **Início da aula:** Boas-vindas e revisão rápida de conceitos anteriores sobre estruturas de dados.
+- **Introdução ao tema:** Listas são uma das estruturas de dados mais utilizadas em Python. Elas permitem armazenar uma coleção de elementos, que podem ser de qualquer tipo, inclusive inteiros.
+- **Pergunta de motivação:**  
+  *“Como podemos filtrar uma lista de números inteiros para obter apenas os números pares, mantendo a ordem original?”*
+
+---
+
+### **2. Aprendizagem (15 minutos)**
+
+**Objetivo:** Conhecer os conceitos básicos de listas e operações com listas em Python.
+
+#### **2.1. Revisão de listas em Python**
+- Definição de lista: coleção ordenada e mutável de elementos.
+- Exemplos de listas:
+  ```python
+  numeros = [1, 2, 3, 4, 5]
+  ```
+- Acesso a elementos por índice: `numeros[0]`, `numeros[1]`, etc.
+- Operações com listas:
+  - Concatenação: `numeros + [6, 7]`
+  - Repetição: `numeros * 2`
+  - Verificação de pertencimento: `if 2 in numeros`
+
+#### **2.2. Condicionais e listas**
+- Introdução ao uso de `if` para filtrar elementos.
+- Exemplo:
+  ```python
+  numeros = [1, 2, 3, 4, 5]
+  pares = []
+  for num in numeros:
+      if num % 2 == 0:
+          pares.append(num)
+  print(pares)  # Saída: [2, 4]
+  ```
+
+#### **2.3. Compreensão de listas**
+- Explicação da sintaxe de list comprehensions:
+  ```python
+  pares = [num for num in numeros if num % 2 == 0]
+  ```
+- Vantagens: mais conciso, legível e eficiente.
+
+---
+
+### **3. Prática em Duplas (20 minutos)**
+
+**Objetivo:** Aplicar o conhecimento em um exercício prático.
+
+#### **3.1. Exercício Proposto**
+- **Descrição:** Dada uma lista de números inteiros, criar uma nova lista que contenha apenas os números pares, mantendo a ordem original.
+- **Exemplos de entradas e saídas:**
+  - Entrada: `[]` → Saída: `[]`
+  - Entrada: `[1, 3, 5]` → Saída: `[]`
+  - Entrada: `[2, 4, 6, 8]` → Saída: `[2, 4, 6, 8]`
+  - Entrada: `[1, 2, 3, 4, 5, 6]` → Saída: `[2, 4, 6]`
+  - Entrada: `[2, 2, 4, 4, 6, 6]` → Saída: `[2, 2, 4, 4, 6, 6]`
+
+#### **3.2. Atividade em Duplas**
+- Os estudantes devem formar duplas e resolver o exercício.
+- Cada dupla deve:
+  - Escrever o código em Python.
+  - Testar o código com as listas fornecidas.
+  - Registrar os resultados.
+- O professor circula pela sala para orientar e corrigir.
+
+---
+
+### **4. Apresentação e Avaliação (10 minutos)**
+
+**Objetivo:** Verificar o entendimento e a aplicação do conteúdo.
+
+#### **4.1. Apresentação de Resultados**
+- Duas duplas apresentam seus códigos e resultados para as listas:
+  - Lista vazia
+  - Lista sem números pares
+  - Lista com valores repetidos
+
+#### **4.2. Avaliação**
+- **Critérios de avaliação:**
+  - Correção do código
+  - Preservação da ordem original
+  - Tratamento de diferentes casos de entrada
+  - Comentários e explicação dos passos
+- **Entrega:** Cada estudante deve entregar o código desenvolvido e os resultados das testes.
+
+---
+
+### **5. Conclusão (5 minutos)**
+
+**Objetivo:** Resumir o conteúdo e fixar o aprendizado.
+
+- **Resumo da aula:**
+  - Listas são úteis para armazenar coleções de dados.
+  - Podemos usar condicionais e list comprehensions para filtrar elementos.
+  - A ordem original deve ser preservada na nova lista.
+- **Pergunta de reflexão:**
+  *“Em quais outros contextos podemos usar esse tipo de lógica de filtragem?”*
+- **Avaliação final:** Revisar os códigos entregues e orientar os estudantes para a próxima aula.
+
+---
+
+### **6. Recursos Complementares**
+
+- Listas de exemplo:
+  ```python
+  lista1 = []
+  lista2 = [1, 3, 5]
+  lista3 = [2, 4, 6, 8]
+  lista4 = [1, 2, 3, 4, 5, 6]
+  lista5 = [2, 2, 4, 4, 6, 6]
+  ```
+- Recomendação: Estudar sobre list comprehensions e funções de ordem superior (como `filter()`).
+
+---
+
+### **7. Anotações para o Professor**
+
+- Verificar se todos os estudantes compreenderam o conceito de preservação da ordem.
+- Incentivar o uso de list comprehensions para maior clareza.
+- Corrigir códigos em tempo real e destacar boas práticas de programação.
+- Incentivar a discussão entre os estudantes para promover o aprendizado colaborativo.
+
+--- 
+
+**Fim da aula.**

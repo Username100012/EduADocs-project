@@ -1,0 +1,54 @@
+**Plano de Aula: Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca**
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivos:**
+
+* Compreender a importância da modelagem entidade-relacionamento em sistemas de informação;
+* Identificar as entidades, atributos e relacionamentos em um sistema de empréstimos de biblioteca;
+* Desenvolver habilidades para construir um diagrama entidade-relacionamento;
+
+**Materiais:**
+
+* Exposição dialogada
+* Resolução de exercícios em duplas
+* Papel, lápis e quadro
+
+**Desenvolvimento da Aula:**
+
+**1. Introdução (5 minutos)**
+
+* Apresentar o tópico da aula e sua importância na modelagem de sistemas de informação.
+* Expor um exemplo de sistema de empréstimos de biblioteca e perguntar aos estudantes se eles já trabalharam com sistemas semelhantes.
+
+**2. Exposição Dialogada (15 minutos)**
+
+* Descrever o sistema de empréstimos de biblioteca, destacando as entidades envolvidas (livros, leitores, funcionários, etc.).
+* Perguntar aos estudantes sobre as entidades que eles identificariam no sistema e explicar as razões pelas quais elas são importantes.
+* Discutir os atributos associados a cada entidade (id, título, autor, etc.).
+* Explicar os relacionamentos entre as entidades (um leitor pode emprestar vários livros, um livro pode ser emprestado por vários leitores, etc.).
+
+**3. Exercícios em Duplas (20 minutos)**
+
+* Distribuir papel e lápis para os estudantes.
+* Pedir que eles trabalhem em duplas para construir um diagrama entidade-relacionamento representando as entidades, atributos e relacionamentos do sistema de empréstimos de biblioteca.
+* Fazer o roteiro de supervisão, dando suporte quando necessário e facilitando a discussão dos relacionamentos entre as entidades.
+
+**4. Avaliação (10 minutos)**
+
+* Peça que os estudantes entreguem seus diagramas.
+* Avaliar a qualidade dos diagramas e a habilidade dos estudantes em identificar as entidades, atributos e relacionamentos.
+* Peça que os estudantes justifiquem duas cardinalidades escolhidas, com base nas regras do sistema apresentado.
+
+**5. Conclusão (5 minutos)**
+
+* Revisar os objetivos da aula e verificar se os estudantes alcançaram os mesmos.
+* Encaminhar os estudantes para a próxima aula, com a sugestão de que eles desenvolvam suas habilidades em outros sistemas de informação.
+
+**Considerações Finais:**
+
+* É importante fornecer aos estudantes um tempo adequado para construir os diagramas e discutir os relacionamentos entre as entidades.
+* Fornecer apoio e orientação aos estudantes quando necessário, mas também permitir que eles tomem suas próprias decisões sobre como modelar o sistema.
+* Avaliar os diagramas com base na qualidade da modelagem e na habilidade dos estudantes em identificar as entidades, atributos e relacionamentos.

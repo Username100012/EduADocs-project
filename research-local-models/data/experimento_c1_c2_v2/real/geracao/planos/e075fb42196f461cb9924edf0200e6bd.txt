@@ -1,0 +1,146 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Funções com parâmetros e retorno em Python  
+**Duração:** 50 minutos  
+**Objetivo Geral:** Compreender e implementar funções com parâmetros e retorno em Python.  
+**Objetivos Específicos:**  
+- Identificar a estrutura de uma função com parâmetros e retorno.  
+- Utilizar parâmetros para passar valores a uma função.  
+- Retornar valores de uma função.  
+- Implementar uma função que calcule a média aritmética de três notas.  
+- Demonstrar a chamada de uma função com valores específicos e mostrar seus resultados.  
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Atividade de Abertura (Diálogo):**  
+- O professor pergunta: *"O que é uma função? Para que serve?"*  
+- Os alunos respondem livremente.  
+- O professor complementa: *"Uma função é um bloco de código que realiza uma tarefa específica e pode ser reutilizado. Em Python, as funções podem receber parâmetros e retornar valores."*  
+
+**Objetivo da Aula:**  
+- Aprendizado sobre funções com parâmetros e retorno.  
+- Implementação de uma função que calcula a média aritmética de três notas.  
+
+---
+
+### **2. Aprendizagem (15 minutos)**
+
+**Exposição Dialogada:**
+
+**1. Definindo Funções com Parâmetros:**
+- A função pode receber valores externos chamados de **parâmetros**.  
+- Exemplo:  
+  ```python
+  def saudacao(nome):
+      print(f"Olá, {nome}!")
+  ```
+- O parâmetro `nome` é uma variável que recebe o valor passado ao chamar a função.
+
+**2. Retorno de Valores:**
+- Em Python, usamos a palavra-chave `return` para enviar valores de volta da função.  
+- Exemplo:  
+  ```python
+  def soma(a, b):
+      return a + b
+  ```
+- A função `soma` retorna o resultado da adição dos parâmetros `a` e `b`.
+
+**3. Função com Vários Parâmetros e Retorno:**
+- Podemos passar múltiplos parâmetros e retornar um valor.  
+- Exemplo:  
+  ```python
+  def media(n1, n2, n3):
+      return (n1 + n2 + n3) / 3
+  ```
+
+---
+
+### **3. Exercício em Duplas (20 minutos)**
+
+**Objetivo:**  
+- Implementar uma função que calcule a média aritmética de três notas.  
+- Demonstrar três chamadas da função com valores específicos e mostrar os resultados.
+
+**Passo a Passo:**
+
+1. **Estrutura da Função:**
+   - Criar uma função chamada `media` que recebe três parâmetros: `n1`, `n2`, `n3`.
+   - Retornar a média aritmética desses valores.
+
+2. **Chamada da Função:**
+   - Chamar a função com três valores diferentes e imprimir os resultados.
+
+**Exemplo de Código Esperado:**
+```python
+def media(n1, n2, n3):
+    return (n1 + n2 + n3) / 3
+
+# Chamadas da função
+print(media(8.5, 7.0, 9.0))  # Saída: 8.166666666666666
+print(media(6.0, 5.0, 7.0))  # Saída: 6.0
+print(media(10.0, 9.5, 8.5)) # Saída: 9.333333333333334
+```
+
+**Atividade em Duplas:**  
+- Os alunos se organizam em duplas.  
+- Cada dupla implementa a função e demonstra as chamadas.  
+- O professor circula pela sala para auxiliar e corrigir.  
+
+---
+
+### **4. Avaliação (5 minutos)**
+
+**Entrega:**  
+- Cada aluno deve entregar o código da função `media` e demonstrar três chamadas com seus argumentos e valores de retorno.  
+- O código deve estar formatado e com comentários claros.
+
+**Exemplo de Entrega Esperada:**
+```python
+def media(n1, n2, n3):
+    """
+    Calcula a média aritmética de três notas.
+    Parâmetros:
+        n1, n2, n3: notas (float)
+    Retorna:
+        média das notas (float)
+    """
+    return (n1 + n2 + n3) / 3
+
+# Chamadas da função
+print(media(8.5, 7.0, 9.0))  # Saída: 8.166666666666666
+print(media(6.0, 5.0, 7.0))  # Saída: 6.0
+print(media(10.0, 9.5, 8.5)) # Saída: 9.333333333333334
+```
+
+---
+
+### **5. Encerramento (5 minutos)**
+
+- O professor faz uma revisão rápida da aula e responde dúvidas.  
+- Os alunos compartilham suas soluções e aprendizados.  
+- O professor destaca a importância de funções com parâmetros e retorno para a reutilização e organização do código.  
+- Atribuição de tarefa para casa: refazer o exercício com outras notas e validar os resultados.  
+
+---
+
+### **Materiais Necessários:**
+- Computadores com Python 3 instalado.  
+- Editor de código (ex: VS Code, PyCharm, IDLE).  
+- Conjunto de notas de exemplo para uso em duplas.  
+- Quadro branco para esboçar exemplos.  
+
+---
+
+### **Avaliação:**
+- **Critérios de Avaliação:**  
+  - Correção da função `media`.  
+  - Demonstrações das três chamadas com valores corretos.  
+  - Formatação e comentários claros no código.  
+- **Avaliação Formativa:**  
+  - Participação nas duplas.  
+  - Compreensão do conceito de parâmetros e retorno.  
+
+--- 
+
+**Fim da aula.**

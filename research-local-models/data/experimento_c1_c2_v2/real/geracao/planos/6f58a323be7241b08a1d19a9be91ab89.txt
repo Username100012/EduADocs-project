@@ -1,0 +1,167 @@
+**Plano de Aula: Estruturas de Repetição em Python – Laço `for`**
+
+---
+
+### **Disciplina:** Algoritmos e Estrutura de Dados  
+**Nível:** Graduação em Computação  
+**Duração da Aula:** 50 minutos  
+**Objetivo Geral:**  
+Entender e aplicar estruturas de repetição do tipo `for` em Python para resolver problemas que envolvem a repetição de uma sequência de instruções.
+
+---
+
+## **1. Objetivos Específicos:**
+
+- Identificar a sintaxe e a lógica do laço `for` em Python.
+- Implementar um programa que calcule a soma dos inteiros de 1 até um limite informado.
+- Entender a importância da estrutura de repetição em algoritmos.
+- Realizar rastreamento da soma acumulada em diferentes valores de limite.
+
+---
+
+## **2. Conteúdo Programático:**
+
+- Introdução às estruturas de repetição.
+- Laço `for` em Python.
+- Aplicação prática: soma de números inteiros.
+- Rastreamento de variáveis.
+- Exercício em duplas com entrega de código e tabela de rastreamento.
+
+---
+
+## **3. Recursos Necessários:**
+
+- Computadores com Python 3 instalado.
+- Editor de código (ex: VS Code, PyCharm, ou IDLE).
+- Projeto de aula com enunciado do problema.
+- Quadro branco ou pizzaria para explicação e resolução de exercícios.
+- Folha de atividade para rastreamento.
+
+---
+
+## **4. Planejamento da Aula (50 minutos)**
+
+### **1. Introdução (5 minutos)**
+
+**Atividade:**  
+- Iniciar com uma pergunta aberta:  
+  *"Como você calcularia a soma dos números de 1 até 10 sem usar calculadora?"*  
+- Explicar que a programação permite automatizar tarefas repetitivas como essa.
+
+**Explicação Dialogada:**  
+- Introduzir a estrutura `for` como forma de repetir ações em uma sequência.
+- Explicar que `for` é usado quando o número de iterações é conhecido (ex: de 1 a N).
+- Mostrar exemplos no quadro:
+
+```python
+for i in range(1, 6):
+    print(i)
+```
+
+---
+
+### **2. Aprendizado Teórico (10 minutos)**
+
+**Atividade:**  
+- Explicar a sintaxe do `for`:
+  - `for variável in range(início, fim)`.
+  - `range()` gera uma sequência de números.
+  - `range(1, 6)` gera os números de 1 a 5.
+
+**Exemplo no Quadro:**
+
+```python
+soma = 0
+for i in range(1, 6):
+    soma += i
+print(soma)
+```
+
+**Explicação:**  
+- Variável `soma` inicia com 0.
+- A cada iteração, `i` recebe o próximo número da sequência.
+- `soma += i` acumula os valores.
+
+---
+
+### **3. Exercício em Duplas (20 minutos)**
+
+**Enunciado do Problema:**  
+*"Escreva um programa que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado pelo usuário."*
+
+**Passos para a Resolução:**
+
+1. Solicitar ao usuário o limite.
+2. Inicializar a variável `soma` com 0.
+3. Usar um `for` para iterar de 1 até o limite.
+4. Acumular os valores em `soma`.
+5. Imprimir o resultado.
+
+**Exemplo de Código (não finalizado):**
+
+```python
+limite = int(input("Informe o limite: "))
+soma = 0
+# Laço for aqui
+print("A soma dos números de 1 até", limite, "é:", soma)
+```
+
+**Orientação para as Duplas:**  
+- As duplas devem resolver o problema com o editor de código.
+- O professor deve circular para orientar e ajudar.
+
+---
+
+### **4. Apresentação e Correção (10 minutos)**
+
+**Atividade:**  
+- Perguntar às duplas: *"Como vocês resolveram o problema?"*
+- Escolher uma dupla para apresentar o código.
+- Corrigir com base no enunciado e verificar se o código está funcionando.
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Entrega:**
+
+- Código em Python com a solução do problema.
+- Tabela de rastreamento para os limites **1** e **5**.
+
+**Exemplo de Tabela de Rastreamento:**
+
+| Iteração | Valor de `i` | Valor de `soma` |
+|----------|--------------|------------------|
+| 1        | 1            | 1                |
+| 2        | 2            | 3                |
+| 3        | 3            | 6                |
+| 4        | 4            | 10               |
+| 5        | 5            | 15               |
+
+---
+
+## **5. Recomendações de Aprendizado**
+
+- Aprofundar o uso do `range()` com diferentes parâmetros.
+- Explorar a diferença entre `for` e `while`.
+- Praticar a escrita de algoritmos com estruturas de repetição.
+
+---
+
+## **6. Referências**
+
+- [Python.org – Documentação do `for`](https://docs.python.org/3/reference/compound_stmts.html#the-for-statement)
+- Livro: *Introdução à Programação com Python* – Nilo Ney Coutinho Menezes
+- [Exercícios de Estrutura de Repetição](https://www.python.org.br/exercicios/)
+
+---
+
+## **7. Anotações para o Professor**
+
+- Durante a atividade em duplas, observar a interação e ajudar aqueles que têm dificuldades.
+- Incentivar a discussão entre os alunos para reforçar o entendimento.
+- Revisar com o grupo a tabela de rastreamento para reforçar o entendimento do funcionamento do `for`.
+
+---
+
+**Fim da Aula.**

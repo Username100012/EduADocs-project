@@ -1,0 +1,62 @@
+## Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+
+**Curso:** Graduação em Computação
+**Tópico:** Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+**Nível de Ensino:** Graduação
+**Duração:** 50 minutos
+
+---
+
+### 1. Objetivos
+
+**Objetivo Geral da Aula:** Capacitar os alunos a identificar, diferenciar e formalizar requisitos de software, especificamente no contexto de um sistema de biblioteca.
+
+**Objetivo de Aprendizagem (Ao final da aula, o estudante deverá):** Redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+
+### 2. Metodologia
+
+A aula será conduzida através de uma **Exposição Dialogada** (para introdução e conceituação) seguida de **Resolução de Exercícios em Duplas** (para aplicação prática e consolidação do aprendizado).
+
+### 3. Materiais Necessários
+
+* **Apresentação/Quadro Branco:** Para anotações conceituais e exemplos.
+* **Descrição do Sistema (Material de Apoio):** Uma breve descrição funcional de um sistema de biblioteca (ex: "O sistema deve permitir que usuários pesquisem livros por título, autor ou ISBN. Deve permitir o cadastro de novos usuários e o registro de empréstimos e devoluções.").
+* **Tabela de Requisitos Modelo:** Um modelo pré-desenhado para os alunos preencherem.
+* **Papel e Lápis:** Para os alunos trabalharem em duplas.
+
+---
+
+### 4. Cronograma Detalhado (50 Minutos)
+
+| Tempo (Minutos) | Etapa | Atividade do Professor | Atividade do Aluno | Recursos/Foco |
+| :---: | :--- | :--- | :--- | :--- |
+| **0 - 10 min** | **Introdução e Conceituação (Exposição Dialogada)** | Apresenta o cenário do Sistema de Biblioteca. Define o que são requisitos de software. Diferencia e explica detalhadamente: **Requisitos Funcionais (RF)** (o *que* o sistema faz) vs. **Requisitos Não Funcionais (RNF)** (como o sistema deve ser: desempenho, segurança, usabilidade). | Participa ativamente, anotações e responde a perguntas conceituais. | Quadro, Descrição do Sistema. |
+| **10 - 20 min** | **Aprofundamento e Mensurabilidade (Exposição Dialogada)** | Foca na importância da **mensurabilidade** dos RNF (Ex: Em vez de "rápido", usar "tempo de resposta < 2 segundos"). Apresenta a Tabela de Requisitos Modelo. Fornece exemplos claros e contrastantes de RF e RNF. | Reflete sobre os exemplos e tenta classificar mentalmente os requisitos citados. | Quadro, Tabela Modelo. |
+| **20 - 45 min** | **Aplicação Prática (Exercícios em Duplas)** | Distribui a descrição do sistema e a Tabela de Requisitos. Orienta as duplas a identificar 2 RF e 2 RNF, garantindo que os RNF sejam mensuráveis. Circula pela sala, mediando, tirando dúvidas e corrigindo conceitos errados. | Trabalha em dupla para analisar a descrição do sistema, redigir os 4 requisitos e preencher a tabela com a classificação e critério verificável. | Papel, Lápis, Descrição do Sistema. |
+| **45 - 50 min** | **Fechamento e Avaliação** | Solicita que as duplas apresentem brevemente um de seus requisitos. Recolhe a Tabela de Requisitos preenchida como avaliação formal da aula. Reforça os pontos chave (Diferença F vs NF, e a necessidade de métricas). | Apresenta brevemente o trabalho e entrega a tabela para avaliação. | Tabela de Requisitos. |
+
+---
+
+### 5. Detalhamento dos Componentes de Avaliação
+
+A avaliação será realizada na entrega da **Tabela de Requisitos**, que deve conter, para cada um dos quatro requisitos propostos:
+
+1. **Descrição do Requisito:** (Ex: "O sistema deve permitir que o usuário pesquise livros por ISBN.")
+2. **Classificação:** (Funcional ou Não Funcional)
+3. **Critério Verificável de Atendimento:** (Como saberemos se o requisito foi cumprido?)
+
+**Exemplo Esperado (Para referência do professor):**
+
+| Requisito | Classificação | Critério Verificável de Atendimento |
+| :--- | :--- | :--- |
+| O sistema deve permitir a busca por título. | Funcional (RF) | Ao inserir um título existente, o sistema deve retornar o registro correto em menos de 3 segundos. |
+| O tempo de resposta da consulta deve ser rápido. | Não Funcional (RNF - Desempenho) | 95% das consultas de catálogo devem ser concluídas em até 2 segundos sob carga de 50 usuários simultâneos. |
+| O sistema deve registrar a data de empréstimo. | Funcional (RF) | O registro de empréstimo deve conter obrigatoriamente os campos: ID Usuário, ID Livro e Data/Hora do Empréstimo. |
+| O sistema deve ser seguro contra acessos não autorizados. | Não Funcional (RNF - Segurança) | O sistema deve exigir autenticação de dois fatores (2FA) para acessar a área administrativa. |
+
+---
+
+### 6. Reflexões Pós-Aula (Para o Professor)
+
+* **Pontos de atenção:** Os alunos frequentemente confundem a *funcionalidade* (o que faz) com a *qualidade* (como faz). Reforçar que a mensurabilidade é o que transforma uma boa ideia em um requisito de software testável.
+* **Adaptação:** Se o tempo for curto, focar apenas na discussão conceitual e pedir que as duplas apenas *identifiquem* os requisitos na descrição inicial, sem a necessidade de redigir o critério verificável, para garantir a conclusão da atividade.

@@ -1,0 +1,89 @@
+**PLANO DE AULA EM PORTUGUÊS**  
+**Nível:** Graduação em Computação  
+**Tema:** Especificação textual de casos de uso para reserva de salas  
+**Duração:** 50 minutos  
+**Objetivo da aula:** Ao final da aula, o estudante deverá especificar um caso de uso de reserva de sala com ator, pré-condição, fluxo principal e fluxo alternativo para indisponibilidade da sala.  
+
+---
+
+### **ATIVIDADES PROPOSTAS:**
+1. Exposição dialogada (diálogo entre o professor e os alunos).  
+2. Resolução de exercícios em duplas.  
+3. Entrega da especificação textual ao final da aula.  
+4. Demonstração do fluxo alternativo.  
+
+---
+
+### **MATERIAIS:**
+- Papel, lápis  
+- Quadro e marcadores  
+- Projetor (opcional)  
+
+---
+
+### **CONTEÚDO DA AULA:**
+
+#### **1. Introdução (5 min)**  
+**Professor:** “Hoje vamos falar sobre como descrever, de forma clara e estruturada, os casos de uso de um sistema de reserva de salas. É importante que saibamos que um caso de uso descreve o que o sistema faz, com quem (ator), sob que condições (pré-condição) e como (fluxo principal e alternativo). Vamos começar com uma explicação simples.”
+
+---
+
+#### **2. Exposição Dialogada (15 min)**  
+**Professor (exemplo de diálogo com o aluno):**  
+> Aluno: “Como funciona a reserva de salas?”  
+> Professor: “A reserva é feita por um **ator**, que é o **aluno**. O **ator** tem a pré-condição de ter um convite válido e a sala estar disponível. O fluxo principal é: o aluno clica em ‘Reservar’, o sistema verifica a disponibilidade, se sim, reserva a sala e envia confirmação. Mas se a sala estiver indisponível, o sistema deve mostrar uma mensagem de erro e permitir que o aluno tente outra opção.”  
+> Aluno: “E como explicar isso em texto?”  
+> Professor: “Vamos escrever o caso de uso com: ator (aluno), pré-condição (convite válido e sala disponível), fluxo principal (clicar em reservar → confirmar), e fluxo alternativo (sala indisponível → mensagem de erro → tentar outra).”
+
+---
+
+#### **3. Aplicação em Duplas – Exercício Prático (20 min)**  
+**Professor:** “Dividam em duplas. Cada grupo receberá um papel e lápis. O seu objetivo é escrever juntos a especificação textual do caso de uso: ‘Reserva de Sala Indisponível’. Use o seguinte modelo:”
+
+> **Ato:** Aluno  
+> **Pré-condição:** O aluno tem convite válido e a sala está disponível.  
+> **Fluxo principal:**  
+> 1. O aluno clica em “Reservar”  
+> 2. O sistema verifica a disponibilidade da sala  
+> 3. Se disponível, reserva a sala e envia confirmação  
+> **Fluxo alternativo:**  
+> 1. O sistema detecta que a sala está indisponível  
+> 2. Mostra mensagem: “Erro: Sala indisponível. Tente outra opção.”  
+> 3. A reserva não é concluída  
+
+**Professor:** “Agora, compartilhem com a turma. O que vocês escreveram? O fluxo alternativo está correto?”
+
+---
+
+#### **4. Compartilhamento e Feedback (10 min)**  
+**Professor:** “Vamos ler algumas das suas respostas. Observem:  
+- O ator é o aluno?  
+- O fluxo alternativo trata a indisponibilidade?  
+- A pré-condição está correta?”  
+
+**Professor:** “O fluxo alternativo é crucial: ele evita que o sistema continue com a reserva mesmo que a sala não esteja disponível. Isso é uma boa prática.”
+
+---
+
+#### **5. Encerramento e Avaliação (10 min)**  
+**Professor:** “A avaliação será feita com base na sua especificação textual entregue. Deve conter: ator, pré-condição, fluxo principal, fluxo alternativo. O fluxo alternativo deve tratar a tentativa de reserva de uma sala indisponível. Leve o papel e lápis para entregar.”  
+
+---
+
+### **CRITERIOS DE AVALIAÇÃO:**
+- Especificação textual completa com ator, pré-condição, fluxo principal e fluxo alternativo.  
+- O fluxo alternativo deve ser claro e tratar a indisponibilidade da sala.  
+- Uso correto de linguagem formal e estruturação lógica.  
+
+---
+
+### **RESUMO DO PROCESSO:**
+1. Introdução ao tema (5 min)  
+2. Exposição dialogada com exemplo (15 min)  
+3. Exercício em duplas com papel e lápis (20 min)  
+4. Compartilhamento e feedback (10 min)  
+5. Encerramento e entrega da avaliação (10 min)  
+
+---
+
+**Nota:** Esta aula reforça o conhecimento em modelagem textual, essencial para a especificação de casos de uso em sistemas, especialmente em graduação em Computação.

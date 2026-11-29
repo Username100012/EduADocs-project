@@ -1,0 +1,64 @@
+**Plano de Aula: Estruturas de Repetição em Python**
+
+**Objetivos:**
+
+*   Entender a estrutura de repetição em Python.
+*   Implementar um laço for para calcular a soma dos inteiros de 1 até um limite inteiro positivo informado.
+*   Utilizar a estrutura de repetição para resolver um problema prático.
+
+**Preparativos:**
+
+1.  Reúna os materiais necessários:
+    *   Computador com Python 3 instalado.
+    *   Editor de código.
+    *   Quadro ou espaço de trabalho.
+    *   Enunciado do problema.
+    *   Tabulário para registrar as somas.
+2.  Prepare o quadro ou espaço de trabalho com as seguintes informações:
+    *   Enunciado do problema: "Implemente um laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado."
+    *   Quadro:
+        | Limite | Soma acumulada |
+        | --- | --- |
+        | 1 | 0 |
+        | 2 | 0 + 1 |
+        | 3 | 0 + 1 + 2 |
+        | ... | ... |
+
+**Aula:**
+
+**Parte 1: Introdução e Explicação (5 minutos)**
+
+*   Introduza o conceito de estrutura de repetição em Python e explique a importância de implementar um laço for para calcular a soma de um problema.
+*   Exemplifique a estrutura de repetição com um exemplo simples, como calcular a soma de números de 1 até 10.
+
+**Parte 2: Explicação e Exercício (10 minutos)**
+
+*   Explicite a estrutura de repetição em Python, destacando a sintaxe `for` e a sintaxe `while`.
+*   Exemplifique a estrutura de repetição com um exemplo simples, como calcular a soma de números de 1 até 10.
+*   Peça ao estudante para implementar um laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+
+**Parte 3: Exercício (15 minutos)**
+
+*   Peça ao estudante para implementar um laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+*   Exemplifique a estrutura de repetição com um exemplo simples, como calcular a soma de números de 1 até 10.
+
+**Parte 4: Revisão e Prática (10 minutos)**
+
+*   Peça ao estudante para revisar a estrutura de repetição e implementar um laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+*   Exemplifique a estrutura de repetição com um exemplo simples, como calcular a soma de números de 1 até 10.
+
+**Parte 5: Avaliação e Rastreamento (10 minutos)**
+
+*   Peça ao estudante para entregar o código e uma tabela de rastreamento da soma acumulada para os limites 1 e 5.
+*   Avalie o trabalho do estudante e forneça feedback sobre o que ele precisou melhorar.
+
+**Exercícios:**
+
+*   Exercício 1: Implemente um laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+*   Exercício 2: Implemente um laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado.
+*   Exercício 3: Implemente um laço for que calcule a soma dos inteiros de 1 até um limite inteiro positivo informado e utilize a estrutura de repetição para resolver um problema prático.
+
+**Rastreamento:**
+
+*   Tabulário de rastreamento da soma acumulada para os limites 1 e 5.
+*   Feedback sobre o que o estudante precisou melhorar.

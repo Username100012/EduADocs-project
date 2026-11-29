@@ -1,0 +1,82 @@
+# Plano de Aula: Requisitos de Sistemas de Software
+
+**Disciplina:** Engenharia de Requisitos / Fundamentos da Computação  
+**Nível:** Graduação em Computação  
+**Tópico:** Requisitos Funcionais e Não Funcionais (Foco: Sistema de Biblioteca)  
+**Duração:** 50 minutos  
+**Materiais Necessários:** Papel, lápis, quadro, projetor (opcional, para projeção de diagramas).
+
+---
+
+## 1. Objetivos da Aula
+*   Compreender as diferenças conceituais entre requisitos funcionais e não funcionais.
+*   Identificar características mensuráveis essenciais na engenharia de requisitos.
+*   Aplicar o conhecimento teórico para redigir especificações claras para um domínio concreto (Sistema de Biblioteca).
+
+## 2. Estrutura da Aula (50 minutos)
+
+### A. Introdução e Exposição Dialogada (15 minutos)
+
+**Atividade do Professor:** O professor inicia explicando que, antes de programar qualquer sistema, é necessário definir *o que* o sistema deve fazer (funcional) e *como* ele deve se comportar em termos de qualidade (não funcional).
+
+**Roteiro da Exposição Dialogada:**
+1.  **Conceito Chave:** O professor apresenta um cenário hipotético: *"Imaginemos que estamos construindo uma biblioteca digital chamada 'BiblioTech'. Como descreveríamos o comportamento do sistema para os desenvolvedores?"*
+2.  **Definição de Requisitos Funcionais (RF):**
+    *   *Explicação:* São descrições da função ou serviço que o sistema deve proporcionar à organização, usuário ou cliente. Respondem à pergunta: "O quê?"
+    *   *Exemplo no Quadro:* O professor escreve no quadro: `RF01: O sistema deve permitir ao usuário pesquisar por um livro pelo seu código ISBN.`
+    *   *Interrogante:* "Por que isso é importante? Se falhar, o que acontece?" (Discutir a funcionalidade central).
+3.  **Definição de Requisitos Não Funcionais (RNF):**
+    *   *Explicação:* São restrições ou especificações de qualidade do sistema (desempenho, segurança, usabilidade, confiabilidade). Respondem à pergunta: "Como?" ou "Quais são os limites?".
+    *   *Exemplo no Quadro:* `RNF01: O sistema deve responder a uma busca em menos de 2 segundos.`
+    *   *Interrogante:* "O que acontece se demorar mais de 2 segundos? Como verificamos se o requisito foi atendido?" (Introduzir o conceito de **mensurabilidade**).
+4.  **Modelo de Tabela:** O professor projeta ou desenha no quadro uma matriz simples com colunas: *ID, Descrição do Requisito, Categoria, Critério Verificável*.
+
+### B. Resolução de Exercícios em Duplas (25 minutos)
+
+**Distribuição dos Materiais:** Cada dupla recebe um caderno com papel e lápis.
+
+**Instruções para os Alunos:**
+1.  **Leitura do Caso de Uso:** Os alunos devem visualizar mentalmente o fluxo de uma biblioteca física adaptada ao digital (cadastro, empréstimo, devolução).
+2.  **Elaboração em Pares:** Em duplas, os estudantes devem redigir um parágrafo curto descrevendo dois cenários:
+    *   Um cenário onde o sistema faz algo específico para o usuário.
+    *   Um cenário onde o sistema deve ter uma característica de qualidade (velocidade, segurança, disponibilidade).
+3.  **Classificação e Mensuração:** Para cada um dos quatro itens gerados, eles devem preencher a tabela fornecida:
+    *   Definir se é Funcional ou Não Funcional.
+    *   Criar uma frase clara e única.
+    *   Definir um **critério verificável** (ex: "O usuário consegue acessar o sistema sem senha" é vago; "95% dos usuários acessam sem erro em 10 tentativas" é mensurável).
+
+**Dinâmica:** O professor circula pela sala, observando as duplas e fazendo perguntas provocatórias para garantir que os critérios de verificação sejam realmente mensuráveis (evitando respostas como "o sistema deve ser rápido" sem definir o limite).
+
+### C. Fechamento e Avaliação (10 minutos)
+
+**Socialização:**
+*   O professor seleciona 2 ou 3 duplas para lerem seus requisitos no quadro, focando na clareza da descrição e na precisão do critério de verificação.
+*   Breve correção de erros conceituais comuns (ex: confundir "o sistema deve salvar dados" [funcional] com "os dados não devem ser perdidos em caso de falha" [não funcional/segurança]).
+
+**Entrega Final (Avaliação Formativa):**
+*   Cada estudante deve entregar um papel único (ou o caderno se preferirem) contendo a tabela preenchida.
+*   **Formato da Tarefa:** Uma tabela com 4 linhas, onde cada linha contém:
+    1.  ID do Requisito.
+    2.  Descrição do Requisito (texto).
+    3.  Classificação (F/NF).
+    4.  Critério Verificável de Atendimento.
+
+**Exemplo Esperado no Papel do Aluno:**
+
+| ID | Descrição do Requisito | Classificação | Critério Verificável |
+| :--- | :--- | :--- | :--- |
+| RF01 | O sistema deve permitir que um bibliotecário consulte o estoque de livros em tempo real. | Funcional | Um teste manual validará a consulta e exibirá o status atual do livro na tela do bibliotecário em 5 segundos após iniciar a busca. |
+| RNF01 | O sistema não pode perder os registros dos usuários ou livros em caso de interrupção elétrica. | Não Funcional (Confiabilidade) | Após uma simulação de corte de energia por 30 minutos, o sistema deve recuperar 99% dos dados cadastrados sem corrupção de registro. |
+| ... | ... | ... | ... |
+
+---
+
+## 3. Critérios de Avaliação da Aula
+
+A avaliação do desempenho dos estudantes será baseada na qualidade da entrega final (tabela), considerando os seguintes pontos:
+
+1.  **Correção na Classificação:** Identificar corretamente quais requisitos são funcionais e quais não funcionais.
+2.  **Clareza da Descrição:** O requisito deve ser escrito como uma frase simples, única e afirmativa (evitando linguagem imperativa ou ambígua).
+3.  **Mensurabilidade:** O critério de verificação deve permitir medir o atendimento do requisito com dados objetivos (números, porcentagens, tempos, booleanos claros), evitando subjetividade.
+
+*Nota: Erros conceituais graves ou falta de clareza no critério de verificação resultarão na não aprovação da atividade.*

@@ -1,0 +1,98 @@
+**Plano de Aula: Modelagem Entidade-Relacionamento de um Sistema de Empréstimos de Biblioteca**
+
+---
+
+### **1. Dados Gerais**
+
+- **Disciplina:** Computação  
+- **Tema:** Modelagem Entidade-Relacionamento (ER)  
+- **Nível de Ensino:** Graduação em Computação  
+- **Duração da Aula:** 50 minutos  
+- **Turma:** [Inserir turma, se necessário]  
+- **Professor:** [Nome do professor]  
+
+---
+
+### **2. Objetivo de Aprendizagem**
+
+Ao final da aula, o estudante deverá construir um diagrama entidade-relacionamento que represente entidades, atributos, relacionamentos e cardinalidades de um sistema de empréstimos de biblioteca.
+
+---
+
+### **3. Metodologia**
+
+A aula será conduzida por meio de **exposição dialogada**, seguida de **resolução de exercícios em duplas**. O objetivo é promover a participação ativa dos alunos, a compreensão teórica e a aplicação prática da modelagem ER.
+
+---
+
+### **4. Materiais Necessários**
+
+- Descrição do sistema de empréstimos de biblioteca (em formato texto ou resumo).  
+- Papel para desenho de diagramas.  
+- Lápis e caneta.  
+- Quadro para apresentação do sistema.  
+
+---
+
+### **5. Cronograma da Aula**
+
+| Tempo | Atividade |
+|-------|-----------|
+| 0 – 5 minutos | **Introdução (5 minutos)**: Apresentação do tema, objetivos da aula e revisão rápida de conceitos básicos de modelagem ER. |
+| 5 – 15 minutos | **Explicação teórica (10 minutos)**: Explicação dos conceitos de entidade, atributo, relacionamento e cardinalidade. |
+| 15 – 30 minutos | **Apresentação do sistema (15 minutos)**: Professor apresenta a descrição do sistema de empréstimos de biblioteca (exemplo: livros, usuarios, empréstimos, devoluções, etc.). |
+| 30 – 40 minutos | **Trabalho em duplas (10 minutos)**: Alunos trabalham em duplas para modelar o sistema com diagrama ER. |
+| 40 – 50 minutos | **Apresentação e discussão (10 minutos)**: Alunos apresentam seus diagramas. Professor analisa, corrige e explica as justificativas das cardinalidades. |
+
+---
+
+### **6. Descrição do Sistema de Empréstimo de Biblioteca (Exemplo)**
+
+O sistema de empréstimo de biblioteca permite que os usuários emprestim a livros, devolvam-os e mantenham um histórico de empréstimos. O sistema envolve as seguintes entidades:
+
+- **Usuario**: possui atributos como código, nome, CPF, data de nascimento, e-mail.  
+- **Livro**: possui código, título, autor, ano de publicação, ISBN, status (em estoque, emprestado, etc.).  
+- **Emprestimo**: possui código, data de empréstimo, data de devolução, status (ativo, concluído, pendente), código do usuário, código do livro.  
+- **Status do livro**: pode ser usado como entidade separada, mas pode ser atributo do livro.  
+
+**Relacionamentos:**
+- Um **usuario** pode emprestar **vários livros**.  
+- Um **livro** pode ser emprestado por **um usuário**.  
+- Um **emprestimo** está associado a **um usuário** e **um livro**.  
+
+---
+
+### **7. Avaliação**
+
+- **Entrega de diagrama ER** (papel, lápis, ou em formato digital).  
+- **Justificação de duas cardinalidades** com base nas regras do sistema apresentado.  
+- **Participação ativa** durante a aula (trabalho em duplas, apresentação).  
+
+---
+
+### **8. Recursos Complementares**
+
+- **Referências teóricas**:  
+  - *Modelagem de Dados: Teoria e Prática* – por Pedro P. M. de Oliveira.  
+  - *Database System Concepts* – por Raghu Ramakrishnan e Johannes Gehrke.  
+- **Ferramentas sugeridas**:  
+  - Lucidchart, Draw.io, ou até mesmo papel e lápis para diagramas manuais.  
+
+---
+
+### **9. Aprendizagens Esperadas**
+
+- Entender os conceitos de entidade, atributo, relacionamento e cardinalidade.  
+- Aplicar esses conceitos em um contexto prático (sistema de empréstimo de biblioteca).  
+- Desenvolver habilidades de modelagem de dados, essenciais para a fase de projeto de sistemas de informação.  
+
+---
+
+### **10. Notas Finais**
+
+- Este plano de aula é flexível e pode ser adaptado de acordo com o nível de conhecimento dos alunos.  
+- Recomenda-se que os alunos tenham familiaridade com os conceitos básicos de banco de dados antes de iniciar a aula.  
+
+--- 
+
+**Fim do Plano de Aula**

@@ -1,0 +1,113 @@
+**PLANO DE AULA**
+
+---
+
+### **Título da Aula:**  
+Implementação de Testes Unitários para Função de Cálculo de Desconto em Python
+
+---
+
+### **Duração:**  
+50 minutos
+
+---
+
+### **Nível de Ensino:**  
+Graduação em Computação
+
+---
+
+### **Materiais Necessários:**  
+- Computador com Python 3 instalado  
+- IDE (ex: VS Code, PyCharm, ou Jupyter Notebook)  
+- Função de cálculo de desconto com contrato fornecido  
+- Quadro branco ou projetor  
+- Exemplo de teste unitário com `unittest`  
+
+---
+
+### **Objetivo de Aprendizagem:**  
+Ao final da aula, o estudante deverá implementar testes unitários que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto conforme seu contrato.
+
+---
+
+### **Conteúdo da Aula:**
+
+#### **1. Exposição (15 minutos)**  
+- **Introdução (5 min):**  
+  - Explicar brevemente o que são testes unitários e por que são importantes na programação.  
+  - Apresentar o contexto: a função de cálculo de desconto deve seguir um contrato específico (ex: `desconto = preço * taxa`).  
+  - Destaque sobre o uso de `unittest` no Python para automatizar a verificação de casos de teste.
+
+- **Contrato da Função (5 min):**  
+  - Apresentar o contrato da função:  
+    ```python
+    def calcular_desconto(preco, taxa):
+        return preco * taxa
+    ```
+  - Explicar que o contrato define o comportamento esperado:  
+    - Caso regular: `desconto = 100 * 0.1 = 10`  
+    - Caso de fronteira: `desconto = 0 * 0.2 = 0` (preço zero ou taxa zero)
+
+- **Objetivo da Aula (5 min):**  
+  - Implementar testes unitários para verificar ambos os casos (regular e de fronteira) conforme o contrato.
+
+---
+
+#### **2. Resolução de Exercícios em Duplas (25 minutos)**  
+- **Atividade em Duplas (20 min):**  
+  - Cada dupla recebe um código com a função `calcular_desconto` e um esqueleto de teste com `unittest`.  
+  - As duplas devem:  
+    1. Analisar o contrato da função.  
+    2. Preencher os métodos `test_caso_regular` e `test_caso_fronteira`.  
+    3. Executar os testes e verificar se todos passam.  
+  - O professor circula para orientar e corrigir dúvidas.
+
+- **Exemplo de Código (para os alunos):**
+  ```python
+  import unittest
+
+  class TestarDesconto(unittest.TestCase):
+      def test_caso_regular(self):
+          self.assertEqual(calcular_desconto(100, 0.1), 10)
+
+      def test_caso_fronteira(self):
+          self.assertEqual(calcular_desconto(0, 0.2), 0)
+  ```
+
+---
+
+#### **3. Conclusão (5 minutos)**  
+- Revisão rápida:  
+  - O que foi testado?  
+  - Por que é importante validar o contrato?  
+  - Como garantir que o teste esteja alinhado com o comportamento esperado?  
+- Encerramento:  
+  - Entrega dos testes unitários e explicação dos resultados.
+
+---
+
+### **Avaliação:**  
+- **Critério:**  
+  1. Implementação correta dos testes unitários com `unittest`.  
+  2. Validação dos casos: regular e de fronteira.  
+  3. Execução e correto resultado (todos os testes devem passar).  
+  4. Apresentação clara dos valores esperados e obtidos em uma demonstração.  
+
+- **Atividade Final (em casa ou na aula):**  
+  - O estudante deve entregar o código com os testes e executá-los, explicando:  
+    - O que o contrato exige.  
+    - O que cada teste verifica.  
+    - Os resultados obtidos (ex: `OK` para todos os testes).  
+
+---
+
+### **Observações:**  
+- A atividade em duplas promove colaboração e aprendizado ativo.  
+- O uso de `unittest` é introduzido de forma prática, preparando o aluno para testes mais complexos.  
+- A avaliação reforça a importância de testar não apenas o funcionamento, mas o **concreto comportamento** conforme o contrato.
+
+--- 
+
+**Conclusão:**  
+A aula unifica teoria (testes unitários) e prática (implementação), preparando o aluno para aplicar boas práticas de programação em projetos reais.

@@ -1,0 +1,81 @@
+## Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+
+**Curso:** Graduação em Computação
+
+**Tópico:** Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca
+
+**Duração:** 50 minutos
+
+**Nível de Ensino:** Graduação
+
+---
+
+### 1. Objetivos de Aprendizagem
+
+Ao final desta aula, o estudante deverá ser capaz de:
+
+1. **Compreender** a diferença fundamental entre requisitos funcionais e não funcionais em sistemas de software.
+2. **Identificar** exemplos práticos de requisitos funcionais e não funcionais aplicáveis a um sistema de biblioteca.
+3. **Redigir** requisitos claros e específicos, utilizando a estrutura adequada.
+4. **Classificar** corretamente os requisitos identificados.
+5. **Definir** critérios verificáveis para a satisfação de cada requisito.
+6. **Redigir e classificar** dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+
+### 2. Conteúdo Programático
+
+* Introdução ao conceito de Requisitos de Software.
+* Definição e características dos Requisitos Funcionais (o que o sistema *deve fazer*).
+* Definição e características dos Requisitos Não Funcionais (como o sistema *deve ser* – desempenho, segurança, usabilidade, etc.).
+* Estudo de Caso: Sistema de Gerenciamento de Biblioteca.
+* Estrutura para documentação de requisitos.
+
+### 3. Metodologia
+
+A aula será estruturada em três fases principais: Exposição Dialogada, Análise de Caso e Resolução de Exercícios em Duplas.
+
+**Fases:**
+
+1. **Exposição Dialogada (15 minutos):** Apresentação teórica dos conceitos, utilizando exemplos claros e provocando a participação dos alunos.
+2. **Análise de Caso e Modelagem (15 minutos):** Apresentação do cenário do sistema de biblioteca e discussão guiada para a identificação inicial dos requisitos.
+3. **Resolução de Exercícios em Duplas (15 minutos):** Aplicação prática dos conceitos através da elaboração dos requisitos e sua classificação.
+4. **Fechamento e Avaliação (5 minutos):** Coleta dos exercícios e feedback final.
+
+### 4. Materiais Necessários
+
+* **Quadro/Projetor:** Para apresentação dos conceitos e do estudo de caso.
+* **Descrição do Sistema:** Um texto detalhado (ou slide) descrevendo as funcionalidades esperadas de um sistema de biblioteca (ex: cadastro de livros, empréstimo, devolução, busca de acervo).
+* **Modelo de Tabela de Requisitos:** Um modelo pré-formatado (ou desenhado no quadro) para que os alunos preencham os dados (Requisito, Tipo, Critério Verificável).
+* **Papel e Lápis:** Para anotações e desenvolvimento dos exercícios.
+
+### 5. Desenvolvimento da Aula (Passo a Passo)
+
+| Tempo (Minutos) | Etapa | Atividades do Professor | Atividades dos Alunos | Recursos |
+| :---: | :--- | :--- | :--- | :--- |
+| 0-15 min | **Exposição Dialogada** | Apresentar a diferença entre RF e RNF. Focar na importância de requisitos mensuráveis (especialmente RNFs). Promover perguntas sobre exemplos práticos. | Participação ativa na discussão, esclarecimento de dúvidas conceituais. | Quadro, Slides |
+| 15-30 min | **Análise de Caso** | Apresentar o cenário do Sistema de Biblioteca. Guiar a turma a separar as ações do sistema (Funcionais) das qualidades do sistema (Não Funcionais). | Discussão em grupo sobre o cenário, tentativa de classificar os itens identificados. | Descrição do Sistema |
+| 30-45 min | **Resolução de Exercícios em Duplas** | Distribuir o modelo de tabela. Orientar as duplas a redigirem **dois requisitos funcionais** e **dois requisitos não funcionais mensuráveis** para o sistema. Reforçar a necessidade de um **critério verificável** para cada um. | Trabalho em duplas para redigir os requisitos, classificá-los e definir os critérios de aceitação. | Modelo de Tabela, Papel, Lápis |
+| 45-50 min | **Fechamento e Avaliação** | Solicitar que algumas duplas apresentem brevemente seus resultados. Coletar as tabelas preenchidas como avaliação final da aula. Reforçar os pontos-chave. | Apresentação rápida dos resultados e organização do material. | Tabela de Avaliação |
+
+### 6. Avaliação
+
+**Instrumento de Avaliação:** Entrega da Tabela de Requisitos.
+
+**Critérios de Avaliação:**
+
+O estudante será avaliado com base na capacidade de:
+
+1. **Classificação Correta:** Classificar corretamente os quatro requisitos (2 Funcionais e 2 Não Funcionais).
+2. **Clareza e Especificidade:** Os requisitos redigidos devem ser claros, concisos e bem definidos (seguindo a estrutura de um requisito).
+3. **Mensurabilidade (RNFs):** Os requisitos não funcionais devem ser mensuráveis (ex: "Tempo de resposta inferior a 2 segundos", em vez de apenas "O sistema deve ser rápido").
+4. **Critério Verificável:** A definição do critério de atendimento para cada requisito deve ser objetiva e passível de teste (o "Como saberemos que o requisito foi atendido?").
+
+---
+
+### Sugestão de Modelo de Tabela para os Alunos
+
+| ID | Tipo de Requisito (RF/RNF) | Descrição do Requisito | Critério Verificável de Atendimento |
+| :---: | :---: | :--- | :--- |
+| 1 | Funcional | Exemplo: O sistema deve permitir que um usuário cadastre um novo livro com título, autor e ISBN. | O sistema deve exibir uma mensagem de sucesso após o registro bem-sucedido do livro. |
+| 2 | Funcional | *(Preencher)* | *(Preencher)* |
+| 3 | Não Funcional | *(Preencher)* | *(Preencher)* |
+| 4 | Não Funcional | *(Preencher)* | *(Preencher)* |

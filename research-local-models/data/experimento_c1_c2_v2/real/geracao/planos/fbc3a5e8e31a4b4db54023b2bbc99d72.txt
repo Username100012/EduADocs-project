@@ -1,0 +1,92 @@
+**PLANO DE AULA**  
+**Disciplina:** Computação  
+**Curso:** Graduação  
+**Ano:** 2º  
+**Docente:** [Nome do Docente]  
+**Data:** [Data da Aula]  
+**Tempo:** 50 minutos  
+**Tema:** Modelagem Entidade-Relacionamento – Sistema de Empréstimos de Biblioteca  
+**Método Pedagógico:** Exposição dialogada + Resolução de exercícios em duplas  
+**Recursos:** Papel, lápis, quadro branco  
+
+---
+
+### **1. Objetivo da Aula**  
+Ao final da aula, o estudante deverá:  
+- Conhecer e descrever um sistema de empréstimos de biblioteca.  
+- Construir um diagrama entidade-atividade (ER) representando entidades, atributos, relacionamentos e cardinalidades.  
+- Justificar, com base no sistema, duas cardinalidades dos relacionamentos.  
+
+---
+
+### **2. Conteúdo da Aula**  
+
+#### **Descrição do Sistema (Introdução)**  
+A biblioteca empresta livros aos alunos. Cada livro pertence a um único aluno, mas um aluno pode emprestar várias vezes. Um livro só pode ser emprestado por um aluno por vez. Após o prazo, o livro retorna à biblioteca.  
+
+---
+
+### **3. Sequência da Aula (50 minutos)**  
+
+#### **A. Exposição Dialogada (15 minutos)**  
+1. **Início (2 min):** O docente apresenta o tema: “Modelagem de um Sistema de Empréstimos de Biblioteca”.  
+2. **Pergunta inicial (5 min):**  
+   - “Como vocês entenderiam um sistema de empréstimos de biblioteca?”  
+   - O docente faz anotações no quadro com ideias dos alunos (ex: “livro”, “aluno”, “empréstimo”).  
+3. **Divisão em duplas (3 min):**  
+   - Cada dupla recebe um papel com três perguntas:  
+     - Quais são as principais entidades do sistema?  
+     - Quais atributos cada entidade possui?  
+     - Como os livros e os empréstimos se relacionam?  
+4. **Retorno (5 min):**  
+   - Duplas compartilham suas respostas no quadro.  
+   - O docente corrige e destaca os pontos-chave:  
+     - **Entidades:** Aluno, Livro, Empréstimo.  
+     - **Atributos:** Aluno (ID, Nome), Livro (ID, Título), Empréstimo (Data de empréstimo, Data de devolução).  
+     - **Relacionamento:** Um Aluno empresta um Livro → **Empréstimo** é a entidade de relacionamento.  
+     - **Cardinalidades:** Um Empréstimo tem 1 Aluno e 1 Livro; um Livro pode ter muitos Empréstimos.  
+
+#### **B. Resolução de Exercícios em Duplas (25 minutos)**  
+1. **Distribuição de papel:** Cada dupla recebe um modelo inicial do sistema (entidades, atributos, relacionamentos).  
+2. **Tarefa:**  
+   - Corrigir o modelo ER:  
+     - Identificar entidades, atributos e relacionamentos.  
+     - Definir as cardinalidades (1:1, 1:N, N:1).  
+   - Justificar, com base no sistema, **duas cardinalidades**.  
+3. **Monitoramento do docente:**  
+   - Circula entre as duplas, ajuda a identificar erros.  
+   - Exemplo de justificativa:  
+     - “O relacionamento *Empréstimo* tem cardinalidade 1:1 entre Empréstimo e Aluno, porque cada empréstimo é feito por um único aluno.”  
+     - “O relacionamento *Empréstimo* tem cardinalidade 1:N entre Empréstimo e Livro, porque um livro pode ser emprestado várias vezes.”  
+
+#### **C. Encerramento (5 minutos)**  
+- Reunião rápida:  
+  - “O que vocês aprenderam hoje?”  
+  - “Como o ER representa o sistema de empréstimos?”  
+- Entrega do material: os alunos devem entregar o diagrama ER impresso e uma justificativa escrita com duas cardinalidades.  
+
+---
+
+### **4. Avaliação**  
+A avaliação é **formativa** e baseada no desempenho durante a aula:  
+- **Diagrama ER:** Correto e com justificativas.  
+- **Justificativa de duas cardinalidades:** Baseada nas regras do sistema.  
+- **Participação nas duplas:** Contribuição em perguntas e respostas.  
+
+---
+
+### **5. Recursos Necessários**  
+- Papel e lápis (para anotações).  
+- Quadro branco e marcadores.  
+- Material impresso com modelo ER (opcional).  
+
+---
+
+### **6. Nota de Aprovação**  
+O aluno é aprovado se:  
+- Entregar o diagrama ER corretamente.  
+- Justificar, com base no sistema, duas cardinalidades.  
+- Participar ativamente da exposição dialogada e da resolução em duplas.  
+
+---  
+**Observação:** Este plano de aula está alinhado com as diretrizes da graduação em Computação, promovendo pensamento lógico, colaboração e aplicabilidade da modelagem ER.

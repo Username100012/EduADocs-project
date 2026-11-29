@@ -1,0 +1,118 @@
+# Plano de Aula: SQL – Agrupamento (GROUP BY) e Contagem (COUNT)
+
+**Curso:** Graduação em Computação  
+**Disciplina:** Bases de Dados ou Introdução à Programação de Sistemas  
+**Tópico:** Uso da cláusula `GROUP BY` combinada com a função agregadora `COUNT`  
+**Duração:** 50 minutos  
+**Metodologia:** Exposição dialogada (30 min) + Resolução de exercícios em duplas (20 min)
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante deverá ser capaz de:
+1. Compreender a necessidade de agrupar registros para realizar cálculos agregados em grandes volumes de dados.
+2. Escrever uma consulta SQL válida utilizando `SELECT`, `GROUP BY` e `COUNT`.
+3. Interpretar os resultados obtidos, relacionando-os com as entidades reais (ex: cliente e quantidade de pedidos).
+
+## 2. Competências e Habilidades
+*   **Conceitual:** Entender a lógica de "partição" de dados em grupos únicos.
+*   **Prática:** Traduzir um problema de contagem ("quantos pedidos cada cliente fez?") para código SQL.
+*   **Analítica:** Validar se o resultado da tabela gerada corresponde à distribuição esperada dos dados brutos.
+
+## 3. Recursos e Materiais
+*   Projetor multimídia (quadro digital).
+*   Computadores com ambiente de execução de banco de dados (SQLite).
+*   Tabela de exemplo: `pedidos` (com colunas `id_pedido`, `id_cliente`, `valor`).
+*   Lista de alunos dividida em duplas.
+
+---
+
+## 4. Sequência Didática
+
+### Fase 1: Exposição Dialogada e Contextualização (10 minutos)
+
+**Objetivo:** Introduzir o conceito de agrupamento e a limitação das consultas simples.
+
+1.  **Apresentação do Cenário (5 min):**
+    *   O professor exibe no quadro uma tabela `pedidos` com alguns dados fictícios:
+        ```sql
+        id_pedido | id_cliente | valor
+        1          | 10         | 100
+        2          | 20         | 50
+        3          | 10         | 200
+        4          | 30         | 75
+        5          | 10         | 150
+        ```
+    *   **Pergunta Disparadora:** "Se eu quiser saber o total gasto por cada cliente com uma simples soma (`SUM`), tudo bem. Mas, e se eu quiser apenas saber **quantos pedidos** cada cliente realizou? Se eu tentar fazer `SELECT id_cliente, COUNT(id_pedido) FROM pedidos;`, qual será o resultado?"
+    *   **Discussão:** O professor enfatiza que, sem agrupar, a função `COUNT` retornaria um único número total para todos os registros. Para saber quantos pertencem ao grupo específico do Cliente 10, precisamos dizer ao banco de dados: "Agregue tudo isso aqui".
+
+2.  **Definição do Tópico (5 min):**
+    *   Introdução à cláusula `GROUP BY`.
+    *   Explicação da sintaxe básica: A cláusula define a coluna pelo qual os registros serão agrupados.
+    *   Explicação da função agregadora: `COUNT(coluna)` ou `COUNT(*)`.
+        *   Diferenciar brevemente `COUNT(*)` (conta todos os grupos) e `COUNT(coluna)` (conta apenas registros onde o valor não for nulo), focando neste curso na contagem de linhas.
+    *   Regra de ouro: **Toda coluna selecionada em `SELECT` deve estar presente no `GROUP BY`, ou seja, colunas agregadas (`COUNT`, `SUM`, etc.).**
+
+### Fase 2: Resolução de Exercícios em Duplas (20 minutos)
+
+**Objetivo:** Aplicar o conhecimento teórico através da prática.
+
+1.  **Organização:** Os alunos formam duplas e acendem seus computadores com o SQLite Shell.
+2.  **Instruções do Exerccio (Passo a Passo):**
+    *   **Criação da Tabela:** Cada dupla deve criar a tabela `pedidos` com os dados fornecidos no quadro (ou importar um arquivo `.db` pronto se disponível).
+        ```sql
+        CREATE TABLE pedidos (
+            id_pedido INTEGER PRIMARY KEY,
+            id_cliente INTEGER NOT NULL,
+            valor REAL
+        );
+        -- Inserir dados de exemplo...
+        ```
+    *   **Desenvolvimento da Consulta:** As duplas devem escrever a consulta solicitada no prompt.
+        *   *Requisito:* Agrupar pelo `id_cliente` e contar o número de pedidos para cada um.
+    *   **Execução:** Rodar a consulta.
+    *   **Validação:** Comparar o resultado da consulta com os dados originais anotados no papel, verificando se as contagens estão corretas.
+
+3.  **Exemplo Esperado de Código na Lousa (para referência rápida):**
+    ```sql
+    SELECT id_cliente, COUNT(*) AS quantidade_pedidos
+    FROM pedidos;
+    GROUP BY id_cliente;
+    ORDER BY id_cliente ASC;
+    ```
+    *(Nota: O professor pode exigir o uso de `ORDER BY` para facilitar a leitura dos resultados).*
+
+4.  **Circulação e Suporte:**
+    *   O professor circula pelas salas corrigindo erros comuns (como esquecer o `GROUP BY`, tentar selecionar colunas não agrupadas sem agregação, ou esquecê-lo no `SELECT`).
+    *   Se um grupo estiver travado, o professor pode fornecer uma pista: "Pense como você faria isso em Python usando `itertools.groupby`".
+
+### Fase 3: Avaliação e Encerramento (10 minutos)
+
+**Objetivo:** Verificar a competência individual e consolidar o aprendizado.
+
+1.  **Entrega da Tarefa (Avaliação Formativa):**
+    *   Cada aluno deve entregar no computador a seguinte estrutura de arquivo ou saída:
+        1.  O código SQL completo utilizado.
+        2.  A tabela de resultados gerada.
+        3.  Um breve comentário explicando como os registros foram agrupados (ex: "Todos os pedidos com o mesmo ID de Cliente foram somados em um grupo único").
+
+2.  **Feedback Rápido:**
+    *   O professor projeta a solução final correta no quadro para revisão.
+    *   Destaca pontos positivos comuns e aponta apenas um ou dois erros frequentes encontrados durante as duplas.
+
+3.  **Desafio Extra (Opcional/Desdobramento):**
+    *   "Quem quiser desafiado, tente calcular também o valor total (`SUM(valor)`) para cada cliente na mesma consulta." Isso prepara o terreno para a aula seguinte sobre funções agregadoras múltiplas.
+
+4.  **Feedback Final:** O professor dá um retorno geral sobre a clareza das consultas escritas e a precisão dos dados analisados.
+
+---
+
+## 5. Critérios de Avaliação
+A nota será baseada na entrega individual:
+*   **Corretude da Sintaxe (40%):** A consulta deve conter `SELECT`, cláusula agregadora, `FROM`, `GROUP BY` correto e não retornar erros de sintaxe.
+*   **Precisão dos Dados (30%):** O resultado da tabela deve corresponder exatamente ao número de registros presentes no grupo correspondente na tabela original.
+*   **Clareza Explicativa (20%):** O comentário sobre a formação dos grupos demonstra compreensão do conceito de agrupamento.
+*   **Colaboração em Dupla (10%):** Participação ativa no debate e troca de ideias antes da execução individual.
+
+## 6. Recursos Didáticos Adicionais (Sugestão para o Professor)
+*   Para dúvidas específicas, pode-se mencionar que `COUNT(*)` conta linhas vazias se a chave for NULL, enquanto `COUNT(id_pedido)` ignora linhas onde o pedido seja nulo, mas neste contexto básico, ambas funcionam similarmente para contagem de registros.

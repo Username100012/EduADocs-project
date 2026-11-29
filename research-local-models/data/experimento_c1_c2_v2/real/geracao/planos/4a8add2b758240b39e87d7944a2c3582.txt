@@ -1,0 +1,43 @@
+**Plano de Aula: Funções com Parâmetros e Retorno em Python**
+
+**Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+1.  Exposição Dialogada (15 minutos)
+    *   Explicação teórica sobre funções com parâmetros e retorno em Python.
+    *   Exemplo de como usar funções com parâmetros e retorno.
+2.  Prática em Duplas (25 minutos)
+    *   Estudantes trabalham em duplas para implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+    *   Os estudantes devem trabalhar em grupos de 3, 4 ou 5 para garantir a eficiência.
+3.  Resolução de Exercícios (10 minutos)
+    *   Os estudantes devem realizar três chamadas com seus argumentos e respectivos valores de retorno para demonstrar a função implementada.
+4.  Avaliação (10 minutos)
+
+**Materiais:**
+
+*   Computador com Python 3
+*   Editor de código
+*   Conjuntos de notas de exemplo
+*   Quadro
+
+**Atividades:**
+
+*   Exposição Dialogada:
+ +   Explicação teórica sobre funções com parâmetros e retorno em Python.
+ +   Exemplo de como usar funções com parâmetros e retorno.
+*   Prática em Duplas:
+ +   Estudantes trabalham em duplas para implementar uma função que receba três notas como parâmetros e retorne sua média aritmética.
+ +   Os estudantes devem trabalhar em grupos de 3, 4 ou 5 para garantir a eficiência.
+*   Resolução de Exercícios:
+ +   Os estudantes devem realizar três chamadas com seus argumentos e respectivos valores de retorno para demonstrar a função implementada.
+
+**Regras para a Aprendizagem:**
+
+*   O estudante pode solicitar ajuda durante o curso se precisar.
+*   A aula terá um horário de 50 minutos.
+*   O estudante pode realizar até três chamadas com seus argumentos e respectivos valores de retorno.

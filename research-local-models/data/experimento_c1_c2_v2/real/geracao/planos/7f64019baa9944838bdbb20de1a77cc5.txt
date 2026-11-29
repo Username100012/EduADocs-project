@@ -1,0 +1,91 @@
+## Plano de Aula: Funções com Parâmetros e Retorno em Python
+
+**Curso:** Graduação em Ciência da Computação (ou Engenharia de Computação, etc.)
+**Disciplina:** Programação Orientada a Objetos / Estruturas de Dados / Introdução à Programação em Python
+**Tópico:** Funções com Parâmetros e Retorno em Python
+**Duração:** 50 minutos
+**Nível:** Graduação (Intermediário)
+**Pré-requisitos:** Conhecimento básico de sintaxe Python (variáveis, tipos de dados, estruturas de controle básicas).
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar os estudantes a definir, declarar e utilizar funções em Python que aceitam parâmetros de entrada e retornam um valor calculado.
+
+**Objetivos Específicos:**
+1. Compreender a sintaxe correta para definição de funções em Python (`def`).
+2. Entender o conceito de parâmetros (argumentos) e como eles permitem a passagem de dados para a função.
+3. Entender o conceito de retorno de valores (`return`) para que a função possa produzir um resultado utilizável.
+4. Implementar uma função que calcule a média aritmética de três notas.
+
+### 2. Recursos Necessários
+
+* **Hardware:** Computadores com acesso a Python 3 instalado.
+* **Software:** Editor de código (VS Code, PyCharm, Sublime Text, etc.).
+* **Material de Apoio:** Quadro branco/Projetor, marcadores/canetas, slides (opcional).
+* **Dados de Exemplo:** Conjuntos de notas de exemplo para discussão.
+
+### 3. Metodologia
+
+A aula seguirá a estrutura de **Exposição Dialogada** seguida de **Resolução de Exercícios em Duplas**.
+
+| Etapa | Tempo Estimado | Atividade do Professor | Atividade do Aluno | Recursos |
+| :--- | :--- | :--- | :--- | :--- |
+| **Introdução (Aquecimento)** | 5 min | Apresentar o tema, contextualizar a importância de funções (reutilização de código). | Observação e participação inicial. | Quadro/Slides |
+| **Exposição Dialogada (Teoria)** | 20 min | Explicar a sintaxe (`def`), parâmetros, o papel do `return`, e demonstrar com exemplos práticos. | Anotações, perguntas para esclarecimento de dúvidas. | Computador (Execução de código), Quadro. |
+| **Aplicação Guiada (Construção)** | 15 min | Propor o desafio principal (média de 3 notas) e guiar a turma na construção da função. | Tentativa inicial de codificação, discussão em pequenos grupos. | Computador (Editor de código). |
+| **Resolução de Exercícios (Prática)** | 10 min | Distribuir ou projetar conjuntos de notas e solicitar que as duplas implementem a função e testem. | Trabalho em dupla, implementação da função e testes. | Computador, Conjuntos de notas de exemplo. |
+
+### 4. Desenvolvimento da Aula (Passo a Passo Detalhado)
+
+#### **(0-5 min) Introdução e Aquecimento**
+
+* **Professor:** Inicia perguntando: "O que acontece quando precisamos realizar a mesma operação de cálculo várias vezes em um programa? Como podemos evitar repetir o código?" Introduzir o conceito de **Função**.
+
+#### **(5-25 min) Exposição Dialogada (Teoria)**
+
+1. **Definição de Função:** Apresentar a sintaxe básica: `def nome_da_funcao(parametro1, parametro2):`
+2. **Parâmetros (Inputs):** Explicar que parâmetros são as "entradas" que a função precisa para realizar seu trabalho. Mostrar como os valores são passados ao chamar a função.
+3. **Retorno (Output):** Explicar o papel da palavra-chave `return`. Diferenciar o que acontece ao usar `print()` dentro da função versus o que acontece ao usar `return` (o valor é enviado de volta para quem chamou).
+4. **Exemplo Conceitual:** Mostrar um exemplo simples (ex: uma função que soma dois números) e enfatizar o uso do `return`.
+
+#### **(25-40 min) Aplicação Guiada (Construção da Função)**
+
+* **Desafio Proposto:** "Implementem uma função chamada `calcular_media` que receba três notas como parâmetros e retorne a média aritmética dessas três notas."
+* **Guia:** O professor deve incentivar a turma a pensar:
+    * Qual será o nome da função?
+    * Quais são os três parâmetros necessários?
+    * Qual cálculo é necessário (soma das notas dividida por 3)?
+    * Como garantir que o resultado seja devolvido?
+* **Codificação em Tempo Real:** O professor circula pela sala, auxiliando na sintaxe e na lógica do cálculo.
+
+#### **(40-50 min) Resolução de Exercícios e Avaliação**
+
+1. **Divisão em Duplas:** Solicitar que os alunos trabalhem em duplas para codificar a função `calcular_media`.
+2. **Testes:** Distribuir os conjuntos de notas de exemplo (Ex: Notas: [7.0, 8.5, 6.5]). Pedir que testem a função com esses dados.
+3. **Avaliação Final (Entrega):**
+    * **Tarefa:** Cada dupla deve entregar o código da função e demonstrar três chamadas da função, especificando claramente os argumentos passados e o valor de retorno esperado em cada caso.
+
+    * **Exemplo de Demonstração Esperada:**
+        * Chamada 1: `media = calcular_media(10, 15, 20)` $\rightarrow$ Esperado: 15.0
+        * Chamada 2: `media = calcular_media(5.0, 5.0, 5.0)` $\rightarrow$ Esperado: 5.0
+        * Chamada 3: `media = calcular_media(1, 2, 3)` $\rightarrow$ Esperado: 2.0
+
+### 5. Avaliação
+
+A avaliação será **formativa** durante a resolução de exercícios e **somativa** através da entrega final:
+
+1. **Entrega do Código:** A função `calcular_media(nota1, nota2, nota3)` deve estar implementada corretamente.
+2. **Demonstração de Chamadas:** A capacidade de demonstrar três chamadas da função, mostrando corretamente os argumentos utilizados e o valor de retorno obtido (verificando a compreensão do fluxo de dados).
+
+### 6. Reflexão Pós-Aula (Para o Professor)
+
+* Quais conceitos foram mais difíceis para os alunos (sintaxe vs. lógica do `return`)?
+* A transição da teoria para a prática foi fluida?
+* O tempo de 50 minutos foi suficiente para cobrir a exposição e a prática?
+* Como abordar a diferença entre retornar um valor e apenas imprimir algo na próxima aula?
+
+---
+**Observação:** Este plano é projetado para ser dinâmico. O sucesso da aula depende da clareza da exposição dialogada e da capacidade do professor em guiar a resolução de exercícios em dupla.

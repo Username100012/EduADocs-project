@@ -1,0 +1,126 @@
+**Plano de Aula – Graduação em Computação**  
+**Tema:** Listas em Python  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Professor:** [Nome do Professor]  
+**Turma:** [Turma]  
+**Data:** [Data]
+
+---
+
+### **I. Introdução (5 minutos)**
+
+**Objetivo:** Estabelecer o contexto e a importância das listas em Python, destacando seu uso em programação.
+
+**Conteúdo:**
+- Apresentar o conceito de lista em Python como uma estrutura de dados que armazena uma sequência de elementos.
+- Destacar que as listas são mutáveis, indexadas e permitem operações como adição, remoção e acesso a elementos.
+- Falar sobre a importância de preservar a ordem original de elementos em listas.
+
+**Materiais:**
+- Quadro para anotações.
+- Slides ou apresentação com exemplos.
+- Exemplo de lista de inteiros: `[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]`
+
+---
+
+### **II. Aula Teórica (15 minutos)**
+
+**Objetivo:** Explorar os conceitos de listas e métodos relacionados à filtragem de elementos.
+
+**Conteúdo:**
+- Introdução ao uso de listas em Python.
+- Exemplo de lista de inteiros: `[1, 2, 3, . . . ]`.
+- Comentários sobre como identificar números pares: `num % 2 == 0`.
+- Introdução ao uso de list comprehensions para criar novas listas a partir de outras.
+- Exemplo de código:
+  ```python
+  numeros = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  pares = [x for x in numeros if x % 2 == 0]
+  print(pares)
+  ```
+
+**Discussão:**
+- Como a ordem dos elementos é mantida na nova lista?
+- Qual a diferença entre uma lista com números pares e uma sem?
+- Como lidar com listas vazias ou com números ímpares?
+
+**Avaliação Iniciada:**
+- Perguntas para o aluno:
+  - O que aconteceria se a lista estivesse vazia?
+  - Como o código se comporta se a lista tiver apenas números ímpares?
+  - Como garantir que o código funcione mesmo com valores repetidos?
+
+---
+
+### **III. Atividade Prática em Duplas (20 minutos)**
+
+**Objetivo:** Os alunos devem desenvolver um programa que, dada uma lista de inteiros, retorne uma nova lista com apenas os números pares, mantendo a ordem original.
+
+**Instruções:**
+1. Cada aluno ou dupla recebe uma lista de exemplo.
+2. O objetivo é criar uma lista de pares, preservando a ordem original.
+3. O código deve funcionar para:
+   - Lista vazia: `[]`
+   - Lista sem pares: `[1, 3, 5, 7, 9]`
+   - Lista com valores repetidos: `[2, 2, 4, 6, 2]`
+
+**Dicas:**
+- Utilizar list comprehensions para filtragem.
+- Testar o código com as três situações mencionadas.
+- Garantir que o código seja claro e comentado.
+
+**Apoio:**
+- O professor oferece suporte individual ou em grupo.
+- O editor de código está disponível para os alunos.
+
+---
+
+### **IV. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Os alunos apresentam o código desenvolvido e explicam como funciona.
+
+**Atividade:**
+- Cada dupla apresenta seu código.
+- O professor verifica se o código está correto e se o resultado está conforme esperado.
+- Discussão sobre:
+  - O que acontece se a lista for vazia?
+  - Como o código lidar com valores repetidos?
+  - Como a ordem é preservada?
+
+**Avaliação:**
+- O professor verifica o código e o resultado para as três situações.
+- O aluno deve entregar o código e demonstrar os resultados.
+
+---
+
+### **V. Conclusão (5 minutos)**
+
+**Objetivo:** Revisar os conceitos e refletir sobre a atividade.
+
+**Conteúdo:**
+- Resumo do que foi aprendido sobre listas e list comprehensions.
+- Destaque da importância de manter a ordem original.
+- Perguntas para reflexão:
+  - Por que a ordem é importante em algumas aplicações?
+  - Como poderia ser feito o mesmo problema com uma lista de strings?
+
+**Encerramento:**
+- Recomendação de estudo: Revisar o uso de list comprehensions e métodos de listas.
+- Avaliação: O aluno deve entregar o código e mostrar os resultados para as três situações.
+
+---
+
+### **VI. Avaliação**
+
+**Critérios:**
+- Código correto e funcionando para as três situações.
+- Preservação da ordem original.
+- Clareza e legibilidade do código.
+- Demonstração de resultados para as listas vazia, sem pares e com valores repetidos.
+
+---
+
+**Fim do Plano de Aula**  
+**Professor:** [Nome do Professor]  
+**Data:** [Data]

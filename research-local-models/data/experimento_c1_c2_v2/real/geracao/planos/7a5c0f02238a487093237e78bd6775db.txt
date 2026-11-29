@@ -1,0 +1,79 @@
+**Plano de Aula: GROUP BY com COUNT em SQL**
+
+**Duración:** 50 minutos
+
+**Nível de Ensenho:** Graduação em Computação
+
+**Objetivo:** Entender como usar o GROUP BY com COUNT em SQL para agrupar registros e contar os pedidos de cada grupo.
+
+**Materiais:**
+
+* Computador com SQLite
+* Tabela de pedidos com dados de exemplo
+* Quadro para anotações
+
+**Exposição Dialogada (15 minutos)**
+
+1. **Introdução**
+ * Apresentar o tópico do dia: GROUP BY com COUNT em SQL.
+ * Explorar a importância de agrupar registros em SQL.
+2. **Exemplo de Uso**
+ * Mostrar um exemplo de tabela de pedidos com dados de exemplo.
+ * Explicar como usar o GROUP BY com COUNT para contar os pedidos de cada cliente.
+3. **Explicação Teórica**
+ * Explorar a sintaxe e o funcionamento do GROUP BY com COUNT.
+ * Discutir como os registros são agrupados e contados.
+4. **Exemplos Práticos**
+ * Mostrar exemplos práticos de como usar o GROUP BY com COUNT em diferentes situações.
+
+**Resolução de Exercícios em Duplas (25 minutos)**
+
+1. **Tabela de Pedidos**
+ * Distribuir as tarefas entre os alunos e fornecer a tabela de pedidos com dados de exemplo.
+ * Pedir que os alunos escrevam uma consulta SQL para agrupar os registros pelo identificador do cliente e contar os pedidos de cada grupo.
+2. **Avaliação**
+ * Circular pelo quarto e ajudar os alunos a resolver os exercícios.
+ * Pedir que os alunos demonstrem sua consulta SQL na tela do computador.
+
+**Resumo e Conclusão (5 minutos)**
+
+1. **Resumo**
+ * Resumir os principais pontos aprendidos durante a aula.
+ * Recapitular a importância de usar o GROUP BY com COUNT em SQL.
+2. **Conclusão**
+ * Concluir a aula com uma reflexão sobre a importância de aprender SQL e como pode ser aplicado na vida real.
+
+**Tabela de Pedidos com Dados de Exemplo**
+
+| ID | Cliente | Pedidos |
+| --- | --- | --- |
+| 1 | João | 2 |
+| 1 | João | 1 |
+| 2 | Maria | 3 |
+| 3 | Pedro | 2 |
+| 3 | Pedro | 2 |
+| 4 | João | 1 |
+
+**Consulta SQL**
+
+A consulta SQL para resolver o exercício é:
+
+```sql
+SELECT Cliente, COUNT(Pedidos) AS TotalPedidos
+FROM Pedidos
+GROUP BY Cliente;
+```
+
+**Tabela de Contagens por Cliente**
+
+| Cliente | TotalPedidos |
+| --- | --- |
+| João | 4 |
+| Maria | 3 |
+| Pedro | 4 |
+
+**Demonstração de Como os Registros Formam Cada Grupo**
+
+* A consulta SQL agrupa os registros pelo cliente e conta os pedidos de cada grupo.
+* A tabela de contagens por cliente mostra a quantidade de pedidos para cada cliente.
+* Os registros formam grupos porque são agrupados pelo cliente.

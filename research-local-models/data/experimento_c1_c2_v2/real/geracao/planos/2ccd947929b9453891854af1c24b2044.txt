@@ -1,0 +1,50 @@
+Aqui está um plano de aula em português para a graduação em Computação:
+
+**Título do Tópico:** Refatoração por Extração de Função em Código Python com Duplicação
+
+**Objetivo de Aprendizagem:**
+
+- Ao final da aula, o estudante deverá extrair uma função de um trecho de código duplicado, preservando os resultados observados nos testes fornecidos.
+
+**Duração:** 50 minutos
+
+**Metodologia:**
+
+- **Exposição Dialogada:** 10 minutos
+  - Aula de introdução à função de duplicação e extração de função em Python.
+  - Discutir os benefícios da refatoração por extração de função, como melhorar a legibilidade e a manutenção do código.
+
+- **Exercícios em Duplas:** 20 minutos
+  - Os alunos serão divididos em duplas.
+  - Eles receberão um trecho de código duplicado e a oportunidade de refatorá-lo por extração de função.
+
+- **Execução dos Testes:** 15 minutos
+  - Os alunos executarão os testes de regressão fornecidos e devolverão os resultados.
+
+- **Avaliação:** 5 minutos
+  - O estudante devolverá o código antes e depois da refatoração.
+  - Além disso, devolverá os resultados dos testes.
+
+**Materiais:**
+
+- Computador com Python 3.
+- Código com duplicação fornecido.
+- Testes de regressão fornecidos.
+- Quadro.
+
+**Plano de Ação:**
+
+1.  Início da aula (5 minutos)
+    - Introdução ao tópico: Refatoração por Extração de Função em Código Python com Duplicação.
+    - Exemplos de função de duplicação e extração de função.
+2.  Exposição Dialogada (10 minutos)
+    - Discutir os benefícios da refatoração por extração de função.
+    - Demonstrar como extrair uma função de um trecho de código duplicado.
+3.  Exercícios em Duplas (20 minutos)
+    - Os alunos são divididos em duplas e recebem um trecho de código duplicado.
+    - Eles refatoram a função por extração de função.
+4.  Execução dos Testes (15 minutos)
+    - Os alunos executam os testes de regressão fornecidos e devolvem os resultados.
+5.  Avaliação (5 minutos)
+    - O estudante entrega o código antes e depois da refatoração.
+    - Além disso, entrega os resultados dos testes.

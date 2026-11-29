@@ -1,0 +1,102 @@
+**Plano de Aula – Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+---
+
+### **Disciplina:** Computação  
+**Carga horária:** 50 minutos  
+**Tema da aula:** Requisitos funcionais e não funcionais de um sistema de biblioteca  
+**Nível de ensino:** Graduação em Computação  
+**Professor:** [Nome do professor]  
+**Data:** [Data da aula]
+
+---
+
+## **Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para um sistema de biblioteca.
+
+---
+
+## **Conteúdo Programático:**
+
+- Definição de requisitos funcionais e não funcionais.
+- Exemplos de requisitos funcionais em sistemas de biblioteca.
+- Exemplos de requisitos não funcionais mensuráveis em sistemas de biblioteca.
+- Utilização de uma tabela de requisitos para classificar e validar os requisitos.
+
+---
+
+## **Metodologia:**
+
+- **Exposição dialogada:** O professor apresenta conceitos gerais sobre requisitos funcionais e não funcionais, com exemplos práticos.
+- **Resolução de exercícios em duplas:** Os alunos trabalham em pares para identificar e classificar requisitos, com orientação do professor.
+- **Discussão em grupo:** Os grupos apresentam seus resultados, e o professor corrige e complementa.
+
+---
+
+## **Materiais:**
+
+- Descrição de um sistema de biblioteca.
+- Modelo de tabela de requisitos.
+- Papel, lápis e quadro.
+- Pósteres para anotações (opcional).
+
+---
+
+## **Estrutura da Aula:**
+
+| Tempo | Atividade |
+|-------|-----------|
+| 0–5 min | **Introdução (5 min):** Apresentação do tema, objetivos e estrutura da aula. |
+| 6–15 min | **Explicação teórica (9 min):** Definição de requisitos funcionais e não funcionais, com exemplos. |
+| 16–30 min | **Atividade em duplas (14 min):** Os alunos analisam a descrição do sistema de biblioteca e identificam dois requisitos funcionais e dois não funcionais mensuráveis. |
+| 31–40 min | **Apresentação dos resultados (10 min):** Cada dupla apresenta sua tabela de requisitos. |
+| 41–50 min | **Discussão e correção (10 min):** Professor corrigi e complementa os resultados, reforçando os conceitos. |
+
+---
+
+## **Descrição do Sistema de Biblioteca (para os alunos):**
+
+O sistema de biblioteca deve permitir:
+
+- Cadastro de livros com título, autor, editora, ano de publicação e categoria.
+- Busca de livros por título, autor, categoria ou ano.
+- Empréstimo e devolução de livros, com controle de prazo de devolução.
+- Listagem de livros emprestados, com data de devolução e status.
+- Geração de relatórios de empréstimos e estatísticas da biblioteca.
+
+---
+
+## **Modelo de Tabela de Requisitos:**
+
+| Requisito | Classificação | Critério Verificável |
+|-----------|---------------|----------------------|
+| 1.        | Funcional    | O sistema deve permitir o cadastro de livros com todos os campos obrigatórios. |
+| 2.        | Funcional    | O sistema deve permitir a busca de livros por título, autor, categoria ou ano. |
+| 3.        | Não Funcional | O sistema deve responder às buscas em menos de 2 segundos. |
+| 4.        | Não Funcional | O sistema deve ter uma taxa de falha inferior a 0,1% durante as operações de empréstimo e devolução. |
+
+---
+
+## **Avaliação:**
+
+Os alunos deverão entregar uma tabela com os quatro requisitos, classificados como funcional ou não funcional, e com um critério verificável de atendimento para cada requisito.
+
+---
+
+## **Desenvolvimento Sugerido:**
+
+- O professor distribui a descrição do sistema de biblioteca.
+- Os alunos trabalham em duplas para identificar e classificar os requisitos.
+- Após a apresentação, o professor orienta a correção e reforça os conceitos.
+- Os alunos devem entregar a tabela de requisitos como trabalho de casa ou atividade prática.
+
+---
+
+## **Conclusão:**
+
+A aula conclui com a reforça de conceitos sobre requisitos funcionais e não funcionais, com ênfase na aplicação prática em sistemas de biblioteca. Os alunos saem da aula com capacidade de identificar e classificar requisitos em sistemas de informação, preparando-se para projetos e análise de requisitos em projetos de sistemas computacionais.
+
+--- 
+
+**Fim do plano de aula.**

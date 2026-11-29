@@ -1,0 +1,138 @@
+**Plano de Aula – Graduação em Computação**  
+**Tópico:** LEFT JOIN entre clientes e pedidos  
+**Duração:** 50 minutos  
+**Nível de Ensino:** Graduação em Computação  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá ser capaz de escrever uma consulta SQL utilizando LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.  
+**Metodologia:** Exposição dialogada seguida de resolução de exercícios em duplas.  
+**Materiais:** Computador com SQLite, tabelas de clientes e pedidos com dados de exemplo, quadro branco e lápis.  
+**Avaliação:** Entrega da consulta SQL e da tabela resultante, identificando os valores NULL dos clientes sem pedidos.
+
+---
+
+### **1. Introdução (5 minutos)**
+
+**Objetivo:** Contextualizar o uso do LEFT JOIN no contexto de relacionamento entre tabelas.
+
+- **Pergunta inicial:**  
+  *"Imagine que você trabalha com um sistema de vendas e precisa listar todos os clientes e seus respectivos pedidos. Como você faria isso em SQL, considerando que alguns clientes podem não ter feito nenhuma compra?"*
+
+- **Explicação breve:**  
+  - O **LEFT JOIN** é utilizado para retornar todos os registros da tabela da esquerda (clientes), mesmo que não haja correspondência na tabela da direita (pedidos).  
+  - Caso não haja correspondência, os campos da tabela da direita serão preenchidos com **NULL**.
+
+---
+
+### **2. Explicação Teórica (10 minutos)**
+
+**Objetivo:** Compreensão dos conceitos de LEFT JOIN e como ele funciona em relação às tabelas de clientes e pedidos.
+
+- **Definição de LEFT JOIN:**  
+  - Retorna todos os registros da tabela da esquerda (clientes) e os correspondentes da tabela da direita (pedidos).  
+  - Se não houver correspondência, os campos da tabela da direita são preenchidos com **NULL**.
+
+- **Exemplo de estrutura de tabela:**
+
+  **Clientes**  
+  | id_cliente | nome_cliente |  
+  |------------|--------------|  
+  | 1          | João Silva   |  
+  | 2          | Maria Oliveira |  
+  | 3          | Carlos Souza |  
+
+  **Pedidos**  
+  | id_pedido | id_cliente | valor_pedido |  
+  |-----------|------------|--------------|  
+  | 1001      | 1          | 250.00       |  
+  | 1002      | 1          | 150.00       |  
+  | 1003      | 2          | 300.00       |  
+
+- **Exemplo de consulta SQL:**  
+  ```sql
+  SELECT 
+      c.id_cliente, 
+      c.nome_cliente, 
+      p.id_pedido, 
+      p.valor_pedido
+  FROM clientes c
+  LEFT JOIN pedidos p ON c.id_cliente = p.id_cliente;
+  ```
+
+- **Resultado esperado:**  
+  - Todos os clientes, com seus pedidos.  
+  - O cliente 3 (Carlos Souza) não terá registros em pedidos, então os campos da tabela pedidos serão **NULL**.
+
+---
+
+### **3. Atividade Prática em Duplas (25 minutos)**
+
+**Objetivo:** Aplicar o conhecimento em uma atividade prática, promovendo a colaboração e a resolução de problemas.
+
+- **Instruções para as duplas:**  
+  - Cada dupla receberá uma cópia das tabelas de clientes e pedidos, com dados de exemplo.  
+  - Elas devem escrever uma consulta SQL com LEFT JOIN, listando todos os clientes e seus pedidos, mantendo os clientes sem pedidos.  
+  - Após a escrita da consulta, elas devem executá-la no SQLite e identificar os registros com **NULL**.
+
+- **Exemplo de tarefas para as duplas:**  
+  - Escrever a consulta SQL correta.  
+  - Executar a consulta no SQLite.  
+  - Identificar quais clientes não têm pedidos (valores NULL).  
+  - Entregar a consulta SQL e a tabela resultante, destacando os registros com **NULL**.
+
+---
+
+### **4. Apresentação e Discussão (10 minutos)**
+
+**Objetivo:** Verificar a compreensão dos estudantes e corrigir possíveis erros.
+
+- **Aulas de duplas:**  
+  - Cada dupla apresenta sua consulta SQL e o resultado obtido.  
+  - O professor verifica se a consulta está correta, se os valores **NULL** foram identificados e se a lógica do LEFT JOIN foi aplicada adequadamente.
+
+- **Discussão:**  
+  - O professor corrige erros comuns, como uso incorreto do JOIN ou esquecimento de campos.  
+  - Destaca a importância do LEFT JOIN em sistemas de vendas, relatórios e análise de dados.
+
+---
+
+### **5. Avaliação (5 minutos)**
+
+**Objetivo:** Verificar se os estudantes conseguiram concluir a atividade com base no objetivo de aprendizagem.
+
+- **Entrega:**  
+  - Cada estudante deverá entregar:  
+    1. A consulta SQL escrita com LEFT JOIN.  
+    2. A tabela resultante com os dados obtidos.  
+    3. Identificação dos clientes sem pedidos (com valores NULL).
+
+- **Critérios de avaliação:**  
+  - Correção da consulta SQL.  
+  - Identificação dos clientes sem pedidos.  
+  - Compreensão teórica e prática do LEFT JOIN.
+
+---
+
+### **6. Encerramento (5 minutos)**
+
+- **Resumo da aula:**  
+  - O LEFT JOIN é essencial para relacionar tabelas e preservar registros da tabela da esquerda, mesmo que não haja correspondência na tabela da direita.  
+  - É fundamental para relatórios e análise de dados em sistemas de vendas.
+
+- **Pergunta para reflexão:**  
+  *"Como você utilizaria o LEFT JOIN em outro cenário, por exemplo, em uma tabela de funcionários e uma de departamentos?"*
+
+- **Encerramento da aula:**  
+  - Agradecer pela participação e preparar a próxima aula sobre INNER JOIN e RIGHT JOIN.
+
+---
+
+### **Materiais Complementares (opcional)**
+
+- Exemplo de consulta SQL com LEFT JOIN.  
+- Tabelas de clientes e pedidos para uso nas duplas.  
+- Guia de referência sobre operadores JOIN no SQLite.
+
+---
+
+**Observações:**  
+- A atividade pode ser adaptada para uso em plataformas online, como PostgreSQL ou MySQL, caso haja necessidade.  
+- O professor deve monitorar as duplas durante a atividade para garantir o entendimento e o progresso dos estudantes.

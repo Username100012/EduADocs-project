@@ -1,0 +1,112 @@
+**Plano de Aula: LEFT JOIN entre Clientes e Pedidos**
+
+---
+
+**Disciplina:** Banco de Dados  
+**Curso:** Graduação em Computação  
+**Duração da Aula:** 50 minutos  
+**Tópico:** LEFT JOIN – Listar clientes e seus pedidos, preservando clientes sem pedidos  
+**Metodologia:** Exposição dialogada + resolução de exercícios em duplas  
+**Materiais:** Computadores com SQLite, tabelas de clientes e pedidos com dados de exemplo, quadro branco
+
+---
+
+### **1. Objetivo de Aprendizagem:**
+
+Ao final da aula, o estudante deverá:
+
+- Escrever uma consulta SQL utilizando `LEFT JOIN` para listar todos os clientes e seus pedidos.
+- Entender a diferença entre `LEFT JOIN` e `INNER JOIN`.
+- Identificar e interpretar os valores `NULL` em campos de clientes sem pedidos.
+
+---
+
+### **2. Conteúdo da Aula:**
+
+#### **2.1 Introdução (5 minutos)**
+- Relembrar os conceitos básicos de junções (JOIN) em SQL.
+- Explicar a necessidade de listar todos os clientes, mesmo aqueles que não têm pedidos.
+- Apresentar o objetivo da aula: criar uma consulta que liste clientes e seus pedidos, preservando todos os clientes.
+
+#### **2.2 Explicação do LEFT JOIN (10 minutos)**
+- Definir o que é um `LEFT JOIN` e como ele difere de um `INNER JOIN`.
+- Mostrar a sintaxe básica:
+  ```sql
+  SELECT clientes.nome, pedidos.numero_pedido
+  FROM clientes
+  LEFT JOIN pedidos ON clientes.id_cliente = pedidos.id_cliente;
+  ```
+- Explicar o comportamento do `LEFT JOIN`:
+  - Retorna todas as linhas da tabela da esquerda (clientes).
+  - Para linhas que não possuem correspondência na tabela da direita (pedidos), os campos da direita são preenchidos com `NULL`.
+
+#### **2.3 Exemplo Prático com Dados (10 minutos)**
+- Mostrar as tabelas:
+  - **clientes**
+    | id_cliente | nome        |
+    |------------|-------------|
+    | 1          | João        |
+    | 2          | Maria       |
+    | 3          | Pedro       |
+
+  - **pedidos**
+    | id_pedido | id_cliente | numero_pedido |
+    |-----------|------------|---------------|
+    | 1         | 1          | 1001          |
+    | 2         | 1          | 1002          |
+    | 3         | 2          | 1003          |
+
+- Executar a consulta `LEFT JOIN` e mostrar o resultado:
+  | nome   | numero_pedido |
+  |--------|---------------|
+  | João   | 1001          |
+  | João   | 1002          |
+  | Maria  | 1003          |
+  | Pedro  | NULL          |
+
+- Destacar que Pedro não tem pedidos, portanto, a coluna `numero_pedido` é `NULL`.
+
+#### **2.4 Atividade em Duplas (15 minutos)**
+- Dividir a turma em duplas.
+- Cada dupla recebe uma tabela de clientes e pedidos com dados diferentes.
+- Pedir que elas escrevam uma consulta `LEFT JOIN` para listar clientes e seus pedidos.
+- Pedir que identifiquem, na tabela resultante, quais clientes não têm pedidos (os com `NULL`).
+
+#### **2.5 Apresentação e Discussão (5 minutos)**
+- Pedir que algumas duplas compartilhem suas consultas e resultados.
+- Discutir as diferenças entre as respostas e corrigir possíveis erros.
+- Reforçar a importância do `LEFT JOIN` para manter todos os registros da tabela da esquerda.
+
+---
+
+### **3. Avaliação:**
+
+- **Entrega:** Cada estudante deverá entregar:
+  - A consulta SQL escrita.
+  - A tabela resultante da consulta.
+  - Identificação dos clientes que não têm pedidos (com `NULL`).
+
+- **Critérios de Avaliação:**
+  - Correção da consulta SQL.
+  - Correção da tabela resultante.
+  - Identificação clara dos clientes sem pedidos.
+
+---
+
+### **4. Recursos Complementares:**
+
+- **SQLite:** Para execução das consultas.
+- **Exemplos de Dados:** Tabelas de clientes e pedidos com diferentes configurações (alunos sem pedidos, clientes com múltiplos pedidos, etc.).
+- **Quadro Branco:** Para demonstrar exemplos e resoluções.
+
+---
+
+### **5. Considerações Finais:**
+
+- A aula visa consolidar o entendimento da junção `LEFT JOIN` como ferramenta essencial para consultas que necessitam preservar registros da tabela da esquerda.
+- A prática em duplas e a discussão em grupo promovem a compreensão coletiva e a troca de ideias.
+- A avaliação é formativa, com foco na aplicação prática do conteúdo.
+
+--- 
+
+**Observação:** A aula pode ser adaptada para o uso de ferramentas de banco de dados diferentes, como MySQL ou PostgreSQL, conforme o contexto da disciplina.

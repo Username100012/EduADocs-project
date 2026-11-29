@@ -1,0 +1,54 @@
+**Plano de Aula: Requisitos Funcionais e Não Funcionais de um Sistema de Biblioteca**
+
+**Nível de Ensino:** Graduação em Computação
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+* Identificar e classificar requisitos funcionais e não funcionais de um sistema de biblioteca;
+* Desenvolver habilidade em redigir e mensurar requisitos de um sistema;
+
+**Materiais:**
+
+* Descrição de um sistema de biblioteca (exemplo: sistema online de empréstimo de livros)
+* Modelo de tabela de requisitos
+* Papel e lápis
+* Quadro para exposição dialogada
+
+**Exposição Dialogada (10 minutos)**
+
+1. Apresente o sistema de biblioteca e peça aos estudantes para compartilhar suas ideias sobre o que poderia ser um sistema de biblioteca;
+2. Explicite o que são requisitos funcionais e não funcionais de um sistema, utilizando exemplos simples;
+3. Apresente o modelo de tabela de requisitos para classificar os requisitos funcionais e não funcionais.
+
+**Resolução de Exercícios em Duplas (30 minutos)**
+
+1. Distribua a descrição do sistema de biblioteca e o modelo de tabela de requisitos para os estudantes;
+2. Peça que os estudantes trabalhem em duplas para redigir e classificar dois requisitos funcionais e dois requisitos não funcionais mensuráveis para o sistema de biblioteca;
+3. Circule pelo grupo para auxiliar e fornecer feedback.
+
+**Exercícios:**
+
+* Requisito funcional: O sistema deve permitir a consulta de livros disponíveis na estante.
+	+ Classificação: Consulta de Livros
+	+ Critério verificável de atendimento: O sistema deve apresentar a lista de livros disponíveis para o usuário.
+* Requisito funcional: O sistema deve permitir a reserva de livros.
+	+ Classificação: Reserva de Livros
+	+ Critério verificável de atendimento: O sistema deve apresentar a lista de livros reservados para o usuário.
+* Requisito não funcional: O sistema deve ser acessível a qualquer pessoa com conexão à internet.
+	+ Classificação: Acessibilidade
+	+ Critério verificável de atendimento: O sistema deve ser compatível com navegadores web populares.
+* Requisito não funcional: O sistema deve manter um registro de empréstimos para os administradores.
+	+ Classificação: Registro de Empréstimos
+	+ Critério verificável de atendimento: O sistema deve permitir a visualização de relatórios de empréstimos para os administradores.
+
+**Evalução:**
+
+* Peça que os estudantes entreguem uma tabela com os quatro requisitos, sua classificação e um critério verificável de atendimento para cada requisito;
+* Avalie a compreensão dos requisitos funcionais e não funcionais, bem como a habilidade em redigir e mensurar os requisitos.
+
+**Considerações Finais:**
+
+* Discuta os resultados da avaliação e aplique feedback aos estudantes;
+* Destaque a importância da definição de requisitos claros e mensuráveis em um sistema de software.

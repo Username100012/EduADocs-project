@@ -1,0 +1,39 @@
+**Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação**
+
+**Duração:** 50 minutos
+
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá extrair uma função de um trecho de código duplicado, preservando os resultados observados nos testes fornecidos.
+
+**Materiais:**
+
+* Computador com Python 3
+* Código com duplicação
+* Testes de regressão fornecidos
+* Quadro
+
+**Estrutura da Aula:**
+
+1. **Introdução (5 minutos)**
+	* Apresentação do objetivo da aula: refatoração por extração de função em código Python com duplicação.
+	* Explicação sobre a importância da refatoração no desenvolvimento de software.
+2. **Explicação da Refatoração (15 minutos)**
+	* Apresentação da técnica de refatoração por extração de função.
+	* Explicação sobre como identificar duplicações de código e como extrair uma função a partir delas.
+	* Discussão sobre a importância de manter a consistência do código e de evitar a duplicação de funcionalidades.
+3. **Resolução de Exercícios em Duplas (20 minutos)**
+	* Distribuição de exercícios em duplas, onde cada par de estudantes receberá o código com duplicação e os testes de regressão.
+	* Os estudantes devem, em duplas, extrair uma função do trecho de código duplicado e preservar os resultados observados nos testes fornecidos.
+4. **Discussão e Feedback (10 minutos)**
+	* Coletiva para discutir as resoluções dos exercícios e identificar as dificuldades enfrentadas.
+	* Feedback sobre a eficácia da técnica de refatoração por extração de função.
+
+**Avaliação:**
+
+* O estudante deverá entregar o código antes e depois da refatoração.
+* O estudante deverá executar os testes fornecidos e garantir que os resultados sejam os mesmos.
+* O estudante deverá explicar qual duplicação foi removida e como foi feita a extração da função.
+
+**Considerações Finais:**
+
+* A aula visa transmitir a importância da refatoração no desenvolvimento de software e como a técnica de extração de função pode ser utilizada para remoção de duplicações de código.
+* A avaliação visa verificar a compreensão da técnica e a habilidade de aplicá-la em um cenário prático.

@@ -1,0 +1,54 @@
+**Plano de Aula: Refatoração por Extração de Função em Código Python com Duplicação**
+
+**Título da Aula:** Refatoração por Extração de Função em Código Python com Duplicação
+
+**Nível de Ensino:** Graduação em Computação
+
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante deverá extrair uma função de um trecho de código duplicado, preservando os resultados observados nos testes fornecidos.
+
+**Duração da Aula:** 50 minutos
+
+**Metodologia:**
+
+1. Introdução (5 minutos):
+ * Apresentar o conceito de refatoração e sua importância na programação.
+ * Discutir a ideia de extração de função e como ela pode ajudar a melhorar a qualidade do código.
+2. Exposição Dialogada (10 minutos):
+ * Apresentar um exemplo de código duplicado, onde uma função é chamada várias vezes com os mesmos parâmetros.
+ * Discutir como essa duplicação pode afetar o desempenho e a manutenibilidade do código.
+3. Resolução de Exercícios em Duplas (20 minutos):
+ * Distribuir os exercícios em duplas, onde cada estudante receberá um trecho de código duplicado e testes de regressão fornecidos.
+ * Os estudantes deverão trabalhar em duplas para extrair a função duplicada e remover a duplicação.
+ * Acompanhar os estudantes durante a resolução dos exercícios e fornecer orientação quando necessário.
+4. Avaliação (10 minutos):
+ * Os estudantes devem entregar o código antes e depois da refatoração, executar os testes fornecidos e explicar qual duplicação foi removida.
+
+**Materiais:**
+
+* Computador com Python 3
+* Código com duplicação
+* Testes de regressão fornecidos
+* Quadro para anotações
+
+**Avaliação:**
+
+* O estudante deverá entregar o código antes e depois da refatoração.
+* O estudante deverá executar os testes fornecidos e explicar qual duplicação foi removida.
+
+**Estrutura do Exercício:**
+
+1. Obtenha o código duplicado e os testes de regressão fornecidos.
+2. Identifique a duplicação no código e defina a função a ser extraída.
+3. Implemente a função extraída e substitua a duplicação.
+4. Execute os testes de regressão para garantir que o código funcione corretamente.
+5. Explicar qual duplicação foi removida e por quê.
+
+**Dicas e Sugestões:**
+
+* Use o método de depuração de um passo de cada vez.
+* Use o método de testes de unidade para garantir que a função extraída funcione corretamente.
+* Use a ferramenta de depuração do Python para ajudar a identificar erros.
+
+**Conclusão:**
+
+A refatoração por extração de função é uma técnica importante para melhorar a qualidade do código. Ao extrair uma função de um trecho de código duplicado, podemos melhorar a manutenibilidade e o desempenho do código. Nesta aula, os estudantes aprenderão a identificar a duplicação e a implementar a função extraída, garantindo que o código funcione corretamente e seja mais eficiente.

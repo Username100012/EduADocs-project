@@ -1,0 +1,102 @@
+## Plano de Aula: GROUP BY com COUNT em SQL
+
+**Curso:** Graduação em Computação
+**Disciplina:** Banco de Dados / SQL
+**Tópico:** Agregação de Dados com `GROUP BY` e a Função `COUNT()` em SQL
+**Duração:** 50 minutos
+**Público-Alvo:** Estudantes de Graduação em Computação
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Compreender o conceito de agregação de dados em SQL utilizando as cláusulas `GROUP BY` e `COUNT()`, e saber aplicá-los para resumir dados de uma tabela.
+
+**Objetivos Específicos:**
+* Entender a função e a sintaxe correta do `GROUP BY`.
+* Compreender como a função `COUNT()` é utilizada em conjunto com `GROUP BY` para contar registros em grupos específicos.
+* Desenvolver a habilidade de escrever consultas SQL complexas para sumarização de dados.
+
+### 2. Pré-requisitos
+
+* Conhecimento básico de SQL (SELECT, FROM, WHERE).
+* Familiaridade com a estrutura de tabelas relacionais.
+
+### 3. Recursos Necessários
+
+* **Hardware:** Computadores com acesso a um ambiente de banco de dados (SQLite instalado).
+* **Software:** Editor de texto (para codificação SQL), SQLite Browser ou ferramenta similar.
+* **Material Didático:** Quadro branco/projetor, canetas/pincéis.
+* **Dados de Exemplo:** Uma tabela de exemplo de "Pedidos" (será criada durante a aula).
+
+### 4. Metodologia
+
+A aula seguirá a metodologia de **Exposição Dialogada** seguida de **Resolução de Exercícios em Duplas**.
+
+---
+
+### 5. Desenvolvimento da Aula (50 Minutos)
+
+| Tempo (min) | Etapa | Atividade do Professor | Atividade do Aluno | Recursos/Foco |
+| :---: | :--- | :--- | :--- | :--- |
+| **0-5 min** | **Introdução e Contextualização** | Apresentar o tema (Por que precisamos resumir dados?). Introduzir o conceito de agregação (`GROUP BY` e `COUNT()`). | Participação na discussão inicial, lembrando conceitos prévios de SQL. | Quadro (Definição de Agregação) |
+| **5-15 min** | **Exposição Dialogada (Teoria)** | **Conceito:** Explicar a sintaxe: `SELECT coluna, COUNT(*) FROM tabela GROUP BY coluna;`. Focar na lógica: "Agrupar primeiro, depois contar dentro de cada grupo." Utilizar um exemplo simples no quadro. | Anotações, perguntas para esclarecer dúvidas sobre a sintaxe e a lógica de agrupamento. | Quadro, Slides (Sintaxe SQL) |
+| **15-25 min** | **Demonstração Prática (Setup)** | Criar a tabela de exemplo (`Pedidos`) no SQLite e inserir dados de teste. Executar a consulta modelo na tela, explicando passo a passo o que cada cláusula faz. | Observação da criação da tabela e da execução da consulta demonstrativa. | Computador (SQLite), Exibição da consulta. |
+| **25-40 min** | **Resolução de Exercícios em Duplas** | **Proposta do Desafio:** Solicitar que os alunos, em duplas, criem a consulta solicitada: *“Escrever uma consulta que agrupe os registros de uma tabela de pedidos pelo identificador do cliente e conte o total de pedidos realizados por cada cliente.”* Circular pela sala, auxiliando na sintaxe e na lógica. | Trabalho em dupla para escrever a consulta SQL. Discussão interna sobre a melhor forma de estruturar o `GROUP BY` e o `COUNT()`. | Computadores, Foco na aplicação prática. |
+| **40-47 min** | **Discussão e Verificação** | Solicitar a apresentação de algumas soluções. Comparar as soluções, reforçando a sintaxe correta e a interpretação dos resultados. | Apresentação das soluções e comparação com o gabarito esperado. | Quadro (Comparação de código). |
+| **47-50 min** | **Conclusão e Tarefa** | Revisão rápida dos pontos chave (GROUP BY + COUNT). Definir a tarefa de casa (entrega da consulta e tabela de contagens). | Dúvidas finais e anotação da tarefa. | Feedback final. |
+
+---
+
+### 6. Conteúdo Detalhado para o Professor
+
+#### A. Estrutura da Tabela de Exemplo (`Pedidos`)
+
+| ID\_Pedido | ID\_Cliente | Produto | Data\_Pedido |
+| :---: | :---: | :---: | :---: |
+| 1 | 101 | Laptop | 2023-10-01 |
+| 2 | 102 | Mouse | 2023-10-01 |
+| 3 | 101 | Monitor | 2023-10-05 |
+| 4 | 103 | Teclado | 2023-10-06 |
+| 5 | 102 | Webcam | 2023-10-10 |
+| 6 | 101 | Cabo HDMI | 2023-10-15 |
+
+#### B. Consulta Esperada (Gabarito)
+
+**Objetivo:** Agrupar por `ID_Cliente` e contar quantos pedidos cada cliente fez.
+
+```sql
+SELECT
+    ID_Cliente,
+    COUNT(ID_Pedido) AS Total_Pedidos
+FROM
+    Pedidos
+GROUP BY
+    ID_Cliente;
+```
+
+#### C. Critérios de Avaliação (Entrega do Aluno)
+
+O estudante deverá entregar:
+
+1. **A Consulta SQL** completa para a tarefa proposta.
+2. **A Tabela de Contagens por Cliente** (o resultado esperado da execução da consulta, demonstrando claramente como cada `ID_Cliente` se formou como um grupo e qual é a contagem associada).
+
+**Exemplo do Resultado Esperado:**
+
+| ID\_Cliente | Total\_Pedidos |
+| :---: | :---: |
+| 101 | 3 |
+| 102 | 2 |
+| 103 | 1 |
+
+---
+
+### 7. Avaliação
+
+A avaliação será **formativa** durante a resolução de exercícios (observação da participação e da lógica aplicada) e **somativa** na entrega da tarefa final, verificando:
+
+1. **Correção Sintática:** Uso correto das palavras-chave `GROUP BY` e `COUNT()`.
+2. **Lógica de Agrupamento:** Capacidade de identificar a coluna correta para o agrupamento (`ID_Cliente`).
+3. **Resultado Final:** A tabela de contagens entregue deve refletir corretamente a agregação dos dados da tabela de exemplo.

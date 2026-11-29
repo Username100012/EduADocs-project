@@ -1,0 +1,130 @@
+**Plano de Aula: LEFT JOIN entre clientes e pedidos**
+
+**Objetivo:** Estudar a LEFT JOIN e aplicá-la em um contexto de computação.
+
+**Duração:** 50 minutos
+
+**Objetivos:**
+
+- Entender a sintaxe e a aplicação da LEFT JOIN em um contexto de computação.
+- Aplicar a LEFT JOIN em um contexto de computação.
+- Compreender como a LEFT JOIN preserva clientes sem pedidos.
+- Entender como identificar valores NULL nos resultados da LEFT JOIN.
+
+**Exposição Dialogada:**
+
+1. Inicie a aula explicando a LEFT JOIN e como é usada para combinar tabelas relacionadas. Use exemplos com SQLite para demonstrar a aplicação da LEFT JOIN.
+
+Exemplo de LEFT JOIN:
+```sql
+CREATE TABLE clientes (
+  id INT,
+  nome VARCHAR(255),
+  email VARCHAR(255)
+);
+
+CREATE TABLE pedidos (
+  id INT,
+  cliente_id INT,
+  pedido_date DATE,
+  FOREIGN KEY (cliente_id) REFERENCES clientes(id)
+);
+
+SELECT c.id, c.nome, c.email, p.id, p.pedido_date
+FROM clientes c
+LEFT JOIN pedidos p
+ON c.id = p.cliente_id;
+```
+Aqui, os clientes e pedidos são relacionados por um campo `id` comuns, e a LEFT JOIN combina os clientes com os pedidos, preservando os clientes sem pedidos.
+
+2. Aplique a LEFT JOIN em um contexto de computação, demonstrando como a LEFT JOIN combina dados de clientes e pedidos. Use um exemplo com SQLite para demonstrar a aplicação da LEFT JOIN.
+
+Exemplo de aplicação da LEFT JOIN:
+```sql
+CREATE TABLE clientes (
+  id INT,
+  nome VARCHAR(255),
+  email VARCHAR(255)
+);
+
+CREATE TABLE pedidos (
+  id INT,
+  cliente_id INT,
+  pedido_date DATE,
+  FOREIGN KEY (cliente_id) REFERENCES clientes(id)
+);
+
+INSERT INTO clientes (id, nome, email)
+VALUES
+  (1, 'João', 'joao@example.com'),
+  (2, 'Maria', 'maria@example.com'),
+  (3, 'Pedro', 'pedro@example.com');
+
+INSERT INTO pedidos (id, cliente_id, pedido_date)
+VALUES
+  (1, 1, '2022-01-01'),
+  (2, 1, '2022-01-15'),
+  (3, 2, '2022-02-01'),
+  (4, 3, '2022-03-01');
+
+SELECT c.id, c.nome, c.email, p.id, p.pedido_date
+FROM clientes c
+LEFT JOIN pedidos p
+ON c.id = p.cliente_id;
+```
+Aqui, os clientes e pedidos são relacionados por um campo `id` comuns, e a LEFT JOIN combina os clientes com os pedidos, preservando os clientes sem pedidos.
+
+**Exercícios em Duplas:**
+
+1. Aplique a LEFT JOIN em um contexto de computação, demonstrando como a LEFT JOIN combina dados de clientes e pedidos. Use um exemplo com SQLite para demonstrar a aplicação da LEFT JOIN.
+
+Exemplo de aplicação da LEFT JOIN:
+```sql
+CREATE TABLE clientes (
+  id INT,
+  nome VARCHAR(255),
+  email VARCHAR(255)
+);
+
+CREATE TABLE pedidos (
+  id INT,
+  cliente_id INT,
+  pedido_date DATE,
+  FOREIGN KEY (cliente_id) REFERENCES clientes(id)
+);
+
+INSERT INTO clientes (id, nome, email)
+VALUES
+  (1, 'João', 'joao@example.com'),
+  (2, 'Maria', 'maria@example.com'),
+  (3, 'Pedro', 'pedro@example.com');
+
+INSERT INTO pedidos (id, cliente_id, pedido_date)
+VALUES
+  (1, 1, '2022-01-01'),
+  (2, 1, '2022-01-15'),
+  (3, 2, '2022-02-01'),
+  (4, 3, '2022-03-01');
+
+SELECT c.id, c.nome, c.email, p.id, p.pedido_date
+FROM clientes c
+LEFT JOIN pedidos p
+ON c.id = p.cliente_id;
+```
+2. Faça os exercícios em duplas, demonstrando como a LEFT JOIN combina dados de clientes e pedidos. Use um exemplo com SQLite para demonstrar a aplicação da LEFT JOIN.
+
+Exemplos de exercícios em duplas:
+```sql
+EXERCÍCIO 1:
+Aplique a LEFT JOIN em um contexto de computação, demonstrando como a LEFT JOIN combina dados de clientes e pedidos. Use um exemplo com SQLite para demonstrar a aplicação da LEFT JOIN.
+
+EXERCÍCIO 2:
+Faça os exercícios em duplas, demonstrando como a LEFT JOIN combina dados de clientes e pedidos. Use um exemplo com SQLite para demonstrar a aplicação da LEFT JOIN.
+```
+
+**Avaliação:**
+
+1. Avalie a compreensão do estudante sobre a LEFT JOIN e sua aplicação em um contexto de computação.
+2. Avalie a capacidade do estudante de escrever uma consulta LEFT JOIN que liste todos os clientes e seus pedidos, preservando clientes sem pedidos.
+3. Avalie a capacidade do estudante de identificar os valores NULL dos clientes sem pedidos nos resultados da LEFT JOIN.
+4. Avalie a capacidade do estudante de responder os exercícios em duplas e demonstrar sua compreensão da LEFT JOIN.

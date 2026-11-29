@@ -1,0 +1,90 @@
+# Plano de Aula: Estruturas Condicionais em Python
+
+**Disciplina:** Fundamentos de Programação  
+**Curso:** Graduação em Computação  
+**Tópico:** Estruturas condicionais (`if`, `elif`, `else`)  
+**Duração:** 50 minutos  
+**Nível:** Inicial (Graduação)  
+**Objetivo de Aprendizagem:** Ao final da aula, o estudante será capaz de implementar uma estrutura condicional composta que classifique um número inteiro como positivo, negativo ou zero.
+
+---
+
+## 1. Recursos Necessários
+*   Computadores com acesso à internet e instalados com **Python 3**.
+*   Editor de código (ex: VS Code, PyCharm, Jupyter Notebook ou Thonny).
+*   Projetor para exibição do enunciado e exemplos no quadro digital.
+*   Quadro branco tradicional (opcional, para anotações rápidas da lógica).
+
+---
+
+## 2. Estrutura da Aula (Cronograma de 50 minutos)
+
+### A. Introdução e Contextualização (10 minutos)
+**Atividade:** Exposição Dialogada
+1.  **Revisão Rápida (3 min):** Breve menção à sintaxe básica de entrada de dados (`input()`) e impressão (`print()`), lembrando que as variáveis devem ser definidas antes de serem usadas.
+2.  **Conceito Teórico (5 min):**
+    *   Explicar a lógica de tomada de decisão em programação: "Se acontecer X, faça Y; senão, faça Z".
+    *   Apresentar a sintaxe do Python:
+        ```python
+        if condição_1:
+            # bloco executado se for verdade
+        elif condição_2:
+            # bloco executado se cond_1 for falso e cond_2 for verdadeira
+        else:
+            # bloco executado se todas as anteriores forem falsas
+        ```
+    *   Destacar a importância dos **dois pontos (`:`)** ao final da condição e das **indentações** (tabs ou espaços) para definir o escopo do bloco.
+3.  **Apresentação do Problema (2 min):** Explicar que a turma deve resolver um exercício prático agora mesmo: ler um número inteiro e classificá-lo.
+
+### B. Desenvolvimento Prático: Resolução em Duplas (30 minutos)
+**Atividade:** Workshop de Programação
+1.  **Formação de Duplas (2 min):** Os alunos se organizam para trabalhar junto no computador.
+2.  **Leitura do Enunciado e Planejamento (5 min):**
+    *   O professor projeta o enunciado: *"Crie um programa que leia um número inteiro do usuário. Utilize uma estrutura `if/elif/else` para determinar se o número é positivo (>0), negativo (<0) ou zero (=0). Imprima a classificação correspondente."*
+    *   Perguntar à turma: "Qual seria a primeira linha de código? E como verificamos cada caso?" (Promover discussão sobre a ordem das condições e a lógica do `elif`).
+3.  **Codificação Guiada (15 min):**
+    *   O professor percorre o laboratório, observando as duplas.
+    *   Intervenção pedagógica: Focar na correção da sintaxe de indentação e na lógica de exclusão das condições (ex: não colocar `>= 0` no primeiro if se o zero for tratado no else, a menos que a ordem esteja correta).
+    *   Incentivar os alunos a testarem diferentes cenários enquanto codificam.
+4.  **Socialização e Refinamento (8 min):**
+    *   Pedir para duas duplas compartilharem seu código na tela do projetor.
+    *   Discutir variações de sintaxe válidas e corrigir erros comuns observados no laboratório (ex: esquecer o `else`, usar lógica inversa).
+
+### C. Avaliação e Encerramento (10 minutos)
+**Atividade:** Demonstração Individual e Conclusão
+1.  **Execução Obrigatória (5 min):** Cada aluno (individualmente, mesmo estando em dupla na codificação) deve executar seu código com três casos de teste específicos:
+    *   Um número positivo (ex: `10`).
+    *   Um número negativo (ex: `-5`).
+    *   O número zero (`0`).
+2.  **Entrega da Avaliação (3 min):**
+    *   O aluno deve anexar a captura de tela (ou salvar o arquivo) do código fonte bem como os três prints da execução correta.
+    *   Envio via plataforma institucional ou entrega física no final da aula.
+3.  **Encerramento e Feedback (2 min):**
+    *   Recapitular a importância das estruturas condicionais em algoritmos mais complexos (loops, menus, validações de dados).
+    *   Avisar sobre o próximo tópico (Ex: Operadores lógicos ou Loops `for`).
+
+---
+
+## 3. Exemplo de Código Esperado (Para referência do professor)
+
+```python
+# Solicita ao usuário um número inteiro
+num = int(input("Digite um número inteiro: "))
+
+# Estrutura condicional para classificação
+if num > 0:
+    print(f"O número {num} é POSITIVO.")
+elif num < 0:
+    print(f"O número {num} é NEGATIVO.")
+else:
+    print(f"O número {num} é ZERO.")
+
+print("Execução finalizada com sucesso.")
+```
+
+## 4. Critérios de Avaliação
+Para ser considerado aprovado nesta atividade, o código deve atender aos seguintes critérios:
+1.  **Correção Lógica:** O programa identifica corretamente números positivos, negativos e zero.
+2.  **Uso da Estrutura Composta:** A solução obrigatoriamente utiliza `if`, `elif` (ou `else if` em outros contextos, mas aqui é Python) e `else`.
+3.  **Interatividade:** O programa lê a entrada do usuário (`input`) e exibe a saída correta (`print`).
+4.  **Prova de Execução:** A entrega deve conter evidências visuais (prints ou log) das três execuções solicitadas (positivo, negativo, zero).

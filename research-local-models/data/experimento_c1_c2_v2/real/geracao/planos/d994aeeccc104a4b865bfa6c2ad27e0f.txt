@@ -1,0 +1,123 @@
+# Plano de Aula: Introdução a Consultas Condicionais em SQL (SELECT e WHERE)
+
+**Disciplina:** Banco de Dados I / Programação para Computação  
+**Público-alvo:** Estudantes de Graduação em Computação  
+**Duração:** 50 minutos  
+**Recursos Necessários:** Computadores com acesso à internet ou ambiente pré-instalado (SQLite/Python), quadro e marcadores.  
+**Ferramenta Utilizada:** SQLite via Terminal ou Interface Gráfica (ex: DB Browser for SQLite ou Jupyter Notebook).
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final desta aula, o estudante será capaz de:
+1.  Compreender a sintaxe básica da cláusula `WHERE` no contexto de uma consulta `SELECT`.
+2.  Utilizar operadores de comparação (`>`, `<`, `=`, etc.) para filtrar registros específicos.
+3.  Escrever e executar uma consulta SQL que selecione colunas específicas baseadas em uma condição de valor numérico.
+4.  Explicar logicamente quais dados foram incluídos e quais foram excluídos pelo filtro aplicado.
+
+---
+
+## 2. Estrutura da Aula (Cronograma)
+
+| Tempo | Atividade | Descrição Detalhada |
+| :--- | :--- | :--- |
+| **00-10 min** | **Exposição Dialogada & Contextualização** | Apresentação do conceito de filtragem de dados, diferenças entre `SELECT` simples e `SELECT` com `WHERE`, e demonstração ao vivo no quadro. |
+| **10-45 min** | **Prática em Duplas** | Os estudantes formam duplas. Uma executa o comando enquanto a outra observa/verifica. Discussão sobre os resultados obtidos. |
+| **45-50 min** | **Encerramento & Avaliação** | Entrega rápida do exercício (consulta + tabela), breve revisão dos conceitos e feedback imediato. |
+
+---
+
+## 3. Desenvolvimento da Aula
+
+### Fase 1: Exposição Dialogada (10 minutos)
+
+**Objetivo:** Introduzir o conceito sem apenas "dar a resposta", estimulando a participação.
+
+1.  **Introdução ao Problema (2 min):**
+    *   O professor projeta ou escreve no quadro uma tabela hipotética de `produtos` com as colunas: `id`, `nome`, `preco`.
+    *   Pergunta à turma: *"Se eu quiser apenas ver os produtos que custam mais de 100 reais, como eu devo instruir o banco de dados?"*
+    *   Discussão rápida para ouvir sugestões (alguns podem sugerir fazer uma nova tabela, outros podem mencionar filtros visuais).
+
+2.  **Conceito Técnico (3 min):**
+    *   Explicação da sintaxe: `SELECT lista_colunas FROM tabela WHERE condição`.
+    *   Destaque visual no quadro: A cláusula `WHERE` atua como um "peneirador" que ocorre *depois* de buscar os dados, mas *antes* de mostrá-los ao usuário final.
+    *   Escrever a sintaxe geral:
+        ```sql
+        SELECT nome, preco
+        FROM produtos
+        WHERE preco > 100;
+        ```
+
+3.  **Definição da Tarefa (2 min):**
+    *   O professor define o cenário prático para a aula: Usar uma instância do SQLite local com uma tabela de exemplo (`produtos`) contendo itens variados (eletrônicos, livros, roupas).
+    *   Instrução explícita: *"Vocês devem escrever um código que mostre apenas `nome` e `preco` dos itens onde `preco > 100`."*
+
+### Fase 2: Resolução de Exercícios em Duplas (35 minutos)
+
+**Objetivo:** Aplicação prática com monitoramento ativo.
+
+1.  **Preparação do Ambiente (5 min):**
+    *   O professor compartilha uma sessão de servidor ou fornece um arquivo `.db` pré-carregado no SQLite para que todos tenham a mesma base de dados inicial.
+    *   A tabela `produtos` contém registros como:
+        *   (iPod, 800), (Notebook, 4500), (Livro Básico, 29), (Smartphone, 1200), (Caneta, 5).
+
+2.  **Execução da Tarefa (25 min):**
+    *   **Papel A:** Abre o terminal/IDE e digita a consulta SQL proposta.
+    *   **Papel B:** Verifica a sintaxe, executa no banco de dados e analisa a saída.
+    *   **Discussão:** As duplas devem comparar resultados. Se alguém usar `>=` ou cometer erro de sintaxe, o colega deve apontar.
+    *   O professor circula pela sala resolvendo dúvidas imediatas (ex: como selecionar múltiplas colunas corretamente).
+
+3.  **Reflexão Guiada (5 min):**
+    *   Antes da entrega final, o professor para em uma dupla e faz a pergunta de verificação: *"Olhando para a lista original que temos no banco, quais linhas desapareceram do resultado? Por quê?"*
+    *   Isso garante que eles entendem o conceito de "exclusão implícita".
+
+### Fase 3: Avaliação e Encerramento (5 minutos)
+
+**Objetivo:** Validação da aprendizagem imediata.
+
+1.  **Entrega Rápida:**
+    *   Cada dupla entrega no quadro ou via chat da sala três itens:
+        1.  O código SQL escrito.
+        2.  Uma captura de tela ou cópia do resultado (tabela resultante).
+        3.  Uma explicação breve de 1 linha sobre quais registros foram excluídos (ex: "Excluímos o iPod, o Livro Básico e a Caneta porque seus preços são menores ou iguais a 100").
+
+2.  **Feedback Imediato:**
+    *   O professor destaca rapidamente um erro comum observado (se houver) e reforça o ponto correto antes de encerrar.
+
+---
+
+## 4. Material de Apoio Sugerido para os Estudantes
+
+Para facilitar a prática, fornecer o seguinte script SQL inicial (para copiar e colar no SQLite):
+
+```sql
+-- Criação da tabela de exemplo (caso não exista)
+CREATE TABLE IF NOT EXISTS produtos (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    nome TEXT NOT NULL,
+    preco REAL NOT NULL
+);
+
+-- Inserção de dados de exemplo
+INSERT INTO produtos (nome, preco) VALUES 
+('Smartphone X', 1200.00),
+('Notebook Pro', 4500.50),
+('Livro de Introdução à DB', 29.90),
+('Caneta Azul', 5.50),
+('iPad Air', 800.00),
+('Monitor 24"', 1100.00),
+('Mouse Sem Fio', 89.90);
+
+-- A consulta alvo a ser desenvolvida:
+SELECT nome, preco 
+FROM produtos 
+WHERE preco > 100;
+```
+
+## 5. Critérios de Avaliação (Checklist para o Professor)
+
+Ao avaliar as entregas rápidas das duplas, o professor verificará:
+*   [ ] **Sintaxe Correta:** Uso correto de vírgulas entre colunas e ponto e vírgula no final.
+*   [ ] **Operador Lógico:** Uso estrito do operador `>` (e não `>=` ou `<`).
+*   [ ] **Interpretação:** A explicação textual deve identificar corretamente os itens baratos que foram filtrados fora da lista.
+*   [ ] **Colunas Selecionadas:** Apenas `nome` e `preco` devem aparecer no resultado, não a coluna `id`.

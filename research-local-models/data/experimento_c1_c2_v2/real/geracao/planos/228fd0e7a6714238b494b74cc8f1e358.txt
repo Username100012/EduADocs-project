@@ -1,0 +1,112 @@
+# Plano de Aula: Refatoração por Extração de Função em Python
+
+**Curso:** Graduação em Computação (Nível Superior)  
+**Disciplina:** Programação Avançada / Engenharia de Software  
+**Tópico:** Refatoração – Extração de Função para Eliminação de Duplicação (DUPLOC)  
+**Tempo Total:** 50 minutos  
+**Idioma:** Português
+
+---
+
+## 1. Objetivos de Aprendizagem
+Ao final da aula, o estudante será capaz de:
+*   Identificar duplicação lógica dentro de um bloco de código Python.
+*   Extrair那段 duplicada lógica em uma nova função reutilizável.
+*   Garantir a integridade do sistema através da execução de testes de regressão antes e após a modificação.
+*   Documentar as alterações realizadas, explicando o impacto na manutenibilidade do código.
+
+---
+
+## 2. Estrutura da Aula (50 Minutos)
+
+### A. Introdução e Exposição Dialogada (15 minutos)
+**Objetivo:** Contextualizar o problema e discutir a teoria de forma interativa.
+
+1.  **Apresentação do Caso de Estudo (3 min):**
+    *   O professor exibe no quadro um trecho de código Python simulando um processamento de dados com uma duplicação evidente (Padrão Duploc).
+    *   *Exemplo visual:* Mostrar duas funções distintas (`processar_dados_v1` e `processar_dados_v2`) que contêm blocos idênticos para calcular média e somar elementos.
+
+2.  **Discussão Guiada (8 min):**
+    *   **Problemas Identificados:** O professor pergunta à turma: "Quais os riscos de manter código duplicado?".
+    *   *Esperadas respostas:* Dificuldade em atualizações, propagação de bugs ("bug propagation"), manutenção onerosa.
+    *   **Conceito Chave:** Introdução ao princípio do "DRY" (Don't Repeat Yourself) e a técnica específica de **Extração de Função**.
+    *   **Análise Crítica:** O professor destaca que, para refatorar com segurança, precisamos de *testes*. Pergunta: "Como podemos ter certeza de que nossa mudança não quebrou o sistema?".
+
+3.  **Definição do Algoritmo da Aula (4 min):**
+    *   Explicação breve sobre a metodologia: Exposição dialogada seguida de prática em duplas.
+    *   Revisão rápida do ambiente: Python 3, IDE sugerido (VS Code ou PyCharm), teste de regressão.
+
+### B. Prática em Duplas e Resolução de Exercícios (25 minutos)
+**Objetivo:** Aplicar o conceito na resolução de problemas reais com supervisão mínima do professor.
+
+1.  **Preparação das Atividades (3 min):**
+    *   Distribuição do código inicial (`codigo_antigo.py`) contendo duplicação intencional em um script que lê linhas de entrada e calcula estatísticas.
+    *   Distribuição da suite de testes (`test_refatoracao.py` ou arquivo `.py` com `unittest`).
+
+2.  **Execução em Duplas (17 min):**
+    *   Os estudantes recebem uma tarefa: Refatorar o código duplicado extraindo uma nova função chamada `calcular_estatica`.
+    *   **Passo a passo solicitado nas duplas:**
+        1.  Analisar o código para identificar onde a lógica se repete.
+        2.  Criar a nova função com a lógica comum.
+        3.  Chamar a nova função nos locais que continham a duplicação.
+        4.  **Crucial:** Rodar os testes de regressão fornecidos (`python test_refatoracao.py`).
+        5.  Se algum teste falhar, diagnosticar o erro e ajustar o código até que todos os tests passem (Verde).
+
+3.  **Circulação do Professor (10 min):**
+    *   O professor circula pela sala, atuando como facilitador:
+        *   Verificando se as duplas estão testando antes de refatorar (melhor prática de engenharia de software).
+        *   Ajudando a identificar duplicações ocultas ou lógicas complexas demais para uma função simples.
+        *   Discutindo casos onde a extração pode quebrar o fluxo de controle original.
+
+### C. Encerramento e Avaliação (10 minutos)
+**Objetivo:** Consolidar o aprendizado e verificar o domínio da habilidade.
+
+1.  **Apresentação das Soluções (5 min):**
+    *   O professor solicita que duas duplas diferentes compartilhem suas soluções no quadro ou projetem na tela.
+    *   Debate rápido: Diferenças de estilo, nomenclatura das funções e abordagem para lidar com variáveis globais vs. parâmetros.
+
+2.  **Entrega Formal (5 min):**
+    *   Cada dupla deve submeter fisicamente ou digitalmente um arquivo contendo:
+        *   **Código Anterior:** Com a duplicação intacta.
+        *   **Código Posterior:** Refatorado com a extração de função.
+        *   **Registro de Testes:** Screenshot ou saída indicando que os testes passaram (`OK`).
+        *   **Explicação Curta:** Um texto descrevendo:
+            *   Qual trecho foi duplicado?
+            *   Como a nova função foi estruturada?
+            *   Por que os testes foram essenciais para validar essa mudança?
+
+---
+
+## 3. Materiais Necessários
+*   **Hardware:** Computadores com acesso à internet e Python 3 instalado.
+*   **Software:** Editor de código (VS Code, PyCharm) e Git (opcional, para comparar commits).
+*   **Recursos Digitais:**
+    *   Repositório do exercício contendo:
+        *   `src/duplo.py`: Script com duplicação de lógica.
+        *   `tests/test_duplicacao.py`: Suite de testes automatizados (`unittest`).
+*   **Físico:** Quadro branco ou projetor para demonstrações iniciais.
+
+---
+
+## 4. Critérios de Avaliação
+
+A avaliação será contínua, baseada na entrega das atividades finais e no desempenho durante a prática em duplas.
+
+**Critérios de Sucesso (Checklist):**
+1.  **Correção da Duplicação:** O código refatorado não contém mais o bloco duplicado original; a lógica foi isolada em uma função bem nomeada.
+2.  **Validação por Testes:** Todos os testes de regressão fornecidos devem ser executados e passar sem erros (`OK`). Se um teste falhar, a dupla deve localizar e corrigir a causa raiz antes da entrega final.
+3.  **Integridade Funcional:** O resultado de entrada/saída (input/output) do programa original permanece idêntico após a refatoração.
+4.  **Explicação Técnica:** A resposta oral/escrita sobre a mudança deve demonstrar compreensão do conceito DUPLOC e a importância da automação de testes na engenharia de software.
+
+**Rubrica Simples:**
+*   *Excelente:* Código limpo, todos os testes passam, explicação clara e correta.
+*   *Bom:* Duplicação removida, mas talvez a função seja levemente complexa; testes passam. Explicação presente com pequenos erros conceituais.
+*   *Regular:* Duplicação aparente removida, mas algum teste falha ou o comportamento mudou sem aviso; explicação incompleta.
+*   *Insuficiente:* Código refatorado incorrectamente, testes não executados ou falhando, ausência de justificativa.
+
+---
+
+## 5. Recursos Didáticos Sugeridos (Referências)
+*   Refatoração: O Guia Prático (Martin Fowler) - Capítulos sobre Duploc e Extração de Método.
+*   Livro "Python para Ciência de Dados" ou documentação oficial do Python sobre funções.
+*   Artigo: *"Software Testing for Beginners"* (focus on Regression Testing).

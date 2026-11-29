@@ -1,0 +1,122 @@
+**Plano de Aula: Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+---
+
+### **1. Título da Aula**  
+**Testes Unitários de uma Função de Cálculo de Desconto em Python**
+
+---
+
+### **2. Nível de Ensino**  
+Graduação em Computação
+
+---
+
+### **3. Duração da Aula**  
+50 minutos
+
+---
+
+### **4. Objetivo de Aprendizagem**  
+Ao final da aula, o estudante deverá implementar testes unitários que verifiquem casos regulares e valores de fronteira de uma função de cálculo de desconto conforme seu contrato.
+
+---
+
+### **5. Metodologia**  
+- **Exposição dialogada**: O professor apresenta conceitos teóricos sobre testes unitários, contrato de função, e exemplos de testes.
+- **Resolução de exercícios em duplas**: Os estudantes trabalham em pares para implementar testes para uma função de cálculo de desconto.
+
+---
+
+### **6. Materiais Necessários**  
+- Computadores com Python 3 instalado.
+- Biblioteca `unittest` do Python.
+- Código de uma função de cálculo de desconto com contrato.
+- Quadro branco ou pizzaria para anotações.
+
+---
+
+### **7. Conteúdo da Aula**
+
+#### **A. Introdução (10 minutos)**
+- **Definição de testes unitários**: Explicar o conceito de testes unitários, seu objetivo e importância na programação.
+- **Contrato de função**: Explicar o que é um contrato de função e como ele define o comportamento esperado de uma função.
+- **Exemplo de função de cálculo de desconto**:  
+  ```python
+  def calcular_desconto(valor, percentual):
+      """
+      Calcula o valor com desconto de um percentual.
+      
+      Args:
+          valor (float): Valor original.
+          percentual (float): Percentual de desconto (0 <= percentual <= 100).
+          
+      Returns:
+          float: Valor com desconto aplicado.
+      """
+      if percentual < 0 or percentual > 100:
+          raise ValueError("Percentual de desconto deve estar entre 0 e 100.")
+      return valor * (1 - percentual / 100)
+  ```
+
+#### **B. Implementação de Testes (25 minutos)**
+- **Exercício 1: Testes para casos regulares**
+  - **Caso 1:** Desconto de 10% em um valor de 100.
+    - Esperado: 90
+  - **Caso 2:** Desconto de 50% em um valor de 200.
+    - Esperado: 100
+  - **Caso 3:** Desconto de 0% em um valor de 50.
+    - Esperado: 50
+
+- **Exercício 2: Testes para valores de fronteira**
+  - **Caso 1:** Desconto de 0% em um valor de 100.
+    - Esperado: 100
+  - **Caso 2:** Desconto de 100% em um valor de 100.
+    - Esperado: 0
+  - **Caso 3:** Desconto de -5% (valor inválido).
+    - **Esperado:** Levanta ValueError com mensagem apropriada.
+
+- **Dica:** Os estudantes devem usar a biblioteca `unittest` para criar testes, como:
+  ```python
+  import unittest
+
+  class TestCalculoDesconto(unittest.TestCase):
+      def test_desconto_regular(self):
+          self.assertEqual(calcular_desconto(100, 10), 90)
+          
+      def test_desconto_fronteira(self):
+          self.assertEqual(calcular_desconto(100, 0), 100)
+          self.assertEqual(calcular_desconto(100, 100), 0)
+          self.assertRaises(ValueError, calcular_desconto, 100, -5)
+  
+  if __name__ == '__main__':
+      unittest.main()
+  ```
+
+#### **C. Apresentação e Discussão (10 minutos)**
+- Os estudantes apresentam seus testes em duplas.
+- O professor avalia os testes, verifica se os casos regulares e de fronteira estão cobertos.
+- Discussão sobre erros comuns, como valores inválidos, uso de valores de fronteira e como o contrato define os limites.
+- Aprofundamento sobre a importância de testes unitários para manutenção e qualidade de código.
+
+---
+
+### **8. Avaliação**
+- **Entrega:** Os estudantes devem entregar os testes unitários, com explicação dos valores esperados e resultados obtidos em dois casos: um regular e outro de fronteira.
+- **Avaliação:** O professor verificará a correção dos testes, o entendimento do contrato da função, e a aplicação correta de casos de teste.
+
+---
+
+### **9. Recursos Complementares**
+- **Revisão de conceitos:** Aula anterior sobre funções, documentação de código e testes.
+- **Referências:** Documentação oficial do Python, documentação da biblioteca `unittest`.
+
+---
+
+### **10. Observações Finais**
+- Este plano de aula pode ser adaptado para incluir mais casos de teste, como valores decimais ou diferentes tipos de entrada.
+- Recomenda-se que os estudantes revisem os testes antes da entrega, garantindo que estejam funcionando corretamente.
+
+--- 
+
+**Fim do Plano de Aula**

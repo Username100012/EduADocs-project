@@ -1,0 +1,95 @@
+## Plano de Aula: Funções com Parâmetros e Retorno em Python
+
+**Curso:** Graduação em Computação
+**Disciplina:** Programação Orientada a Objetos / Estruturas de Dados (ou similar)
+**Tópico:** Funções com Parâmetros e Retorno em Python
+**Duração:** 50 minutos
+**Nível:** Graduação
+
+---
+
+### 1. Objetivos da Aula
+
+**Objetivo Geral:**
+Capacitar os alunos a definir, declarar e utilizar funções em Python que aceitem parâmetros de entrada e retornem um valor calculado.
+
+**Objetivos Específicos:**
+1. Compreender a sintaxe correta para a definição de funções em Python.
+2. Entender o conceito de passagem de argumentos (parâmetros) para funções.
+3. Praticar a utilização de valores de retorno (`return`) para obter resultados das funções.
+4. Implementar uma função que calcule a média aritmética de três notas.
+
+### 2. Recursos Necessários
+
+* **Tecnológicos:** Computadores com Python 3 instalado, Editor de Código (VS Code, PyCharm, etc.), Acesso à Internet (opcional para referências).
+* **Materiais:** Quadro branco/Projetor, Canetas/Marcadores, Conjunto de notas de exemplo (para discussão e exercícios).
+
+### 3. Estrutura da Aula (50 Minutos)
+
+| Tempo Estimado | Etapa | Atividade do Professor | Atividade do Aluno | Metodologia |
+| :---: | :--- | :--- | :--- | :--- |
+| **0 - 5 min** | **Introdução e Aquecimento** | Apresentar o tema, revisar brevemente o que é uma função (revisão rápida). Definir os objetivos da aula. | Participação na discussão inicial, esclarecimento de dúvidas prévias. | Exposição Dialogada |
+| **5 - 20 min** | **Exposição Dialogada (Conceitual)** | Explicar a sintaxe: `def nome_funcao(param1, param2):` e o uso da instrução `return`. Exemplificar com funções simples (ex: soma, multiplicação). Usar o quadro para ilustrar a diferença entre imprimir e retornar. | Anotações, perguntas sobre a sintaxe e o fluxo de execução. | Exposição Dialogada |
+| **20 - 35 min** | **Aplicação Prática Guiada** | Introduzir o problema central: "Implementar uma função que receba três notas e retorne a média aritmética." Guiar a escrita da função passo a passo no computador, incentivando a observação da sintaxe. | Tentativa inicial de codificação sob supervisão, dúvidas específicas sobre como definir os parâmetros e o cálculo da média. | Demonstração e Codificação Guiada |
+| **35 - 45 min** | **Resolução de Exercícios em Duplas** | Distribuir ou projetar um conjunto de notas de exemplo. Orientar os alunos a implementarem a função e testarem com os dados fornecidos em duplas. Circular pela sala para auxiliar. | Trabalho em duplas para implementar a função e testar os casos de teste. Discussão sobre possíveis erros de sintaxe ou lógica. | Resolução de Exercícios em Duplas |
+| **45 - 50 min** | **Fechamento e Avaliação** | Solicitar que as duplas apresentem a função implementada e demonstrem três chamadas de teste (argumentos e retornos). Revisão dos pontos chave (definição, parâmetros, `return`). Feedback final e próximos passos. | Apresentação dos códigos e demonstração dos testes. Revisão final dos conceitos aprendidos. | Apresentação e Feedback |
+
+### 4. Desenvolvimento Detalhado das Etapas
+
+#### A. Exposição Dialogada (20 min)
+
+1. **O que é uma Função?** Revisitar a ideia de blocos de código reutilizáveis.
+2. **Definição:** Apresentar a sintaxe: `def calcular_media(nota1, nota2, nota3):`
+3. **Parâmetros:** Explicar que os valores passados para a função (ex: `8.0`, `7.5`, `9.0`) são os *parâmetros*.
+4. **Retorno:** Explicar o papel da palavra-chave `return`. Mostrar que `return` encerra a execução da função e devolve um valor ao local onde ela foi chamada.
+    * *Exemplo no Quadro:*
+      ```python
+      def somar(a, b):
+          resultado = a + b
+          return resultado  # Devolve o valor
+      ```
+
+#### B. Resolução de Exercícios em Duplas (10 min)
+
+**Tarefa:** Implementar a função `calcular_media` que recebe três notas e retorna a média aritmética.
+
+**Estrutura Esperada:**
+```python
+def calcular_media(nota1, nota2, nota3):
+    # 1. Calcular a soma
+    soma = nota1 + nota2 + nota3
+    # 2. Calcular a média
+    media = soma / 3
+    # 3. Retornar o resultado
+    return media
+```
+
+**Conjunto de Notas de Exemplo (Para Teste):**
+* **Caso 1:** Notas (7.0, 8.0, 9.0) -> Esperado: 8.0
+* **Caso 2:** Notas (5.5, 6.5, 7.5) -> Esperado: 6.5
+* **Caso 3:** Notas (10.0, 10.0, 10.0) -> Esperado: 10.0
+
+#### C. Avaliação (5 min)
+
+Cada dupla deverá demonstrar no computador (ou no quadro) as seguintes três chamadas, mostrando o argumento passado e o valor retornado:
+
+1. `media1 = calcular_media(7.0, 8.0, 9.0)` (Mostrar `media1` e seu valor)
+2. `media2 = calcular_media(5.5, 6.5, 7.5)` (Mostrar `media2` e seu valor)
+3. `media3 = calcular_media(10.0, 10.0, 10.0)` (Mostrar `media3` e seu valor)
+
+---
+
+### 5. Avaliação do Aprendizado
+
+A avaliação será formativa e somativa, baseada nos seguintes critérios:
+
+1. **Entrega do Código:** O código da função `calcular_media` implementada corretamente.
+2. **Demonstração Prática:** Correta execução e demonstração das três chamadas de teste, onde o aluno deve explicitamente mostrar:
+    * Os argumentos passados.
+    * O valor de retorno correspondente.
+
+### 6. Reflexão Pós-Aula (Para o Professor)
+
+* Os alunos compreenderam a diferença crucial entre `print()` e `return`?
+* A transição da sintaxe para a lógica de cálculo foi fluida?
+* Quais conceitos necessitam de reforço na próxima aula (ex: tratamento de erros em funções)?
