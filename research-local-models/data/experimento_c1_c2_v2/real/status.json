@@ -6,7 +6,7 @@
   "verificacoes_objetivas": 718,
   "julgamentos_validos": {
     "J1": 718,
-    "J2": 0
+    "J2": 120
   },
   "alvos_julgamento": {
     "J1": 720,
@@ -15,14 +15,14 @@
   "tentativas_por_status": {
     "entregue": 718,
     "erro_execucao": 824,
-    "evidencia_invalida": 968,
+    "evidencia_invalida": 975,
     "http_500": 4,
     "timeout": 1,
-    "valido": 482
+    "valido": 600
   },
   "julgamentos_parciais": {
     "J1": 236,
-    "J2": 0
+    "J2": 2
   },
   "julgamentos_esgotados": {
     "J1": 0,

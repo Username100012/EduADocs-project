@@ -175,5 +175,28 @@
         "analysis/glmm.R": "33c0949bcb31882a101b7660a6660a4c439fffd47daa81485386595e8e974015"
       }
     }
+  ],
+  "atualizacoes_posteriores": [
+    {
+      "versao": "adendo-v4",
+      "adendo": "protocol/analysis_plan_addendum_v4.md",
+      "registrado_em": "2026-11-29T20:26:41+00:00",
+      "banco_oficial_v2_contagens": {
+        "fila": 720,
+        "tentativas": 3122,
+        "planos": 718,
+        "julgamentos": 838,
+        "objetivas": 718,
+        "modelos": 10
+      },
+      "arquivos_sha256": {
+        "analysis/dados.py": "6afbe28150a13de71284bb6e10b746c38a67a5e9b4658611336d21e71e4a0996",
+        "analysis/run_all.py": "2c05273f2f79cde4bd8e78ff0944aa458b2c047e54d9d7b044b09b2489e6c632",
+        "coleta/j2_estendido.py": "e26faff6ab1c2836eaab89c6e317af19c64e10f7382fdb3d5a831cfd94d2cc2f",
+        "protocol/analysis_plan_addendum_v4.md": "d564562e057dc2c3f8f3ac7fe22217a262980e7c0da7d3977b30a0364fdfcfe0",
+        "protocol/gerar_referencias.py": "ce40424210a8a34ef49054c91cf81b60cc9a7189e8acdfaa07cd339c5874e427",
+        "tests/test_j2_estendido.py": "f4d60da7c5fbff5608b75cc5a080d59c91a1089fd0be56a3a4d8d430e2e32f9a"
+      }
+    }
   ]
 }

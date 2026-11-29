@@ -105,7 +105,9 @@ def dados_modelo(dados, julgadora, criterios, slots=None, consenso=False, exclui
 
 
 def especificacoes(dados):
-    amostra = set(dados["julgamentos"].query("julgadora == 'J2'")["slot_id"])
+    # amostra pré-registrada efetivamente julgada por J2 (com o J2 estendido, J2 cobre também os demais planos)
+    marcados = set(dados["planos"].loc[dados["planos"]["amostra_j2"], "slot_id"])
+    amostra = set(dados["julgamentos"].query("julgadora == 'J2'")["slot_id"]) & marcados
     m1 = dict(criterios=REQUISITOS, excluir_modelos_separados=True)  # v2, A2
     return [
         ("principal_M1", "M1", dict(julgadora="J1", **m1)),
@@ -422,12 +424,14 @@ def grafico_marginal_m2(mm, dados, ordem, saida, rotulo):
     return {"status": "ok", "arquivo": "4b_efeito_marginal_C2_M2_por_lp.svg", "valores": linhas}
 
 
-def executar(banco, saida, rotulo, rscript=None):
+def executar(banco, saida, rotulo, rscript=None, j2_estendido=None):
     saida.mkdir(parents=True, exist_ok=True)
-    dados = carregar(banco)
+    dados = carregar(banco, j2_estendido)
     ordem = dados["modelos"].sort_values("parametros", na_position="last")["modelo"].tolist()
     resultados = {"rotulo": rotulo, "gerado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                  "banco": Path(banco).resolve().as_posix(), "plano_de_analise": "adendo-analise-v1 com adendo-analise-v2 (A1–A9) e adendo-v3 (corretude executável e estabilidade)",
+                  "banco": Path(banco).resolve().as_posix(), "plano_de_analise": "adendo-analise-v1 com adendo-analise-v2 (A1–A9) e adendo-v3 (corretude executável e estabilidade)"
+                  + (" + adendo-v4 (J2 estendido: concordância e sensibilidades A e C sobre todos os planos)" if j2_estendido else ""),
+                  "j2_estendido": Path(j2_estendido).resolve().as_posix() if j2_estendido else None,
                   "versoes": {"python": sys.version.split()[0], "pandas": pd.__version__, "numpy": np.__version__}}
 
     t1 = tabela_rotulos(dados["julgamentos"])
@@ -474,6 +478,11 @@ def relatorio_md(r):
     L = [f"# {r['rotulo']}", "", f"Análises do `{r['plano_de_analise']}` geradas em {r['gerado_em']} a partir de `{r['banco']}`.", "",
          "## Cobertura", "", "| Item | Valor |", "|---|---:|"]
     L += [f"| {k} | {v} |" for k, v in r["cobertura"].items()]
+    if r.get("j2_estendido"):
+        L += ["", "> **Análise estendida (adendo v4, sensibilidade).** J2 cobre todos os planos (amostra + `j2_estendido`). "
+              "Nesta saída, `sens_A_J2` é a Sensibilidade E (M1 com J2 em todos os planos), `sens_C_consenso` usa todos os "
+              "planos com J1 e J2, e a concordância J1 × J2 é calculada sobre todos eles. `sens_B_J1_amostra` continua restrita "
+              "à amostra pré-registrada. A análise principal (H1, H2) é a da saída sem `--j2-estendido`."]
     L += ["", "## 2. Modelos mistos (M1: H1; M2: H2)", ""]
     mm = r["modelos_mistos"]
     if mm.get("r_versao"):
@@ -565,8 +574,9 @@ def main():
     parser.add_argument("--saida", type=Path, required=True)
     parser.add_argument("--rotulo", required=True, help='Ex.: "PILOTO — não usar no artigo"')
     parser.add_argument("--rscript", default=os.environ.get("EDUADOCS_RSCRIPT") or shutil.which("Rscript"))
+    parser.add_argument("--j2-estendido", type=Path, help="Adendo v4: banco do J2 estendido (análise estendida, saída separada)")
     a = parser.parse_args()
-    r = executar(a.banco, a.saida, a.rotulo, a.rscript)
+    r = executar(a.banco, a.saida, a.rotulo, a.rscript, a.j2_estendido)
     print(json.dumps({"saida": a.saida.resolve().as_posix(), **r["cobertura"],
                       "modelos_mistos": {k: v["status"] for k, v in r["modelos_mistos"]["especificacoes"].items()}}, ensure_ascii=False, indent=2))
 

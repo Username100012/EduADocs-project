@@ -1,5 +1,6 @@
 """Leitura dos registros do estudo 2 a partir do SQLite (somente leitura)."""
 
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -28,10 +29,24 @@ def parametros_numericos(texto):
     return float(m.group(1)) * {"K": 1e3, "M": 1e6, "B": 1e9, "T": 1e12}[m.group(2).upper()]
 
 
-def carregar(caminho_banco):
+def julgamentos_j2_estendido(caminho_estendido, assinatura_oficial_texto):
+    """Adendo v4: julgamentos J2 dos planos fora da amostra, gravados em banco separado."""
+    conexao = _abrir(caminho_estendido)
+    try:
+        meta = dict(conexao.execute("SELECT chave, valor FROM meta"))
+        esperado = hashlib.sha256(assinatura_oficial_texto.encode("utf-8")).hexdigest()
+        if meta.get("assinatura_oficial_sha256") != esperado:
+            raise ValueError("O banco do J2 estendido não pertence a esta coleta oficial.")
+        return [dict(l) for l in conexao.execute("SELECT * FROM julgamentos WHERE julgadora='J2'")]
+    finally:
+        conexao.close()
+
+
+def carregar(caminho_banco, j2_estendido=None):
     conexao = _abrir(caminho_banco)
     try:
-        assinatura = json.loads(conexao.execute("SELECT valor FROM meta WHERE chave='assinatura'").fetchone()[0])
+        assinatura_texto = conexao.execute("SELECT valor FROM meta WHERE chave='assinatura'").fetchone()[0]
+        assinatura = json.loads(assinatura_texto)
         fila = [json.loads(l["dados"]) for l in conexao.execute("SELECT dados FROM fila ORDER BY posicao")]
         planos = {l["slot_id"]: dict(l) for l in conexao.execute("SELECT * FROM planos")}
         tentativas = [dict(l) for l in conexao.execute("SELECT * FROM tentativas")]
@@ -40,6 +55,12 @@ def carregar(caminho_banco):
         modelos = {l["tag"]: json.loads(l["dados"]) for l in conexao.execute("SELECT * FROM modelos")}
     finally:
         conexao.close()
+    if j2_estendido is not None:
+        ja = {(j["slot_id"], j["julgadora"]) for j in julgamentos}
+        extras = julgamentos_j2_estendido(j2_estendido, assinatura_texto)
+        if any((j["slot_id"], j["julgadora"]) in ja for j in extras):
+            raise ValueError("J2 estendido duplica julgamentos do banco oficial.")
+        julgamentos = julgamentos + extras
 
     disciplina = {t["id"]: t["disciplina"] for t in assinatura["insumos"]["catalogo"]["topicos"]}
     por_id = {t["id"]: t for t in tentativas}
