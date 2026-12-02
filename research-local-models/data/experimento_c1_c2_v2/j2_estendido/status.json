@@ -1,0 +1,10 @@
+{
+  "planos_alvo": 598,
+  "julgamentos": 598,
+  "parciais": 5,
+  "tentativas_por_status": {
+    "evidencia_invalida": 44,
+    "http_402": 1017,
+    "valido": 593
+  }
+}
