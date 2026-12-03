@@ -197,6 +197,25 @@
         "protocol/gerar_referencias.py": "ce40424210a8a34ef49054c91cf81b60cc9a7189e8acdfaa07cd339c5874e427",
         "tests/test_j2_estendido.py": "f4d60da7c5fbff5608b75cc5a080d59c91a1089fd0be56a3a4d8d430e2e32f9a"
       }
+    },
+    {
+      "versao": "adendo-v5",
+      "adendo": "protocol/analysis_plan_addendum_v5.md",
+      "registrado_em": "2026-12-03T13:23:54+00:00",
+      "banco_oficial_v2_contagens": {
+        "fila": 720,
+        "tentativas": 3122,
+        "planos": 718,
+        "julgamentos": 838,
+        "objetivas": 718,
+        "modelos": 10
+      },
+      "arquivos_sha256": {
+        "protocol/analysis_plan_addendum_v5.md": "335d1ebb57582cf4036324d7287bf4333e20a1e89a5a98e7649cf564af7ba3e8",
+        "sensitivity/controle.py": "a05d880df58609eecdfabb38d219c16bb1fafdaf85143266c14d201168b629ee",
+        "sensitivity/defeitos.py": "103cf53f6bbc251fc34b1a31d84e511d59070a3549dc3c6f47e5024cf3935915",
+        "tests/test_sensitivity.py": "50d42101a2fab75c53425d2cd803595b9cb84ebdeb743f64e51fcdf96fe79ce7"
+      }
     }
   ]
 }
