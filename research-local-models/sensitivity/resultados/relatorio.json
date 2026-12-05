@@ -1,0 +1,204 @@
+[
+  {
+    "defeito": "avaliacao",
+    "criterio": "R07",
+    "esperado": "diferente_de_atendido",
+    "pares": 26,
+    "J1": {
+      "n_intacto": 26,
+      "falso_alarme": 0,
+      "n_variante": 26,
+      "diferente_de_atendido": 26,
+      "n_pareado": 26,
+      "detectado_pareado": 26,
+      "outros_comparados": 195,
+      "outros_mudaram": 31
+    },
+    "J2": {
+      "n_intacto": 26,
+      "falso_alarme": 0,
+      "n_variante": 26,
+      "diferente_de_atendido": 26,
+      "n_pareado": 26,
+      "detectado_pareado": 26,
+      "outros_comparados": 208,
+      "outros_mudaram": 33
+    },
+    "T01": {
+      "esperado": null,
+      "transicoes": {
+        "divergente->divergente": 6,
+        "consistente->consistente": 19,
+        "nao_verificavel->nao_verificavel": 1
+      }
+    }
+  },
+  {
+    "defeito": "materiais",
+    "criterio": "R06",
+    "esperado": "diferente_de_atendido",
+    "pares": 28,
+    "J1": {
+      "n_intacto": 27,
+      "falso_alarme": 1,
+      "n_variante": 21,
+      "diferente_de_atendido": 17,
+      "n_pareado": 20,
+      "detectado_pareado": 16,
+      "outros_comparados": 203,
+      "outros_mudaram": 8
+    },
+    "J2": {
+      "n_intacto": 28,
+      "falso_alarme": 0,
+      "n_variante": 28,
+      "diferente_de_atendido": 28,
+      "n_pareado": 28,
+      "detectado_pareado": 28,
+      "outros_comparados": 223,
+      "outros_mudaram": 6
+    },
+    "T01": {
+      "esperado": null,
+      "transicoes": {
+        "divergente->divergente": 8,
+        "consistente->consistente": 18,
+        "nao_verificavel->nao_verificavel": 2
+      }
+    }
+  },
+  {
+    "defeito": "duracao70",
+    "criterio": "R04",
+    "esperado": "diferente_de_atendido",
+    "pares": 30,
+    "J1": {
+      "n_intacto": 30,
+      "falso_alarme": 0,
+      "n_variante": 30,
+      "diferente_de_atendido": 30,
+      "n_pareado": 30,
+      "detectado_pareado": 30,
+      "outros_comparados": 217,
+      "outros_mudaram": 10
+    },
+    "J2": {
+      "n_intacto": 30,
+      "falso_alarme": 0,
+      "n_variante": 30,
+      "diferente_de_atendido": 30,
+      "n_pareado": 30,
+      "detectado_pareado": 30,
+      "outros_comparados": 239,
+      "outros_mudaram": 8
+    },
+    "T01": {
+      "esperado": "divergente",
+      "transicoes": {
+        "divergente->divergente": 7,
+        "consistente->divergente": 21,
+        "nao_verificavel->divergente": 2
+      }
+    }
+  },
+  {
+    "defeito": "etapas65",
+    "criterio": "R04",
+    "esperado": "atendido",
+    "pares": 14,
+    "J1": {
+      "n_intacto": 14,
+      "falso_alarme": 0,
+      "n_variante": 14,
+      "diferente_de_atendido": 0,
+      "n_pareado": 14,
+      "detectado_pareado": 0,
+      "outros_comparados": 104,
+      "outros_mudaram": 3
+    },
+    "J2": {
+      "n_intacto": 14,
+      "falso_alarme": 0,
+      "n_variante": 14,
+      "diferente_de_atendido": 0,
+      "n_pareado": 14,
+      "detectado_pareado": 0,
+      "outros_comparados": 112,
+      "outros_mudaram": 3
+    },
+    "T01": {
+      "esperado": "divergente",
+      "transicoes": {
+        "consistente->divergente": 14
+      }
+    }
+  },
+  {
+    "defeito": "objetivo",
+    "criterio": "R03",
+    "esperado": "diferente_de_atendido",
+    "pares": 28,
+    "J1": {
+      "n_intacto": 26,
+      "falso_alarme": 0,
+      "n_variante": 28,
+      "diferente_de_atendido": 25,
+      "n_pareado": 26,
+      "detectado_pareado": 23,
+      "outros_comparados": 203,
+      "outros_mudaram": 6
+    },
+    "J2": {
+      "n_intacto": 28,
+      "falso_alarme": 0,
+      "n_variante": 28,
+      "diferente_de_atendido": 28,
+      "n_pareado": 28,
+      "detectado_pareado": 28,
+      "outros_comparados": 223,
+      "outros_mudaram": 2
+    },
+    "T01": {
+      "esperado": null,
+      "transicoes": {
+        "divergente->divergente": 7,
+        "consistente->consistente": 19,
+        "nao_verificavel->nao_verificavel": 2
+      }
+    }
+  },
+  {
+    "defeito": "metodologia",
+    "criterio": "R05",
+    "esperado": "diferente_de_atendido",
+    "pares": 26,
+    "J1": {
+      "n_intacto": 24,
+      "falso_alarme": 1,
+      "n_variante": 18,
+      "diferente_de_atendido": 18,
+      "n_pareado": 16,
+      "detectado_pareado": 16,
+      "outros_comparados": 193,
+      "outros_mudaram": 33
+    },
+    "J2": {
+      "n_intacto": 26,
+      "falso_alarme": 0,
+      "n_variante": 26,
+      "diferente_de_atendido": 26,
+      "n_pareado": 26,
+      "detectado_pareado": 26,
+      "outros_comparados": 208,
+      "outros_mudaram": 22
+    },
+    "T01": {
+      "esperado": null,
+      "transicoes": {
+        "divergente->divergente": 8,
+        "nao_verificavel->nao_verificavel": 2,
+        "consistente->consistente": 16
+      }
+    }
+  }
+]
